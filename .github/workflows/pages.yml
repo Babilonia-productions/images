@@ -21,6 +21,9 @@ permissions:
 # a PR queued the production deploy and then the PR's "closed" run right
 # behind it, which cancelled the deploy, so merges never went live. Production
 # and each PR's previews now queue separately and can't cancel each other.
+# Runs in different groups can therefore push to gh-pages at the same time;
+# .github/scripts/push-gh-pages.sh retries on top of the new tip when that
+# happens, so don't merge the groups back to serialise the pushes.
 concurrency:
   group: ${{ github.event_name == 'pull_request' && format('pages-pr-{0}', github.event.pull_request.number) || 'pages-production' }}
   cancel-in-progress: false
@@ -47,23 +50,29 @@ jobs:
         if: github.event_name == 'pull_request'
         run: jekyll build --baseurl "/preview/pr-${{ github.event.pull_request.number }}"
 
+      # Deploys push with push-gh-pages.sh rather than a deploy action: it
+      # refetches gh-pages and retries when a run in the other concurrency
+      # group pushed first, instead of failing with "rejected (fetch first)".
       - name: Deploy production
         if: github.event_name != 'pull_request'
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./_site
-          keep_files: true
-          cname: babiloniaproductions.com
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >-
+          .github/scripts/push-gh-pages.sh
+          --copy _site
+          --cname babiloniaproductions.com
+          --message "deploy: ${GITHUB_SHA}"
 
       - name: Deploy PR preview
         if: github.event_name == 'pull_request'
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./_site
-          destination_dir: preview/pr-${{ github.event.pull_request.number }}
-          keep_files: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: >-
+          .github/scripts/push-gh-pages.sh
+          --copy _site
+          --dest "preview/pr-${PR_NUMBER}"
+          --message "deploy: preview for PR #${PR_NUMBER} (${GITHUB_SHA})"
 
       - name: Comment preview link on PR
         if: github.event_name == 'pull_request'
@@ -100,15 +109,17 @@ jobs:
     if: github.event_name == 'pull_request' && github.event.action == 'closed'
     runs-on: ubuntu-latest
     steps:
+      # Only the deploy script is needed; gh-pages is fetched by the script.
       - uses: actions/checkout@v4
         with:
-          ref: gh-pages
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: .github/scripts
 
       - name: Remove preview directory
-        run: |
-          rm -rf "preview/pr-${{ github.event.pull_request.number }}"
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git diff --cached --quiet || git commit -m "Remove preview for PR #${{ github.event.pull_request.number }}"
-          git push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: >-
+          .github/scripts/push-gh-pages.sh
+          --remove "preview/pr-${PR_NUMBER}"
+          --message "Remove preview for PR #${PR_NUMBER}"
