@@ -16,8 +16,13 @@ permissions:
   pull-requests: write
   issues: write
 
+# GitHub keeps at most one pending run per concurrency group and cancels the
+# older pending one when another arrives. With a single shared group, merging
+# a PR queued the production deploy and then the PR's "closed" run right
+# behind it, which cancelled the deploy, so merges never went live. Production
+# and each PR's previews now queue separately and can't cancel each other.
 concurrency:
-  group: pages-deploy
+  group: ${{ github.event_name == 'pull_request' && format('pages-pr-{0}', github.event.pull_request.number) || 'pages-production' }}
   cancel-in-progress: false
 
 jobs:
