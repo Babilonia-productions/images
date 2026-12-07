@@ -57,7 +57,31 @@
   }
   .nav-links a:hover { opacity: 1; }
 
+  .nav-menu { display: contents; }
   .nav-right { display: flex; align-items: center; gap: 28px; }
+
+  .nav-toggle {
+    display: none;
+    width: 44px; height: 44px;
+    margin-right: -10px;
+    padding: 0;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+  }
+  .nav-toggle span {
+    display: block;
+    width: 22px; height: 1.5px;
+    background: var(--white);
+    transition: transform 0.25s, opacity 0.2s;
+  }
+  nav.open .nav-toggle span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  nav.open .nav-toggle span:nth-child(2) { opacity: 0; }
+  nav.open .nav-toggle span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
 
   .nav-lang {
     display: flex;
@@ -1110,6 +1134,7 @@
   .post-related .related-services { padding-top: 0; }
   .post-body p { font-size: 16px; font-weight: 300; line-height: 1.85; color: var(--muted); margin-bottom: 20px; }
   .post-body strong { color: var(--black); font-weight: 500; }
+  .post-body a { color: var(--crimson); }
 
   .post-body h2 {
     font-family: 'Bebas Neue', sans-serif;
@@ -1307,9 +1332,32 @@
 
   /* RESPONSIVE */
   @media (max-width: 900px) {
-    nav { padding: 16px 24px; }
-    .nav-links { display: none; }
-    .nav-right { gap: 16px; }
+    nav { padding: 12px 24px; }
+    nav.open { background: rgba(15,15,15,0.96); backdrop-filter: blur(8px); }
+    .nav-toggle { display: flex; }
+
+    /* On phones the links, language switch, socials and CTA move into a
+       dropdown panel opened by the menu button. */
+    .nav-menu {
+      display: none;
+      position: absolute;
+      top: 100%; left: 0; right: 0;
+      flex-direction: column;
+      gap: 28px;
+      padding: 12px 24px 32px;
+      background: rgba(15,15,15,0.96);
+      max-height: calc(100vh - 68px);
+      overflow-y: auto;
+    }
+    nav.open .nav-menu { display: flex; }
+    .nav-links { flex-direction: column; gap: 0; }
+    .nav-links li { border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .nav-links a { display: block; padding: 16px 0; font-size: 15px; opacity: 0.9; }
+    .nav-right { flex-wrap: wrap; justify-content: space-between; gap: 24px; }
+    .nav-lang { font-size: 13px; }
+    .social-links { gap: 20px; }
+    .social-links svg { width: 20px; height: 20px; }
+    .nav-cta { flex-basis: 100%; text-align: center; padding: 14px 22px; }
 
     /* width:100% keeps this flex item pinned to the viewport width; without it,
        the padding-right reserved below makes the browser's flex shrink-to-fit
@@ -1337,6 +1385,7 @@
     .case-study-media { height: 360px; }
 
     .work-grid { grid-template-columns: repeat(2, 1fr); }
+    .work-grid .work-card:last-child:nth-child(odd) { grid-column: 1 / -1; aspect-ratio: 8/5; }
 
     .team-card { grid-template-columns: 110px 1fr; }
     .team-photo { width: 110px; height: 140px; }
@@ -1357,4 +1406,8 @@
     .services-index { padding-top: 130px; padding-bottom: 80px; }
     .service-grid, .service-handles, .service-team-grid { grid-template-columns: 1fr; }
     .service-related, .service-more, .related-links, .related-services { padding-left: 24px; padding-right: 24px; }
+  }
+
+  @media (max-width: 600px) {
+    .who-grid { grid-template-columns: 1fr; }
   }
