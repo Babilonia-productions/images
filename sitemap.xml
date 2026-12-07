@@ -226,6 +226,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/soli-sun/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/services/branded-documentaries/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/branded-documentaries/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/branded-documentaries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/branded-documentaries/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/services/campaign-production/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/campaign-production/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/campaign-production/"/>
@@ -284,6 +290,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/video-production/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/video-production/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/video-production/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/pt/services/branded-documentaries/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/branded-documentaries/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/branded-documentaries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/branded-documentaries/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/pt/services/campaign-production/</loc>
