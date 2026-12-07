@@ -1,6 +1,6 @@
 ---
 title: "My Name Is Nativo Wins Best Documentary at the São Paulo Film Festival"
-date: 2026-12-07 07:00:00 -0300
+date: 2026-12-07 00:30:00 -0300
 author: helene
 description: "Our documentary My Name Is Nativo, the story of Fábio Ventura, won Best Documentary at the São Paulo Film Festival. How the film came together, from the Beautiful Destinations creator fund to four days of filming in Rio."
 excerpt: "Last night, our film My Name Is Nativo won Best Documentary at the São Paulo Film Festival. Here's the story behind it, and the team who made it."
