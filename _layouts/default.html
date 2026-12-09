@@ -7,14 +7,21 @@
 {% include seo.html %}
 {% include structured-data.html description=seo_description image=og_image %}
 
-{% if page.lang != "pt" %}
+{%- comment -%}
+  Send Portuguese-language browsers to the PT version, but only when one
+  exists; otherwise they would land on a 404.
+{%- endcomment -%}
+{%- assign redirect_docs = site.pages | concat: site.posts | concat: site.case_studies | concat: site.case_studies_pt | concat: site.services | concat: site.services_pt -%}
+{%- assign redirect_urls = redirect_docs | map: "url" -%}
+{%- capture redirect_pt_url %}/pt{{ page.url }}{% endcapture -%}
+{% if page.lang != "pt" and redirect_urls contains redirect_pt_url %}
 <script>
 (function () {
   try {
     if (localStorage.getItem('lang')) return;
     var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
     if (l.indexOf('pt') === 0) {
-      location.replace('{{ "/pt" | relative_url }}' + location.pathname + location.search + location.hash);
+      location.replace('{{ redirect_pt_url | relative_url }}' + location.search + location.hash);
     }
   } catch (e) {}
 })();
