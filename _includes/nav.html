@@ -6,6 +6,19 @@
   {% assign lang_prefix = "" %}
   {% assign switch_url = "/pt" | append: page.url %}
 {% endif %}
+{%- comment -%}
+  Only switch to a translation that exists. Many EN posts have no PT
+  version yet, so fall back to the other language's blog or home page.
+{%- endcomment -%}
+{%- assign nav_docs = site.pages | concat: site.posts | concat: site.case_studies | concat: site.case_studies_pt | concat: site.services | concat: site.services_pt -%}
+{%- assign nav_urls = nav_docs | map: "url" -%}
+{%- unless nav_urls contains switch_url -%}
+  {%- if page.collection == "posts" -%}
+    {%- if page.lang == "pt" -%}{%- assign switch_url = "/blog/" -%}{%- else -%}{%- assign switch_url = "/pt/blog/" -%}{%- endif -%}
+  {%- else -%}
+    {%- if page.lang == "pt" -%}{%- assign switch_url = "/" -%}{%- else -%}{%- assign switch_url = "/pt/" -%}{%- endif -%}
+  {%- endif -%}
+{%- endunless -%}
 <nav id="nav">
   <a href="{{ lang_prefix | append: '/' | relative_url }}" class="nav-logo">
     <svg class="brand-mark" viewBox="0 0 64 60" fill="currentColor" aria-hidden="true">
