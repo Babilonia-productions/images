@@ -148,15 +148,13 @@
 }
 </script>
 
-
-
 <script>
 (function () {
   try {
     if (localStorage.getItem('lang')) return;
     var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
     if (l.indexOf('pt') === 0) {
-      location.replace('/pt' + location.pathname + location.search + location.hash);
+      location.replace('/pt/blog/the-power-of-authentic-storytelling/' + location.search + location.hash);
     }
   } catch (e) {}
 })();
@@ -170,7 +168,6 @@
 <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-
 
 <nav id="nav">
   <a href="/" class="nav-logo">

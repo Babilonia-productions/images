@@ -145,20 +145,6 @@
 </script>
 
 
-
-<script>
-(function () {
-  try {
-    if (localStorage.getItem('lang')) return;
-    var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
-    if (l.indexOf('pt') === 0) {
-      location.replace('/pt' + location.pathname + location.search + location.hash);
-    }
-  } catch (e) {}
-})();
-</script>
-
-
 <link rel="icon" href="/assets/img/brand/favicon-32.png" sizes="32x32">
 <link rel="icon" href="/assets/img/brand/logo.png" sizes="512x512">
 <link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
@@ -166,7 +152,6 @@
 <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-
 
 <nav id="nav">
   <a href="/" class="nav-logo">
@@ -187,7 +172,7 @@
   <div class="nav-right">
     <div class="nav-lang">
       
-      <a href="/blog/fashion-brands-ss2027-campaigns-rio-production-company/" class="active" onclick="localStorage.setItem('lang','en')">EN</a><span class="nav-lang-sep">/</span><a href="/pt/blog/fashion-brands-ss2027-campaigns-rio-production-company/" onclick="localStorage.setItem('lang','pt')">PT</a>
+      <a href="/blog/fashion-brands-ss2027-campaigns-rio-production-company/" class="active" onclick="localStorage.setItem('lang','en')">EN</a><span class="nav-lang-sep">/</span><a href="/pt/blog/" onclick="localStorage.setItem('lang','pt')">PT</a>
       
     </div>
     <div class="social-links">
