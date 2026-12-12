@@ -72,7 +72,7 @@ credits:
   - role: "Fotografia & Direção Criativa"
     name: "Ruben Beeris"
   - role: "Produção"
-    name: "Babilônia Productions, Fabio Ventura, Helene Doetsch"
+    name: "Babilônia Productions, Fabio Ventura, Helene Dotsch"
   - role: "Coordenação de Projeto"
     name: "Lucia Pilar"
   - role: "Maquiagem"

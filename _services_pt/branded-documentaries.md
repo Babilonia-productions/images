@@ -39,4 +39,4 @@ A história de Fábio Ventura: fé, boxe e comunidade no Rio. Feito com o fundo 
 ## Com a Comunidade
 ### LOX: Um Projeto Comunitário nas Cores da Marca.
 
-Para a LOX, marca de cuidados e coloração para cabelo, financiamos um projeto social na comunidade e fizemos o cabelo das pessoas com as cores e a identidade da marca. A Helene Doetsch dirigiu o filme de marca que nasceu do projeto, que passou de 200 mil visualizações.
+Para a LOX, marca de cuidados e coloração para cabelo, financiamos um projeto social na comunidade e fizemos o cabelo das pessoas com as cores e a identidade da marca. A Helene Dotsch dirigiu o filme de marca que nasceu do projeto, que passou de 200 mil visualizações.

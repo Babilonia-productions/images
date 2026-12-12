@@ -3,19 +3,19 @@ layout: default
 ---
 {%- include i18n.html -%}
 {% if page.author %}{% assign author = site.data.authors[page.author] %}{% endif %}
-{% assign author_role_key = "role_" | append: lang %}{% assign author_bio_key = "bio_" | append: lang %}
+{% assign author_name_key = "name_" | append: lang %}{% assign author_role_key = "role_" | append: lang %}{% assign author_bio_key = "bio_" | append: lang %}
 <section class="page-hero post-hero fade-up">
   <a href="{{ lang_prefix | append: '/blog/' | relative_url }}" class="page-back">{{ t.post_back }}</a>
   <div class="page-hero-tag">{{ t.post_tag }}</div>
   <h1 class="page-hero-title">{{ page.title }}</h1>
-  <p class="page-hero-date">{{ page.date | date: t.date_format }}{% if author %} · {{ t.post_by }} {{ author.name }}{% endif %}</p>
+  <p class="page-hero-date">{{ page.date | date: t.date_format }}{% if author %} · {{ t.post_by }} {{ author[author_name_key] | default: author.name }}{% endif %}</p>
 </section>
 
 <div class="post-body fade-up">
   {{ content }}
   {% if author %}
   <aside class="post-author">
-    <p class="post-author-name">{{ author.name }}<span>{{ author[author_role_key] | default: author.role_en }}</span></p>
+    <p class="post-author-name">{{ author[author_name_key] | default: author.name }}<span>{{ author[author_role_key] | default: author.role_en }}</span></p>
     <p class="post-author-bio">{{ author[author_bio_key] | default: author.bio_en }}</p>
   </aside>
   {% endif %}

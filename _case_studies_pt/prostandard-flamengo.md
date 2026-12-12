@@ -57,7 +57,7 @@ credits:
   - role: "Produção"
     name: "Babilônia Productions"
   - role: "Produção Executiva"
-    name: "Helene Doetsch"
+    name: "Helene Dotsch"
   - role: "Produtora"
     name: "Lucia Pilar"
   - role: "Direção"

@@ -50,7 +50,7 @@ credits:
   - role: "Produção"
     name: "Babilônia Productions"
   - role: "Produtores"
-    name: "Helene Doetsch & Fabio Ventura"
+    name: "Helene Dotsch & Fabio Ventura"
   - role: "Assistente de Produção"
     name: "Lucia Pilar"
   - role: "Edição & Cor"

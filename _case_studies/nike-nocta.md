@@ -52,7 +52,7 @@ credits:
   - role: "Client"
     name: "Nike Sportswear / NOCTA"
   - role: "With"
-    name: "AP Studio, Felipe Franco, Lucas Beau Bernard, Felipe Ventura, Helene Dotsch"
+    name: "AP Studio, Felipe Franco, Lucas Beau Bernard, Felipe Ventura, Helene Doetsch"
 ---
 
 ## The Context
