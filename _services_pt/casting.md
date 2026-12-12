@@ -45,4 +45,4 @@ Fazemos casting de não modelos o tempo todo, principalmente para uma pegada doc
 ## Por Que o Brasil
 ### A Diversidade É o Ponto.
 
-O Brasil revelou alguns dos modelos mais marcantes do mundo, e a variedade de tipos, estilos e energia torna o casting aqui fácil e empolgante. Fazer casting em comunidades pede cuidado além de acesso. Leia nossa visão sobre [filmar na favela]({{ '/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}) (em inglês).
+O Brasil revelou alguns dos modelos mais marcantes do mundo, e a variedade de tipos, estilos e energia torna o casting aqui fácil e empolgante. Fazer casting em comunidades pede cuidado além de acesso. Leia nossa visão sobre [filmar na favela]({{ '/pt/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).

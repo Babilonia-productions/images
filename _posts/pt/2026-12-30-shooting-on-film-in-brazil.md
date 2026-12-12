@@ -33,7 +33,7 @@ Mas vale a pena. Fica lindo de verdade.
 
 Há laboratórios em São Paulo, então dá para revelar no Brasil. Dito isso, muitos clientes filmam aqui e levam o filme de volta para o laboratório de confiança deles na Europa, o que é totalmente tranquilo. Você também pode mandar para lá. Use quem você confia para cuidar dos seus negativos.
 
-Se você vai usar uma câmera específica, traga. Câmeras de filme no Brasil são basicamente um mercado de usados. Escrevemos mais sobre isso em [Trazendo Equipamento de Câmera para o Brasil]({{ '/pt/blog/bringing-camera-gear-to-brazil/' | relative_url }}).
+Se você vai usar uma câmera específica, traga. Câmeras de filme no Brasil são basicamente um mercado de usados. Escrevemos mais sobre isso em [Levando Equipamento de Câmera para o Brasil]({{ '/pt/blog/bringing-camera-gear-to-brazil/' | relative_url }}).
 
 ## Quando eu recomendaria película
 

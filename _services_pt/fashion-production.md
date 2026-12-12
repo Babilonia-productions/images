@@ -58,4 +58,4 @@ A maioria dos clientes de moda pede as praias primeiro, Ipanema acima de todas, 
 
 Adoramos ir além. Numa produção recente da ProStandard levamos a equipe a uma favela na Zona Norte do Rio para uma jornada de moto, com manobras e tudo. A DSQUARED2 veio atrás de calor e ousadia e filmou de madrugada na favela da Babilônia. A Casa Rosa queria algo mais suave e encontrou na Praia Vermelha e no Flamengo.
 
-Leia por que [marcas de moda estão produzindo suas campanhas SS2027 com uma produtora no Rio]({{ '/blog/fashion-brands-ss2027-campaigns-rio-production-company/' | relative_url }}) (em inglês).
+Leia por que [marcas de moda estão produzindo suas campanhas SS2027 com uma produtora no Rio]({{ '/pt/blog/fashion-brands-ss2027-campaigns-rio-production-company/' | relative_url }}).
