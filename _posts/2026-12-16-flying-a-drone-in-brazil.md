@@ -8,7 +8,7 @@ og_image: /assets/img/og/magali-pascal.jpg
 og_image_alt: "Magali Pascal ALEGRIA campaign shot in Rio"
 services: [video-production, location-scouting]
 ---
-Yes, you can bring your own drone to Brazil. We also have drones of our own. Either way, a drone shot here involves three government agencies and an authorization for every single flight, and the rules changed in 2026, so a lot of what's online is out of date.
+Yes, you can bring your own drone to Brazil. We can also bring in a local drone operator we trust. Either way, a drone shot here involves three government agencies and an authorization for every single flight, and the rules changed in 2026, so a lot of what's online is out of date.
 
 This is how it works now. Drone rules move fast, so confirm the details with us before you fly.
 
@@ -39,7 +39,7 @@ You can't fly anywhere close to an airport or inside an airport zone. In Rio tha
 
 ## Our take
 
-If aerials are central to the idea, it can be easier to use one of our drones and a local operator who already has the registrations in place. If you're bringing your own, send us the model and your locations early, and we'll work through the paperwork with you.
+If aerials are central to the idea, it can be easier to work with a local operator who already has the drone and the registrations in place. If you're bringing your own, send us the model and your locations early, and we'll work through the paperwork with you.
 
 Permits for the ground are a separate story. We covered those in [Do You Need a Permit to Film in Rio?]({{ '/blog/do-you-need-a-permit-to-film-in-rio/' | relative_url }})
 

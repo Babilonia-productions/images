@@ -10,7 +10,7 @@ og_image: /assets/img/og/magali-pascal.jpg
 og_image_alt: "Kampagne ALEGRIA von Magali Pascal, gedreht in Rio"
 services: [video-production, location-scouting]
 ---
-Ja, Sie können Ihre eigene Drohne nach Brasilien mitbringen. Wir haben auch eigene Drohnen. So oder so: Für eine Drohnenaufnahme sind hier drei Behörden beteiligt, und jeder einzelne Flug braucht eine Genehmigung. Außerdem haben sich die Regeln 2026 geändert, vieles, was online steht, ist also veraltet.
+Ja, Sie können Ihre eigene Drohne nach Brasilien mitbringen. Wir können auch einen lokalen Drohnenpiloten einbinden, dem wir vertrauen. So oder so: Für eine Drohnenaufnahme sind hier drei Behörden beteiligt, und jeder einzelne Flug braucht eine Genehmigung. Außerdem haben sich die Regeln 2026 geändert, vieles, was online steht, ist also veraltet.
 
 So funktioniert es jetzt. Drohnenregeln ändern sich schnell, klären Sie die Details also mit uns, bevor Sie fliegen.
 
@@ -41,7 +41,7 @@ Sie dürfen nirgendwo in der Nähe eines Flughafens oder innerhalb einer Flughaf
 
 ## Unsere Einschätzung
 
-Wenn Luftaufnahmen zentral für die Idee sind, kann es einfacher sein, eine unserer Drohnen und einen lokalen Piloten einzusetzen, der die Registrierungen bereits hat. Wenn Sie Ihre eigene mitbringen, schicken Sie uns früh das Modell und Ihre Locations, dann gehen wir den Papierkram gemeinsam mit Ihnen durch.
+Wenn Luftaufnahmen zentral für die Idee sind, kann es einfacher sein, mit einem lokalen Piloten zu arbeiten, der Drohne und Registrierungen bereits hat. Wenn Sie Ihre eigene mitbringen, schicken Sie uns früh das Modell und Ihre Locations, dann gehen wir den Papierkram gemeinsam mit Ihnen durch.
 
 Genehmigungen am Boden sind ein eigenes Thema. Darüber haben wir in [Brauchen Sie eine Drehgenehmigung in Rio?]({{ '/de/blog/do-you-need-a-permit-to-film-in-rio/' | relative_url }}) geschrieben.
 

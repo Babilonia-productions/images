@@ -10,7 +10,7 @@ lang: fr
 permalink: /fr/blog/flying-a-drone-in-brazil/
 services: [video-production, location-scouting]
 ---
-Oui, vous pouvez apporter votre propre drone au Brésil. Nous avons aussi nos propres drones. Dans tous les cas, un plan drone ici implique trois organismes publics et une autorisation pour chaque vol, et les règles ont changé en 2026 : une bonne partie de ce qu'on trouve en ligne est donc dépassée.
+Oui, vous pouvez apporter votre propre drone au Brésil. Nous pouvons aussi faire appel à un télépilote local de confiance. Dans tous les cas, un plan drone ici implique trois organismes publics et une autorisation pour chaque vol, et les règles ont changé en 2026 : une bonne partie de ce qu'on trouve en ligne est donc dépassée.
 
 Voici comment ça fonctionne aujourd'hui. Les règles sur les drones évoluent vite, alors confirmez les détails avec nous avant de voler.
 
@@ -41,7 +41,7 @@ Impossible de voler à proximité d'un aéroport ou dans une zone aéroportuaire
 
 ## Notre avis
 
-Si les plans aériens sont au cœur de l'idée, il peut être plus simple d'utiliser l'un de nos drones avec un télépilote local qui a déjà tous les enregistrements en règle. Si vous apportez le vôtre, envoyez-nous le modèle et vos lieux de tournage tôt, et nous ferons les démarches avec vous.
+Si les plans aériens sont au cœur de l'idée, il peut être plus simple de travailler avec un télépilote local qui a déjà le drone et tous les enregistrements en règle. Si vous apportez le vôtre, envoyez-nous le modèle et vos lieux de tournage tôt, et nous ferons les démarches avec vous.
 
 Les autorisations au sol, c'est une autre histoire. Nous en avons parlé dans [Faut-il une autorisation pour filmer à Rio ?]({{ '/fr/blog/do-you-need-a-permit-to-film-in-rio/' | relative_url }})
 
