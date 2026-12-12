@@ -51,30 +51,6 @@ gallery_bottom:
     src: /assets/img/mith-13.jpg
     alt: "Campanha MITH, Nation, um salto das pedras para o mar"
   - type: image
-    src: /assets/img/mith-14.jpg
-    alt: "Campanha MITH, Global Rio, modelo de vestido de paetês verde-menta recostada numa moto"
-  - type: image
-    src: /assets/img/mith-15.jpg
-    alt: "Campanha MITH, Global Rio, modelo com bolsa de crochê contra o céu, o mar lá embaixo"
-  - type: image
-    src: /assets/img/mith-16.jpg
-    alt: "Campanha MITH, Global Rio, dois modelos de camisas do Brasil e da Alemanha numa quadra de bairro"
-  - type: image
-    src: /assets/img/mith-17.jpg
-    alt: "Campanha MITH, Global Rio, modelo de bucket da Alemanha e camisa 10 agachado junto à bola"
-  - type: image
-    src: /assets/img/mith-18.jpg
-    alt: "Campanha MITH, Global Rio, modelo de regata rosa numa laje sobre o mar e a cidade"
-  - type: image
-    src: /assets/img/mith-19.jpg
-    alt: "Campanha MITH, Global Rio, a camisa Not for Everyone de costas junto a um alambrado"
-  - type: image
-    src: /assets/img/mith-20.jpg
-    alt: "Campanha MITH, Global Rio, modelo de conjunto amarelo-claro num sofá diante de uma parede vermelha"
-  - type: image
-    src: /assets/img/mith-21.jpg
-    alt: "Campanha MITH, Global Rio, modelo de conjunto de paetês amarelo com o morro ao fundo na golden hour"
-  - type: image
     src: /assets/img/mith-22.jpg
     alt: "Campanha MITH, Comam Frutas 2.0, modelo de cropped azul e calça de treino emoldurada por uma janela no alto da favela"
   - type: image
@@ -133,7 +109,7 @@ Nation era sobre o próprio Brasil: muito local e muito enraizado. O briefing pe
 
 ### Global Rio, com Comam Frutas.
 
-Global Rio foi para o outro lado. Supercolorido, construído em torno de Comam Frutas e levado de propósito ao Rio que todo mundo reconhece: as vistas sobre o mar, a quadra de futebol, o morro na golden hour. A mensagem era simples. A MITH é uma marca brasileira, e este é o seu país.
+Global Rio foi para o outro lado. Supercolorido, construído em torno de Comam Frutas e levado de propósito ao Rio que todo mundo reconhece. A mensagem era simples. A MITH é uma marca brasileira, e este é o seu país.
 
 ### Comam Frutas 2.0.
 

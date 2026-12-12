@@ -37,6 +37,9 @@ gallery_bottom:
   - type: image
     src: /assets/img/nike-nocta-07.png
     alt: "Campanha Nike NOCTA, futebol na chuva"
+  - type: image
+    src: /assets/img/nike-nocta-08.jpg
+    alt: "Campanha Nike NOCTA, modelo de conjunto amarelo-claro num sofá diante de uma parede vermelha"
 credits:
   - role: "Scout de Talentos & Produção de Locação na Babilônia"
     name: "Babilônia Productions"

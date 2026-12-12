@@ -22,6 +22,28 @@ gallery:
   - type: image
     src: /assets/img/newyorker-01.jpg
     alt: "New Yorker campaign, model in denim against a weathered wall"
+gallery_bottom:
+  - type: image
+    src: /assets/img/newyorker-02.jpg
+    alt: "New Yorker campaign, model in a mint sequin dress reclining on a motorcycle"
+  - type: image
+    src: /assets/img/newyorker-03.jpg
+    alt: "New Yorker campaign, model with a crochet bag against the sky, the ocean below"
+  - type: image
+    src: /assets/img/newyorker-04.jpg
+    alt: "New Yorker campaign, two models in Brazil and Germany football shirts on a neighborhood court"
+  - type: image
+    src: /assets/img/newyorker-05.jpg
+    alt: "New Yorker campaign, model in a Germany bucket hat and number 10 shirt crouched by a ball"
+  - type: image
+    src: /assets/img/newyorker-06.jpg
+    alt: "New Yorker campaign, model in a pink tank top on a rooftop above the ocean and the city"
+  - type: image
+    src: /assets/img/newyorker-07.jpg
+    alt: "New Yorker campaign, the Not for Everyone shirt from behind at a chain-link fence"
+  - type: image
+    src: /assets/img/newyorker-08.jpg
+    alt: "New Yorker campaign, model in a yellow sequin set with the hillside behind at golden hour"
 credits:
   - role: "Photography"
     name: "Rafael Moura"

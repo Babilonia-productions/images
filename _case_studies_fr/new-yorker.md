@@ -22,6 +22,28 @@ gallery:
   - type: image
     src: /assets/img/newyorker-01.jpg
     alt: "Campagne New Yorker, mannequin en denim contre un mur patiné"
+gallery_bottom:
+  - type: image
+    src: /assets/img/newyorker-02.jpg
+    alt: "Campagne New Yorker, mannequin en robe à sequins vert menthe allongée sur une moto"
+  - type: image
+    src: /assets/img/newyorker-03.jpg
+    alt: "Campagne New Yorker, mannequin avec un sac en crochet sur fond de ciel, l’océan en contrebas"
+  - type: image
+    src: /assets/img/newyorker-04.jpg
+    alt: "Campagne New Yorker, deux mannequins en maillots de foot du Brésil et de l’Allemagne sur un terrain de quartier"
+  - type: image
+    src: /assets/img/newyorker-05.jpg
+    alt: "Campagne New Yorker, mannequin en bob de l’Allemagne et maillot numéro 10, accroupi près d’un ballon"
+  - type: image
+    src: /assets/img/newyorker-06.jpg
+    alt: "Campagne New Yorker, mannequin en débardeur rose sur un toit surplombant l’océan et la ville"
+  - type: image
+    src: /assets/img/newyorker-07.jpg
+    alt: "Campagne New Yorker, le maillot Not for Everyone vu de dos contre un grillage"
+  - type: image
+    src: /assets/img/newyorker-08.jpg
+    alt: "Campagne New Yorker, mannequin en ensemble à sequins jaunes avec la colline en arrière-plan à l’heure dorée"
 credits:
   - role: "Photographie"
     name: "Rafael Moura"

@@ -22,6 +22,28 @@ gallery:
   - type: image
     src: /assets/img/newyorker-01.jpg
     alt: "Campanha New Yorker, modelo de jeans contra um muro gasto"
+gallery_bottom:
+  - type: image
+    src: /assets/img/newyorker-02.jpg
+    alt: "Campanha New Yorker, modelo de vestido de paetês verde-menta recostada numa moto"
+  - type: image
+    src: /assets/img/newyorker-03.jpg
+    alt: "Campanha New Yorker, modelo com bolsa de crochê contra o céu, o mar lá embaixo"
+  - type: image
+    src: /assets/img/newyorker-04.jpg
+    alt: "Campanha New Yorker, dois modelos de camisas do Brasil e da Alemanha numa quadra de bairro"
+  - type: image
+    src: /assets/img/newyorker-05.jpg
+    alt: "Campanha New Yorker, modelo de bucket da Alemanha e camisa 10 agachado junto à bola"
+  - type: image
+    src: /assets/img/newyorker-06.jpg
+    alt: "Campanha New Yorker, modelo de regata rosa numa laje sobre o mar e a cidade"
+  - type: image
+    src: /assets/img/newyorker-07.jpg
+    alt: "Campanha New Yorker, a camisa Not for Everyone de costas junto a um alambrado"
+  - type: image
+    src: /assets/img/newyorker-08.jpg
+    alt: "Campanha New Yorker, modelo de conjunto de paetês amarelo com o morro ao fundo na golden hour"
 credits:
   - role: "Fotografia"
     name: "Rafael Moura"

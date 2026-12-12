@@ -37,6 +37,9 @@ gallery_bottom:
   - type: image
     src: /assets/img/nike-nocta-07.png
     alt: "Nike-NOCTA-Kampagne, Fußball im Regen"
+  - type: image
+    src: /assets/img/nike-nocta-08.jpg
+    alt: "Nike-NOCTA-Kampagne, Model in blassgelbem Set auf einem Sofa vor einer roten Wand"
 credits:
   - role: "Talent-Scouting-Support & Location-Produktion in Babilônia"
     name: "Babilônia Productions"

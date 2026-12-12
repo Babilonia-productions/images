@@ -51,30 +51,6 @@ gallery_bottom:
     src: /assets/img/mith-13.jpg
     alt: "MITH-Kampagne, Nation, ein Sprung von den Felsen ins Meer"
   - type: image
-    src: /assets/img/mith-14.jpg
-    alt: "MITH-Kampagne, Global Rio, Model in mintgrünem Paillettenkleid auf einem Motorrad liegend"
-  - type: image
-    src: /assets/img/mith-15.jpg
-    alt: "MITH-Kampagne, Global Rio, Model mit Häkeltasche vor dem Himmel, darunter das Meer"
-  - type: image
-    src: /assets/img/mith-16.jpg
-    alt: "MITH-Kampagne, Global Rio, zwei Models in Fußballtrikots von Brasilien und Deutschland auf einem Platz im Viertel"
-  - type: image
-    src: /assets/img/mith-17.jpg
-    alt: "MITH-Kampagne, Global Rio, Model mit Deutschland-Bucket-Hat und Trikot mit der Nummer 10, neben einem Ball hockend"
-  - type: image
-    src: /assets/img/mith-18.jpg
-    alt: "MITH-Kampagne, Global Rio, Model in rosa Tanktop auf einem Dach über Meer und Stadt"
-  - type: image
-    src: /assets/img/mith-19.jpg
-    alt: "MITH-Kampagne, Global Rio, das Not-for-Everyone-Shirt von hinten an einem Maschendrahtzaun"
-  - type: image
-    src: /assets/img/mith-20.jpg
-    alt: "MITH-Kampagne, Global Rio, Model in blassgelbem Set auf einem Sofa vor einer roten Wand"
-  - type: image
-    src: /assets/img/mith-21.jpg
-    alt: "MITH-Kampagne, Global Rio, Model in gelbem Paillettenset vor dem Hang zur Golden Hour"
-  - type: image
     src: /assets/img/mith-22.jpg
     alt: "MITH-Kampagne, Comam Frutas 2.0, ein Model in blauem Crop-Top und Trackpants, gerahmt von einem Dachfenster über der Favela"
   - type: image
@@ -133,7 +109,7 @@ Bei Nation ging es um Brasilien selbst: sehr lokal und tief verwurzelt. Das Brie
 
 ### Global Rio, mit Comam Frutas.
 
-Global Rio ging in die andere Richtung. Super farbenfroh, rund um Comam Frutas gebaut und ganz bewusst in das Rio gebracht, das jeder kennt: die Ausblicke übers Meer, der Fußballplatz, der Hang zur Golden Hour. Die Botschaft war einfach. MITH ist eine brasilianische Marke, und das ist ihr Land.
+Global Rio ging in die andere Richtung. Super farbenfroh, rund um Comam Frutas gebaut und ganz bewusst in das Rio gebracht, das jeder kennt. Die Botschaft war einfach. MITH ist eine brasilianische Marke, und das ist ihr Land.
 
 ### Comam Frutas 2.0.
 
