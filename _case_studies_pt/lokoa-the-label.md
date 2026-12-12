@@ -1,11 +1,11 @@
 ---
 title: "Lokoa The Label"
-subtitle: "Campanha em Copacabana"
+subtitle: "A Campanha Carioca de uma Marca de Bali"
 tag: "ESTUDO DE CASO · PRODUÇÃO COMPLETA"
 order: 10
 client: "Lokoa The Label"
-case_tags: ["Moda", "Moda Praia", "Fotografia", "Campanha"]
-summary: "Uma campanha de moda praia para a Lokoa The Label fotografada em Copacabana, do calçadão de ondas e dos quiosques de esquina a uma banca de frutas e à própria areia."
+case_tags: ["Moda", "Moda Praia", "Conteúdo de Marca", "Fotografia", "Campanha"]
+summary: "Uma marca de Bali queria uma campanha que só poderia ter sido feita no Rio: cheia de vibe, colorida e centrada no caimento, fotografada no calçadão, nos quiosques, nas feiras e na areia de Copacabana."
 og_image: /assets/img/og/lokoa-the-label.jpg
 og_image_alt: "Campanha Lokoa The Label, modelo de camisa verde-água numa banca de frutas no Rio"
 gallery:
@@ -66,11 +66,13 @@ credits:
 ---
 
 ## O Contexto
-### Copacabana como Cenário.
+### De Bali a Copacabana.
 
-As estampas da Lokoa The Label são feitas para a praia, então a campanha foi para a praia que define o Rio. A Babilônia produziu as fotos por Copacabana: o calçadão de ondas, os quiosques e bancas de esquina, uma banca de frutas e a própria areia.
+A Lokoa The Label é uma marca de Bali e, assim como a [Magali Pascal]({{ '/pt/work/magali-pascal/' | relative_url }}) antes dela, chegou até nós pelo seu fotógrafo, que precisava fotografar no Rio. A marca sabia exatamente o que queria da cidade: uma campanha tipicamente brasileira, cheia de vibe e inconfundivelmente carioca.
 
 ## A Abordagem
-### O Rio de Todo Dia, Bem Vestido.
+### O Caimento, a Cor, a Cidade.
 
-Em vez de esvaziar o bairro, a produção usou o bairro como ele é: engradados de mercado, escadarias pintadas, guarda-sóis e os prédios ao fundo. A cor das roupas responde à cor que já está na rua, e cada locação é um lugar por onde um carioca passa a caminho da praia.
+O briefing tinha dois lados. O vídeo precisava ter cara de campanha de guarda-roupa, passando de look em look com a leveza de um dia na cidade. As fotos precisavam ser cool e diretas, construídas em torno do caimento de cada peça e da variedade de cores da coleção.
+
+Levamos as duas coisas para Copacabana: o calçadão de ondas, os quiosques e bancas de esquina, uma banca de frutas, escadarias pintadas e a própria areia. Em vez de esvaziar o bairro, a produção usou o bairro como ele é, com engradados de mercado, guarda-sóis e os prédios ao fundo. A cor das roupas responde à cor que já está na rua, e cada locação é um lugar por onde um carioca passa a caminho da praia.

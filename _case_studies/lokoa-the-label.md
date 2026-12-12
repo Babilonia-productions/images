@@ -1,11 +1,11 @@
 ---
 title: "Lokoa The Label"
-subtitle: "Copacabana Campaign"
+subtitle: "A Bali Label's Rio Campaign"
 tag: "CASE STUDY · FULL PRODUCTION"
 order: 10
 client: "Lokoa The Label"
-case_tags: ["Fashion", "Beachwear", "Photography", "Campaign"]
-summary: "A beachwear campaign for Lokoa The Label shot across Copacabana, from the wave-patterned promenade and corner kiosks to a street fruit stand and the sand itself."
+case_tags: ["Fashion", "Beachwear", "Branded Content", "Photography", "Campaign"]
+summary: "A Bali-based label wanted a campaign that could only have been made in Rio: vibey, colourful and built around the fit, shot across Copacabana's promenade, kiosks, street markets and sand."
 og_image: /assets/img/og/lokoa-the-label.jpg
 og_image_alt: "Lokoa The Label campaign, model in a teal shirt at a Rio fruit stand"
 gallery:
@@ -66,11 +66,13 @@ credits:
 ---
 
 ## The Context
-### Copacabana as the Set.
+### From Bali to Copacabana.
 
-Lokoa The Label's prints are made for the beach, so the campaign went to the one that defines Rio. Babilônia produced the shoot across Copacabana: the wave-patterned promenade, the corner kiosks and newsstands, a street fruit stand and the sand itself.
+Lokoa The Label is a brand from Bali, and like [Magali Pascal]({{ '/work/magali-pascal/' | relative_url }}) before it, it came to us through its photographer, who needed to shoot in Rio. The brand knew exactly what it wanted from the city: a campaign that was typically Brazilian, full of vibe, and unmistakably Rio.
 
 ## The Approach
-### Everyday Rio, Dressed Up.
+### The Fit, the Colour, the City.
 
-Rather than clearing the neighborhood, the shoot used it as it is: market crates, painted steps, beach umbrellas and the skyline behind. The colour in the clothes answers the colour already on the street, and every location is somewhere a local would walk past on the way to the beach.
+The brief had two sides. The video had to feel like a wardrobe campaign, moving from look to look with the ease of a day out in the city. The stills had to be cool and direct, built around the fit of each piece and the range of colours across the collection.
+
+We set both in Copacabana: the wave-patterned promenade, the corner kiosks and newsstands, a street fruit stand, painted steps and the sand itself. Rather than clearing the neighborhood, the shoot used it as it is, market crates, beach umbrellas and the skyline behind. The colour in the clothes answers the colour already on the street, and every location is somewhere a local would walk past on the way to the beach.
