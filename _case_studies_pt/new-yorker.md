@@ -12,6 +12,12 @@ gallery:
   - type: video
     src: /assets/video/new-yorker.mp4
     poster: /assets/img/new-yorker-video-poster.jpg
+  - type: video
+    src: /assets/video/new-yorker-02.mp4
+    poster: /assets/img/new-yorker-02-video-poster.jpg
+  - type: video
+    src: /assets/video/new-yorker-03.mp4
+    poster: /assets/img/new-yorker-03-video-poster.jpg
   - type: image
     src: /assets/img/newyorker-01.jpg
     alt: "Campanha New Yorker, modelo de jeans contra um muro gasto"
