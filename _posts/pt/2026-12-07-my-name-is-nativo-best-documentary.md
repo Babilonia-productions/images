@@ -8,7 +8,7 @@ og_image: /assets/img/og/default.jpg
 og_image_alt: "Babilônia Productions"
 lang: pt
 permalink: /pt/blog/my-name-is-nativo-best-documentary/
-services: [video-production, community-projects]
+services: [video-production, travel-hospitality, community-projects]
 ---
 Ontem à noite, nosso filme *My Name Is Nativo* venceu Melhor Documentário no São Paulo Film Festival!!! Eu não poderia estar mais orgulhosa da equipe inteira ❤️
 
