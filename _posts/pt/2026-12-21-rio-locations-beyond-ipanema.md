@@ -51,7 +51,7 @@ Clima de cidade, com água, montanhas e o dia a dia no mesmo quadro. Fique de ol
 
 ## Favelas
 
-As favelas do Rio têm algumas das melhores vistas, cores e energia da cidade. Só filmamos nelas com alguém local que conhece a associação de moradores e as pessoas, e escrevemos sobre como fazer isso com respeito em [Filmando na Favela]({{ '/pt/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
+As favelas do Rio têm algumas das melhores vistas, cores e energia da cidade. Só filmamos nelas com alguém local que conhece a associação de moradores e as pessoas, e escrevemos sobre como fazer isso com respeito em [Filmar na Favela]({{ '/pt/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
 
 ### 8. Babilônia
 
