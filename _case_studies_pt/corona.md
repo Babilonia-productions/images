@@ -4,6 +4,7 @@ subtitle: "Dia de Shakira em Copacabana"
 tag: "ESTUDO DE CASO · PRODUÇÃO DE LOCAÇÃO"
 order: 13
 client: "Corona"
+year: "2026"
 case_tags: ["Bebidas", "Fotografia", "Evento", "Produção de Locação"]
 summary: "Uma produção para a Corona no dia do show da Shakira em Copacabana, com dois milhões de pessoas na praia: o mirante perfeito garantido, saltos das pedras filmados, bebidas prontas e segurança no set."
 og_image: /assets/img/og/corona.jpg

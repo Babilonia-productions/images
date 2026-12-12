@@ -4,6 +4,7 @@ subtitle: "Quatro Produções, Quatro Briefings"
 tag: "ESTUDO DE CASO · PRODUÇÃO DE LOCAÇÃO"
 order: 11
 client: "MITH"
+year: "2026"
 case_tags: ["Streetwear", "Fotografia", "Campanha"]
 summary: "Quatro produções para a MITH, marca brasileira de streetwear do Sul, cada uma com seu briefing: um fliperama de Street Fighter, os lugares locais de Nation a cor de Global Rio com Comam Frutas e a sequência, Comam Frutas 2.0."
 og_image: /assets/img/og/mith.jpg

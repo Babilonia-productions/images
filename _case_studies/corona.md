@@ -4,6 +4,7 @@ subtitle: "Shakira Day on Copacabana"
 tag: "CASE STUDY · LOCATION PRODUCTION"
 order: 13
 client: "Corona"
+year: "2026"
 case_tags: ["Beverage", "Photography", "Event", "Location Production"]
 summary: "A Corona shoot on the day of Shakira's concert on Copacabana, with two million people on the beach: the perfect viewpoint secured, cliff jumpers on camera, drinks ready and security in place."
 og_image: /assets/img/og/corona.jpg

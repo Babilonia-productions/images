@@ -4,6 +4,7 @@ subtitle: "A Campanha Carioca de uma Marca de Bali"
 tag: "ESTUDO DE CASO · PRODUÇÃO COMPLETA"
 order: 10
 client: "Lokoa The Label"
+year: "2026"
 case_tags: ["Moda", "Moda Praia", "Conteúdo de Marca", "Fotografia", "Campanha"]
 summary: "Uma marca de Bali queria uma campanha que só poderia ter sido feita no Rio: cheia de vibe, colorida e centrada no caimento, fotografada no calçadão, nos quiosques, nas feiras e na areia de Copacabana."
 og_image: /assets/img/og/lokoa-the-label.jpg
@@ -59,8 +60,14 @@ gallery_bottom:
     src: /assets/img/lokoa-15.jpg
     alt: "Campanha Lokoa The Label, look azul contra o muro de ondas"
 credits:
+  - role: "Fotografia"
+    name: "Ruben Beeris"
   - role: "Produção"
     name: "Babilônia Productions"
+  - role: "Vídeo"
+    name: "Lucas Tavares Costa"
+  - role: "Modelos"
+    name: "Myllena Barcal, Bia Brito"
   - role: "Cliente"
     name: "Lokoa The Label"
 ---

@@ -4,6 +4,7 @@ subtitle: "Dois Dias na Favela"
 tag: "ESTUDO DE CASO · PRODUÇÃO DE LOCAÇÃO"
 order: 12
 client: "New Yorker"
+year: "2026"
 case_tags: ["Moda", "Vídeo", "Production Service", "Produção de Locação"]
 summary: "Para a marca alemã de moda New Yorker, a produtora Mawe Productions nos trouxe dois dias na favela: dez locações, piscina, bares e mirantes, catering e uma base central, fechando com cerveja num bar da comunidade."
 og_image: /assets/img/og/new-yorker.jpg

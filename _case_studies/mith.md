@@ -4,6 +4,7 @@ subtitle: "Four Productions, Four Briefs"
 tag: "CASE STUDY · LOCATION PRODUCTION"
 order: 11
 client: "MITH"
+year: "2026"
 case_tags: ["Streetwear", "Photography", "Campaign"]
 summary: "Four productions for MITH, a Brazilian streetwear brand from the South, each with its own brief: a Street Fighter arcade, the local spots of Nation, the colour of Global Rio with Comam Frutas, and its sequel, Comam Frutas 2.0."
 og_image: /assets/img/og/mith.jpg

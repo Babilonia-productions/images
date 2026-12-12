@@ -4,6 +4,7 @@ subtitle: "A Bali Label's Rio Campaign"
 tag: "CASE STUDY · FULL PRODUCTION"
 order: 10
 client: "Lokoa The Label"
+year: "2026"
 case_tags: ["Fashion", "Beachwear", "Branded Content", "Photography", "Campaign"]
 summary: "A Bali-based label wanted a campaign that could only have been made in Rio: vibey, colourful and built around the fit, shot across Copacabana's promenade, kiosks, street markets and sand."
 og_image: /assets/img/og/lokoa-the-label.jpg
@@ -59,8 +60,14 @@ gallery_bottom:
     src: /assets/img/lokoa-15.jpg
     alt: "Lokoa The Label campaign, blue look against the wave-pattern wall"
 credits:
+  - role: "Photography"
+    name: "Ruben Beeris"
   - role: "Production"
     name: "Babilônia Productions"
+  - role: "Video"
+    name: "Lucas Tavares Costa"
+  - role: "Models"
+    name: "Myllena Barcal, Bia Brito"
   - role: "Client"
     name: "Lokoa The Label"
 ---

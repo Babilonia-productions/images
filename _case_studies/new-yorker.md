@@ -4,6 +4,7 @@ subtitle: "Two Days in the Favela"
 tag: "CASE STUDY · LOCATION PRODUCTION"
 order: 12
 client: "New Yorker"
+year: "2026"
 case_tags: ["Fashion", "Video", "Production Service", "Location Production"]
 summary: "For German fashion brand New Yorker, production company Mawe Productions brought us two days in the favela: ten locations, a pool, bars and viewpoints, catering and a central base, wrapped with beers at a local bar."
 og_image: /assets/img/og/new-yorker.jpg
