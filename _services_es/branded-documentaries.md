@@ -19,7 +19,7 @@ handles:
   - "Postproducción con editores de confianza"
 faq:
   - q: "¿Qué es un documental de marca?"
-    a: "Una película construida en torno a una historia real y a personas reales, hecha con o para una marca. Primero cuenta la historia y deja que la marca viva dentro de ella, en lugar de vender un producto."
+    a: "Una película construida en torno a una historia y a personas reales, hecha con o para una marca. Primero cuenta la historia y deja que la marca viva dentro de ella, en lugar de vender un producto."
   - q: "¿A quién hacen casting?"
     a: "A quien la historia necesite: modelos e influencers, o personas que nunca han estado frente a una cámara. Los encontramos en Río y en todo Brasil."
   - q: "¿Sus documentales han ganado premios?"

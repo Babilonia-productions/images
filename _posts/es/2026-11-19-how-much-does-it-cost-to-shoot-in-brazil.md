@@ -10,7 +10,7 @@ og_image: /assets/img/og/prostandard-flamengo.jpg
 og_image_alt: "Todo el elenco de ProStandard NFL × Flamengo en la costanera de Río, bajo las palmeras"
 services: [campaign-production, production-services-brazil]
 ---
-La pregunta que más nos hacen no es sobre permisos, seguridad o el clima. Es "¿cuánto?", y suele llegar con una cifra ya puesta, una que se decidió antes de preguntarle a nadie en Brasil.
+La pregunta que más nos hacen es "¿cuánto?", y suele llegar con una cifra ya puesta, una que se decidió antes de preguntarle a nadie en Brasil.
 
 Aquí van cifras reales, y lo que hay detrás de ellas.
 
@@ -49,9 +49,9 @@ Las tres cosas que los clientes olvidan presupuestar con más frecuencia son el 
 
 ## Por qué Brasil cuesta más de lo que esperas
 
-Hacerlo bien tiene un precio. Una producción extranjera que rueda en Brasil tiene que operar bajo una productora brasileña registrada en la ANCINE, la agencia nacional de cine. La ciudad de Río exige un permiso para rodar en cualquier espacio público, y eso tarda de 7 a 15 días hábiles. Toda persona reconocible ante la cámara necesita una autorización de imagen que especifique dónde y durante cuánto tiempo se usará su rostro. Nada de esto es opcional y nada de esto es gratis. Y también es lo que hace que tu campaña sea segura de publicar.
+Hacerlo bien tiene un precio. Una producción extranjera que rueda en Brasil tiene que operar bajo una productora brasileña registrada en la ANCINE, la agencia nacional de cine. La ciudad de Río exige un permiso para rodar en cualquier espacio público, y eso tarda de 7 a 15 días hábiles. Toda persona reconocible ante la cámara necesita una autorización de imagen que especifique dónde y durante cuánto tiempo se usará su rostro. Todo eso es obligatorio y todo cuesta dinero, y también es lo que hace que tu campaña sea segura de publicar.
 
-Un buen equipo técnico es una inversión en todas partes. Para cada trabajo alquilamos cámara, iluminación y grip en empresas de alquiler de Río, así tienes el kit adecuado y no simplemente lo que tengamos a mano. El equipo de calidad cuesta dinero de verdad dondequiera que ruedes, y Brasil no es la excepción.
+Un buen equipo técnico es una inversión en todas partes. Para cada trabajo alquilamos cámara, iluminación y grip en empresas de alquiler de Río, así el kit se elige para tu rodaje. El equipo de calidad cuesta dinero de verdad dondequiera que ruedes, y Brasil no es la excepción.
 
 Y pagamos bien a la gente. Los modelos y el talento en Brasil tienen tarifas profesionales, y el equipo merece un pago justo. No es ético pagar de menos, así que no armamos presupuestos de esa manera.
 

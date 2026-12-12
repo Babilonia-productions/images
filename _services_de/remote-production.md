@@ -4,7 +4,7 @@ short_title: "Remote-Produktion"
 seo_title: "Remote-Produktion in Brasilien | Babilônia Productions"
 description: "Ihre Kampagne in Brasilien, ohne ein Team einzufliegen: Wir casten, scouten, stylen und drehen in Rio, Sie führen remote Regie. Foto und Video aus einer Crew."
 tag: "LEISTUNG · REMOTE-PRODUKTION"
-subtitle: "Ihre Kampagne in Rio. Null Flüge."
+subtitle: "Ihre Kampagne, in Rio gedreht, ganz ohne Flug."
 card_text: "Führen Sie von überall Regie oder schicken Sie uns einfach das Produkt. Unsere Crew castet, scoutet, stylt und dreht vor Ort in Brasilien."
 order: 8
 related: [soli-sun]
@@ -31,7 +31,7 @@ faq:
 related_posts: [remote-production-in-brazil, how-to-write-a-production-brief, bringing-camera-gear-to-brazil]
 ---
 ## Die Leistung
-### Volle Ambition. Keine Flüge.
+### Der komplette Dreh, mit Regie von zu Hause aus.
 
 Mit Remote-Produktion kann eine Marke in Brasilien drehen, ohne ein Team über den Atlantik zu fliegen. Sie führen Regie, wo immer Sie sind, und unsere Crew kümmert sich vor Ort um alles, was in Bewegung ist: Casting, Locations, Styling, Crew und den Dreh selbst.
 
@@ -43,6 +43,6 @@ Die meisten Kunden müssen nicht live zuschauen, bleiben aber die ganze Zeit mit
 Manche Remote-Jobs sind so einfach, wie uns das Produkt zu schicken. LOX, Hidratei und Cantao haben uns, ebenso wie mehrere kleinere Labels, ihre Produkte zum Shooting nach Rio geschickt, ohne dass jemand von der Marke am Set war.
 
 ## Referenz
-### Eine Tasche. Eine Stadt. Null Flüge.
+### Eine Tasche, von Europa aus in Rio gedreht.
 
 [Soli&Sun]({{ '/de/work/soli-sun/' | relative_url }}) steuerte alles von Europa aus und brauchte seine Kampagne in Rio, ohne dass jemand in ein Flugzeug stieg. Mit Seasky Productions als Executive Producer haben wir den Brasilien-Teil übernommen: Casting, Locations, Styling und Crew, alles inhouse. Fotografie und Video kamen aus einer einzigen Produktion, umgesetzt nach Briefing aus Tausenden Kilometern Entfernung.

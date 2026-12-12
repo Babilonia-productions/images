@@ -18,7 +18,7 @@ Mas existe uma oportunidade maior que a maioria das marcas ainda nem tocou, e é
 
 O Carnaval não surgiu do nada. Há muita ancestralidade e história por trás dele, no samba e no próprio Brasil, e poucas marcas exploraram isso até agora. Uma campanha que se conecta com a origem do Carnaval tem algo que o conteúdo de sempre, de purpurina e multidão, não tem: uma história que vale a pena contar.
 
-Isso pede cuidado. História e herança são temas para tratar com sensibilidade, e as pessoas de quem essa cultura é devem fazer parte da criação, e não só estar diante da câmera. Escrevemos sobre [por que isso importa]({{ '/pt/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}) ao filmar nas comunidades do Rio.
+Isso pede cuidado. História e herança são temas para tratar com sensibilidade, e as pessoas de quem essa cultura é devem fazer parte da criação, atrás e diante da câmera. Escrevemos sobre [por que isso importa]({{ '/pt/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}) ao filmar nas comunidades do Rio.
 
 ## Colabore com talentos brasileiros
 

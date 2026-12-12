@@ -39,7 +39,7 @@ Las condiciones de uso forman parte del acuerdo con el talento, y la televisión
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Imagen de la campaña Nike NOCTA de un modelo saltando sobre una bandera de Brasil pintada en una cancha de la favela, cabeceando un balón">
-  <figcaption>Nike × NOCTA, con casting directo de la favela. Gente real, así que autorizaciones reales.</figcaption>
+  <figcaption>Nike × NOCTA, con casting directo de la favela y una autorización de imagen para cada persona.</figcaption>
 </figure>
 
 ## Qué pasa cuando una marca se equivoca
@@ -50,7 +50,7 @@ En el mejor de los casos, te piden que retires las imágenes, lo cual ya duele b
 
 Esta es la parte que más se les escapa a los equipos extranjeros. No puedes filmar a cualquiera en la vía pública sin más. Brasil es estricto con los derechos de imagen, así que las personas que son reconocibles ante la cámara tienen que dar su consentimiento, y las locaciones también necesitan las autorizaciones correspondientes.
 
-En una playa llena de gente o en una favela, planifícalo. Ten claro qué tomas tendrán transeúntes y ten a alguien en el terreno cuyo trabajo sea conseguir el consentimiento y los papeles mientras ruedas. Cuando hacemos casting en comunidades, como hicimos para [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}), las autorizaciones son parte del casting, no algo que se resuelve después. Hemos escrito más sobre cómo hacerlo con respeto en [Rodar en la favela]({{ '/es/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
+En una playa llena de gente o en una favela, planifícalo. Ten claro qué tomas tendrán transeúntes y ten a alguien en el terreno cuyo trabajo sea conseguir el consentimiento y los papeles mientras ruedas. Cuando hacemos casting en comunidades, como hicimos para [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}), las autorizaciones son parte del propio casting. Hemos escrito más sobre cómo hacerlo con respeto en [Rodar en la favela]({{ '/es/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
 
 ## Por qué lo resolvemos primero
 

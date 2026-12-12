@@ -9,15 +9,15 @@ services: [campaign-production, production-services-brazil]
 ---
 Brasil está de moda.
 
-Entre la [eléctrica campaña de verano de Rabanne en Río](https://fashion.rabanne.com/en-us/pages/high-summer-2025-campaign) y [«Alto Astral» de Byredo](https://www.byredo.com/us_en/alto-astral-campaign), las marcas internacionales están redescubriendo la energía colorida del país, sus paisajes exuberantes y su inquebrantable alegría. La campaña de Byredo presentó Brasil como algo más que un destino: es un sentimiento. *Alto astral* significa literalmente "buen ánimo", y eso resume lo que atrae aquí a creativos de todo el mundo: una cultura donde la naturaleza, el ritmo y la emoción se mezclan sin esfuerzo.
+Entre la [eléctrica campaña de verano de Rabanne en Río](https://fashion.rabanne.com/en-us/pages/high-summer-2025-campaign) y [«Alto Astral» de Byredo](https://www.byredo.com/us_en/alto-astral-campaign), las marcas internacionales están redescubriendo la energía colorida del país, sus paisajes exuberantes y su inquebrantable alegría. La campaña de Byredo presentó Brasil como un sentimiento tanto como un destino. *Alto astral* significa literalmente "buen ánimo", y eso resume lo que atrae aquí a creativos de todo el mundo: una cultura donde la naturaleza, el ritmo y la emoción se mezclan sin esfuerzo.
 
 ## Por qué Brasil
 
-Brasil no solo es fotogénico, está vivo. De la samba y la capoeira al funk nacido en las favelas, de los bulliciosos mercados de comida callejera a las playas tropicales, es un país donde cada plano parece de cine.
+Brasil sale bien en cámara, y siempre está pasando algo en el encuadre. De la samba y la capoeira al funk nacido en las favelas, de los bulliciosos mercados de comida callejera a las playas tropicales, es un país donde cada plano parece de cine.
 
 Por todas estas razones, Brasil está de moda para todo el mundo ahora mismo. En 2025, Brasil recibió [casi 9 millones de turistas internacionales](https://moodiedavittreport.com/brazil-welcomes-record-nine-million-international-tourist-arrivals-in-2025/), y el mercado del lujo no deja de crecer: [Bain & Company y Vogue Brasil](https://www.bain.com/pt-br/insights/o-mercado-de-luxo-no-brasil/) estimaron que alcanzó los R$98 mil millones en 2024, un 12% más que el año anterior. No es de extrañar que las marcas de moda y lifestyle también hagan fila para rodar aquí.
 
-Marcas de todo el mundo ruedan campañas globales en entornos muy diversos, no solo para verse bonitas y divertidas, sino, en realidad, para contar historias humanas. La cultura expresiva de Brasil ayuda a encontrar [narrativas auténticas](/es/blog/the-power-of-authentic-storytelling/) con un atractivo universal.
+Marcas de todo el mundo ruedan campañas globales en entornos muy diversos para contar historias humanas. La cultura expresiva de Brasil ayuda a encontrar [narrativas auténticas](/es/blog/the-power-of-authentic-storytelling/) con un atractivo universal.
 
 Rodar en Brasil se ha convertido en parte del propio marketing de contenidos: una forma de dar vida a una emoción, una cultura y un storytelling únicos para audiencias globales.
 
@@ -58,7 +58,7 @@ Una vez resuelta la logística, define el corazón de tu campaña. ¿Es fotográ
 
 ### 4. Arma tu equipo
 
-El siguiente paso es encontrar fotógrafos, videógrafos y modelos que encajen con tu concepto, y no solo en estilo, sino también en espíritu. Revisa su trabajo, sus seguidores y su forma de colaborar. Los productores y agencias locales pueden ponerte en contacto con profesionales de confianza o con talentos emergentes que están dando que hablar en Instagram.
+El siguiente paso es encontrar fotógrafos, videógrafos y modelos que encajen con tu concepto tanto en espíritu como en estilo. Revisa su trabajo, sus seguidores y su forma de colaborar. Los productores y agencias locales pueden ponerte en contacto con profesionales de confianza o con talentos emergentes que están dando que hablar en Instagram.
 
 Con el equipo listo, reserva tus vuelos y tu alojamiento cerca de las locaciones de rodaje. Planifica un par de días para instalarte y otro o dos para vivir Brasil como viajero: eso siempre alimenta la energía creativa del rodaje.
 
@@ -75,7 +75,7 @@ Producir en Brasil es sencillo una vez que entiendes lo básico:
 - **Seguridad:** Para rodajes en favelas o en zonas urbanas públicas, coordina con tu coproductor la contratación de seguridad local y de enlaces con la comunidad.
 - **Contratos:** Una productora brasileña puede gestionar contratos, nóminas y el cumplimiento de la seguridad social.
 - **Tierras indígenas:** Requieren el consentimiento de las comunidades indígenas y de la [FUNAI](https://www.gov.br/funai/pt-br).
-- **Sensibilidad cultural:** Trabaja con equipos locales, no solo por la logística, sino para garantizar la autenticidad y el respeto a las diversas culturas de Brasil.
+- **Sensibilidad cultural:** Trabaja con equipos locales para la logística, y también para garantizar la autenticidad y el respeto a las diversas culturas de Brasil.
 
 ## Por qué trabajar con un socio local
 

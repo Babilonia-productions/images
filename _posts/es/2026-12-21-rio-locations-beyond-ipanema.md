@@ -75,7 +75,7 @@ Una comunidad más pequeña donde hemos filmado, y un buen ejemplo de todo lo qu
 
 ## Cómo elegir
 
-Empieza por la sensación, no por la postal. Si el brief dice "libertad", mira Grumari. Si dice "calor y filo", mira las favelas de noche. Si dice "vida real", ve a una feria de comida en Botafogo. Cuéntanos el mood y te enviaremos opciones, en fotos, en video o en vivo en una llamada desde el lugar.
+Empieza por la sensación que buscas. Si el brief dice "libertad", mira Grumari. Si dice "calor y filo", mira las favelas de noche. Si dice "vida real", ve a una feria de comida en Botafogo. Cuéntanos el mood y te enviaremos opciones, en fotos, en video o en vivo en una llamada desde el lugar.
 
 Y si también quieres los clásicos, es fácil. Ipanema, Copacabana y el Pão de Açúcar siempre están ahí.
 

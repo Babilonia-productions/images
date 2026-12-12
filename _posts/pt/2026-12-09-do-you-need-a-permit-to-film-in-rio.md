@@ -10,7 +10,7 @@ lang: pt
 permalink: /pt/blog/do-you-need-a-permit-to-film-in-rio/
 services: [production-services-brazil, location-scouting]
 ---
-Sim. A prefeitura do Rio exige autorização para filmar em qualquer espaço público. A notícia melhor é que, aqui, as autorizações raramente são difíceis de conseguir. Na nossa experiência, nunca é realmente uma questão de dificuldade. É uma questão de tempo e custo.
+Sim. A prefeitura do Rio exige autorização para filmar em qualquer espaço público. A notícia melhor é que, aqui, as autorizações raramente são difíceis de conseguir. Na nossa experiência, o que pesa de verdade é o tempo e o custo.
 
 ## A regra oficial
 
@@ -25,13 +25,13 @@ Então, se a sua filmagem envolve uma praia pública ou uma rua, como a maioria 
 
 ## Favelas: a associação de moradores
 
-Filmar numa favela funciona de outro jeito. Você precisa da autorização da associação de moradores local, e isso é uma relação, não um formulário. A gente ajuda com isso, e esse é mais um motivo para nunca filmar numa favela sem alguém local que conheça as pessoas envolvidas.
+Filmar numa favela funciona de outro jeito. Você precisa da autorização da associação de moradores local, e essa autorização vem de uma relação com as pessoas de lá. A gente ajuda com isso, e esse é mais um motivo para nunca filmar numa favela sem alguém local que conheça as pessoas envolvidas.
 
 ## Museus, jardins e outras instituições
 
 Museus, o Jardim Botânico e outras instituições têm, cada um, o seu próprio processo. Vamos direto a cada um deles, porque sabemos com quem falar, o que poupa muito vaivém.
 
-Fora do Rio, a história é a mesma. Em São Paulo, por exemplo, o Parque Ibirapuera não é difícil de conseguir, só é caro. Isso resume bem as autorizações no Brasil.
+Fora do Rio, a história é a mesma. Em São Paulo, por exemplo, o Parque Ibirapuera é fácil de conseguir, só é caro. Isso resume bem as autorizações no Brasil.
 
 ## Quanto custa e quanto tempo leva
 

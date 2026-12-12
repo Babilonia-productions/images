@@ -17,7 +17,7 @@ handles:
   - "Casting en Río y en todo el país"
 faq:
   - q: "¿Pueden hacer street casting en las favelas de Río?"
-    a: "Sí. Para Nike × NOCTA hicimos el casting directamente en la favela, sin agencias y sin books de modelos. Ese tipo de scouting solo funciona con confianza, y nosotros somos del barrio."
+    a: "Sí. Para Nike × NOCTA hicimos el casting directamente en la favela. Ese tipo de scouting solo funciona con confianza, y nosotros somos del barrio."
   - q: "¿Pueden hacer casting fuera de Río de Janeiro?"
     a: "Sí. Hacemos casting en Río de Janeiro y en todo el país."
   - q: "¿Qué tan rápido pueden hacer el casting?"
@@ -33,7 +33,7 @@ related_posts: [how-to-cast-real-people-in-brazil, image-rights-brazil-model-rel
 
 Hacemos casting de talento para campañas, películas y sesiones en Río de Janeiro y en todo Brasil, desde modelos de agencia hasta gente real encontrada en la calle, en las canchas y en la comunidad. La mayor parte pasa por Fabio, que vive en Río desde hace 40 años y cuya red de talento, modelos y creadores es de donde sacamos nuestros castings.
 
-Para [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}), el casting se hizo directamente en la favela: sin agencias, sin books de modelos, con rostros encontrados a través de la propia comunidad. Para [la cápsula NFL × Flamengo de ProStandard]({{ '/es/work/prostandard-flamengo/' | relative_url }}), seis rostros del Río real fueron seleccionados y estaban frente a la cámara siete días después de la primera conversación.
+Para [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}), hicimos el casting directamente en la favela y encontramos los rostros a través de la propia comunidad. Para [la cápsula NFL × Flamengo de ProStandard]({{ '/es/work/prostandard-flamengo/' | relative_url }}), seis rostros del Río real fueron seleccionados y estaban frente a la cámara siete días después de la primera conversación.
 
 ## Cómo hacemos casting
 ### Convocatoria abierta, caras conocidas o agencias top.

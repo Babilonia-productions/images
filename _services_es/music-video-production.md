@@ -4,7 +4,7 @@ short_title: "Producción de videoclips"
 seo_title: "Producción de videoclips en Río de Janeiro | Babilônia"
 description: "Producción de videoclips en Río de Janeiro y todo Brasil para artistas, directores y sellos: concepto, estilismo, dirección de arte, bailarines, locaciones y equipo."
 tag: "SERVICIO · VIDEOCLIP"
-subtitle: "Hecho en torno al artista, no a una plantilla."
+subtitle: "Hecho en torno al artista."
 card_text: "Videoclips para artistas, directores y sellos, desde rodajes en una sola locación hasta producciones de varios días por todo Río."
 order: 5.5
 related: [nike-nocta, floyd]

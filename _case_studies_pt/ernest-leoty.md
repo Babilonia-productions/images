@@ -63,9 +63,9 @@ credits:
 ---
 
 ## O Contexto
-### Sem Estúdio. Sem Set. Só o Rio.
+### Grumari Como Set.
 
-Para a campanha SS26 da Ernest Leoty, o briefing pedia algo que um estúdio não consegue fingir: luz real, textura real, paisagem real. Em parceria com a agência 2manyriders, a Babilônia assumiu a produção completa de um ensaio guiado pelas locações, construído com as matérias-primas do Rio: pedra clareada pelo sol, copa das árvores e céu aberto no lugar de paredes e fundos. A locação que escolhemos tornou tudo mais ambicioso: Grumari, uma praia protegida a duas horas da cidade, longe de estradas, multidões e conveniências.
+Para a campanha SS26 da Ernest Leoty, o briefing pedia a luz, a textura e a paisagem de um litoral de verdade, algo que um estúdio não consegue fingir. Em parceria com a agência 2manyriders, a Babilônia assumiu a produção completa de um ensaio guiado pelas locações, construído com as matérias-primas do Rio: pedra clareada pelo sol, copa das árvores e céu aberto no lugar de paredes e fundos. A locação que escolhemos tornou tudo mais ambicioso: Grumari, uma praia protegida a duas horas da cidade, longe de estradas, multidões e conveniências.
 
 ## A Abordagem
 ### Deixe a Natureza Fazer a Direção de Arte.
@@ -77,4 +77,4 @@ Filmar tão longe da estrutura urbana significou que a produção carregou o pes
 ## O Resultado
 ### Uma Campanha Sustentada pela Natureza.
 
-O resultado é uma peça conduzida inteiramente pelo ambiente: imagens em que a coleção e o litoral parecem inseparáveis, fotografadas em uma locação que a maioria das produções jamais tentaria alcançar. Para a Ernest Leoty, entregou uma campanha com um senso de lugar impossível de replicar. Para a Babilônia, é a prova de que o melhor set do Rio nem fica no Rio, você só precisa de uma equipe que sabe chegar lá.
+O resultado é uma peça conduzida inteiramente pelo ambiente: imagens em que a coleção e o litoral parecem inseparáveis, fotografadas em uma locação que a maioria das produções jamais tentaria alcançar. Para a Ernest Leoty, entregou uma campanha com um senso de lugar impossível de replicar. Para a Babilônia, mostrou que alguns dos melhores sets do Rio ficam a duas horas da cidade, para uma equipe que sabe chegar lá.

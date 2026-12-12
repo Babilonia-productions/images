@@ -18,7 +18,7 @@ Essa história não é incomum, e é a forma mais clara que conhecemos de respon
 
 Às vezes vale pagar os US$ 50 para ter pessoas de confiança. Um motorista que a gente conhece, um carro que tranca, alguém da área que entra com você num bairro. Perto do valor de um pacote de câmera, ou de uma diária perdida, isso não é nada.
 
-Construímos uma rede de pessoas de confiança em cada lugar onde trabalhamos, para que ninguém se perca e ninguém entre numa área sensível sem segurança ao lado. E como conhecemos a cidade, sabemos onde os problemas costumam aparecer e onde não.
+Construímos uma rede de pessoas de confiança em cada lugar onde trabalhamos, para que a equipe sempre saiba onde está e só entre numa área sensível com segurança ao lado. E como conhecemos a cidade, sabemos onde os problemas costumam aparecer e onde não.
 
 ## Nossa rotina num dia de filmagem
 

@@ -52,7 +52,7 @@ credits:
 ---
 
 ## Le contexte
-### Rio ne dort jamais. Nous non plus.
+### Un tournage de nuit dans la favela Babilônia.
 
 Pour sa campagne maillots de bain et sous-vêtements SS26, DSQUARED2 voulait ce que la marque recherche depuis toujours : de la chaleur, de l’audace et un décor impossible à reproduire en studio. Rafael Moura et Gustavo Migliora, de Mawe Productions, se sont associés à Babilônia Productions pour livrer exactement cela : une campagne shootée à la nuit tombée à Rio, là où l’énergie de la ville ne s’éteint pas avec le soleil. Le défi : trouver des lieux capables de porter à la fois la sensualité et le tranchant, et donner à un tournage de nuit dans la favela toute la dimension cinématographique qu’il méritait.
 

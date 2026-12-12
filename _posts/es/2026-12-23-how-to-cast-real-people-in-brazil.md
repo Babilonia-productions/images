@@ -1,5 +1,5 @@
 ---
-title: "Cómo hacer casting de personas reales en Brasil (no solo modelos)"
+title: "Cómo hacer casting de personas reales en Brasil"
 lang: es
 permalink: /es/blog/how-to-cast-real-people-in-brazil/
 date: 2026-12-23 08:00:00 -0300
@@ -10,7 +10,7 @@ og_image: /assets/img/og/nike-nocta.jpg
 og_image_alt: "Key art de la campaña Nike NOCTA filmada en Río"
 services: [fashion-production, music-video-production, casting]
 ---
-Hace poco produjimos un videoclip para un actor que vive en Francia pero es de Brasil. El video trataba de reconectar con sus raíces, así que necesitaba en pantalla una familia brasileña real y típica, no un elenco que lo pareciera. Diez personas, de todas las edades, el tipo de familia que realmente te encontrarías aquí.
+Hace poco produjimos un videoclip para un actor que vive en Francia pero es de Brasil. El video trataba de reconectar con sus raíces, así que necesitaba en pantalla una familia brasileña de verdad. Diez personas, de todas las edades, el tipo de familia que realmente te encontrarías aquí.
 
 Las encontramos muy rápido. Eso es lo que sorprende del casting en Brasil: cuando tienes el acceso, las personas reales suelen ser más fáciles de encontrar que los modelos.
 
@@ -18,7 +18,7 @@ Las encontramos muy rápido. Eso es lo que sorprende del casting en Brasil: cuan
 
 Para un look crudo, documental, no hay nada mejor. Las caras que no fueron entrenadas para la cámara aportan algo que un modelo no puede fingir, y el público nota la diferencia.
 
-Hacemos casting de no modelos todo el tiempo: influencers, gente local, familias, personas de todas las edades. Entre los pedidos recientes están esa familia de diez, una mujer de 65 años para otro rodaje, y mujeres embarazadas y madres con niños pequeños para el proyecto social de Narah Baptista. Para [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}), todo el elenco salió directamente de la favela, sin agencias ni composites.
+Hacemos casting de no modelos todo el tiempo: influencers, gente local, familias, personas de todas las edades. Entre los pedidos recientes están esa familia de diez, una mujer de 65 años para otro rodaje, y mujeres embarazadas y madres con niños pequeños para el proyecto social de Narah Baptista. Para [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}), todo el elenco salió directamente de la favela.
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/prostandard-02.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo, dos modelos con la camiseta de béisbol negra del CRF y el hoodie rojo de la NFL">

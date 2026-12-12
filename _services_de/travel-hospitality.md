@@ -49,6 +49,6 @@ Außerdem haben wir die Line Production von [My Name Is Nativo]({{ '/de/blog/my-
 ## Warum Brasilien
 ### Strand, Regenwald und Stadt auf einer Reise.
 
-Brasilien gibt einem Travel-Shooting Vielfalt: Rios Strände und Aussichtspunkte, der Atlantische Regenwald nur eine kurze Fahrt entfernt, Kolonialstädte, die Inseln und die Küste des Nordostens. Wir scouten Unterkünfte und Locations [jenseits der Postkartenmotive]({{ '/de/blog/rio-locations-beyond-ipanema/' | relative_url }}), finden das richtige Licht zur richtigen Jahreszeit und besetzen echte Menschen, Gäste, Gastgeber und Einheimische, damit der Content gelebt wirkt statt inszeniert.
+Brasilien gibt einem Travel-Shooting Vielfalt: Rios Strände und Aussichtspunkte, der Atlantische Regenwald nur eine kurze Fahrt entfernt, Kolonialstädte, die Inseln und die Küste des Nordostens. Wir scouten Unterkünfte und Locations [jenseits der Postkartenmotive]({{ '/de/blog/rio-locations-beyond-ipanema/' | relative_url }}), finden das richtige Licht zur richtigen Jahreszeit und besetzen echte Menschen, Gäste, Gastgeber und Einheimische, damit der Content gelebt wirkt.
 
 Auch um die praktische Seite kümmern wir uns: Genehmigungen, [Drohnenfreigaben]({{ '/de/blog/flying-a-drone-in-brazil/' | relative_url }}), Bildrechte-Freigaben, Reise und Crew in Brasiliens 26 Bundesstaaten.

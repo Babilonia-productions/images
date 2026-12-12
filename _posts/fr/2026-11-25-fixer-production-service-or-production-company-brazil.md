@@ -26,7 +26,7 @@ Un fixeur est le bon choix quand il n'y a que vous, une caméra et peut-être un
 
 Nous faisons aussi le fixeur pour des personnes extérieures à la production audiovisuelle : des voyageurs qui ont besoin de quelque chose de précis, des influenceurs, des créateurs de contenu et des artistes.
 
-Ce qu'un bon fixeur vous apporte, c'est un savoir qu'on ne trouve pas sur Google : les rues, les gens, à qui demander l'accès, et le temps que prend réellement le trajet entre deux endroits. Notre équipe est multilingue, la langue pose donc rarement problème. Ce qu'un fixeur n'est pas, c'est une production. Si vous avez besoin d'une équipe, d'un casting et d'autorisations gérés en parallèle, vous avez dépassé ce stade.
+Ce qu'un bon fixeur vous apporte, c'est un savoir qu'on ne trouve pas sur Google : les rues, les gens, à qui demander l'accès, et le temps que prend réellement le trajet entre deux endroits. Notre équipe est multilingue, la langue pose donc rarement problème. Si vous avez besoin d'une équipe, d'un casting et d'autorisations gérés en parallèle, il vous faut une production, et vous avez dépassé le stade du fixeur.
 
 Si vous avez besoin d'une direction créative, d'un photographe, ou de quelqu'un pour façonner le projet dans son ensemble, vous avez dépassé le stade du fixeur. C'est encore plus vrai si vous faites un film plutôt que de simples photos.
 

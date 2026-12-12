@@ -15,7 +15,7 @@ handles:
   - "Dirección de locaciones, casting y estilismo"
   - "Shot lists y storyboards"
   - "Narrativa de campaña en video, foto y redes"
-  - "Creatividad que se ajusta a tu presupuesto, y no al revés"
+  - "Creatividad a la medida de tu presupuesto"
 faq:
   - q: "¿Pueden crear el concepto, o tenemos que traer uno?"
     a: "Las dos cosas. La dirección creativa está a cargo de Helene Doetsch, y muchos clientes llegan con un brief y un moodboard; otros llegan con un producto y una fecha. Volvemos con ideas, opciones de locaciones y opciones de modelos, ajustadas a tu presupuesto."

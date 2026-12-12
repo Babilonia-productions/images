@@ -4,7 +4,7 @@ short_title: "Produção de Videoclipes"
 seo_title: "Produção de Videoclipes no Rio de Janeiro | Babilônia"
 description: "Produção de videoclipes no Rio de Janeiro e em todo o Brasil para artistas, diretores e gravadoras: conceito, styling, direção de arte, dançarinos, locações e equipe."
 tag: "SERVIÇO · VIDEOCLIPE"
-subtitle: "Feito em volta do artista, não de um modelo."
+subtitle: "Feito em volta do artista."
 card_text: "Videoclipes para artistas, diretores e gravadoras, de filmagens em uma locação a produções de vários dias pelo Rio."
 order: 5.5
 related: [nike-nocta, floyd]

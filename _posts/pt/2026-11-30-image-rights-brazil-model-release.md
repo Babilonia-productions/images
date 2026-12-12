@@ -39,7 +39,7 @@ Os termos de uso fazem parte do acordo com o talento, e a TV realmente faz difer
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Imagem da campanha Nike NOCTA de um modelo saltando sobre uma bandeira do Brasil pintada numa quadra de favela, cabeceando uma bola">
-  <figcaption>Nike × NOCTA, com casting direto da favela. Pessoas reais, então termos de verdade.</figcaption>
+  <figcaption>Nike × NOCTA, com casting direto da favela. Quem não é modelo também precisa de um termo bem feito.</figcaption>
 </figure>
 
 ## O que acontece quando uma marca erra
@@ -50,7 +50,7 @@ Na melhor das hipóteses, pedem para você tirar as imagens do ar, o que já dó
 
 Essa é a parte que as equipes estrangeiras mais deixam passar. Você não pode simplesmente filmar qualquer pessoa em espaço público. O Brasil é rigoroso com direito de imagem, então quem aparece de forma reconhecível na câmera precisa dar consentimento, e as locações também precisam das liberações certas.
 
-Numa praia cheia ou numa favela, planeje isso. Saiba quais planos vão ter pessoas ao fundo e tenha alguém em campo cuja função é conseguir o consentimento e a papelada enquanto você filma. Quando fazemos casting nas comunidades, como fizemos para [Nike × NOCTA]({{ '/pt/work/nike-nocta/' | relative_url }}), os termos fazem parte do casting, não ficam para depois. Escrevemos mais sobre como fazer isso com respeito em [Filmar na Favela]({{ '/pt/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
+Numa praia cheia ou numa favela, planeje isso. Saiba quais planos vão ter pessoas ao fundo e tenha alguém em campo cuja função é conseguir o consentimento e a papelada enquanto você filma. Quando fazemos casting nas comunidades, como fizemos para [Nike × NOCTA]({{ '/pt/work/nike-nocta/' | relative_url }}), os termos fazem parte do próprio casting. Escrevemos mais sobre como fazer isso com respeito em [Filmar na Favela]({{ '/pt/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
 
 ## Por que resolvemos isso primeiro
 

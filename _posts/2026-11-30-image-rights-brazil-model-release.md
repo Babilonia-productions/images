@@ -37,7 +37,7 @@ Usage terms are part of the deal with the talent, and TV really does make a diff
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Nike NOCTA campaign image of a model jumping over a Brazilian flag painted on a favela court, heading a football">
-  <figcaption>Nike × NOCTA, cast straight from the favela. Real people, so real releases.</figcaption>
+  <figcaption>Nike × NOCTA, cast straight from the favela, with a release for everyone on camera.</figcaption>
 </figure>
 
 ## What happens when a brand gets it wrong

@@ -55,18 +55,18 @@ credits:
 ---
 
 ## Le contexte
-### Un sac. Une ville. Zéro vol.
+### Un sac, shooté à Rio depuis l’Europe.
 
 C’était une production complète construite autour d’un seul accessoire : le sac. La marque, qui pilotait tout depuis l’Europe, avait besoin que la campagne soit shootée à Rio sans jamais monter dans un avion : une production entièrement à distance, exécutée de A à Z par une équipe sur le terrain. Avec Seasky Productions à la production exécutive, Babilônia a pris en charge le volet brésilien : casting, lieux, stylisme et équipe, entièrement gérés en interne.
 
 ## L’approche
 ### Le sac voyage comme une voyageuse.
 
-Le concept plaçait le produit là où il doit être : en mouvement. Nous avons emmené le sac dans les lieux les plus emblématiques de Rio, en le cadrant comme une voyageuse vivrait réellement la ville : porté à travers ses monuments, et non mis en scène devant eux. La ville est devenue l’itinéraire, et le sac le compagnon de chaque instant.
+Le concept plaçait le produit là où il doit être : en mouvement. Nous avons emmené le sac dans les lieux les plus emblématiques de Rio, en le cadrant comme une voyageuse vivrait réellement la ville : porté d’un monument à l’autre. La ville est devenue l’itinéraire, et le sac le compagnon de chaque instant.
 
 La production à distance est une épreuve de confiance et de communication, et celle-ci a reposé sur les deux. Avec la marque qui dirigeait depuis l’Europe, notre équipe a géré chaque élément sur le terrain : trouver le bon visage, verrouiller les bons lieux, le stylisme et le shooting, pour livrer une campagne exactement conforme à ce qui avait été imaginé à des milliers de kilomètres. Les photographies de Claudia Steinert et la couverture vidéo ont complété un package de contenus complet : photo et vidéo issues d’une seule et même production.
 
 ## Le résultat
 ### La preuve que la distance ne dilue rien.
 
-La campagne a offert à une marque européenne une production authentiquement carioca, sans le coût ni la logistique d’une équipe à faire traverser l’Atlantique. Chaque pièce du puzzle, du mannequin au maquillage jusqu’à la dernière autorisation de tournage, a été gérée localement et exécutée conformément au brief. Pour Babilônia, c’est la démonstration la plus claire de ce que peut être la production à distance : une pleine ambition créative, zéro compromis, et une équipe de confiance sur le terrain qui traite la vision de la marque comme la sienne.
+La campagne a offert à une marque européenne une production authentiquement carioca, sans le coût ni la logistique d’une équipe à faire traverser l’Atlantique. Chaque pièce du puzzle, du mannequin au maquillage jusqu’à la dernière autorisation de tournage, a été gérée localement et exécutée conformément au brief. Pour Babilônia, c’est la démonstration la plus claire de ce que peut être la production à distance : toute l’ambition créative de la marque, portée par une équipe de confiance sur le terrain qui traite la vision de la marque comme la sienne.

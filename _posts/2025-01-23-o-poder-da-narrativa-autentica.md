@@ -17,7 +17,7 @@ Veja o documentário *The Last Observers*, da Patagonia, como exemplo. Nos comen
 
 Um impacto desses? Esse é o verdadeiro poder da narrativa.
 
-Documentários de marca elevam a milenar arte de contar histórias, criando algo que não apenas vende um produto, mas deixa uma impressão duradoura.
+Documentários de marca elevam a milenar arte de contar histórias, criando algo que vende um produto e ainda deixa uma impressão duradoura.
 
 Esses filmes se conectam com a gente num nível mais profundo, despertando empatia e compreensão. Eles são uma ferramenta relativamente nova no repertório da maioria das equipes de marketing e vendas, mas já provaram sua capacidade de capturar a atenção como nenhum outro conteúdo audiovisual consegue.
 
@@ -25,7 +25,7 @@ Mas antes de mergulharmos no porquê de os documentários de marca serem tão po
 
 ## De volta ao básico: o que são documentários de marca?
 
-*Athlete in Progress: Dina Asher-Smith*, da Nike, *Blue Heart*, da Patagonia Films, e projetos semelhantes são exemplos perfeitos de documentários de marca. São filmes que vão além da história de um produto; eles contam a história de algo significativo, muitas vezes relacionado ao produto de forma sutil e mais natural.
+*Athlete in Progress: Dina Asher-Smith*, da Nike, *Blue Heart*, da Patagonia Films, e projetos semelhantes são exemplos perfeitos de documentários de marca. São filmes que contam a história de algo significativo, muitas vezes relacionado ao produto de forma sutil e mais natural.
 
 A Nike, por exemplo, compartilha as jornadas pessoais de atletas, destacando suas lutas e conquistas. A Patagonia Films foca em histórias de aventura e na conexão das pessoas com a natureza.
 
@@ -48,7 +48,7 @@ Para mensagens diretas como "Compre este refrigerante!" ou "Clique aqui e ganhe 
 
 Com que frequência você pula um anúncio no YouTube no segundo em que isso é permitido? Esse é o desafio que as marcas enfrentam hoje.
 
-A lição para as marcas é clara: é hora de focar em conectar, não apenas em promover. Em vez de tocar o sino das vendas, as marcas precisam criar conteúdo que as pessoas genuinamente queiram assistir.
+Para as marcas, isso significa colocar a conexão à frente da promoção e criar conteúdo que as pessoas genuinamente queiram assistir.
 
 Bem-vindos à era da autenticidade.
 

@@ -21,7 +21,7 @@ faq:
   - q: "¿Cómo es una campaña típica?"
     a: "Normalmente, dos o tres días de rodaje con un equipo de 20 a 25 personas. Los entregables son una película principal, shorts y reels para redes sociales, y fotografía. En un videoclip, es el video más fotos y contenido de detrás de cámaras."
   - q: "¿Qué tan rápido pueden producir una campaña?"
-    a: "Depende del proyecto. Nuestra cápsula NFL × Flamengo para ProStandard pasó de la primera conversación a la cámara rodando en siete días. Las campañas pensadas para causar impacto, más que para generar volumen, tienen meses de preparación cuando lo necesitan."
+    a: "Depende del proyecto. Nuestra cápsula NFL × Flamengo para ProStandard pasó de la primera conversación a la cámara rodando en siete días. Las campañas que necesitan más preparación y detalle tienen meses cuando hace falta."
   - q: "¿Solo producen en Río de Janeiro?"
     a: "Río es nuestra base, y producimos en los 26 estados de Brasil."
   - q: "¿Cómo empezamos?"
@@ -39,7 +39,7 @@ related_posts: [how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-product
 
 Babilônia Productions es una productora con sede en Río de Janeiro. Producimos campañas de marca de principio a fin, desde el concepto, el casting y las locaciones hasta el equipo, el rodaje y la entrega, para marcas y agencias en Río y en los 26 estados de Brasil.
 
-La creatividad y la producción están en el mismo equipo, así que nada se pierde entre el brief y el archivo final. Nuestra productora Helene Doetsch es experiodista y documentalista, con experiencia en marketing y relaciones públicas, así que la historia se construye para que funcione para tu marca, no solo para que se vea bien. Nos gustan las ideas nuevas y no copiamos lo que ya se ha hecho. La mayoría de nuestras campañas entregan video y foto juntos, con un solo equipo, en lugar de dos contrataciones separadas.
+La creatividad y la producción están en el mismo equipo, así que nada se pierde entre el brief y el archivo final. Nuestra productora Helene Doetsch es experiodista y documentalista, con experiencia en marketing y relaciones públicas, así que la historia se construye en torno a lo que tu marca necesita decir. Nos gustan las ideas nuevas y no copiamos lo que ya se ha hecho. La mayoría de nuestras campañas entregan video y foto juntos, con un solo equipo, en lugar de dos contrataciones separadas.
 
 ## Cómo funciona
 ### Del primer correo a la entrega final.
@@ -52,6 +52,6 @@ La creatividad y la producción están en el mismo equipo, así que nada se pier
 ## Tiempos
 ### Rápidos cuando hace falta. Cuidadosos cuando conviene.
 
-Cada producción sigue al proyecto, no a una plantilla. Nuestra cápsula NFL × Flamengo para [ProStandard]({{ '/es/work/prostandard-flamengo/' | relative_url }}) pasó de la primera conversación a la cámara rodando en siete días. Otras campañas tienen meses de preparación, porque están pensadas para causar impacto, no para generar volumen.
+Damos forma a cada producción en torno al proyecto. Nuestra cápsula NFL × Flamengo para [ProStandard]({{ '/es/work/prostandard-flamengo/' | relative_url }}) pasó de la primera conversación a la cámara rodando en siete días. Otras campañas tienen meses de preparación cuando necesitan ese nivel de detalle.
 
 Hemos producido más de 30 campañas para marcas como Nike, DSQUARED2, Coolway, Farm, Havaianas y Arezzo. Empieza con lo que tengas, ya sea un brief, un moodboard o simplemente una fecha, y te respondemos con una propuesta y un presupuesto.

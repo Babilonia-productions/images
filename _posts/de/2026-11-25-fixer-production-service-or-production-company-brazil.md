@@ -26,9 +26,9 @@ Ein Fixer ist die richtige Wahl, wenn es nur um Sie, eine Kamera und vielleicht 
 
 Wir arbeiten auch als Fixer für Menschen außerhalb der audiovisuellen Produktion: für Reisende, die etwas Bestimmtes brauchen, für Influencer, Content Creator und Künstler.
 
-Was ein guter Fixer Ihnen bietet, ist Wissen, das man nicht googeln kann: die Straßen, die Menschen, wen man um Zugang bittet und wie lange der Weg zwischen zwei Orten wirklich dauert. Unser Team ist mehrsprachig, Sprache ist also selten ein Problem. Was ein Fixer nicht ist: eine Produktion. Wenn Sie Crew, Casting und Genehmigungen parallel brauchen, sind Sie aus dem Fixer-Format herausgewachsen.
+Was ein guter Fixer Ihnen bietet, ist Wissen, das man nicht googeln kann: die Straßen, die Menschen, wen man um Zugang bittet und wie lange der Weg zwischen zwei Orten wirklich dauert. Unser Team ist mehrsprachig, Sprache ist also selten ein Problem. Wenn Sie Crew, Casting und Genehmigungen parallel brauchen, brauchen Sie eine Produktion und sind aus dem Fixer-Format herausgewachsen.
 
-Wenn Sie Creative Direction, einen Fotografen oder jemanden brauchen, der das Gesamtprojekt gestaltet, sind Sie über einen Fixer hinaus. Das gilt umso mehr, wenn Sie einen Film machen und nicht nur Fotos.
+Wenn Sie Creative Direction, einen Fotografen oder jemanden brauchen, der das Gesamtprojekt gestaltet, sind Sie über einen Fixer hinaus. Das gilt umso mehr, wenn Sie neben Fotos auch einen Film machen.
 
 ## Production Service: Sie bringen die Kreation, wir alles andere
 

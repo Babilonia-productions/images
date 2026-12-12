@@ -26,7 +26,7 @@ faq:
   - q: "Where in Rio do you shoot?"
     a: "Wherever the concept needs: beaches like Ipanema, Copacabana and Praia Vermelha, the Centro Histórico, Urca, neighborhood courts and Rio's favelas, plus locations across all 26 Brazilian states."
   - q: "Do you produce product and still-life photography?"
-    a: "Yes. We have shot accessories for Burga, hair products for LOX, Hidratei and Cantao, sun protection and skincare, usually styled into real Rio spaces to create a feeling rather than a catalog shot."
+    a: "Yes. We have shot accessories for Burga, hair products for LOX, Hidratei and Cantao, sun protection and skincare, usually styled into Rio spaces like hotels and cafés so the photo carries a feeling."
   - q: "Can you provide a studio?"
     a: "Yes. We work with studios regularly, including on our Latin Grammys work, and often combine a studio lookbook with a lifestyle shoot on location."
   - q: "Do you shoot analog?"

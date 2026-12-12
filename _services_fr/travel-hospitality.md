@@ -49,6 +49,6 @@ Nous avons aussi assuré la production exécutive locale de [My Name Is Nativo](
 ## Pourquoi le Brésil
 ### Plage, forêt tropicale et ville en un seul voyage.
 
-Le Brésil offre de la diversité à un tournage voyage : les plages et les points de vue de Rio, la forêt atlantique à courte distance en voiture, les villes coloniales, les îles et la côte du Nordeste. Nous repérons les établissements et les lieux [loin des cartes postales]({{ '/fr/blog/rio-locations-beyond-ipanema/' | relative_url }}), trouvons la bonne lumière à la bonne période de l'année et choisissons de vraies personnes au casting, clients, hôtes et habitants, pour que les contenus aient l'air vécus plutôt que mis en scène.
+Le Brésil offre de la diversité à un tournage voyage : les plages et les points de vue de Rio, la forêt atlantique à courte distance en voiture, les villes coloniales, les îles et la côte du Nordeste. Nous repérons les établissements et les lieux [loin des cartes postales]({{ '/fr/blog/rio-locations-beyond-ipanema/' | relative_url }}), trouvons la bonne lumière à la bonne période de l'année et choisissons de vraies personnes au casting, clients, hôtes et habitants, pour que les contenus aient l'air vécus.
 
 Nous gérons aussi l'aspect pratique : autorisations de tournage, [autorisations de drone]({{ '/fr/blog/flying-a-drone-in-brazil/' | relative_url }}), droits à l'image, déplacements et équipe dans les 26 États du Brésil.

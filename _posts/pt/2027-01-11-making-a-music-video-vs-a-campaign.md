@@ -1,5 +1,5 @@
 ---
-title: "Fazer um Videoclipe no Rio: Por Que Não É Só uma Campanha com Música"
+title: "Fazer um Videoclipe no Rio: No Que Ele Difere de uma Campanha"
 lang: pt
 permalink: /pt/blog/making-a-music-video-vs-a-campaign/
 date: 2027-01-11 08:00:00 -0300
@@ -10,7 +10,7 @@ og_image: /assets/img/og/nike-nocta.jpg
 og_image_alt: "Key art da campanha Nike NOCTA fotografada no Rio"
 services: [music-video-production]
 ---
-Produzimos campanhas e videoclipes com muitas das mesmas pessoas, os mesmos equipamentos e a mesma cidade. Ainda assim, são trabalhos bem diferentes, e ajuda entender por quê antes de começar a planejar um.
+Produzimos campanhas e videoclipes na mesma cidade, muitas vezes com as mesmas pessoas e equipamentos. Ainda assim, são trabalhos bem diferentes, e ajuda entender por quê antes de começar a planejar um.
 
 ## É sobre o artista
 
@@ -20,13 +20,13 @@ Alguns temas pedem mais sensibilidade do que uma filmagem de produto jamais pede
 
 ## Todo mundo precisa concordar sobre a arte
 
-Numa campanha há um briefing e uma equipe da marca. Num videoclipe há o artista, muitas vezes um diretor que o representa e, às vezes, uma gravadora. Nosso trabalho é trabalhar com os três para que tudo resulte num clipe que represente a arte, e não só numa filmagem bonita.
+Numa campanha há um briefing e uma equipe da marca. Num videoclipe há o artista, muitas vezes um diretor que o representa e, às vezes, uma gravadora. Nosso trabalho é trabalhar com os três para que tudo resulte num clipe que represente a arte.
 
 ## Styling sempre, direção de arte quase sempre
 
 Sempre temos stylist num videoclipe, porque faz uma parte enorme do resultado. E normalmente trazemos um diretor de arte.
 
-Essa é uma das diferenças mais claras em relação às nossas campanhas. Numa campanha, muitas vezes dispensamos o diretor de arte, porque queremos que o ambiente local carregue o visual: a rua de verdade, a praia de verdade, a laje de verdade. Um videoclipe quase sempre precisa de alguém pensando na arte.
+Essa é uma das diferenças mais claras em relação às nossas campanhas. Numa campanha, muitas vezes dispensamos o diretor de arte, porque queremos que o ambiente local carregue o visual: a rua, a praia, a laje. Um videoclipe quase sempre precisa de alguém pensando na arte.
 
 ## O som é mais fácil
 

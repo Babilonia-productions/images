@@ -20,7 +20,7 @@ Uns R$ 8.000 (cerca de US$ 1.430) são o piso para algo bom o suficiente. Cobre 
 
 ## O começo do que é bom: de R$ 10.000 a R$ 12.000 por diária
 
-O ideal é ter mais, e de R$ 10.000 a R$ 12.000 (cerca de US$ 1.800 a US$ 2.100) por uma diária de trabalho é onde um videoclipe começa a ter algum respiro. Ainda é a faixa mais baixa, mas é uma diária de verdade, com uma equipe de verdade.
+O ideal é ter mais, e de R$ 10.000 a R$ 12.000 (cerca de US$ 1.800 a US$ 2.100) por uma diária de trabalho é onde um videoclipe começa a ter algum respiro. Ainda é a faixa mais baixa, e já cobre uma diária completa com uma boa equipe.
 
 ## Uma produção completa: pelo menos US$ 10.000
 
@@ -28,7 +28,7 @@ Aqui tudo depende muito da visão criativa. Se você quer pessoas no clipe, vár
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/og/nike-nocta.jpg' | relative_url }}" alt="Key art da campanha Nike NOCTA fotografada no Rio">
-  <figcaption>No Rio, pessoas reais e lugares reais carregam boa parte do visual, e é aí que o orçamento rende mais.</figcaption>
+  <figcaption>No Rio, as pessoas e os lugares da cidade carregam boa parte do visual, e é aí que o orçamento rende mais.</figcaption>
 </figure>
 
 ## O que faz o valor subir

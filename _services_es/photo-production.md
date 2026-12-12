@@ -26,7 +26,7 @@ faq:
   - q: "¿Dónde fotografían en Río?"
     a: "Donde lo pida el concepto: playas como Ipanema, Copacabana y Praia Vermelha, el Centro Histórico, Urca, canchas de barrio y las favelas de Río, además de locaciones en los 26 estados de Brasil."
   - q: "¿Producen fotografía de producto y bodegón?"
-    a: "Sí. Hemos fotografiado accesorios para Burga, productos capilares para LOX, Hidratei y Cantao, protección solar y skincare, normalmente integrados en espacios reales de Río para transmitir una sensación más que una foto de catálogo."
+    a: "Sí. Hemos fotografiado accesorios para Burga, productos capilares para LOX, Hidratei y Cantao, protección solar y skincare, normalmente integrados en espacios de Río, como hoteles y cafés, para que la foto transmita una sensación."
   - q: "¿Pueden conseguir un estudio?"
     a: "Sí. Trabajamos con estudios con regularidad, también en nuestro trabajo para los Latin Grammys, y a menudo combinamos un lookbook en estudio con una sesión lifestyle en locación."
   - q: "¿Fotografían en analógico?"
@@ -46,7 +46,7 @@ La mayoría de nuestras producciones entregan foto y video juntos con un solo eq
 La campaña de calzado de [Coolway]({{ '/es/work/coolway/' | relative_url }}) pasó del malecón de Copacabana a una cancha de fútbol de barrio. [Casa Rosa]({{ '/es/work/casa-rosa/' | relative_url }}) llevó sus siluetas vintage a la arena, las rocas y la vegetación de Praia Vermelha y Flamengo. En Río, la locación hace la mitad del trabajo.
 
 ## Producto y bodegón
-### Se trata de la sensación, no del producto.
+### Fotografiar la sensación en torno al producto.
 
 También producimos fotografía de producto y bodegón: accesorios para Burga, productos capilares para LOX, Hidratei y Cantao, protección solar, skincare y más. Al final, una foto de producto consiste en crear una sensación, así que colocamos los productos en espacios reales de Río, como hoteles y cafés, o en un estudio cuando el brief lo pide. Ahora mismo estamos produciendo una serie de bodegones para la fotógrafa Anna Pihan en el [Santa Teresa Hotel](https://www.santateresahotelrio.com/){:target="_blank" rel="noopener noreferrer"} y en Chez Gregorio. Los estudios también tienen sentido cuando necesitas un lookbook y una campaña lifestyle al mismo tiempo.
 

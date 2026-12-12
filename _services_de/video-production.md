@@ -35,7 +35,7 @@ related_posts: [the-power-of-authentic-storytelling, shooting-on-film-in-brazil,
 ## Die Leistung
 ### Filme mit dokumentarischem Gespür.
 
-Wir produzieren Kampagnenfilme, Musikvideos, Fashion-Filme, Branded Documentaries und Social Content in Rio de Janeiro und ganz Brasilien. Unser Ansatz verbindet dokumentarisches Gespür mit lokalem Zugang: echte Menschen, echte Orte und Geschichten, die über das Offensichtliche hinausgehen. Unsere Producerin Helene kommt aus Journalismus und Dokumentarfilm und weiß, welche Geschichten für eine Marke wirklich funktionieren.
+Wir produzieren Kampagnenfilme, Musikvideos, Fashion-Filme, Branded Documentaries und Social Content in Rio de Janeiro und ganz Brasilien. Unser Ansatz verbindet dokumentarisches Gespür mit lokalem Zugang: Menschen und Orte aus Rio sowie Geschichten, die über das Offensichtliche hinausgehen. Unsere Producerin Helene kommt aus Journalismus und Dokumentarfilm und weiß, welche Geschichten für eine Marke wirklich funktionieren.
 
 Wir drehen digital oder auf Film, wenn das Konzept es verlangt. [Floyds]({{ '/de/work/floyd/' | relative_url }}) SS26-Kampagne stellte ein Schachbrett an den Strand von Ipanema und wurde komplett auf 16 mm gedreht. Bei [Nike × NOCTA]({{ '/de/work/nike-nocta/' | relative_url }}) wurde das 16-mm-Material später Teil der Kampagnenfotos.
 

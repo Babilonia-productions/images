@@ -21,7 +21,7 @@ faq:
   - q: "Wie sieht eine typische Kampagne aus?"
     a: "Meist zwei bis drei Drehtage mit einer Crew von 20 bis 25 Personen. Geliefert werden ein Hero-Film, Shorts und Reels für Social Media sowie Fotografie. Bei einem Musikvideo sind es das Video plus Fotos und Behind-the-Scenes-Content."
   - q: "Wie schnell können Sie eine Kampagne produzieren?"
-    a: "Das richtet sich nach dem Projekt. Unsere NFL × Flamengo Capsule für ProStandard ging vom ersten Gespräch bis zur laufenden Kamera in sieben Tagen. Kampagnen, die auf Wirkung statt auf Masse setzen, bekommen Monate an Vorbereitung, wenn sie sie brauchen."
+    a: "Das richtet sich nach dem Projekt. Unsere NFL × Flamengo Capsule für ProStandard ging vom ersten Gespräch bis zur laufenden Kamera in sieben Tagen. Kampagnen, die mehr Vorbereitung und Liebe zum Detail brauchen, bekommen dafür Monate, wenn nötig."
   - q: "Produzieren Sie nur in Rio de Janeiro?"
     a: "Rio ist unsere Basis, und wir produzieren in allen 26 brasilianischen Bundesstaaten."
   - q: "Wie fangen wir an?"
@@ -39,7 +39,7 @@ related_posts: [how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-product
 
 Babilônia Productions ist eine Produktionsfirma mit Sitz in Rio de Janeiro. Wir produzieren Markenkampagnen von A bis Z, von Konzept, Casting und Locations bis zu Crew, Dreh und Lieferung, für Marken und Agenturen in Rio und in allen 26 brasilianischen Bundesstaaten.
 
-Kreation und Produktion sitzen im selben Team, deshalb geht zwischen Briefing und finaler Datei nichts verloren. Unsere Producerin Helene Doetsch ist ehemalige Journalistin und Dokumentarfilmerin mit Hintergrund in Marketing und PR. Die Geschichte wird also so gebaut, dass sie für Ihre Marke funktioniert, nicht nur, dass sie gut aussieht. Wir mögen neue Ideen und kopieren nicht, was es schon gibt. Die meisten unserer Kampagnen liefern Bewegtbild und Fotos zusammen, aus einer Crew, statt als zwei getrennte Buchungen.
+Kreation und Produktion sitzen im selben Team, deshalb geht zwischen Briefing und finaler Datei nichts verloren. Unsere Producerin Helene Doetsch ist ehemalige Journalistin und Dokumentarfilmerin mit Hintergrund in Marketing und PR. Die Geschichte wird also um das herum gebaut, was Ihre Marke sagen will. Wir mögen neue Ideen und kopieren nicht, was es schon gibt. Die meisten unserer Kampagnen liefern Bewegtbild und Fotos zusammen, aus einer Crew, statt als zwei getrennte Buchungen.
 
 ## So läuft es ab
 ### Von der ersten E-Mail bis zur finalen Lieferung.
@@ -52,6 +52,6 @@ Kreation und Produktion sitzen im selben Team, deshalb geht zwischen Briefing un
 ## Timing
 ### Schnell, wenn es sein muss. Sorgfältig, wenn es sein sollte.
 
-Jede Produktion richtet sich nach dem Projekt, nicht nach einer Schablone. Unsere NFL × Flamengo Capsule für [ProStandard]({{ '/de/work/prostandard-flamengo/' | relative_url }}) ging vom ersten Gespräch bis zur laufenden Kamera in sieben Tagen. Andere Kampagnen bekommen Monate an Vorbereitung, weil sie auf Wirkung statt auf Masse ausgelegt sind.
+Wir richten jede Produktion nach dem Projekt aus. Unsere NFL × Flamengo Capsule für [ProStandard]({{ '/de/work/prostandard-flamengo/' | relative_url }}) ging vom ersten Gespräch bis zur laufenden Kamera in sieben Tagen. Andere Kampagnen bekommen Monate an Vorbereitung, wenn sie so viel Liebe zum Detail brauchen.
 
 Wir haben mehr als 30 Kampagnen für Marken wie Nike, DSQUARED2, Coolway, Farm, Havaianas und Arezzo produziert. Starten Sie mit dem, was Sie haben, ob Briefing, Moodboard oder nur ein Datum, und wir melden uns mit einem Ansatz und einem Budget.

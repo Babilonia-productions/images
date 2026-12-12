@@ -10,7 +10,7 @@ og_image: /assets/img/og/prostandard-flamengo.jpg
 og_image_alt: "Der komplette Cast von ProStandard NFL × Flamengo unter Palmen an der Strandpromenade von Rio"
 services: [production-services-brazil, location-scouting]
 ---
-Ja. Die Stadt Rio verlangt für jeden Dreh an einem öffentlichen Ort eine Genehmigung. Die bessere Nachricht: Genehmigungen sind hier selten schwer zu bekommen. Nach unserer Erfahrung geht es nie wirklich um Schwierigkeit. Es geht um Zeit und Geld.
+Ja. Die Stadt Rio verlangt für jeden Dreh an einem öffentlichen Ort eine Genehmigung. Die bessere Nachricht: Genehmigungen sind hier selten schwer zu bekommen. Nach unserer Erfahrung sind Zeit und Geld die eigentlichen Faktoren.
 
 ## Die offizielle Regel
 
@@ -25,13 +25,13 @@ Wenn Ihr Dreh also an einem öffentlichen Strand oder auf einer Straße stattfin
 
 ## Favelas: die Anwohnervereinigung
 
-In einer Favela läuft das anders. Sie brauchen die Erlaubnis der lokalen Anwohnervereinigung, und das ist eine Beziehung, kein Formular. Wir helfen dabei, und es ist ein weiterer Grund, nie ohne jemanden aus der Gegend in einer Favela zu drehen, der die beteiligten Menschen kennt.
+In einer Favela läuft das anders. Sie brauchen die Erlaubnis der lokalen Anwohnervereinigung, und diese Erlaubnis entsteht aus einer Beziehung zu den Menschen vor Ort. Wir helfen dabei, und es ist ein weiterer Grund, nie ohne jemanden aus der Gegend in einer Favela zu drehen, der die beteiligten Menschen kennt.
 
 ## Museen, Gärten und andere Institutionen
 
 Museen, der Jardim Botânico und andere Institutionen haben jeweils ihr eigenes Verfahren. Wir gehen direkt auf jede einzelne zu, weil wir wissen, mit wem wir sprechen müssen. Das erspart viel Hin und Her.
 
-Außerhalb von Rio ist es dasselbe. In São Paulo zum Beispiel ist der Ibirapuera-Park nicht schwer zu bekommen, nur teuer. Das fasst Drehgenehmigungen in Brasilien ziemlich gut zusammen.
+Außerhalb von Rio ist es dasselbe. In São Paulo zum Beispiel ist der Ibirapuera-Park leicht zu bekommen, nur teuer. Das fasst Drehgenehmigungen in Brasilien ziemlich gut zusammen.
 
 ## Was es kostet und wie lange es dauert
 

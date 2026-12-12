@@ -4,7 +4,7 @@ short_title: "Remote Production"
 seo_title: "Remote Production in Brazil | Babilônia Productions"
 description: "Shoot your campaign in Brazil without flying a team: we cast, scout, style and shoot in Rio while you direct remotely, with stills and video from one crew."
 tag: "SERVICE · REMOTE PRODUCTION"
-subtitle: "Your campaign in Rio. Zero flights."
+subtitle: "Your campaign shot in Rio, without the flight."
 card_text: "Direct from anywhere, or just ship us the product. Our crew casts, scouts, styles and shoots on the ground in Brazil."
 order: 8
 related: [soli-sun]
@@ -43,6 +43,6 @@ Most clients don't need to watch live, but they stay in touch with us throughout
 Some remote jobs are as simple as shipping us the product. LOX, Hidratei and Cantao, along with several smaller labels, have sent us their products to shoot in Rio, with no one from the brand on set.
 
 ## Proof
-### One Bag. One City. Zero Flights.
+### One Bag, Shot in Rio From Europe.
 
 [Soli&Sun]({{ '/work/soli-sun/' | relative_url }}), managing everything from Europe, needed its campaign shot in Rio without anyone getting on a plane. With Seasky Productions as executive producer, we took on the Brazil side: casting, locations, styling and crew, all in-house. Photography and video came out of a single production, executed to brief from thousands of kilometers away.

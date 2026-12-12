@@ -10,7 +10,7 @@ summary: "Un fashion film para ProStandard protagonizado por los motoboys de Rí
 og_image: /assets/img/og/prostandard-dar-grau.jpg
 og_image_alt: "ProStandard Dar Grau, cuatro modelos con chaquetas universitarias y camisetas deportivas mientras un piloto levanta la rueda delantera detrás de ellos"
 stats:
-  - "Motoboys reales · Grau real"
+  - "Motoboys dando grau"
   - "4 días de preparación"
   - "1 día de rodaje"
 gallery:
@@ -96,7 +96,7 @@ credits:
 ## El contexto
 ### Dar Grau.
 
-En Río, *dar grau* significa levantar la rueda delantera y mantenerla en el aire: una cultura callejera que pertenece a los motoboys que cruzan la ciudad todo el día sobre dos ruedas. Para ProStandard, el brief era llevar esa energía a un fashion film: no pilotos interpretando un papel, sino los de verdad, vistiendo la colección.
+En Río, *dar grau* significa levantar la rueda delantera y mantenerla en el aire: una cultura callejera que pertenece a los motoboys que cruzan la ciudad todo el día sobre dos ruedas. Para ProStandard, el brief era llevar esa energía a un fashion film, con los propios motoboys rodando con la colección puesta.
 
 El equipo creativo era el mismo que estuvo detrás de nuestra campaña ProStandard NFL × Flamengo. Lo que cambió fue el elenco, y el reloj: cuatro días para preparar, un solo día para filmar.
 

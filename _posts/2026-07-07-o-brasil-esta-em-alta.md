@@ -9,15 +9,15 @@ services: [campaign-production, production-services-brazil]
 ---
 O Brasil está em alta.
 
-Entre a [campanha elétrica de verão da Rabanne no Rio](https://fashion.rabanne.com/en-us/pages/high-summer-2025-campaign) e o ["Alto Astral" da Byredo](https://www.byredo.com/us_en/alto-astral-campaign), marcas internacionais estão redescobrindo a energia colorida do país, suas paisagens exuberantes e sua inabalável alegria. A campanha da Byredo apresentou o Brasil como mais do que um destino – é um sentimento. *Alto astral* resume exatamente o que atrai criativos do mundo inteiro para cá: uma cultura onde natureza, ritmo e emoção se misturam sem esforço.
+Entre a [campanha elétrica de verão da Rabanne no Rio](https://fashion.rabanne.com/en-us/pages/high-summer-2025-campaign) e o ["Alto Astral" da Byredo](https://www.byredo.com/us_en/alto-astral-campaign), marcas internacionais estão redescobrindo a energia colorida do país, suas paisagens exuberantes e sua inabalável alegria. A campanha da Byredo apresentou o Brasil tanto como um sentimento quanto como um destino. *Alto astral* resume exatamente o que atrai criativos do mundo inteiro para cá: uma cultura onde natureza, ritmo e emoção se misturam sem esforço.
 
 ## Por Que o Brasil
 
-O Brasil não é apenas fotogênico, ele é vivo. Do samba e da capoeira ao funk nascido nas favelas, dos mercados de comida de rua movimentados às praias tropicais, é um país onde cada quadro parece cinematográfico.
+O Brasil fica lindo na câmera, e sempre tem alguma coisa acontecendo no quadro. Do samba e da capoeira ao funk nascido nas favelas, dos mercados de comida de rua movimentados às praias tropicais, é um país onde cada quadro parece cinematográfico.
 
 Por todas essas razões, o Brasil está na moda com todo mundo agora. Em 2025, o Brasil recebeu [quase 9 milhões de turistas internacionais](https://moodiedavittreport.com/brazil-welcomes-record-nine-million-international-tourist-arrivals-in-2025/), e o mercado de luxo continua crescendo: a [Bain & Company e a Vogue Brasil](https://www.bain.com/pt-br/insights/o-mercado-de-luxo-no-brasil/) estimaram que ele alcançou R$98 bilhões em 2024, um crescimento de 12% ao ano. Não é surpresa que marcas de moda e lifestyle estejam fazendo fila para filmar aqui também.
 
-Marcas do mundo inteiro produzem campanhas globais em ambientes diversos, não apenas para parecer bonitas e divertidas, mas, na verdade, para contar histórias humanas. A cultura expressiva do Brasil ajuda a buscar [narrativas autênticas](/pt/blog/the-power-of-authentic-storytelling/) com apelo universal.
+Marcas do mundo inteiro produzem campanhas globais em ambientes diversos para contar histórias humanas. A cultura expressiva do Brasil ajuda a buscar [narrativas autênticas](/pt/blog/the-power-of-authentic-storytelling/) com apelo universal.
 
 Filmar no Brasil se tornou parte do próprio marketing de conteúdo: uma forma de dar vida a emoção, cultura e narrativa únicas para audiências globais.
 
@@ -58,7 +58,7 @@ Com a logística resolvida, defina o coração da sua campanha. Ela é fotográf
 
 ### 4. Monte Sua Equipe
 
-No próximo passo, é hora de encontrar fotógrafos, videomakers e modelos alinhados com o seu conceito, e não apenas em estilo, mas em espírito também. Confira o trabalho, os seguidores e o estilo de colaboração de cada um. Produtores e agências locais podem conectar você a profissionais de confiança ou a talentos em ascensão fazendo sucesso no Instagram.
+No próximo passo, é hora de encontrar fotógrafos, videomakers e modelos alinhados com o seu conceito, tanto no estilo quanto no espírito. Confira o trabalho, os seguidores e o estilo de colaboração de cada um. Produtores e agências locais podem conectar você a profissionais de confiança ou a talentos em ascensão fazendo sucesso no Instagram.
 
 Com o time definido, reserve seus voos e hospedagem perto das locações. Planeje alguns dias para se ambientar e mais um ou dois para viver o Brasil como viajante, isso sempre alimenta a energia criativa da filmagem.
 
@@ -75,7 +75,7 @@ Produzir no Brasil é tranquilo quando você entende o básico:
 - **Segurança:** Para filmagens em favelas ou áreas urbanas públicas, coordene com seu coprodutor a contratação de segurança local e articuladores comunitários.
 - **Contratos:** Uma produtora brasileira pode gerenciar contratos, folha de pagamento e obrigações previdenciárias.
 - **Terras Indígenas:** Exigem consentimento das comunidades indígenas e da [FUNAI](https://www.gov.br/funai/pt-br).
-- **Sensibilidade cultural:** Trabalhe com equipes locais, não apenas pela logística, mas para garantir autenticidade e respeito às diversas culturas do Brasil.
+- **Sensibilidade cultural:** Trabalhe com equipes locais pela logística e também pela autenticidade e pelo respeito às diversas culturas do Brasil.
 
 ## Por Que Trabalhar com um Parceiro Local
 

@@ -1,5 +1,5 @@
 ---
-title: "Tourner un clip à Rio : pourquoi ce n'est pas juste une campagne avec une chanson"
+title: "Tourner un clip à Rio : en quoi c'est différent d'une campagne"
 date: 2027-01-11 08:00:00 -0300
 author: helene
 description: "En quoi produire un clip diffère d'une campagne de marque : tout tourne autour de l'artiste et de son message, il faut stylisme et direction artistique, et pas d'ingénieur du son."
@@ -10,7 +10,7 @@ lang: fr
 permalink: /fr/blog/making-a-music-video-vs-a-campaign/
 services: [music-video-production]
 ---
-Nous produisons des campagnes et des clips avec en grande partie les mêmes personnes, le même matériel et la même ville. Ce sont pourtant des métiers très différents, et mieux vaut savoir pourquoi avant de commencer à en planifier un.
+Nous produisons des campagnes et des clips dans la même ville, souvent avec les mêmes personnes et le même matériel. Ce sont pourtant des métiers très différents, et mieux vaut savoir pourquoi avant de commencer à en planifier un.
 
 ## Tout tourne autour de l'artiste
 
@@ -20,13 +20,13 @@ Certains sujets demandent plus de sensibilité qu'un tournage produit n'en exige
 
 ## Tout le monde doit être d'accord sur l'art
 
-Sur une campagne, il y a un brief et une équipe marque. Sur un clip, il y a l'artiste, souvent un réalisateur qui le représente, et parfois un label. Notre rôle est de travailler avec les trois pour aboutir à un clip qui représente l'œuvre, pas juste à un joli tournage.
+Sur une campagne, il y a un brief et une équipe marque. Sur un clip, il y a l'artiste, souvent un réalisateur qui le représente, et parfois un label. Notre rôle est de travailler avec les trois pour aboutir à un clip qui représente l'œuvre.
 
 ## Le stylisme toujours, la direction artistique en général
 
 Nous avons toujours un styliste sur un clip, parce qu'il fait une énorme partie du résultat. Et nous faisons généralement appel à un directeur artistique.
 
-C'est l'une des différences les plus nettes avec nos campagnes. Pour une campagne, nous nous passons souvent de directeur artistique, parce que nous voulons que l'environnement local porte l'image : la vraie rue, la vraie plage, la vraie laje. Un clip a presque toujours besoin de quelqu'un qui pense à l'art.
+C'est l'une des différences les plus nettes avec nos campagnes. Pour une campagne, nous nous passons souvent de directeur artistique, parce que nous voulons que l'environnement local porte l'image : la rue, la plage, la laje. Un clip a presque toujours besoin de quelqu'un qui pense à l'art.
 
 ## Le son est plus simple
 

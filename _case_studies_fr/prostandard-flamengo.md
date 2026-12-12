@@ -85,28 +85,28 @@ credits:
 ## Le contexte
 ### Qual Jogo? Os Dois.
 
-Football américain ou futebol. Pour une collection NFL × Flamengo, c’était la question que tout carioca se posait déjà — moitié blague, moitié vrai test de loyauté — et y répondre, c’était le brief. Pas trancher. Répondre : os dois.
+Football américain ou futebol. Pour une collection NFL × Flamengo, c’était la question que tout carioca se posait déjà — moitié blague, moitié vrai test de loyauté. Le brief y a répondu par os dois : les deux.
 
 Le défi venait avec. Sept jours entre la première conversation et le premier clap, avec le concept, le casting, les lieux et tout le planning à caser dans ce délai — le temps que la plupart des productions de cette taille consacrent à la seule préproduction. Autrement dit, l’idée devait être juste du premier coup, parce qu’il n’y en aurait pas de deuxième.
 
 ## L’approche
-### Le vrai Rio, pas un décor.
+### Dehors, dans la ville.
 
-Avec le réalisateur Roger Castillo et le directeur de la photographie Fernando Duarte, nous avons emmené la collection dans la ville au lieu d’en construire une version en intérieur. Un toit au-dessus de la colline. Un terrain de favela. Des spots que n’importe qui d’ici reconnaît au premier coup d’œil. Ipanema sous son jour le plus reconnaissable.
+Avec le réalisateur Roger Castillo et le directeur de la photographie Fernando Duarte, nous avons emmené la collection dans la ville. Un toit au-dessus de la colline. Un terrain de favela. Des spots que n’importe qui d’ici reconnaît au premier coup d’œil. Ipanema sous son jour le plus reconnaissable.
 
-Six visages pour porter les pièces, et la vie quotidienne qui suit son cours derrière chaque image — pas de rues bouclées, pas de figurants habillés, aucune tentative de ranger Rio en toile de fond. La ville reste elle-même, et la collection doit tenir sa place au milieu.
+Six visages pour porter les pièces, et la vie quotidienne qui suit son cours derrière chaque image. Nous avons laissé les rues ouvertes et les gens tels qu’ils étaient, si bien que la collection doit tenir sa place dans la ville telle qu’elle est.
 
 La finition reste premium et minimaliste face à tout cela : la mode haut de gamme confrontée à la vraie vie, les vêtements ayant de l’espace pendant que la rue continue de bouger. Ce contraste est tout l’enjeu, et un studio l’aurait écrasé.
 
-Avec un tel planning, tout ne tient que sur son propre terrain. Savoir quel toit donne le bon cadre, à qui demander l’accès à un terrain, comment la plage rend à quelle heure, et combien de temps prend vraiment un trajet entre deux points plutôt que ce qu’affirme la carte — c’est ce qui permet à une journée aussi chargée de rester une journée et non une semaine.
+Avec un tel planning, tout ne tient que sur son propre terrain. Savoir quel toit donne le bon cadre, à qui demander l’accès à un terrain, comment la plage rend à quelle heure, et combien de temps prend vraiment un trajet entre deux points, quoi qu’en dise la carte. C’est cette connaissance qui a empêché une journée aussi chargée de se transformer en semaine.
 
-Quelque part au milieu de tout ça, le déjeuner : un vrai churrasco, toute l’équipe autour. Ce n’est pas un détail que nous mettrions normalement dans une étude de cas, sauf qu’il fait vraiment partie de ce qui a fait tenir la journée. Les productions rapides se délitent quand les gens tournent à vide. Pas celle-ci.
+Quelque part au milieu de tout ça, le déjeuner : un vrai churrasco, toute l’équipe autour. Nous ne parlerions pas du déjeuner dans une étude de cas d’ordinaire, mais il fait vraiment partie de ce qui a fait tenir la journée : les productions rapides se délitent quand les gens tournent à vide, et sur celle-ci, tout le monde a bien mangé.
 
 Ce que nous n’avions pas prévu, c’est que les pièces arrêtent la circulation. Du rouge et du noir dans les rues de Rio en pleine journée de travail, des têtes qui se tournaient sur chaque lieu, des gens qui venaient demander où les acheter des semaines avant le lancement de la collection. Quand des inconnus veulent le produit que porte le mannequin, la campagne fonctionne déjà.
 
 ## Le résultat
 ### Deux jeux, une ville.
 
-Sept jours de l’idée à la production, et rien dans le travail fini pour le laisser deviner : deux des identités les plus reconnaissables du sport partageant les mêmes rues, la même lumière, les six mêmes visages. Ancré dans Rio plutôt que mis en scène dans Rio.
+Sept jours de l’idée à la production, et rien dans le travail fini pour le laisser deviner : deux des identités les plus reconnaissables du sport partageant six visages, une seule lumière et les rues de Rio.
 
 Et la question trouve sa réponse dans le dernier plan, quand tout le monde entre ensemble sur le terrain. Qual jogo? Os dois.

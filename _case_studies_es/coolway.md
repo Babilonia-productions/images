@@ -72,7 +72,7 @@ credits:
 ## El contexto
 ### Zapatos hechos para la calle. Calles que están a la altura.
 
-Coolway llegó a Río a través de la agencia 2manyriders para una campaña de calzado que necesitaba más que una foto de postal: necesitaba la ciudad en toda su amplitud. Babilônia se encargó de la producción de un rodaje que recorrió Río en un solo arco: del malecón de Copacabana al amanecer, subiendo a un mirador de favela y su cancha de fútbol, y pasando por las callejuelas que hay entre medio. Tres mundos, una ciudad, un par de zapatos contando la historia.
+Coolway llegó a Río a través de la agencia 2manyriders para una campaña de calzado que necesitaba la ciudad en toda su amplitud. Babilônia se encargó de la producción de un rodaje que recorrió Río en un solo arco: del malecón de Copacabana al amanecer, subiendo a un mirador de favela y su cancha de fútbol, y pasando por las callejuelas que hay entre medio. Un solo par de zapatos llevó la historia por los tres escenarios.
 
 ## El enfoque
 ### Del malecón al mirador.
@@ -82,6 +82,6 @@ El recorrido era el concepto. El calzado vive en el suelo, así que construimos 
 Mover una producción por tantas locaciones en ventanas de tiempo tan ajustadas exige fluidez local: calcular el amanecer en el malecón, tener acceso y confianza en la favela, y contar con un equipo capaz de recoger y moverse rápido sin perder la luz. El talento, Graziela Gandra y Rafa Fonseca, le dio a la campaña rostros que pertenecen a cada uno de esos escenarios, y la combinación de video y foto capturó un producto que se siente realmente en casa sobre el suelo de Río.
 
 ## El resultado
-### Una ciudad. Todas las superficies cubiertas.
+### Malecón, mirador y callejuelas en un solo día.
 
 La campaña le dio a Coolway una historia de calzado con verdadera amplitud: glamour de playa, aspereza callejera y energía comunitaria en un solo conjunto coherente, imposible de confundir con una producción de estudio. Para Babilônia, es un capítulo más en una serie creciente de campañas internacionales producidas de principio a fin en nuestro terreno: las agencias traen la marca, nosotros ponemos la ciudad.

@@ -56,7 +56,7 @@ credits:
 ---
 
 ## The Context
-### Cast on the Courts and in the Streets.
+### Talent Scouting and Locations for Nike.
 
 For the NOCTA Cardinal Stock Summer campaign, Nike wanted the Rio that people actually live in. Babilônia Productions came on board for talent scouting and location production, with executive production by Eden.br. The brief asked for people you can't book through an agency, the places they live, and access to a side of the city that most productions never reach.
 
@@ -65,7 +65,7 @@ For the NOCTA Cardinal Stock Summer campaign, Nike wanted the Rio that people ac
 
 We cast straight from the favela, finding faces on the courts, in the streets and through the community itself. That kind of scouting only works with trust. Babilônia comes from the neighborhood, so the trust was there long before the shoot.
 
-The locations followed the same logic. The campaign was shot inside people's homes, on the courts, and in the streets at night, spaces that gave the collection a lived-in energy no set could replicate. Shot on 16mm, the moving image later became part of the campaign stills, texture, grain, and motion carrying through the entire visual identity. The result feels less like a campaign and more like a document of a summer in Rio.
+The locations followed the same logic. The campaign was shot inside people's homes, on the courts, and in the streets at night, spaces that gave the collection a lived-in energy no set could replicate. Shot on 16mm, the moving image later became part of the campaign stills, texture, grain, and motion carrying through the entire visual identity. The result feels like a document of a summer in Rio.
 
 ## The Outcome
 ### Rio, Seen and Shared.

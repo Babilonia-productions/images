@@ -33,14 +33,14 @@ faq:
 related_posts: [image-rights-brazil-model-release, how-to-cast-real-people-in-brazil, brazil-is-having-a-moment]
 ---
 ## Le service
-### De vraies voix, pas seulement de la portée.
+### Des créateurs en qui leur audience a confiance.
 
 On fait confiance aux personnes que l'on suit. Nous aidons les marques à trouver des créateurs et influenceurs brésiliens dont l'audience leur correspond vraiment, et nous pilotons le partenariat du premier message jusqu'aux résultats : sourcing, prise de contact, cachets et contrats, brief, gifting et seeding, programmes d'affiliation comme ShopMy et LTK, le contenu lui-même et le reporting. Nous avons mené des projets avec des créateurs pour des marques comme [ProStandard]({{ '/fr/work/prostandard-flamengo/' | relative_url }}) et LOX.
 
 ## Le réseau
 ### Ancré dans la communauté créative de Rio.
 
-Notre responsable communauté, Fabio Ventura, vit à Rio depuis 40 ans et connaît tout le monde. Il est lui-même un influenceur local, et son réseau de talents, de mannequins, de vidéastes et de créateurs est celui dans lequel nous puisons pour nos castings et nos équipes. Notre productrice Helene Doetsch a une expérience en marketing et en relations presse : chaque partenariat est donc pensé pour s'intégrer à votre stratégie marketing globale, et non mené isolément.
+Notre responsable communauté, Fabio Ventura, vit à Rio depuis 40 ans et connaît tout le monde. Il est lui-même un influenceur local, et son réseau de talents, de mannequins, de vidéastes et de créateurs est celui dans lequel nous puisons pour nos castings et nos équipes. Notre productrice Helene Doetsch a une expérience en marketing et en relations presse : chaque partenariat est donc pensé comme une partie de votre stratégie marketing globale.
 
 ## Contenus et activations
 ### Du feed au monde réel.

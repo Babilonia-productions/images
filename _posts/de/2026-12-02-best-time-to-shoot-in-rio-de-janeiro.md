@@ -45,7 +45,7 @@ Wenn Sie den Karneval drehen möchten, sprechen Sie jetzt mit uns, nicht erst im
 
 Nach dem Karneval wird die Stadt etwas ruhiger. Die Menschenmengen lichten sich, und das Licht ist immer noch fantastisch – ein großartiges Zeitfenster, wenn Sie den Rio-Look wollen, ohne um Platz im Sand kämpfen zu müssen.
 
-## Mai bis Oktober: kühler, nicht geschlossen
+## Mai bis Oktober: kühler und weiterhin gut zum Drehen
 
 Rio hat eigentlich keine Regenzeit. Von etwa Mai bis Oktober ist es etwas kühler und etwas regnerischer, und das war's im Grunde. Viele Drehs funktionieren in diesen Monaten gut, und unser früherer Leitfaden zum [Drehen in Brasilien]({{ '/de/blog/brazil-is-having-a-moment/' | relative_url }}) zeigt, wie sich die Jahreszeiten im Rest des Landes auswirken.
 

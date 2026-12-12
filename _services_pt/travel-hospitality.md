@@ -49,6 +49,6 @@ Também fizemos a produção de linha de [My Name Is Nativo]({{ '/pt/blog/my-nam
 ## Por Que o Brasil
 ### Praia, Floresta e Cidade numa Só Viagem.
 
-O Brasil dá variedade a uma produção de viagem: as praias e os mirantes do Rio, a Mata Atlântica a pouco tempo de carro, cidades coloniais, as ilhas e o litoral do Nordeste. Fazemos o scouting de propriedades e locações [além do cartão-postal]({{ '/pt/blog/rio-locations-beyond-ipanema/' | relative_url }}), buscamos a luz certa na época certa do ano e escalamos pessoas reais, hóspedes, anfitriões e moradores, para que o conteúdo pareça vivido, e não encenado.
+O Brasil dá variedade a uma produção de viagem: as praias e os mirantes do Rio, a Mata Atlântica a pouco tempo de carro, cidades coloniais, as ilhas e o litoral do Nordeste. Fazemos o scouting de propriedades e locações [além do cartão-postal]({{ '/pt/blog/rio-locations-beyond-ipanema/' | relative_url }}), buscamos a luz certa na época certa do ano e escalamos pessoas reais, hóspedes, anfitriões e moradores, para que o conteúdo pareça vivido.
 
 Também cuidamos da parte prática: licenças de filmagem, [autorizações de drone]({{ '/pt/blog/flying-a-drone-in-brazil/' | relative_url }}), termos de direito de imagem, deslocamentos e equipe em todos os 26 estados do Brasil.

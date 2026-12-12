@@ -10,7 +10,7 @@ summary: "Um filme de moda para a ProStandard estrelado pelos motoboys do Rio e 
 og_image: /assets/img/og/prostandard-dar-grau.jpg
 og_image_alt: "ProStandard Dar Grau, quatro modelos com jaquetas e camisas de times enquanto um piloto empina a moto atrás deles"
 stats:
-  - "Motoboys de Verdade · Grau de Verdade"
+  - "Motoboys Dando Grau"
   - "4 Dias de Preparação"
   - "1 Dia de Filmagem"
 gallery:
@@ -96,7 +96,7 @@ credits:
 ## O Contexto
 ### Dar Grau.
 
-No Rio, *dar grau* é levantar a roda da frente e seguir empinando, uma cultura de rua que pertence aos motoboys que cruzam a cidade o dia inteiro em duas rodas. Para a ProStandard, o briefing era levar essa energia para um filme de moda: não pilotos interpretando um papel, mas a coisa real, vestindo a coleção.
+No Rio, *dar grau* é levantar a roda da frente e seguir empinando, uma cultura de rua que pertence aos motoboys que cruzam a cidade o dia inteiro em duas rodas. Para a ProStandard, o briefing era levar essa energia para um filme de moda, com os próprios motoboys pilotando e vestindo a coleção.
 
 A equipe criativa foi a mesma da nossa campanha ProStandard NFL × Flamengo. O que mudou foi o elenco, e o relógio: quatro dias para preparar, um único dia para filmar.
 

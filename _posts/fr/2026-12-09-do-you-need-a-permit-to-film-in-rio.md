@@ -10,7 +10,7 @@ lang: fr
 permalink: /fr/blog/do-you-need-a-permit-to-film-in-rio/
 services: [production-services-brazil, location-scouting]
 ---
-Oui. La ville de Rio exige une autorisation pour tourner dans n'importe quel lieu public. Meilleure nouvelle : ici, les autorisations sont rarement difficiles à obtenir. D'après notre expérience, ce n'est jamais vraiment une question de difficulté. C'est une question de temps et de budget.
+Oui. La ville de Rio exige une autorisation pour tourner dans n'importe quel lieu public. Meilleure nouvelle : ici, les autorisations sont rarement difficiles à obtenir. D'après notre expérience, ce qui compte vraiment, c'est le temps et le budget.
 
 ## La règle officielle
 
@@ -25,13 +25,13 @@ Donc si votre tournage passe par une plage publique ou une rue, ce qui est le ca
 
 ## Favelas : l'association des habitants
 
-Tourner dans une favela, c'est différent. Il faut l'accord de l'association locale des habitants, et c'est une relation, pas un formulaire. Nous vous accompagnons sur ce point, et c'est une raison de plus de ne jamais filmer dans une favela sans quelqu'un du coin qui connaît les personnes concernées.
+Tourner dans une favela, c'est différent. Il faut l'accord de l'association locale des habitants, et cet accord passe par une relation avec les personnes sur place. Nous vous accompagnons sur ce point, et c'est une raison de plus de ne jamais filmer dans une favela sans quelqu'un du coin qui connaît les personnes concernées.
 
 ## Musées, jardins et autres institutions
 
 Les musées, le Jardim Botânico et les autres institutions ont chacun leur propre procédure. Nous nous adressons directement à chacun, parce que nous savons à qui parler, ce qui évite beaucoup d'allers-retours.
 
-C'est la même chose hors de Rio. À São Paulo, par exemple, le parc Ibirapuera n'est pas difficile à obtenir, il est juste cher. Ça résume plutôt bien les autorisations au Brésil.
+C'est la même chose hors de Rio. À São Paulo, par exemple, le parc Ibirapuera est facile à obtenir, simplement cher. Ça résume plutôt bien les autorisations au Brésil.
 
 ## Combien ça coûte et combien de temps ça prend
 

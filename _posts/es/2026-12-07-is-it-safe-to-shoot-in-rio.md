@@ -18,7 +18,7 @@ Esa historia no es rara, y es la forma más clara que conocemos de responder a l
 
 A veces vale la pena pagar esos $50 para tener gente de confianza. Un conductor que conocemos, un coche que se puede cerrar con llave, alguien local que entra contigo en un barrio. Al lado del valor de un equipo de cámara, o de un día de rodaje perdido, eso no es nada.
 
-Hemos formado una red de gente de confianza en cada lugar donde trabajamos, para que nadie se pierda y nadie entre en una zona sensible sin seguridad a su lado. Y como conocemos la ciudad, sabemos dónde suelen surgir los problemas y dónde no.
+Hemos formado una red de gente de confianza en cada lugar donde trabajamos, para que el equipo siempre sepa dónde está y solo entre en una zona sensible con seguridad a su lado. Y como conocemos la ciudad, sabemos dónde suelen surgir los problemas y dónde no.
 
 ## Nuestra rutina en un día de rodaje
 

@@ -75,7 +75,7 @@ Eine kleinere Community, in der wir schon gedreht haben, und ein gutes Beispiel 
 
 ## Wie Sie auswählen
 
-Beginnen Sie mit dem Gefühl, nicht mit der Postkarte. Wenn im Briefing „Freiheit“ steht, schauen Sie sich Grumari an. Wenn dort „Hitze und Kante“ steht, die Favelas bei Nacht. Wenn dort „echtes Leben“ steht, gehen Sie auf einen Food-Markt in Botafogo. Nennen Sie uns die Stimmung, und wir schicken Ihnen Optionen, als Fotos, Video oder live per Call direkt vom Ort.
+Beginnen Sie mit dem Gefühl, das Sie suchen. Wenn im Briefing „Freiheit“ steht, schauen Sie sich Grumari an. Wenn dort „Hitze und Kante“ steht, die Favelas bei Nacht. Wenn dort „echtes Leben“ steht, gehen Sie auf einen Food-Markt in Botafogo. Nennen Sie uns die Stimmung, und wir schicken Ihnen Optionen, als Fotos, Video oder live per Call direkt vom Ort.
 
 Und wenn Sie die Klassiker auch wollen: kein Problem. Ipanema, Copacabana und der Zuckerhut sind immer da.
 

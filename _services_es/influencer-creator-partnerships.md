@@ -23,7 +23,7 @@ faq:
   - q: "¿Qué incluyen las relaciones con influencers?"
     a: "Todo: encontrar a los creadores adecuados para tu marca, el contacto, los honorarios y contratos, el briefing, el gifting y el envío de producto, programas de afiliados como ShopMy y LTK, y los informes de resultados."
   - q: "¿Pueden producir el contenido con los creadores?"
-    a: "Sí. Podemos sumar creadores al rodaje de tu campaña o producir contenido dedicado con ellos, con el mismo equipo, las mismas locaciones y el mismo estilismo."
+    a: "Sí. Podemos sumar creadores al rodaje de tu campaña o producir contenido dedicado con ellos, con el mismo equipo, locaciones y estilismo."
   - q: "¿Con qué creadores trabajan?"
     a: "Por ahora, con creadores brasileños. Nuestra red pasa por la comunidad creativa de Río, y nuestro responsable de comunidad, Fabio Ventura, es él mismo un influencer local."
   - q: "¿Para quién han hecho trabajos con creadores?"
@@ -33,14 +33,14 @@ faq:
 related_posts: [image-rights-brazil-model-release, how-to-cast-real-people-in-brazil, brazil-is-having-a-moment]
 ---
 ## El servicio
-### Voces reales, no solo alcance.
+### Creadores en quienes su audiencia confía.
 
 La gente confía en las personas que sigue. Ayudamos a las marcas a encontrar creadores e influencers brasileños cuyas audiencias realmente encajan, y gestionamos la colaboración desde el primer mensaje hasta los resultados: búsqueda, contacto, honorarios y contratos, briefing, gifting y envío de producto, programas de afiliados como ShopMy y LTK, el contenido en sí y los informes. Hemos hecho trabajos con creadores para marcas como [ProStandard]({{ '/es/work/prostandard-flamengo/' | relative_url }}) y LOX.
 
 ## La red
 ### Arraigados en la comunidad creativa de Río.
 
-Nuestro responsable de comunidad, Fabio Ventura, vive en Río desde hace 40 años y conoce a todo el mundo. Es él mismo un influencer local, y su red de talento, modelos, videógrafos y creadores es de donde sacamos nuestros castings y equipos. Nuestra productora Helene Doetsch aporta experiencia en marketing y relaciones públicas, así que cada colaboración se planifica para encajar en tu marketing general, no para funcionar por su cuenta.
+Nuestro responsable de comunidad, Fabio Ventura, vive en Río desde hace 40 años y conoce a todo el mundo. Es él mismo un influencer local, y su red de talento, modelos, videógrafos y creadores es de donde sacamos nuestros castings y equipos. Nuestra productora Helene Doetsch aporta experiencia en marketing y relaciones públicas, así que cada colaboración se planifica como parte de tu marketing general.
 
 ## Contenido y activaciones
 ### Del feed al mundo real.

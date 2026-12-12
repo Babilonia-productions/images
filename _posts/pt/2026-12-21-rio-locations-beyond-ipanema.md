@@ -75,7 +75,7 @@ Uma comunidade menor onde já filmamos, e um bom exemplo de quanto o Rio tem al�
 
 ## Como escolher
 
-Comece pelo sentimento, não pelo cartão-postal. Se o briefing diz "liberdade", olhe para Grumari. Se diz "calor e atitude", olhe para as favelas à noite. Se diz "vida real", vá a uma feirinha de comida em Botafogo. Conte o clima que você quer e a gente manda opções, em fotos, vídeo ou ao vivo numa chamada direto da locação.
+Comece pelo sentimento que você quer. Se o briefing diz "liberdade", olhe para Grumari. Se diz "calor e atitude", olhe para as favelas à noite. Se diz "vida real", vá a uma feirinha de comida em Botafogo. Conte o clima que você quer e a gente manda opções, em fotos, vídeo ou ao vivo numa chamada direto da locação.
 
 E se você também quiser os clássicos, é fácil. Ipanema, Copacabana e o Pão de Açúcar estão sempre lá.
 

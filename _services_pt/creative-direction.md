@@ -15,7 +15,7 @@ handles:
   - "Direção de locações, casting e styling"
   - "Shot list e storyboard"
   - "Narrativa da campanha em filme, foto e redes sociais"
-  - "Criação que cabe no seu orçamento, e não o contrário"
+  - "Criação na medida do seu orçamento"
 faq:
   - q: "Vocês criam o conceito ou precisamos trazer um?"
     a: "Os dois funcionam. A direção criativa é liderada por Helene Dotsch, e muitos clientes chegam com um briefing e um moodboard; outros chegam com um produto e uma data. A gente volta com ideias, opções de locação e de modelos, de acordo com o seu orçamento."

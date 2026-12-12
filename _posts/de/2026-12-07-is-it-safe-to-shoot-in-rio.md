@@ -18,7 +18,7 @@ Diese Geschichte ist keine Ausnahme, und sie ist die klarste Antwort, die wir au
 
 Manchmal lohnt es sich, die 50 $ zu zahlen, um Leute zu bekommen, denen man vertrauen kann. Ein Fahrer, den wir kennen, ein abschließbares Auto, jemand von hier, der Sie in ein Viertel begleitet. Verglichen mit dem Wert eines Kamerapakets oder einem verlorenen Drehtag ist das nichts.
 
-Wir haben an jedem Ort, an dem wir arbeiten, ein Netz aus Vertrauenspersonen aufgebaut, damit sich niemand verläuft und niemand ohne Security an seiner Seite in einen sensiblen Bereich gerät. Und weil wir die Stadt kennen, wissen wir, wo es typischerweise Probleme gibt und wo nicht.
+Wir haben an jedem Ort, an dem wir arbeiten, ein Netz aus Vertrauenspersonen aufgebaut, damit die Crew immer weiß, wo sie ist, und sensible Bereiche nur mit Security an ihrer Seite betritt. Und weil wir die Stadt kennen, wissen wir, wo es typischerweise Probleme gibt und wo nicht.
 
 ## Unsere Routine an einem Drehtag
 

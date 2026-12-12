@@ -6,7 +6,7 @@ order: 6
 client: "Ernest Leoty"
 year: "2026"
 case_tags: ["Fashion", "Komplettproduktion", "Fotografie", "Location-Shooting"]
-summary: "Ein Shooting, das ganz von seiner Location lebt und auf Rios eigene Texturen setzt: sonnengebleichter Fels, Baumkronen und offener Himmel statt Studio."
+summary: "Ein Shooting, das ganz von seiner Location lebt und auf Rios eigene Texturen setzt: sonnengebleichter Fels, Baumkronen und offener Himmel als Studio."
 og_image: /assets/img/og/ernest-leoty.jpg
 og_image_alt: "Ernest-Leoty-SS26-Kampagne auf den Felsen eines Strandes in Rio"
 gallery:
@@ -63,9 +63,9 @@ credits:
 ---
 
 ## Der Kontext
-### Kein Studio. Kein Set. Nur Rio.
+### Grumari als Set.
 
-Für die SS26-Kampagne von Ernest Leoty verlangte das Briefing etwas, das kein Studio vortäuschen kann: echtes Licht, echte Texturen, echte Landschaft. In Zusammenarbeit mit der Agentur 2manyriders übernahm Babilônia die komplette Produktion eines Shootings, das ganz von seiner Location lebt und auf Rios Rohmaterial setzt: sonnengebleichter Fels, Baumkronen und offener Himmel statt Wänden und Hintergründen. Die gewählte Location machte das Projekt ambitioniert: Grumari, ein geschützter Strand zwei Stunden außerhalb der Stadt, fernab von Straßen, Menschenmassen und Komfort.
+Für die SS26-Kampagne von Ernest Leoty verlangte das Briefing das Licht, die Texturen und die Landschaft einer echten Küste, etwas, das kein Studio vortäuschen kann. In Zusammenarbeit mit der Agentur 2manyriders übernahm Babilônia die komplette Produktion eines Shootings, das ganz von seiner Location lebt und auf Rios Rohmaterial setzt: sonnengebleichter Fels, Baumkronen und offener Himmel anstelle von Wänden und Hintergründen. Die gewählte Location machte das Projekt ambitioniert: Grumari, ein geschützter Strand zwei Stunden außerhalb der Stadt, fernab von Straßen, Menschenmassen und Komfort.
 
 ## Der Ansatz
 ### Das Set-Design übernimmt die Natur.
@@ -77,4 +77,4 @@ So weit abseits zu drehen hieß, dass die Produktion die Last trug: eine komplet
 ## Das Ergebnis
 ### Eine Kampagne, getragen von der Natur.
 
-Das Ergebnis ist eine Arbeit, die ganz von ihrer Umgebung lebt: Bilder, in denen Kollektion und Küste untrennbar wirken, gedreht an einem Ort, den die meisten Produktionen gar nicht erst zu erreichen versuchen würden. Ernest Leoty bekam eine Kampagne mit einem Gespür für den Ort, das sich nicht kopieren lässt. Für Babilônia ist sie der Beweis, dass das beste Set in Rio gar nicht in Rio liegt, man braucht nur eine Crew, die weiß, wie man dorthin kommt.
+Das Ergebnis ist eine Arbeit, die ganz von ihrer Umgebung lebt: Bilder, in denen Kollektion und Küste untrennbar wirken, gedreht an einem Ort, den die meisten Produktionen gar nicht erst zu erreichen versuchen würden. Ernest Leoty bekam eine Kampagne mit einem Gespür für den Ort, das sich nicht kopieren lässt. Für Babilônia hat sie gezeigt, dass einige der besten Sets Rios zwei Stunden außerhalb der Stadt liegen, für eine Crew, die weiß, wie man dorthin kommt.

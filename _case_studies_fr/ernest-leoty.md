@@ -63,9 +63,9 @@ credits:
 ---
 
 ## Le contexte
-### Pas de studio. Pas de décor. Juste Rio.
+### Grumari pour décor.
 
-Pour la campagne SS26 d’Ernest Leoty, le brief demandait ce qu’aucun studio ne peut imiter : une vraie lumière, de vraies textures, un vrai paysage. En collaboration avec l’agence 2manyriders, Babilônia a pris en charge la production complète d’un shooting en extérieur construit autour des matières premières de Rio, la roche blanchie par le soleil, les frondaisons et le ciel ouvert tenant lieu de murs et de toiles de fond. Le lieu choisi rendait le projet ambitieux : Grumari, une plage protégée à deux heures de la ville, loin des routes, de la foule et du confort.
+Pour la campagne SS26 d’Ernest Leoty, le brief demandait la lumière, les textures et le paysage d’un véritable littoral, ce qu’aucun studio ne peut imiter. En collaboration avec l’agence 2manyriders, Babilônia a pris en charge la production complète d’un shooting en extérieur construit autour des matières premières de Rio, la roche blanchie par le soleil, les frondaisons et le ciel ouvert tenant lieu de murs et de toiles de fond. Le lieu choisi rendait le projet ambitieux : Grumari, une plage protégée à deux heures de la ville, loin des routes, de la foule et du confort.
 
 ## L’approche
 ### Laisser la nature faire le décor.
@@ -77,4 +77,4 @@ Tourner aussi loin de tout signifiait que la production portait tout le poids : 
 ## Le résultat
 ### Une campagne portée par la nature.
 
-Le résultat est une œuvre entièrement guidée par son environnement, des images où la collection et le littoral semblent indissociables, tournées dans un lieu que la plupart des productions ne tenteraient jamais d’atteindre. Pour Ernest Leoty, cela a donné une campagne dotée d’un sens du lieu impossible à reproduire. Pour Babilônia, c’est la preuve que le plus beau décor de Rio n’est pas du tout à Rio : il suffit d’une équipe qui sait comment s’y rendre.
+Le résultat est une œuvre entièrement guidée par son environnement, des images où la collection et le littoral semblent indissociables, tournées dans un lieu que la plupart des productions ne tenteraient jamais d’atteindre. Pour Ernest Leoty, cela a donné une campagne dotée d’un sens du lieu impossible à reproduire. Pour Babilônia, ce projet a montré que certains des plus beaux décors de Rio se trouvent à deux heures de la ville, pour une équipe qui sait comment s’y rendre.

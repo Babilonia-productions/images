@@ -55,18 +55,18 @@ credits:
 ---
 
 ## Der Kontext
-### Eine Tasche. Eine Stadt. Null Flüge.
+### Eine Tasche, von Europa aus in Rio gedreht.
 
 Das war eine Komplettproduktion rund um ein einziges Accessoire: die Tasche. Die Marke, die alles von Europa aus steuerte, brauchte eine in Rio gedrehte Kampagne, ohne je ein Flugzeug zu besteigen, eine vollständige Remote-Produktion, von A bis Z umgesetzt von einer Crew vor Ort. Mit Seasky Productions als Executive Producer übernahm Babilônia den Brasilien-Teil: Casting, Locations, Styling und Crew, komplett inhouse.
 
 ## Der Ansatz
 ### Die Tasche reist wie eine Reisende.
 
-Das Konzept brachte das Produkt dorthin, wo es hingehört: in Bewegung. Wir haben die Tasche an die ikonischsten Orte Rios gebracht und sie so in Szene gesetzt, wie Reisende die Stadt tatsächlich erleben, durch die Sehenswürdigkeiten getragen, nicht vor ihnen inszeniert. Die Stadt wurde zur Reiseroute und die Tasche zur ständigen Begleiterin.
+Das Konzept brachte das Produkt dorthin, wo es hingehört: in Bewegung. Wir haben die Tasche an die ikonischsten Orte Rios gebracht und sie so in Szene gesetzt, wie Reisende die Stadt tatsächlich erleben, von einer Sehenswürdigkeit zur nächsten getragen. Die Stadt wurde zur Reiseroute und die Tasche zur ständigen Begleiterin.
 
 Eine Remote-Produktion ist ein Test für Vertrauen und Kommunikation, und diese lief mit beidem. Während die Marke von Europa aus Regie führte, kümmerte sich unsere Crew vor Ort um jedes bewegliche Teil: das richtige Gesicht casten, die richtigen Locations fixieren, stylen und drehen, und eine Kampagne liefern, die aus Tausenden Kilometern Entfernung genau so aussah wie erdacht. Die Fotografie von Claudia Steinert und die Videoaufnahmen rundeten ein komplettes Content-Paket ab, Fotos und Bewegtbild aus einer einzigen Produktion.
 
 ## Das Ergebnis
 ### Der Beweis, dass Distanz nichts verwässert.
 
-Die Kampagne lieferte einer europäischen Marke eine echte Rio-Produktion, ohne die Kosten und die Logistik, ein Team über den Atlantik zu fliegen. Jedes Puzzleteil, vom Model über das Make-up bis zur letzten Location-Genehmigung, wurde lokal organisiert und nach Briefing umgesetzt. Für Babilônia ist sie das klarste Beispiel dafür, was Remote-Produktion sein kann: volle kreative Ambition, null Kompromisse und eine vertrauenswürdige Crew vor Ort, die die Vision der Marke wie ihre eigene behandelt.
+Die Kampagne lieferte einer europäischen Marke eine echte Rio-Produktion, ohne die Kosten und die Logistik, ein Team über den Atlantik zu fliegen. Jedes Puzzleteil, vom Model über das Make-up bis zur letzten Location-Genehmigung, wurde lokal organisiert und nach Briefing umgesetzt. Für Babilônia ist sie das klarste Beispiel dafür, was Remote-Produktion sein kann: volle kreative Ambition, getragen von einer vertrauenswürdigen Crew vor Ort, die die Vision der Marke wie ihre eigene behandelt.

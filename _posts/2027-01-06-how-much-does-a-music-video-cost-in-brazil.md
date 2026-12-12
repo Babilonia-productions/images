@@ -18,7 +18,7 @@ About R$8,000 (roughly $1,430) is the floor for something good enough. It covers
 
 ## The lower end of good: R$10,000 to R$12,000 for a day
 
-Ideally you'd have more, and R$10,000 to R$12,000 (about $1,800 to $2,100) for a day of work is where a music video starts to have some breathing room. That's still the lower end, but it's a real shoot day with a proper team.
+Ideally you'd have more, and R$10,000 to R$12,000 (about $1,800 to $2,100) for a day of work is where a music video starts to have some breathing room. That's still the lower end, and it covers a full shoot day with a proper team.
 
 ## A full production: at least $10,000
 
@@ -26,7 +26,7 @@ This is where it really depends on the creative vision. If you want people in it
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/og/nike-nocta.jpg' | relative_url }}" alt="Nike NOCTA campaign key art shot in Rio">
-  <figcaption>Real people and real places carry a lot of the look in Rio, which is where a budget goes further.</figcaption>
+  <figcaption>The people and places of the city carry a lot of the look in Rio, which is where a budget goes further.</figcaption>
 </figure>
 
 ## What pushes the number up

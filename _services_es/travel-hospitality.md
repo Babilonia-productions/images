@@ -49,6 +49,6 @@ También nos encargamos de la producción de línea de [My Name Is Nativo]({{ '/
 ## Por qué Brasil
 ### Playa, selva y ciudad en un solo viaje.
 
-Brasil le da variedad a un rodaje de viajes: las playas y los miradores de Río, la Mata Atlántica a poca distancia por carretera, pueblos coloniales, las islas y la costa del Nordeste. Buscamos propiedades y locaciones [más allá de la postal]({{ '/es/blog/rio-locations-beyond-ipanema/' | relative_url }}), encontramos la luz en la época adecuada del año y hacemos casting de gente real, huéspedes, anfitriones y gente local, para que el contenido se vea vivido y no montado.
+Brasil le da variedad a un rodaje de viajes: las playas y los miradores de Río, la Mata Atlántica a poca distancia por carretera, pueblos coloniales, las islas y la costa del Nordeste. Buscamos propiedades y locaciones [más allá de la postal]({{ '/es/blog/rio-locations-beyond-ipanema/' | relative_url }}), encontramos la luz en la época adecuada del año y hacemos casting de gente real, huéspedes, anfitriones y gente local, para que el contenido se vea vivido.
 
 También nos ocupamos de la parte práctica: permisos, [autorizaciones para dron]({{ '/es/blog/flying-a-drone-in-brazil/' | relative_url }}), autorizaciones de derechos de imagen, traslados y equipo en los 26 estados de Brasil.

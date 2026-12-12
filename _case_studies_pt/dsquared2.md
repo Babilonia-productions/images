@@ -52,7 +52,7 @@ credits:
 ---
 
 ## O Contexto
-### O Rio Não Dorme. Nós Também Não.
+### Uma Filmagem Noturna na Favela da Babilônia.
 
 Para sua campanha SS26 de moda praia e underwear, a DSQUARED2 queria aquilo que a marca é conhecida por perseguir: calor, ousadia e um cenário impossível de replicar em estúdio. Rafael Moura e Gustavo Migliora, da Mawe Productions, se uniram à Babilônia Productions para entregar exatamente isso, uma campanha rodada depois que o sol se põe no Rio, onde a energia da cidade não se apaga com a luz do dia. O desafio era encontrar locações que carregassem sensualidade e atitude ao mesmo tempo, e fazer uma filmagem noturna na favela ficar tão cinematográfica quanto merecia.
 

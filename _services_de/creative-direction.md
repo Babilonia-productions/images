@@ -15,7 +15,7 @@ handles:
   - "Richtung für Location, Casting und Styling"
   - "Shotlists und Storyboards"
   - "Kampagnen-Narrativ über Film, Foto und Social"
-  - "Kreation, die zu Ihrem Budget passt, nicht umgekehrt"
+  - "Kreation, abgestimmt auf Ihr Budget"
 faq:
   - q: "Können Sie das Konzept entwickeln, oder müssen wir eins mitbringen?"
     a: "Beides geht. Die Creative Direction liegt bei Helene Doetsch. Viele Kunden kommen mit einem Briefing und einem Moodboard, andere mit einem Produkt und einem Datum. Wir melden uns mit Ideen, Location- und Model-Optionen, abgestimmt auf Ihr Budget."

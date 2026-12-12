@@ -10,7 +10,7 @@ summary: "Ein Fashion Film für ProStandard mit Rios Motoboys und ihren Grau-Stu
 og_image: /assets/img/og/prostandard-dar-grau.jpg
 og_image_alt: "ProStandard Dar Grau, vier Models in League-Jacken und Trikots, während ein Fahrer hinter ihnen das Vorderrad hebt"
 stats:
-  - "Echte Motoboys · Echter Grau"
+  - "Motoboys, die Grau fahren"
   - "4 Tage Vorbereitung"
   - "1 Drehtag"
 gallery:
@@ -96,7 +96,7 @@ credits:
 ## Der Kontext
 ### Dar Grau.
 
-In Rio bedeutet *dar grau*, das Vorderrad anzuheben und auf dem Hinterrad weiterzufahren, eine Straßenkultur, die den Motoboys gehört, die den ganzen Tag auf zwei Rädern durch die Stadt fahren. Für ProStandard lautete das Briefing, diese Energie in einen Fashion Film zu bringen: keine Fahrer, die eine Rolle spielen, sondern die echten, in der Kollektion.
+In Rio bedeutet *dar grau*, das Vorderrad anzuheben und auf dem Hinterrad weiterzufahren, eine Straßenkultur, die den Motoboys gehört, die den ganzen Tag auf zwei Rädern durch die Stadt fahren. Für ProStandard lautete das Briefing, diese Energie in einen Fashion Film zu bringen, mit den Motoboys selbst, die in der Kollektion fahren.
 
 Das Kreativteam war dasselbe wie bei unserer Kampagne ProStandard NFL × Flamengo. Anders waren der Cast und die Uhr: vier Tage Vorbereitung, ein einziger Drehtag.
 

@@ -18,7 +18,7 @@ Aber es gibt eine größere Chance, die die meisten Marken noch nicht angefasst 
 
 Der Karneval kommt nicht aus dem Nichts. Dahinter stecken so viel Herkunft und Geschichte, im Samba und in Brasilien selbst, und nicht viele Marken haben das bisher erkundet. Eine Kampagne, die sich damit verbindet, woher der Karneval kommt, hat etwas, das der übliche Glitzer-und-Massen-Content nicht hat: eine Geschichte, die es wert ist, erzählt zu werden.
 
-Das braucht Sorgfalt. Geschichte und Erbe sind Themen, die man mit Feingefühl behandeln muss, und die Menschen, deren Kultur es ist, sollten an der Entstehung beteiligt sein, nicht nur vor der Kamera stehen. Wir haben darüber geschrieben, [warum das wichtig ist]({{ '/de/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}), wenn man in Rios Communities dreht.
+Das braucht Sorgfalt. Geschichte und Erbe sind Themen, die man mit Feingefühl behandeln muss, und die Menschen, deren Kultur es ist, sollten an der Entstehung beteiligt sein, hinter der Kamera ebenso wie davor. Wir haben darüber geschrieben, [warum das wichtig ist]({{ '/de/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}), wenn man in Rios Communities dreht.
 
 ## Arbeiten Sie mit brasilianischen Talenten zusammen
 

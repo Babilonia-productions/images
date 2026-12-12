@@ -19,14 +19,14 @@ handles:
   - "Analogfotografie: 16 mm, 8 mm und Großformat"
   - "Foto und Video in derselben Produktion"
 faq:
-  - q: "Fotografieren Sie auch, nicht nur Film?"
+  - q: "Fotografieren Sie neben Film auch?"
     a: "Beides, meist in derselben Produktion. Die meisten unserer Kampagnen liefern Bewegtbild und Fotos zusammen, aus einer Crew, statt als zwei getrennte Buchungen."
   - q: "Können Sie den Fotografen stellen?"
     a: "Ja. Wir haben Fotografen, mit denen wir regelmäßig arbeiten, aber jeder Fotograf sieht die Welt anders, deshalb wählen wir einen passend zu Ihrem Konzept, Stil und Budget. Oder wir unterstützen den Fotografen, den Sie mitbringen, mit Casting, Locations und Crew."
   - q: "Wo in Rio fotografieren Sie?"
     a: "Wo immer das Konzept es verlangt: an Stränden wie Ipanema, Copacabana und Praia Vermelha, im Centro Histórico, in Urca, auf Sportplätzen in den Vierteln und in Rios Favelas, dazu an Locations in allen 26 brasilianischen Bundesstaaten."
   - q: "Produzieren Sie Produkt- und Stilllebenfotografie?"
-    a: "Ja. Wir haben Accessoires für Burga, Haarprodukte für LOX, Hidratei und Cantao, Sonnenschutz und Hautpflege fotografiert, meist inszeniert in echten Räumen in Rio, um ein Gefühl zu erzeugen statt eines Katalogbilds."
+    a: "Ja. Wir haben Accessoires für Burga, Haarprodukte für LOX, Hidratei und Cantao, Sonnenschutz und Hautpflege fotografiert, meist inszeniert in Räumen in Rio wie Hotels und Cafés, damit das Foto ein Gefühl trägt."
   - q: "Können Sie ein Studio stellen?"
     a: "Ja. Wir arbeiten regelmäßig mit Studios, auch bei unserer Arbeit für die Latin Grammys, und kombinieren oft ein Studio-Lookbook mit einem Lifestyle-Shooting on Location."
   - q: "Fotografieren Sie analog?"
@@ -46,7 +46,7 @@ Die meisten unserer Produktionen liefern Fotos und Bewegtbild zusammen aus einer
 Die Schuhkampagne von [Coolway]({{ '/de/work/coolway/' | relative_url }}) zog von der Ufermauer der Copacabana auf einen Fußballplatz im Viertel. [Casa Rosa]({{ '/de/work/casa-rosa/' | relative_url }}) setzte Vintage-Silhouetten in den Sand, die Felsen und das Grün von Praia Vermelha und Flamengo. In Rio erledigt die Location die halbe Arbeit.
 
 ## Produkt und Stillleben
-### Es geht um das Gefühl, nicht um das Produkt.
+### Wir fotografieren das Gefühl rund um das Produkt.
 
 Wir produzieren auch Produkt- und Stilllebenfotografie: Accessoires für Burga, Haarprodukte für LOX, Hidratei und Cantao, Sonnenschutz, Hautpflege und mehr. Am Ende geht es bei einem Produktfoto darum, ein Gefühl zu erzeugen. Deshalb platzieren wir Produkte in echten Räumen in Rio wie Hotels und Cafés oder im Studio, wenn das Briefing es verlangt. Gerade produzieren wir eine Stillleben-Serie für die Fotografin Anna Pihan im [Santa Teresa Hotel](https://www.santateresahotelrio.com/){:target="_blank" rel="noopener noreferrer"} und im Chez Gregorio. Studios lohnen sich auch, wenn Sie gleichzeitig ein Lookbook und eine Lifestyle-Kampagne brauchen.
 

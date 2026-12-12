@@ -55,7 +55,7 @@ credits:
 ---
 
 ## The Context
-### One Bag. One City. Zero Flights.
+### One Bag, Shot in Rio From Europe.
 
 This was a full production built around a single accessory: the bag. The brand, managing everything from Europe, needed the campaign shot in Rio without ever setting foot on a plane, a fully remote production, executed end to end by a crew on the ground. With Seasky Productions as executive producer, Babilônia took on the Brazil side: casting, locations, styling, and crew, handled entirely in-house.
 
@@ -69,4 +69,4 @@ Remote production is a test of trust and communication, and this one ran on both
 ## The Outcome
 ### Proof That Distance Doesn't Dilute.
 
-The campaign delivered a European brand a genuinely Rio production without the cost and logistics of flying a team across the Atlantic. Every piece of the puzzle, from the model to the makeup to the last location permit, was handled locally and executed to brief. For Babilônia, it's the clearest case for what remote production can be: full creative ambition, zero compromise, and a trusted crew on the ground who treat the brand's vision like their own.
+The campaign delivered a European brand a genuinely Rio production without the cost and logistics of flying a team across the Atlantic. Every piece of the puzzle, from the model to the makeup to the last location permit, was handled locally and executed to brief. For Babilônia, it's the clearest case for what remote production can be: full creative ambition, carried by a trusted crew on the ground who treat the brand's vision like their own.

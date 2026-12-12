@@ -9,15 +9,15 @@ services: [campaign-production, production-services-brazil]
 ---
 Brasilien ist angesagt.
 
-Zwischen [Rabannes elektrisierender Sommerkampagne in Rio](https://fashion.rabanne.com/en-us/pages/high-summer-2025-campaign) und [Byredos „Alto Astral“](https://www.byredo.com/us_en/alto-astral-campaign) entdecken internationale Marken die farbenfrohe Energie, die üppigen Landschaften und die unerschütterliche Lebensfreude des Landes neu. Byredos Kampagne zeigte Brasilien als mehr als ein Reiseziel – es ist ein Lebensgefühl. *Alto astral* bedeutet wörtlich „beste Laune“, und genau das fasst zusammen, was Kreative aus aller Welt hierherzieht: eine Kultur, in der Natur, Rhythmus und Emotion mühelos verschmelzen.
+Zwischen [Rabannes elektrisierender Sommerkampagne in Rio](https://fashion.rabanne.com/en-us/pages/high-summer-2025-campaign) und [Byredos „Alto Astral“](https://www.byredo.com/us_en/alto-astral-campaign) entdecken internationale Marken die farbenfrohe Energie, die üppigen Landschaften und die unerschütterliche Lebensfreude des Landes neu. Byredos Kampagne zeigte Brasilien ebenso als Lebensgefühl wie als Reiseziel. *Alto astral* bedeutet wörtlich „beste Laune“, und genau das fasst zusammen, was Kreative aus aller Welt hierherzieht: eine Kultur, in der Natur, Rhythmus und Emotion mühelos verschmelzen.
 
 ## Warum Brasilien
 
-Brasilien ist nicht nur fotogen, es ist lebendig. Von Samba und Capoeira bis zum Funk aus den Favelas, von belebten Streetfood-Märkten bis zu tropischen Stränden: In diesem Land wirkt jedes Bild wie aus einem Kinofilm.
+Brasilien ist fotogen, und im Bild passiert immer etwas. Von Samba und Capoeira bis zum Funk aus den Favelas, von belebten Streetfood-Märkten bis zu tropischen Stränden: In diesem Land wirkt jedes Bild wie aus einem Kinofilm.
 
 Aus all diesen Gründen ist Brasilien gerade bei allen en vogue. 2025 empfing Brasilien [fast 9 Millionen internationale Touristen](https://moodiedavittreport.com/brazil-welcomes-record-nine-million-international-tourist-arrivals-in-2025/), und der Luxusmarkt wächst weiter: [Bain & Company und Vogue Brasil](https://www.bain.com/pt-br/insights/o-mercado-de-luxo-no-brasil/) schätzten sein Volumen 2024 auf R$98 Milliarden – ein Plus von 12 % gegenüber dem Vorjahr. Kein Wunder, dass auch Mode- und Lifestyle-Marken Schlange stehen, um hier zu drehen.
 
-Marken aus aller Welt drehen globale Kampagnen in unterschiedlichsten Umgebungen – nicht nur, damit es schön und unterhaltsam aussieht, sondern vor allem, um menschliche Geschichten zu erzählen. Brasiliens ausdrucksstarke Kultur hilft dabei, [authentische Narrative](/de/blog/the-power-of-authentic-storytelling/) mit universeller Anziehungskraft zu finden.
+Marken aus aller Welt drehen globale Kampagnen in unterschiedlichsten Umgebungen, um menschliche Geschichten zu erzählen. Brasiliens ausdrucksstarke Kultur hilft dabei, [authentische Narrative](/de/blog/the-power-of-authentic-storytelling/) mit universeller Anziehungskraft zu finden.
 
 Drehen in Brasilien ist selbst Teil des Content-Marketings geworden: eine Möglichkeit, einzigartige Emotionen, Kultur und Storytelling für ein globales Publikum lebendig werden zu lassen.
 
@@ -58,7 +58,7 @@ Sobald die Logistik steht, definieren Sie das Herzstück Ihrer Kampagne. Ist sie
 
 ### 4. Stellen Sie Ihre Crew zusammen
 
-Im nächsten Schritt geht es darum, Fotografen, Videografen und Models zu finden, die zu Ihrem Konzept passen – nicht nur stilistisch, sondern auch vom Spirit her. Prüfen Sie ihre Arbeiten, ihre Reichweite und ihre Art der Zusammenarbeit. Lokale Produzenten und Agenturen können Sie mit bewährten Profis oder aufstrebenden Talenten verbinden, die auf Instagram für Furore sorgen.
+Im nächsten Schritt geht es darum, Fotografen, Videografen und Models zu finden, die vom Spirit her ebenso zu Ihrem Konzept passen wie stilistisch. Prüfen Sie ihre Arbeiten, ihre Reichweite und ihre Art der Zusammenarbeit. Lokale Produzenten und Agenturen können Sie mit bewährten Profis oder aufstrebenden Talenten verbinden, die auf Instagram für Furore sorgen.
 
 Sobald das Team steht, buchen Sie Flüge und Unterkünfte in der Nähe Ihrer Drehorte. Planen Sie ein paar Tage zum Ankommen ein und noch ein, zwei weitere, um Brasilien als Reisende zu erleben – das beflügelt die kreative Energie des Shoots jedes Mal.
 
@@ -75,7 +75,7 @@ Produzieren in Brasilien läuft reibungslos, sobald Sie die Grundlagen kennen:
 - **Sicherheit:** Bei Drehs in Favelas oder öffentlichen städtischen Bereichen sollten Sie sich mit Ihrem Koproduzenten abstimmen, um lokales Sicherheitspersonal und Ansprechpartner in der Community zu engagieren.
 - **Verträge:** Eine brasilianische Produktionsfirma kann Verträge, Gehaltsabrechnung und Sozialversicherungspflichten übernehmen.
 - **Indigene Gebiete:** Erfordern die Zustimmung der indigenen Gemeinschaften und der [FUNAI](https://www.gov.br/funai/pt-br).
-- **Kulturelle Sensibilität:** Arbeiten Sie mit lokalen Teams – nicht nur wegen der Logistik, sondern um Authentizität und Respekt vor Brasiliens vielfältigen Kulturen sicherzustellen.
+- **Kulturelle Sensibilität:** Arbeiten Sie mit lokalen Teams, für die Logistik und für Authentizität und Respekt vor Brasiliens vielfältigen Kulturen.
 
 ## Warum Sie mit einem lokalen Partner arbeiten sollten
 

@@ -15,7 +15,7 @@ handles:
   - "Orientation des lieux, du casting et du stylisme"
   - "Listes de plans et storyboards"
   - "Récit de campagne pour le film, la photo et les réseaux sociaux"
-  - "Une création adaptée à votre budget, et non l'inverse"
+  - "Une création à la mesure de votre budget"
 faq:
   - q: "Pouvez-vous imaginer le concept, ou devons-nous en apporter un ?"
     a: "Les deux sont possibles. La direction de création est menée par Helene Doetsch, et beaucoup de clients arrivent avec un brief et un moodboard ; d'autres arrivent avec un produit et une date. Nous revenons vers vous avec des idées, des options de lieux et de mannequins, adaptées à votre budget."

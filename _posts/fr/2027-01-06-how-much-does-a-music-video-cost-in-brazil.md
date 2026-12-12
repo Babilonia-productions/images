@@ -20,7 +20,7 @@ Environ R$8 000 (à peu près 1 430 $), c'est le plancher pour quelque chose de 
 
 ## Le bas de gamme du « bien » : R$10 000 à R$12 000 pour une journée
 
-Idéalement, vous auriez plus, et R$10 000 à R$12 000 (environ 1 800 à 2 100 $) pour une journée de travail, c'est là qu'un clip commence à avoir un peu d'air. Ça reste le bas de la fourchette, mais c'est une vraie journée de tournage avec une équipe digne de ce nom.
+Idéalement, vous auriez plus, et R$10 000 à R$12 000 (environ 1 800 à 2 100 $) pour une journée de travail, c'est là qu'un clip commence à avoir un peu d'air. Ça reste le bas de la fourchette, et ça couvre une journée de tournage complète avec une équipe digne de ce nom.
 
 ## Une production complète : au moins 10 000 $
 
@@ -28,7 +28,7 @@ C'est là que tout dépend vraiment de la vision créative. Si vous voulez des f
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/og/nike-nocta.jpg' | relative_url }}" alt="Visuel principal de la campagne Nike NOCTA tournée à Rio">
-  <figcaption>À Rio, les vraies personnes et les vrais lieux font une grande partie de l'image, et c'est là qu'un budget va plus loin.</figcaption>
+  <figcaption>À Rio, les gens et les lieux de la ville font une grande partie de l'image, et c'est là qu'un budget va plus loin.</figcaption>
 </figure>
 
 ## Ce qui fait grimper la facture

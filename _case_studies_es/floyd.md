@@ -62,7 +62,7 @@ Cuando la agencia parisina 2manyriders necesitó un socio de producción sobre e
 
 El concepto era simple e irresistible: tomar el espíritu bañado de sol de la Ipanema de los 80 —los colores, la seguridad, la soltura— y filtrarlo a través de una mirada contemporánea. En el centro de todo, la maleta, que cruza la arena como si siempre hubiera pertenecido ahí.
 
-Filmar en 16 mm le dio a la campaña su textura: grano, calidez y ese inconfundible brillo analógico que ningún preset puede imitar. Trabajar con un equipo reducido significaba trabajar con inteligencia: luz natural, locaciones reales y un crew que se movía como local porque lo era. La playa no era un fondo, era un personaje.
+Filmar en 16 mm le dio a la campaña su textura: grano, calidez y ese inconfundible brillo analógico que ningún preset puede imitar. Trabajamos con un equipo reducido, con luz natural, locaciones que conocemos bien y un crew de locales, e Ipanema misma pasó a formar parte de la historia.
 
 La entrega completa: tres films principales, tres reels adicionales y una serie de 25 fotografías, un ecosistema de contenido completo pensado para el lanzamiento de la campaña y para contar historias en redes sociales.
 

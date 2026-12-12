@@ -7,7 +7,7 @@ services: [campaign-production, production-services-brazil]
 ---
 Brazil is having a moment.
 
-Between [Rabanne's electric summer campaign in Rio](https://fashion.rabanne.com/en-us/pages/high-summer-2025-campaign) and [Byredo's "Alto Astral,"](https://www.byredo.com/us_en/alto-astral-campaign) international brands are rediscovering the country's colorful energy, lush landscapes, and unshakable sense of joy. Byredo's campaign framed Brazil as more than a destination – it's a feeling. *Alto astral* literally means "high spirits," and that sums up what draws global creatives here: a culture where nature, rhythm, and emotion blend effortlessly.
+Between [Rabanne's electric summer campaign in Rio](https://fashion.rabanne.com/en-us/pages/high-summer-2025-campaign) and [Byredo's "Alto Astral,"](https://www.byredo.com/us_en/alto-astral-campaign) international brands are rediscovering the country's colorful energy, lush landscapes, and unshakable sense of joy. Byredo's campaign framed Brazil as a feeling as much as a destination. *Alto astral* literally means "high spirits," and that sums up what draws global creatives here: a culture where nature, rhythm, and emotion blend effortlessly.
 
 ## Why Brazil
 

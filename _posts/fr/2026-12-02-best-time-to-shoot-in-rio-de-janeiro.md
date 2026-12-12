@@ -45,7 +45,7 @@ Si vous voulez tourner pendant le Carnaval, parlez-nous-en maintenant plutôt qu
 
 Après le Carnaval, la ville se calme un peu. La foule se disperse et la lumière reste magnifique, ce qui en fait une excellente fenêtre si vous voulez le look de Rio sans vous battre pour une place sur le sable.
 
-## De mai à octobre : plus frais, pas fermé
+## De mai à octobre : plus frais, et toujours une bonne période pour tourner
 
 Rio n'a pas vraiment de saison des pluies. De mai à octobre environ, il fait un peu plus frais et il pleut un peu plus, et c'est à peu près tout. Beaucoup de tournages fonctionnent bien pendant ces mois-là, et notre précédent guide sur [le tournage au Brésil]({{ '/fr/blog/brazil-is-having-a-moment/' | relative_url }}) explique comment les saisons se déroulent dans le reste du pays.
 

@@ -68,11 +68,11 @@ Nem toda campanha no Rio precisa das multidões e do barulho. Para a Casa Rosa, 
 ## A Abordagem
 ### Silhuetas Vintage, Natureza Rústica.
 
-A coleção deu o tom: um visual anos 80 e 90 que pedia um cenário à altura da sua nostalgia. Em vez de recriar a época com objetos de cena e sets, nós a colocamos dentro da natureza rústica do Rio: areia, pedra e verde fazendo o trabalho que um fundo estilizado nunca conseguiria. As silhuetas vintage se encaixaram na paisagem como se sempre tivessem estado ali, dando à campanha a sensação de uma fotografia encontrada, e não produzida.
+A coleção deu o tom: um visual anos 80 e 90 que pedia um cenário à altura da sua nostalgia. Em vez de recriar a época com objetos de cena e sets, nós a colocamos dentro da natureza rústica do Rio: areia, pedra e verde fazendo o trabalho que um fundo estilizado nunca conseguiria. As silhuetas vintage se encaixaram na paisagem como se sempre tivessem estado ali, dando à campanha a sensação de uma fotografia encontrada.
 
 A Praia Vermelha entregou a intimidade, uma pequena enseada emoldurada pelo granito do Pão de Açúcar, protegida do ritmo da cidade, enquanto o Flamengo somou sua copa de árvores e orla aberta. Fotografar nessas locações mais silenciosas significou trabalhar em espaço público, com luz em constante mudança e janelas apertadas, o tipo de coreografia que só roda lisa quando a equipe conhece o terreno de cor.
 
 ## O Resultado
-### Uma Campanha Que Parece Lembrada, Não Encenada.
+### Uma Campanha Que Parece Lembrada.
 
-O resultado é um corpo de trabalho com uma suavidade rara em campanhas de moda: imagens oníricas, lavadas de sol, em que as roupas e o litoral compartilham a mesma época. Para a Casa Rosa, entregou uma identidade visual própria, construída sobre atmosfera em vez de espetáculo. E para a Babilônia, completa o repertório: das noites de favela às praias remotas e às enseadas silenciosas no meio do caminho, não existe versão do Rio que a gente não produza.
+O resultado é um corpo de trabalho com uma suavidade rara em campanhas de moda: imagens oníricas, lavadas de sol, em que as roupas e o litoral compartilham a mesma época. Para a Casa Rosa, entregou uma identidade visual própria, construída sobre atmosfera. E para a Babilônia, completa o repertório: a gente produz o Rio em todas as suas versões, das noites de favela às praias remotas e às enseadas silenciosas no meio do caminho.

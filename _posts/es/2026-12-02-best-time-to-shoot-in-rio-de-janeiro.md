@@ -45,7 +45,7 @@ Si quieres rodar el Carnaval, habla con nosotros ahora y no en enero.
 
 Después del Carnaval, la ciudad se calma un poco. Hay menos gente y la luz sigue siendo increíble, lo que convierte esta etapa en una gran ventana si quieres el look de Río sin pelear por un espacio en la arena.
 
-## De mayo a octubre: más fresco, no cerrado
+## De mayo a octubre: más fresco, y sigue siendo buena época para filmar
 
 Río no tiene realmente una temporada de lluvias. Más o menos de mayo a octubre hace un poco más de fresco y llueve un poco más, y eso es todo. Muchos rodajes funcionan bien en estos meses, y nuestra guía anterior sobre [rodar en Brasil]({{ '/es/blog/brazil-is-having-a-moment/' | relative_url }}) explica cómo se viven las estaciones en el resto del país.
 

@@ -17,7 +17,7 @@ handles:
   - "Casting in Rio and nationwide"
 faq:
   - q: "Can you street cast in Rio's favelas?"
-    a: "Yes. For Nike × NOCTA we cast straight from the favela, with no agencies and no model cards. That kind of scouting only works with trust, and we come from the neighborhood."
+    a: "Yes. For Nike × NOCTA we cast straight from the favela. That kind of scouting only works with trust, and we come from the neighborhood."
   - q: "Can you cast outside Rio de Janeiro?"
     a: "Yes. We cast in Rio de Janeiro and nationwide."
   - q: "How fast can you cast?"

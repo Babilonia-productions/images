@@ -6,7 +6,7 @@ order: 4
 client: "Nike / NOCTA"
 year: "2026"
 case_tags: ["Talent Scouting", "Location-Produktion", "Fashion", "Kampagne"]
-summary: "Wir haben Nikes NOCTA-Cardinal-Summer-Kampagne in Rio mitproduziert. Gecastet direkt aus der Favela, ohne Agenturen, ohne Sedcards."
+summary: "Wir haben Nikes NOCTA-Cardinal-Summer-Kampagne in Rio mitproduziert, mit einem Cast, den wir direkt in der Favela gefunden haben."
 og_image: /assets/img/og/nike-nocta.jpg
 og_image_alt: "Porträts der Nike-NOCTA-Kampagne, gecastet direkt aus der Favela in Rio"
 stats:
@@ -56,16 +56,16 @@ credits:
 ---
 
 ## Der Kontext
-### Keine Agenturen, keine Sedcards.
+### Talent Scouting und Locations für Nike.
 
-Für die Kampagne NOCTA Cardinal Stock Summer wollte Nike Rio, nicht die Postkartenversion davon, sondern das echte. Babilônia Productions kam für Talent Scouting und Location-Produktion an Bord, die Executive Production lag bei Eden.br. Das Briefing verlangte eine Authentizität, die sich nicht über eine Agentur casten lässt: echte Menschen, echte Orte und Zugang zu einer Seite der Stadt, die die meisten Produktionen nie erreichen.
+Für die Kampagne NOCTA Cardinal Stock Summer wollte Nike das Rio, in dem die Menschen tatsächlich leben. Babilônia Productions kam für Talent Scouting und Location-Produktion an Bord, die Executive Production lag bei Eden.br. Das Briefing verlangte Menschen, die man nicht über eine Agentur buchen kann, die Orte, an denen sie leben, und Zugang zu einer Seite der Stadt, die die meisten Produktionen nie erreichen.
 
 ## Der Ansatz
 ### Gecastet auf der Straße. Gedreht bei ihnen zu Hause.
 
-Das Casting fand dort statt, wo die Kultur lebt: direkt in der Favela. Keine Agenturen, keine Sedcards, Gesichter, gefunden auf den Plätzen, auf den Straßen, über die Community selbst. So ein Scouting funktioniert nur mit Vertrauen, und Vertrauen ist genau das, was Babilônia mitbringt: Wir sind nicht für diesen Dreh ins Viertel gekommen, wir kommen von hier.
+Wir haben direkt in der Favela gecastet und die Gesichter auf den Plätzen, auf den Straßen und über die Community selbst gefunden. So ein Scouting funktioniert nur mit Vertrauen. Babilônia kommt aus dem Viertel, deshalb war das Vertrauen schon lange vor dem Dreh da.
 
-Die Locations folgten derselben Logik. Die Kampagne wurde in den Wohnungen der Menschen gedreht, auf den Plätzen und nachts auf den Straßen, in Räumen, die der Kollektion eine gelebte Energie gaben, die kein Set nachbauen kann. Gedreht auf 16 mm, wurde das Bewegtbild später Teil der Kampagnenfotos, Textur, Korn und Bewegung ziehen sich durch die gesamte visuelle Identität. Das Ergebnis wirkt weniger wie eine Kampagne als wie das Dokument eines Sommers in Rio.
+Die Locations folgten derselben Logik. Die Kampagne wurde in den Wohnungen der Menschen gedreht, auf den Plätzen und nachts auf den Straßen, in Räumen, die der Kollektion eine gelebte Energie gaben, die kein Set nachbauen kann. Gedreht auf 16 mm, wurde das Bewegtbild später Teil der Kampagnenfotos, Textur, Korn und Bewegung ziehen sich durch die gesamte visuelle Identität. Das Ergebnis wirkt wie das Dokument eines Sommers in Rio.
 
 ## Das Ergebnis
 ### Rio, gesehen und geteilt.

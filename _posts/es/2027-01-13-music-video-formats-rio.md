@@ -28,7 +28,7 @@ Podemos sumar bailarines, y un video construido en torno a una coreografía pued
 
 ## 4. Varias locaciones, varios días
 
-Esta es la producción completa. Hace poco filmamos un videoclip de tres días para la cantante brasileña Winnie da Sul entre un teatro, la playa, una favela y su casa, con dirección de arte que lo unía todo. Necesita más gente, más planificación y un presupuesto mayor, y le da al artista un mundo entero en pantalla.
+Esta es la producción completa. Hace poco filmamos un videoclip de tres días para la cantante brasileña Winnie da Sul entre un teatro, la playa, una favela y su casa, con dirección de arte que lo unía todo. Exige más gente y planificación, y un presupuesto mayor, y le da al artista un mundo entero en pantalla.
 
 ## 5. Viaje
 

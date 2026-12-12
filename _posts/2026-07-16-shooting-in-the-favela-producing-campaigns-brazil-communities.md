@@ -14,7 +14,7 @@ Rocinha's Porta do Céu was, for years, just a laje with a good view. Now it's o
 
 It's exactly why brands also keep showing up. Funk, the color of the streets, the light, the beauty of the people who live there, none of it can be faked on a studio backdrop, and everyone wants to have shot there. [Rabanne's 2025 "Sunset to Sunrise"](https://www.meioemensagem.com.br/cannes/marcas-que-crescem-com-a-favela-constroem-presenca) campaign, filmed in Rocinha to a funk carioca soundtrack, is proof of the appetite: millions of views, global press, favela funk in front of a luxury audience that had spent decades looking past it.
 
-That part isn't the problem. Visibility, done well, is exactly what these communities want and deserve, and it's amazing when it happens.
+Visibility, done well, is exactly what these communities want and deserve, and it's amazing when it happens.
 
 What happened next with that campaign is worth being precise about, because the backlash centered on who got left out once the cameras rolled. As some journalists mentioned, the credited creative team was, by most accounts, entirely foreign and white but for a single Brazilian name. No favela-based model, stylist, or local producer was billed alongside them. Commentators pointed out that a R$549 perfume bottle was being sold on the back of a neighborhood most of its buyers will never visit, with nothing routed back to it. One Rio culture researcher, reacting to the campaign, put it well: the issue isn't a brand borrowing a "batidão," it's an industry profiting from symbols born in territories of exclusion without the people who created those symbols participating, deciding, or earning from them.
 
@@ -34,7 +34,7 @@ Our founder, Fabio Ventura, is from Babilônia, a favela in Rio's Zona Sul, and 
   <figcaption>Nike × NOCTA, cast straight from the favela and shot on the courts and in people's homes.</figcaption>
 </figure>
 
-There's a bigger question here too. If a global brand is going to build a campaign, and a price tag, on the aesthetic of a community, it could be putting a percentage of what that campaign earns back into it: local NGOs, schools, or cultural projects. We don't consider this charity, but the decency of doing business in someone else's home.
+There's a bigger question here too. If a global brand is going to build a campaign, and a price tag, on the aesthetic of a community, it could be putting a percentage of what that campaign earns back into it: local NGOs, schools, or cultural projects. We see it as the decency of doing business in someone else's home.
 
 It's also why Babilônia runs its own social fund alongside every production, with which we help local artists, projects, and education, so the responsibility doesn't depend on any one brand remembering to be generous.
 

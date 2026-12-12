@@ -5,12 +5,12 @@ permalink: /de/blog/how-to-write-a-production-brief/
 date: 2026-12-28 08:00:00 -0300
 author: helene
 description: "Was in ein Produktionsbriefing gehört, damit Sie schnell ein genaues Angebot bekommen: Models, Drehtage, Locations, Props, Crew, Deliverables und Ihr Budget."
-excerpt: "Für ein Angebot brauchen Sie kein 20-seitiges Deck. Sie brauchen etwa sechs Antworten, und eine davon ist die Zahl, die Sie lieber nicht laut aussprechen."
+excerpt: "Für ein Angebot brauchen Sie etwa sechs Antworten, und eine davon ist die Zahl, die Sie lieber nicht laut aussprechen."
 og_image: /assets/img/og/soli-sun.jpg
 og_image_alt: "Soli&Sun-Kampagne, die Tasche auf einem Straßenmarkt in Rio"
 services: [campaign-production, photo-production, remote-production]
 ---
-Für ein gutes Angebot brauchen Sie kein 20-seitiges Deck. Sie brauchen eine Handvoll Antworten, und eine davon ist die Zahl, die die meisten lieber nicht laut aussprechen.
+Für ein gutes Angebot reicht eine Handvoll Antworten, und eine davon ist die Zahl, die die meisten lieber nicht laut aussprechen.
 
 Hier ist, was wir tatsächlich brauchen, und wie aus einer einfachen Idee ein Produktionsplan wird.
 

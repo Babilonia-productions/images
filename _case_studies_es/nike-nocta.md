@@ -6,7 +6,7 @@ order: 4
 client: "Nike / NOCTA"
 year: "2026"
 case_tags: ["Scouting de talento", "Producción en locación", "Moda", "Campaña"]
-summary: "Ayudamos a producir la campaña NOCTA Cardinal Summer de Nike en Río. Casting directo desde la favela, sin agencias ni books de modelos."
+summary: "Ayudamos a producir la campaña NOCTA Cardinal Summer de Nike en Río, con un casting encontrado directo en la favela."
 og_image: /assets/img/og/nike-nocta.jpg
 og_image_alt: "Retratos de la campaña Nike NOCTA, con casting directo desde la favela en Río"
 stats:
@@ -56,16 +56,16 @@ credits:
 ---
 
 ## El contexto
-### Sin agencias, sin books de modelos.
+### Scouting de talento y locaciones para Nike.
 
-Para la campaña NOCTA Cardinal Stock Summer, Nike quería Río: no una versión de postal, sino la de verdad. Babilônia Productions se sumó para el scouting de talento y la producción en locación, con producción ejecutiva de Eden.br. El brief exigía una autenticidad que no se consigue a través de una agencia: gente real, lugares reales y acceso a un lado de la ciudad al que la mayoría de las producciones nunca llega.
+Para la campaña NOCTA Cardinal Stock Summer, Nike quería el Río en el que la gente vive de verdad. Babilônia Productions se sumó para el scouting de talento y la producción en locación, con producción ejecutiva de Eden.br. El brief pedía gente que no se contrata a través de una agencia, los lugares donde vive y acceso a un lado de la ciudad al que la mayoría de las producciones nunca llega.
 
 ## El enfoque
 ### Casting en la calle. Rodaje en sus casas.
 
-El casting se hizo donde vive la cultura: directo desde la favela. Sin agencias, sin books de modelos; rostros encontrados en las canchas, en las calles, a través de la propia comunidad. Es el tipo de scouting que solo funciona con confianza, y la confianza es justamente lo que aporta Babilônia: no llegamos al barrio para este rodaje, venimos de él.
+Hicimos el casting directo desde la favela, encontrando rostros en las canchas, en las calles y a través de la propia comunidad. Ese tipo de scouting solo funciona con confianza. Babilônia viene del barrio, así que la confianza ya estaba ahí mucho antes del rodaje.
 
-Las locaciones siguieron la misma lógica. La campaña se filmó dentro de las casas de la gente, en las canchas y en las calles de noche, espacios que le dieron a la colección una energía vivida que ningún set podría replicar. Filmada en 16 mm, la imagen en movimiento pasó luego a formar parte de las fotos de la campaña, con la textura, el grano y el movimiento recorriendo toda la identidad visual. El resultado se siente menos como una campaña y más como el registro de un verano en Río.
+Las locaciones siguieron la misma lógica. La campaña se filmó dentro de las casas de la gente, en las canchas y en las calles de noche, espacios que le dieron a la colección una energía vivida que ningún set podría replicar. Filmada en 16 mm, la imagen en movimiento pasó luego a formar parte de las fotos de la campaña, con la textura, el grano y el movimiento recorriendo toda la identidad visual. El resultado se siente como el registro de un verano en Río.
 
 ## El resultado
 ### Río, visto y compartido.

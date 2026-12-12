@@ -22,7 +22,7 @@ Aliás, tudo é possível. Já recebemos gente que veio com equipamentos de cine
 
 ## Alugue o resto no Rio
 
-Luz, tripés, suportes, maquinária e todos os acessórios extras, temos tudo isso aqui para alugar, e você economiza muita bagagem. Alugamos em locadoras do Rio para cada trabalho, para que você tenha o kit certo para aquela filmagem, e não o que por acaso estiver dando sopa.
+Luz, tripés, suportes, maquinária e todos os acessórios extras, temos tudo isso aqui para alugar, e você economiza muita bagagem. Alugamos em locadoras do Rio para cada trabalho, para que você tenha o kit certo para aquela filmagem.
 
 Também dá para alugar muitas câmeras aqui, se você preferir viajar leve.
 

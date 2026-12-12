@@ -72,7 +72,7 @@ credits:
 ## Le contexte
 ### Des chaussures faites pour la rue. Des rues qui tiennent leurs promesses.
 
-Coolway est venue à Rio par l’intermédiaire de l’agence 2manyriders pour une campagne chaussures qui demandait plus qu’une simple image de carte postale : elle demandait toute la palette de la ville. Babilônia a assuré la production d’un shooting qui a traversé Rio d’un seul mouvement : de la promenade de Copacabana au lever du soleil jusqu’à un belvédère de favela et son terrain de foot, en passant par les ruelles entre les deux. Trois mondes, une ville, une paire de chaussures pour porter l’histoire.
+Coolway est venue à Rio par l’intermédiaire de l’agence 2manyriders pour une campagne chaussures qui demandait toute la palette de la ville. Babilônia a assuré la production d’un shooting qui a traversé Rio d’un seul mouvement : de la promenade de Copacabana au lever du soleil jusqu’à un belvédère de favela et son terrain de foot, en passant par les ruelles entre les deux. Une seule paire de chaussures a porté l’histoire à travers ces trois univers.
 
 ## L’approche
 ### De la promenade au belvédère.
@@ -82,6 +82,6 @@ Le parcours était le concept. Une chaussure vit au sol, alors nous avons constr
 Déplacer une production à travers autant de lieux dans des créneaux serrés exige une vraie aisance locale : le bon timing pour le lever du soleil sur la promenade, l’accès et la confiance dans la favela, et une équipe capable de remballer et de bouger vite sans perdre la lumière. Les talents Graziela Gandra et Rafa Fonseca ont donné à la campagne des visages à leur place dans chacun de ces décors, et le mélange de vidéo et de photo a saisi un produit véritablement chez lui sur le sol de Rio.
 
 ## Le résultat
-### Une ville. Chaque surface couverte.
+### Promenade, belvédère et ruelles en une journée.
 
 La campagne a offert à Coolway un récit chaussures d’une vraie amplitude : le glamour de la plage, le grain de la rue et l’énergie communautaire réunis dans un ensemble cohérent, impossible à confondre avec une production en studio. Pour Babilônia, c’est un nouveau chapitre d’une série grandissante de campagnes internationales produites de A à Z sur notre terrain : les agences apportent la marque, nous apportons la ville.
