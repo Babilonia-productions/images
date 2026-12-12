@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://babiloniaproductions.com/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/pt/work/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/"/>
@@ -30,12 +36,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/work/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/blog/</loc>
@@ -138,6 +138,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/coolway/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/work/corona/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/corona/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/corona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/corona/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/work/dsquared2/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/dsquared2/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/dsquared2/"/>
@@ -156,10 +162,28 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/floyd/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/work/lokoa-the-label/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/lokoa-the-label/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/lokoa-the-label/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/lokoa-the-label/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/work/magali-pascal/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/magali-pascal/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/magali-pascal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/magali-pascal/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/work/mith/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/mith/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/mith/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/mith/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/work/new-yorker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/new-yorker/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/new-yorker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/new-yorker/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/work/nike-nocta/</loc>
@@ -198,6 +222,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/coolway/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/pt/work/corona/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/corona/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/corona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/corona/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/pt/work/dsquared2/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/dsquared2/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/dsquared2/"/>
@@ -216,10 +246,28 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/floyd/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/pt/work/lokoa-the-label/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/lokoa-the-label/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/lokoa-the-label/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/lokoa-the-label/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/pt/work/magali-pascal/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/magali-pascal/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/magali-pascal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/magali-pascal/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/pt/work/mith/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/mith/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/mith/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/mith/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/pt/work/new-yorker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/new-yorker/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/new-yorker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/new-yorker/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/pt/work/nike-nocta/</loc>
