@@ -73,6 +73,42 @@ gallery_bottom:
   - type: image
     src: /assets/img/mith-21.jpg
     alt: "Campanha MITH, Global Rio, modelo de conjunto de paetês amarelo com o morro ao fundo na golden hour"
+  - type: image
+    src: /assets/img/mith-22.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, modelo de cropped azul e calça de treino emoldurada por uma janela no alto da favela"
+  - type: image
+    src: /assets/img/mith-23.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, a camisa preta número 10 de costas, o Pão de Açúcar do outro lado da baía"
+  - type: image
+    src: /assets/img/mith-24.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, modelo de cropped azul numa laje da favela"
+  - type: image
+    src: /assets/img/mith-25.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, dois modelos rindo no parapeito de uma laje, Pão de Açúcar e Botafogo ao fundo"
+  - type: image
+    src: /assets/img/mith-26.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, um grupo com o novo uniforme sob a cobertura de uma laje acima da cidade"
+  - type: image
+    src: /assets/img/mith-27.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, uma partida de futsal com as camisetas de morango numa quadra cercada por rede na favela"
+  - type: image
+    src: /assets/img/mith-28.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, um arremesso lateral sob o mural com a bandeira do Brasil na quadra da favela"
+  - type: image
+    src: /assets/img/mith-29.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, três modelos com bandanas Comam Frutas no rosto junto ao alambrado da quadra"
+  - type: image
+    src: /assets/img/mith-30.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, a jaqueta com o escudo CF diante de um mural pintado"
+  - type: image
+    src: /assets/img/mith-31.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, dois modelos com as camisetas de compressão, fotografados de baixo na quadra"
+  - type: image
+    src: /assets/img/mith-32.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, na praia de Ipanema com a bola Comam Frutas, o Dois Irmãos ao fundo"
+  - type: image
+    src: /assets/img/mith-33.jpg
+    alt: "Campanha MITH, Comam Frutas 2.0, o cropped Brasileiras Do It Better na praia de Ipanema"
 credits:
   - role: "Produção"
     name: "Babilônia Productions"
@@ -100,4 +136,4 @@ Global Rio foi para o outro lado. Supercolorido, construído em torno de Comam F
 
 ### Comam Frutas 2.0.
 
-Depois a MITH voltou para mais: Comam Frutas 2.0, um segundo capítulo da mesma ideia colorida, e a quarta vez que encontramos um Rio diferente para a mesma marca.
+Depois a MITH voltou para mais: Comam Frutas 2.0, um segundo capítulo da mesma ideia colorida com um novo uniforme, o escudo CF em jaquetas, camisas e bola de jogo. Desta vez montamos o dia como um roteiro pela cidade: lajes da favela de frente para o Pão de Açúcar, uma quadra de futsal cercada por rede sob um mural com a bandeira do Brasil, com um jogo de verdade rolando, e a praia de Ipanema no fim da tarde, com o Dois Irmãos ao fundo. A quarta vez que encontramos um Rio diferente para a mesma marca.

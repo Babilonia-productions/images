@@ -73,6 +73,42 @@ gallery_bottom:
   - type: image
     src: /assets/img/mith-21.jpg
     alt: "MITH campaign, Global Rio, model in a yellow sequin set with the hillside behind at golden hour"
+  - type: image
+    src: /assets/img/mith-22.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, a model in the blue crop top and track pants framed by a rooftop window over the favela"
+  - type: image
+    src: /assets/img/mith-23.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, the black number 10 jersey from behind, Sugarloaf across the bay"
+  - type: image
+    src: /assets/img/mith-24.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, a model in the blue crop top on a favela rooftop"
+  - type: image
+    src: /assets/img/mith-25.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, two models laughing on a rooftop ledge, Sugarloaf and Botafogo behind"
+  - type: image
+    src: /assets/img/mith-26.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, a group in the new kit under a rooftop shelter above the city"
+  - type: image
+    src: /assets/img/mith-27.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, a futsal game in the strawberry tees on a netted favela court"
+  - type: image
+    src: /assets/img/mith-28.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, a throw-in under the Brazil flag mural on the favela court"
+  - type: image
+    src: /assets/img/mith-29.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, three models in Comam Frutas neck gaiters against the court fence"
+  - type: image
+    src: /assets/img/mith-30.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, the CF crest track jacket in front of a painted mural"
+  - type: image
+    src: /assets/img/mith-31.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, two models in the compression tees, shot from below on the court"
+  - type: image
+    src: /assets/img/mith-32.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, on Ipanema beach with the Comam Frutas ball, Dois Irmãos behind"
+  - type: image
+    src: /assets/img/mith-33.jpg
+    alt: "MITH campaign, Comam Frutas 2.0, the Brasileiras Do It Better crop top on Ipanema beach"
 credits:
   - role: "Production"
     name: "Babilônia Productions"
@@ -100,4 +136,4 @@ Global Rio went the other way. Super colourful, built around Comam Frutas, and t
 
 ### Comam Frutas 2.0.
 
-Then MITH came back for more: Comam Frutas 2.0, a second chapter of the same colourful idea, and the fourth time we found a different Rio for the same brand.
+Then MITH came back for more: Comam Frutas 2.0, a second chapter of the same colourful idea with a new kit, the CF crest on track jackets, jerseys and a match ball. This time we built the day as a route through the city: favela rooftops looking out at Sugarloaf, a netted futsal court under a Brazil flag mural with a real game going, and Ipanema beach at the end of the afternoon, with Dois Irmãos behind. The fourth time we found a different Rio for the same brand.
