@@ -9,6 +9,9 @@
 <link rel="canonical" href="https://babiloniaproductions.com/services/creative-direction/">
 <link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/creative-direction/">
 <link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/creative-direction/">
+<link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/services/creative-direction/">
+<link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/services/creative-direction/">
+<link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/services/creative-direction/">
 <link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/creative-direction/">
 
 <meta property="og:type" content="website">
@@ -18,6 +21,9 @@
 <meta property="og:url" content="https://babiloniaproductions.com/services/creative-direction/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:image" content="https://babiloniaproductions.com/assets/img/og/default.jpg">
 <meta property="og:image:secure_url" content="https://babiloniaproductions.com/assets/img/og/default.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -116,7 +122,7 @@
       "url": "https://babiloniaproductions.com/",
       "name": "Babilônia Productions",
       "description": "Babilônia Productions is a Rio de Janeiro-based production company creating high-impact lifestyle, fashion and documentary content for global brands and agencies.",
-      "inLanguage": ["en", "pt-BR"],
+      "inLanguage": ["en", "pt-BR", "de", "es", "fr"],
       "publisher": { "@id": "https://babiloniaproductions.com/#organization" }
     },
     {
@@ -194,9 +200,10 @@
 (function () {
   try {
     if (localStorage.getItem('lang')) return;
-    var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
-    if (l.indexOf('pt') === 0) {
-      location.replace('/pt/services/creative-direction/' + location.search + location.hash);
+    var alts = { "pt": "/pt/services/creative-direction/", "de": "/de/services/creative-direction/", "es": "/es/services/creative-direction/", "fr": "/fr/services/creative-direction/" };
+    var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase().slice(0, 2);
+    if (alts[l]) {
+      location.replace(alts[l] + location.search + location.hash);
     }
   } catch (e) {}
 })();
@@ -213,25 +220,34 @@
 
 <nav id="nav">
   <a href="/" class="nav-logo">
-    <svg class="brand-mark" viewBox="0 0 64 60" fill="currentColor" aria-hidden="true">
-      <path fill-rule="evenodd" d="M4,22 L14,2 L22,18 L42,18 L50,2 L60,22 Q60,50 32,54 Q4,50 4,22 Z M20,30 Q24,26 28,30 Q24,34 20,30 Z M36,30 Q40,26 44,30 Q40,34 36,30 Z"/>
-    </svg>
+    <span class="brand-mark" aria-hidden="true"></span>
     <span class="brand-wordmark">Babilônia</span>
   </a>
   <div class="nav-menu" id="nav-menu">
   <ul class="nav-links">
-    
     <li><a href="/">About</a></li>
+    <li><a href="/services/">Services</a></li>
     <li><a href="/work/">Portfolio</a></li>
     <li><a href="/#team">Team</a></li>
     <li><a href="/blog/">Blog</a></li>
-    
   </ul>
   <div class="nav-right">
     <div class="nav-lang">
-      
-      <a href="/services/creative-direction/" class="active" onclick="localStorage.setItem('lang','en')">EN</a><span class="nav-lang-sep">/</span><a href="/pt/services/creative-direction/" onclick="localStorage.setItem('lang','pt')">PT</a>
-      
+      <a href="/services/creative-direction/" class="active" aria-current="true" hreflang="en" lang="en" title="English" onclick="localStorage.setItem('lang','en')">EN</a><span class="nav-lang-sep">/</span>
+      <a href="/pt/services/creative-direction/" hreflang="pt-BR" lang="pt-BR" title="Português" onclick="localStorage.setItem('lang','pt')">PT</a>
+      <span class="nav-lang-sep nav-lang-more-sep">/</span>
+      <details class="nav-lang-more">
+        <summary aria-label="More languages"><svg class="nav-lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><svg class="nav-lang-chevron" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg>
+        </summary>
+        <ul class="nav-lang-menu">
+          <li><a href="/de/services/creative-direction/" hreflang="de" lang="de" onclick="localStorage.setItem('lang','de')">Deutsch</a></li>
+          <li><a href="/es/services/creative-direction/" hreflang="es" lang="es" onclick="localStorage.setItem('lang','es')">Español</a></li>
+          <li><a href="/fr/services/creative-direction/" hreflang="fr" lang="fr" onclick="localStorage.setItem('lang','fr')">Français</a></li>
+        </ul>
+      </details>
+      <span class="nav-lang-extra"><a href="/de/services/creative-direction/" hreflang="de" lang="de" title="Deutsch" onclick="localStorage.setItem('lang','de')">DE</a></span>
+      <span class="nav-lang-extra"><span class="nav-lang-sep">/</span><a href="/es/services/creative-direction/" hreflang="es" lang="es" title="Español" onclick="localStorage.setItem('lang','es')">ES</a></span>
+      <span class="nav-lang-extra"><span class="nav-lang-sep">/</span><a href="/fr/services/creative-direction/" hreflang="fr" lang="fr" title="Français" onclick="localStorage.setItem('lang','fr')">FR</a></span>
     </div>
     <div class="social-links">
       <a href="https://www.instagram.com/babiloniaproductions/" target="_blank" rel="noopener" aria-label="Instagram">
@@ -244,15 +260,27 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linejoin="round" d="M12 3.6a8.4 8.4 0 0 0-7.2 12.7L3.6 20.4l4.2-1.1A8.4 8.4 0 1 0 12 3.6Z"/><path d="M16.2 14.3c-.2-.1-1.3-.65-1.5-.72-.2-.08-.35-.11-.5.11-.15.22-.57.72-.7.87-.13.15-.26.17-.48.06a5.9 5.9 0 0 1-1.75-1.08 6.6 6.6 0 0 1-1.21-1.51c-.13-.22-.01-.34.1-.45.1-.1.22-.26.33-.39.11-.13.15-.22.22-.37.07-.15.04-.28-.02-.39-.06-.11-.5-1.2-.68-1.65-.18-.43-.36-.37-.5-.38h-.42c-.15 0-.39.06-.6.28-.2.22-.78.76-.78 1.86s.8 2.16.91 2.31c.11.15 1.57 2.4 3.8 3.36.53.23.95.37 1.27.47.53.17 1.02.15 1.4.09.43-.06 1.32-.54 1.5-1.06.19-.52.19-.97.13-1.06-.06-.09-.2-.15-.42-.26Z" fill="currentColor" stroke="none"/></svg>
       </a>
     </div>
-    
     <a href="/#contact" class="nav-cta">Start a Project</a>
-    
   </div>
   </div>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
     <span></span><span></span><span></span>
   </button>
 </nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -435,7 +463,6 @@
 <section class="cta-strip" id="contact">
   <img class="cta-bg" src="/assets/img/floyd-03.jpg" alt="" loading="lazy">
   <div class="cta-inner">
-    
     <h2 class="cta-title">Start Your Next Campaign <em>Now.</em></h2>
     <p class="cta-sub">Arrive with a vision, leave with a campaign your audiences can't stop watching. Casting, locations, and crew — handled on the ground, anywhere in Brazil.</p>
     <div class="cta-buttons">
@@ -443,7 +470,6 @@
       <a href="/work/" class="btn-ghost">See Our Work</a>
     </div>
     <p class="cta-trust"><span class="cta-stars" aria-hidden="true">★★★★★</span> Trusted by Nike, DSQUARED2 &amp; Coolway <span class="cta-trust-sep">|</span> 30+ campaigns produced in Brazil</p>
-    
   </div>
 </section>
 
@@ -452,14 +478,10 @@
 <footer>
   <div>
     <span class="footer-logo">
-      <svg class="brand-mark" viewBox="0 0 64 60" fill="currentColor" aria-hidden="true" style="color:var(--white);">
-        <path fill-rule="evenodd" d="M4,22 L14,2 L22,18 L42,18 L50,2 L60,22 Q60,50 32,54 Q4,50 4,22 Z M20,30 Q24,26 28,30 Q24,34 20,30 Z M36,30 Q40,26 44,30 Q40,34 36,30 Z"/>
-      </svg>
+      <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-wordmark">Babilônia Productions</span>
     </span>
-    
     <p class="footer-tagline">Creative production studio<br>based in Rio de Janeiro, Brazil.<br>Founded 2024.</p>
-    
     <div class="footer-socials">
       <a href="https://www.instagram.com/babiloniaproductions/" target="_blank" rel="noopener" aria-label="Instagram">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.7" fill="currentColor" stroke="none"/></svg>
@@ -473,7 +495,6 @@
     </div>
   </div>
   <div>
-    
     <p class="footer-heading">Navigate</p>
     <ul class="footer-links">
       <li><a href="/work/">What We Do</a></li>
@@ -483,13 +504,11 @@
       <li><a href="/filming-in-brazil/">Filming in Brazil FAQ</a></li>
       <li><a href="/blog/">Blog</a></li>
     </ul>
-    
   </div>
   <div>
     
     
     <p class="footer-heading">Services</p>
-    
     <ul class="footer-links">
       
       <li><a href="/services/campaign-production/">Campaign Production</a></li>
@@ -525,10 +544,8 @@
     </ul>
   </div>
   <div>
-    
     <p class="footer-heading">Contact</p>
     <p class="footer-contact-item">Rua Gustavo Sampaio<br>Leme, Rio de Janeiro, Brazil</p>
-    
     <p class="footer-contact-item">contact@babiloniaproductions.com</p>
     <p class="footer-contact-item">+55 (21) 97743 3092</p>
     <p class="footer-contact-item" style="margin-top:16px;">www.babiloniaproductions.com</p>
@@ -536,13 +553,11 @@
   </div>
 </footer>
 <div class="footer-bottom">
-  
   <span class="footer-copy">© 2026 Babilônia Productions LTDA. All rights reserved.</span>
   <div class="footer-legal">
     <a href="#">Privacy & Terms of Use</a>
     <a href="#">Terms of Business</a>
   </div>
-  
 </div>
 
 
