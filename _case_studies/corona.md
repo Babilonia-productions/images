@@ -1,17 +1,17 @@
 ---
 title: "Corona"
-subtitle: "Copacabana at Golden Hour"
+subtitle: "Shakira Day on Copacabana"
 tag: "CASE STUDY · LOCATION PRODUCTION"
 order: 13
 client: "Corona"
-case_tags: ["Beverage", "Photography", "Location Production"]
-summary: "Location production in Rio for Corona, with Copacabana beach as the backdrop."
+case_tags: ["Beverage", "Photography", "Event", "Location Production"]
+summary: "A Corona shoot on the day of Shakira's concert on Copacabana, with two million people on the beach: the perfect viewpoint secured, cliff jumpers on camera, drinks ready and security in place."
 og_image: /assets/img/og/corona.jpg
-og_image_alt: "Corona campaign, a bottle raised over Copacabana beach at golden hour"
+og_image_alt: "Corona campaign, a bottle raised over the crowd on Copacabana beach on concert day"
 gallery:
   - type: image
     src: /assets/img/corona-01.jpg
-    alt: "Corona campaign, a bottle raised over Copacabana beach at golden hour"
+    alt: "Corona campaign, a bottle raised over the crowd on Copacabana beach on concert day"
 credits:
   - role: "Production"
     name: "Babilônia Productions"
@@ -20,6 +20,11 @@ credits:
 ---
 
 ## The Context
-### Copacabana at Golden Hour.
+### Two Million People on the Beach.
 
-Babilônia handled location production in Rio for Corona, with Copacabana as the backdrop: the beach, the light at the end of the day, and the city stretched out below.
+A producer came to us with a brief for Corona that had to land on one of the busiest days Rio has seen: Shakira's concert on Copacabana, with around two million people on the sand. The shot list called for the perfect viewpoint over the beach, and people jumping from the cliffs into the sea.
+
+## The Approach
+### Local Access on a Busy Day.
+
+On a day like that, nothing works without local access. We secured the viewpoints and the right to film from them, had the drinks ready on set, and brought in security to keep the crew and the gear safe while the city filled up below.

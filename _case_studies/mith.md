@@ -1,11 +1,11 @@
 ---
 title: "MITH"
-subtitle: "Training Club, Shot in Rio"
+subtitle: "Four Productions, Four Briefs"
 tag: "CASE STUDY · LOCATION PRODUCTION"
 order: 11
 client: "MITH"
 case_tags: ["Streetwear", "Photography", "Campaign"]
-summary: "Graphic streetwear for MITH shot in Rio's arcades, a working boxing gym and out on the streets, beaches and rocks above the sea."
+summary: "Four productions for MITH, a Brazilian streetwear brand from the South, each with its own brief: a Street Fighter arcade, the local spots of Nation, and the colour of Global Rio with Comam Frutas."
 og_image: /assets/img/og/mith.jpg
 og_image_alt: "MITH campaign, the AESTHETICS tee on a Street Fighter arcade cabinet"
 gallery:
@@ -27,7 +27,6 @@ gallery:
   - type: image
     src: /assets/img/mith-06.jpg
     alt: "MITH campaign, a graphic tee from behind next to a heavy bag"
-gallery_bottom:
   - type: image
     src: /assets/img/mith-07.jpg
     alt: "MITH campaign, the AESTHETICS tee in front of a painted mural"
@@ -36,16 +35,44 @@ gallery_bottom:
     alt: "MITH campaign, two models in graphic tees against a wall"
   - type: image
     src: /assets/img/mith-09.jpg
-    alt: "MITH campaign, model on the beach under the palms"
+    alt: "MITH campaign, the MITH Training Club tee laid flat"
+gallery_bottom:
   - type: image
     src: /assets/img/mith-10.jpg
-    alt: "MITH campaign, model in shorts running past a shuttered storefront"
+    alt: "MITH campaign, Nation, model on the beach under the palms"
   - type: image
     src: /assets/img/mith-11.jpg
-    alt: "MITH campaign, model in a Training Club tee crossing the street"
+    alt: "MITH campaign, Nation, model running past a shuttered storefront"
   - type: image
     src: /assets/img/mith-12.jpg
-    alt: "MITH campaign, a jump from the rocks into the sea"
+    alt: "MITH campaign, Nation, model in a Training Club tee crossing the street"
+  - type: image
+    src: /assets/img/mith-13.jpg
+    alt: "MITH campaign, Nation, a jump from the rocks into the sea"
+  - type: image
+    src: /assets/img/mith-14.jpg
+    alt: "MITH campaign, Global Rio, model in a mint sequin dress reclining on a motorcycle"
+  - type: image
+    src: /assets/img/mith-15.jpg
+    alt: "MITH campaign, Global Rio, model with a crochet bag against the sky, the ocean below"
+  - type: image
+    src: /assets/img/mith-16.jpg
+    alt: "MITH campaign, Global Rio, two models in Brazil and Germany football shirts on a neighborhood court"
+  - type: image
+    src: /assets/img/mith-17.jpg
+    alt: "MITH campaign, Global Rio, model in a Germany bucket hat and number 10 shirt crouched by a ball"
+  - type: image
+    src: /assets/img/mith-18.jpg
+    alt: "MITH campaign, Global Rio, model in a pink tank top on a rooftop above the ocean and the city"
+  - type: image
+    src: /assets/img/mith-19.jpg
+    alt: "MITH campaign, Global Rio, the Not for Everyone shirt from behind at a chain-link fence"
+  - type: image
+    src: /assets/img/mith-20.jpg
+    alt: "MITH campaign, Global Rio, model in a pale yellow set on a sofa against a red wall"
+  - type: image
+    src: /assets/img/mith-21.jpg
+    alt: "MITH campaign, Global Rio, model in a yellow sequin set with the hillside behind at golden hour"
 credits:
   - role: "Production"
     name: "Babilônia Productions"
@@ -54,11 +81,19 @@ credits:
 ---
 
 ## The Context
-### Arcade Screens and a Boxing Ring.
+### A Brand That Keeps Coming Back.
 
-MITH's graphics borrow from arcade and fight-gym culture, so that is where we took them: Street Fighter cabinets, a working boxing gym, the ring and the heavy bag. A second set moved the collection outside, onto Rio's streets, the beach and the rocks above the sea.
+MITH is a Brazilian streetwear brand from the South, and it has come to us for four productions. Each one started from a different idea, and each time the job was the same: find the Rio that fits it.
 
-## The Approach
-### Real Places, Not Props.
+## The Productions
+### Street Fighter.
 
-Location production for MITH meant finding and securing spaces that already carried the mood: the glow of the arcade screens, the posters on the gym walls, the beach in the late light. The pieces were shot where they would actually be worn.
+The first brief was a Street Fighter theme, and it needed a real place to play the game. We found an arcade with the cabinets still running, and paired it with a working boxing gym, ring and heavy bag included, so the graphics sat in the world they borrow from.
+
+### Nation.
+
+Nation was about Brazil itself: very local and very rooted. The brief called for spots that only people from here would know, the streets, beaches and rocks above the sea that never show up in a location library.
+
+### Global Rio, with Comam Frutas.
+
+Global Rio went the other way. Super colourful, built around Comam Frutas, and taken on purpose to the Rio everyone recognizes: the views over the ocean, the football court, the hillside at golden hour. The message was simple. MITH is a Brazilian brand, and this is its country.
