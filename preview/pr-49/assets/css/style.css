@@ -101,6 +101,45 @@
   .nav-lang a.active { opacity: 1; border-bottom: 1px solid rgba(255,255,255,0.7); padding-bottom: 1px; }
   .nav-lang-sep { color: rgba(255,255,255,0.35); }
 
+  /* Languages beyond EN / PT live in a small dropdown (listed inline on
+     phones instead, see the 900px breakpoint). */
+  .nav-lang-extra { display: none; }
+  .nav-lang-more { position: relative; }
+  .nav-lang-more summary {
+    display: flex; align-items: center; gap: 5px;
+    list-style: none; cursor: pointer;
+    color: var(--white); opacity: 0.55;
+    transition: opacity 0.2s;
+  }
+  .nav-lang-more summary::-webkit-details-marker { display: none; }
+  .nav-lang-more summary:hover,
+  .nav-lang-more[open] summary,
+  .nav-lang-more summary.active { opacity: 1; }
+  .nav-lang-more summary.active span { border-bottom: 1px solid rgba(255,255,255,0.7); padding-bottom: 1px; }
+  .nav-lang-more summary:focus-visible { outline: 1px solid rgba(255,255,255,0.7); outline-offset: 4px; }
+  .nav-lang-globe { width: 15px; height: 15px; }
+  .nav-lang-chevron { width: 9px; height: 6px; transition: transform 0.2s; }
+  .nav-lang-more[open] .nav-lang-chevron { transform: rotate(180deg); }
+  .nav-lang-menu {
+    position: absolute;
+    top: calc(100% + 14px);
+    right: -14px;
+    min-width: 150px;
+    list-style: none;
+    padding: 8px 0;
+    background: rgba(15,15,15,0.96);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.12);
+  }
+  .nav-lang-menu a {
+    display: block;
+    padding: 9px 18px;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+  }
+  .nav-lang-menu a.active { border-bottom: none; padding-bottom: 9px; opacity: 1; }
+  .nav-lang-menu a.active::before { content: "· "; }
+
   .social-links { display: flex; align-items: center; gap: 16px; }
   .social-links a {
     color: var(--white);
@@ -1407,6 +1446,10 @@
     .nav-links a { display: block; padding: 16px 0; font-size: 15px; opacity: 0.9; }
     .nav-right { flex-wrap: wrap; justify-content: space-between; gap: 24px; }
     .nav-lang { font-size: 13px; }
+    /* The phone menu panel has room for every code, so the dropdown gives
+       way to the same languages listed inline. */
+    .nav-lang-more { display: none; }
+    .nav-lang-extra { display: contents; }
     .social-links { gap: 20px; }
     .social-links svg { width: 20px; height: 20px; }
     .nav-cta { flex-basis: 100%; text-align: center; padding: 14px 22px; }
