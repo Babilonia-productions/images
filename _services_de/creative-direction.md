@@ -32,7 +32,7 @@ related_posts: [how-to-write-a-production-brief, the-power-of-authentic-storytel
 
 Jede gute Kampagne beginnt mit der Entscheidung, was es wert ist, gemacht zu werden. Wir helfen Marken und Agenturen bei dieser Entscheidung: Was ist die Geschichte, wer soll sie tragen, wo spielt sie und wie sieht sie aus, über Film, Foto und Social hinweg.
 
-Die Creative Direction liegt bei Helene Doetsch, Producerin, Regisseurin und ehemalige Journalistin und Dokumentarfilmerin mit Hintergrund in Marketing und PR. Sie weiß, was eine gute Geschichte ausmacht und welche Geschichten für eine Marke innerhalb ihres gesamten Marketingplans wirklich funktionieren. Wir mögen neue Ideen und kopieren nicht die Arbeit anderer. Wenn Sie eine Geschichte erzählen wollen, die noch nicht erzählt wurde, sind Sie bei uns richtig.
+Die Creative Direction liegt bei Helene Doetsch, unserer Mitgründerin und Head of Production, Regisseurin und ehemaligen Journalistin und Dokumentarfilmerin mit Hintergrund in Marketing und PR. Sie weiß, was eine gute Geschichte ausmacht und welche Geschichten für eine Marke innerhalb ihres gesamten Marketingplans wirklich funktionieren. Wir mögen neue Ideen und kopieren nicht die Arbeit anderer. Wenn Sie eine Geschichte erzählen wollen, die noch nicht erzählt wurde, sind Sie bei uns richtig.
 
 ## So läuft es ab
 ### Vom Briefing zum Treatment.

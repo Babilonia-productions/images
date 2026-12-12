@@ -30,7 +30,7 @@ faq:
   - q: "Can you provide a studio?"
     a: "Yes. We work with studios regularly, including on our Latin Grammys work, and often combine a studio lookbook with a lifestyle shoot on location."
   - q: "Do you shoot analog?"
-    a: "Yes. Our producer Helene is an analog photographer, and we shoot 16mm, 8mm and large format."
+    a: "Yes. Our co-founder Helene is an analog photographer, and we shoot 16mm, 8mm and large format."
 related_posts: [shooting-on-film-in-brazil, rio-locations-beyond-ipanema, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro]
 ---
 ## The Service
@@ -53,4 +53,4 @@ We produce product and still-life photography too: accessories for Burga, hair p
 ## On Film
 ### Analog, Done Properly.
 
-Our producer Helene is an analog photographer, and we're connected to the best film photographers in Rio. We shoot 16mm, 8mm and large format when the concept asks for it.
+Our co-founder Helene is an analog photographer, and we're connected to the best film photographers in Rio. We shoot 16mm, 8mm and large format when the concept asks for it.

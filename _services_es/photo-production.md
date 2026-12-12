@@ -30,7 +30,7 @@ faq:
   - q: "¿Pueden conseguir un estudio?"
     a: "Sí. Trabajamos con estudios con regularidad, también en nuestro trabajo para los Latin Grammys, y a menudo combinamos un lookbook en estudio con una sesión lifestyle en locación."
   - q: "¿Fotografían en analógico?"
-    a: "Sí. Nuestra productora Helene es fotógrafa analógica, y trabajamos en 16 mm, 8 mm y gran formato."
+    a: "Sí. Nuestra cofundadora Helene es fotógrafa analógica, y trabajamos en 16 mm, 8 mm y gran formato."
 related_posts: [shooting-on-film-in-brazil, rio-locations-beyond-ipanema, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro]
 ---
 ## El servicio
@@ -53,4 +53,4 @@ También producimos fotografía de producto y bodegón: accesorios para Burga, p
 ## En analógico
 ### Analógico, bien hecho.
 
-Nuestra productora Helene es fotógrafa analógica, y estamos conectados con los mejores fotógrafos analógicos de Río. Trabajamos en 16 mm, 8 mm y gran formato cuando el concepto lo pide.
+Nuestra cofundadora Helene es fotógrafa analógica, y estamos conectados con los mejores fotógrafos analógicos de Río. Trabajamos en 16 mm, 8 mm y gran formato cuando el concepto lo pide.

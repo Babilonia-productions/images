@@ -32,7 +32,7 @@ related_posts: [how-to-write-a-production-brief, the-power-of-authentic-storytel
 
 Toute bonne campagne commence par une décision : ce qui mérite d'être fait. Nous aidons les marques et les agences à prendre cette décision : quelle est l'histoire, qui doit la porter, où elle se déroule et à quoi elle ressemble, en film, en photo et sur les réseaux sociaux.
 
-La direction de création est menée par Helene Doetsch, productrice, réalisatrice, ancienne journaliste et documentariste, avec une expérience en marketing et en relations presse. Elle sait ce qui fait une bonne histoire, et quelles histoires fonctionnent vraiment pour une marque au sein de son plan marketing global. Nous aimons les idées neuves et nous ne copions pas le travail des autres : nous sommes donc le bon partenaire si vous voulez raconter une histoire encore jamais racontée.
+La direction de création est menée par Helene Doetsch, notre cofondatrice et directrice de production, réalisatrice, ancienne journaliste et documentariste, avec une expérience en marketing et en relations presse. Elle sait ce qui fait une bonne histoire, et quelles histoires fonctionnent vraiment pour une marque au sein de son plan marketing global. Nous aimons les idées neuves et nous ne copions pas le travail des autres : nous sommes donc le bon partenaire si vous voulez raconter une histoire encore jamais racontée.
 
 ## Comment ça marche
 ### Du brief à la note d'intention.

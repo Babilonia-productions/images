@@ -35,7 +35,7 @@ related_posts: [the-power-of-authentic-storytelling, shooting-on-film-in-brazil,
 ## The Service
 ### Films With Documentary Instincts.
 
-We produce campaign films, music videos, fashion films, branded documentaries and social content in Rio de Janeiro and across Brazil. Our approach pairs documentary instincts with local access: people and places from Rio, and stories that go beyond the obvious. Our producer Helene comes from journalism and documentary filmmaking, and knows which stories actually work for a brand.
+We produce campaign films, music videos, fashion films, branded documentaries and social content in Rio de Janeiro and across Brazil. Our approach pairs documentary instincts with local access: people and places from Rio, and stories that go beyond the obvious. Our co-founder Helene comes from journalism and documentary filmmaking, and knows which stories actually work for a brand.
 
 We shoot digitally, or on film when the concept calls for it. [Floyd's]({{ '/work/floyd/' | relative_url }}) SS26 campaign put a chessboard on Ipanema beach and was shot entirely on 16mm. For [Nike × NOCTA]({{ '/work/nike-nocta/' | relative_url }}), the 16mm footage later became part of the campaign stills.
 
