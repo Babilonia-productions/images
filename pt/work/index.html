@@ -20,8 +20,6 @@ permalink: /pt/work/
         {% assign thumb = cs.gallery[0] %}
         {% if thumb.type == "video" %}
         <video src="{{ thumb.src | relative_url }}" poster="{{ thumb.poster | relative_url }}" autoplay muted loop playsinline></video>
-        {% elsif thumb.type == "youtube" %}
-        <img src="https://i.ytimg.com/vi/{{ thumb.youtube_id }}/maxresdefault.jpg" alt="{{ cs.title }}" loading="lazy">
         {% else %}
         <img src="{{ thumb.src | relative_url }}" alt="{{ cs.title }}">
         {% endif %}

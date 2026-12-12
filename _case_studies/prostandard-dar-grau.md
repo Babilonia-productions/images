@@ -7,17 +7,67 @@ client: "ProStandard"
 year: "2026"
 case_tags: ["Sportswear", "Fashion Film", "Branded Content", "Campaign"]
 summary: "A fashion film for ProStandard starring Rio's motoboys and their grau stunts: the riders found, the tricks explored and the whole piece shot in a single day after four days of prep."
-og_image: https://i.ytimg.com/vi/xhbjAoaR2OU/maxresdefault.jpg
-og_image_alt: "ProStandard Dar Grau, stunt riding in Rio de Janeiro"
+og_image: /assets/img/og/prostandard-dar-grau.jpg
+og_image_alt: "ProStandard Dar Grau, four models in league jackets and jerseys while a rider lifts his front wheel behind them"
 stats:
   - "Real Motoboys · Real Grau"
   - "4 Days of Prep"
   - "1 Shoot Day"
 gallery:
-  - type: youtube
-    youtube_id: xhbjAoaR2OU
-    title: "ProStandard: Dar Grau, Stunt Riding in Rio de Janeiro, Brazil"
+  - type: image
+    src: /assets/img/prostandard-grau-01.jpg
+    alt: "ProStandard Dar Grau, four models in Yankees, Lakers, Seahawks and Warriors pieces while a rider in an Eagles jacket lifts his front wheel"
     wide: true
+  - type: image
+    src: /assets/img/prostandard-grau-02.jpg
+    alt: "ProStandard Dar Grau, a rider in a green Eagles satin jacket on his bike, seen from behind"
+  - type: image
+    src: /assets/img/prostandard-grau-03.jpg
+    alt: "ProStandard Dar Grau, two models in Boston and Warriors tees while a rider pulls a wheelie behind them, in black and white"
+    wide: true
+  - type: image
+    src: /assets/img/prostandard-grau-04.jpg
+    alt: "ProStandard Dar Grau, a rider in an Eagles jacket on his bike looking back over his shoulder, in black and white"
+films:
+  - youtube_id: xhbjAoaR2OU
+    wide: true
+    title: "ProStandard: Dar Grau, Stunt Riding in Rio de Janeiro, Brazil"
+gallery_bottom:
+  - type: image
+    src: /assets/img/prostandard-grau-05.jpg
+    alt: "ProStandard Dar Grau, two riders pulling wheelies side by side in front of the houses"
+    wide: true
+  - type: image
+    src: /assets/img/prostandard-grau-06.jpg
+    alt: "ProStandard Dar Grau, model in a black Lakers satin jacket in front of a yellow motorcycle"
+  - type: image
+    src: /assets/img/prostandard-grau-07.jpg
+    alt: "ProStandard Dar Grau, the Lakers jacket and Lakers crop tee by a lamppost, a motorcycle beside them"
+    wide: true
+  - type: image
+    src: /assets/img/prostandard-grau-08.jpg
+    alt: "ProStandard Dar Grau, the back of the Lakers jacket, the model beside him leaning on his shoulder"
+  - type: image
+    src: /assets/img/prostandard-grau-09.jpg
+    alt: "ProStandard Dar Grau, a rider holding a wheelie as neighbors watch from the sidewalk"
+    wide: true
+  - type: image
+    src: /assets/img/prostandard-grau-10.jpg
+    alt: "ProStandard Dar Grau, a rider in a Bulls tee leaning on his motorcycle"
+  - type: image
+    src: /assets/img/prostandard-grau-11.jpg
+    alt: "ProStandard Dar Grau, a rider mid-wheelie behind a model in a Seahawks jersey, in black and white"
+    wide: true
+  - type: image
+    src: /assets/img/prostandard-grau-12.jpg
+    alt: "ProStandard Dar Grau, model in a blue 76ers jacket by a blue door on a pink wall"
+  - type: image
+    src: /assets/img/prostandard-grau-13.jpg
+    alt: "ProStandard Dar Grau, two riders seated for a portrait, in black and white"
+    wide: true
+  - type: image
+    src: /assets/img/prostandard-grau-14.jpg
+    alt: "ProStandard Dar Grau, model in the blue PHILA satin jacket"
 credits:
   - role: "Production"
     name: "Babilônia Productions"
@@ -56,6 +106,8 @@ The creative team was the same one behind our ProStandard NFL × Flamengo campai
 None of this can be cast from an agency book. The first job was finding the motoboys themselves, the riders who actually do this, and earning enough trust for them to bring their bikes and their tricks to a fashion set. That takes local access, and it takes time we didn't have, which is exactly why the prep window went to it first.
 
 From there we explored the stunts with them: what each rider does best, what reads on camera, how to frame a wheelie so the clothes hold up alongside the motion. The riders led, and the film was built around what they could do rather than asking them to fit a storyboard.
+
+On set, the models and the riders shared the frame. Satin varsity jackets in Lakers purple and gold, Eagles green and Sixers blue held still in the foreground while the bikes went up behind them, with the neighborhood watching from the sidewalk. The stills went on film, in black and white and in colour, so the dust and the grain of the street stay in every frame.
 
 Then one day to get all of it: the riding, the fashion, the portraits. A schedule that tight only works when the locations, the logistics and the people are lined up before the camera arrives.
 
