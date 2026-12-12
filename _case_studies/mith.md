@@ -5,7 +5,7 @@ tag: "CASE STUDY · LOCATION PRODUCTION"
 order: 11
 client: "MITH"
 case_tags: ["Streetwear", "Photography", "Campaign"]
-summary: "Four productions for MITH, a Brazilian streetwear brand from the South, each with its own brief: a Street Fighter arcade, the local spots of Nation, and the colour of Global Rio with Comam Frutas."
+summary: "Four productions for MITH, a Brazilian streetwear brand from the South, each with its own brief: a Street Fighter arcade, the local spots of Nation, the colour of Global Rio with Comam Frutas, and its sequel, Comam Frutas 2.0."
 og_image: /assets/img/og/mith.jpg
 og_image_alt: "MITH campaign, the AESTHETICS tee on a Street Fighter arcade cabinet"
 gallery:
@@ -97,3 +97,7 @@ Nation was about Brazil itself: very local and very rooted. The brief called for
 ### Global Rio, with Comam Frutas.
 
 Global Rio went the other way. Super colourful, built around Comam Frutas, and taken on purpose to the Rio everyone recognizes: the views over the ocean, the football court, the hillside at golden hour. The message was simple. MITH is a Brazilian brand, and this is its country.
+
+### Comam Frutas 2.0.
+
+Then MITH came back for more: Comam Frutas 2.0, a second chapter of the same colourful idea, and the fourth time we found a different Rio for the same brand.

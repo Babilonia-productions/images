@@ -5,7 +5,7 @@ tag: "ESTUDO DE CASO · PRODUÇÃO DE LOCAÇÃO"
 order: 11
 client: "MITH"
 case_tags: ["Streetwear", "Fotografia", "Campanha"]
-summary: "Quatro produções para a MITH, marca brasileira de streetwear do Sul, cada uma com seu briefing: um fliperama de Street Fighter, os lugares locais de Nation e a cor de Global Rio com Comam Frutas."
+summary: "Quatro produções para a MITH, marca brasileira de streetwear do Sul, cada uma com seu briefing: um fliperama de Street Fighter, os lugares locais de Nation a cor de Global Rio com Comam Frutas e a sequência, Comam Frutas 2.0."
 og_image: /assets/img/og/mith.jpg
 og_image_alt: "Campanha MITH, a camiseta AESTHETICS sobre um fliperama de Street Fighter"
 gallery:
@@ -97,3 +97,7 @@ Nation era sobre o próprio Brasil: muito local e muito enraizado. O briefing pe
 ### Global Rio, com Comam Frutas.
 
 Global Rio foi para o outro lado. Supercolorido, construído em torno de Comam Frutas e levado de propósito ao Rio que todo mundo reconhece: as vistas sobre o mar, a quadra de futebol, o morro na golden hour. A mensagem era simples. A MITH é uma marca brasileira, e este é o seu país.
+
+### Comam Frutas 2.0.
+
+Depois a MITH voltou para mais: Comam Frutas 2.0, um segundo capítulo da mesma ideia colorida, e a quarta vez que encontramos um Rio diferente para a mesma marca.
