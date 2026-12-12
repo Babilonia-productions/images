@@ -36,7 +36,8 @@
   nav.scrolled { background: rgba(15,15,15,0.88); backdrop-filter: blur(8px); }
 
   .nav-logo { display: flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; }
-  .brand-mark { width: 26px; height: 26px; flex-shrink: 0; }
+  .brand-mark { display: block; height: 34px; aspect-ratio: 920 / 1684; flex-shrink: 0; background-color: currentColor;
+    -webkit-mask: url('../img/brand/cat.svg') center / contain no-repeat; mask: url('../img/brand/cat.svg') center / contain no-repeat; }
   .nav-logo .brand-wordmark { font-family: 'Bebas Neue', sans-serif; font-size: 20px; letter-spacing: 0.06em; color: var(--white); }
 
   .nav-links {
@@ -900,7 +901,7 @@
   }
 
   .footer-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
-  .footer-logo .brand-mark { width: 26px; height: 26px; }
+  .footer-logo .brand-mark { height: 38px; color: var(--white); }
   .footer-logo .brand-wordmark { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 0.06em; color: var(--white); }
 
   .footer-tagline { font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.5); line-height: 1.6; }
