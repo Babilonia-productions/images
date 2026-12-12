@@ -2,7 +2,7 @@
 title: "Magali Pascal"
 subtitle: "Alegria, Found in Rio"
 tag: "CASE STUDY · ALEGRIA"
-order: 1
+order: 2
 client: "Magali Pascal"
 year: "2026"
 case_tags: ["Fashion", "Branded Content", "Photography", "Fashion Film"]

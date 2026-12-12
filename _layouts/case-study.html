@@ -35,9 +35,14 @@ layout: default
 {% if page.gallery %}
 <div class="cs-gallery fade-up">
   {% for item in page.gallery %}
-  <div class="cs-gallery-item{% if item.wide %} wide{% endif %}">
+  <div class="cs-gallery-item{% if item.wide %} wide{% endif %}{% if item.type == "youtube" %} yt{% endif %}">
     {% if item.type == "video" %}
     <video src="{{ item.src | relative_url }}" poster="{{ item.poster | relative_url }}" autoplay muted loop playsinline></video>
+    {% elsif item.type == "youtube" %}
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ item.youtube_id }}?rel=0&amp;playsinline=1"
+            title="{{ item.title | default: page.title | escape }}"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
     {% else %}
     <img src="{{ item.src | relative_url }}" alt="{{ item.alt | default: page.title }}">
     {% endif %}
@@ -74,9 +79,14 @@ layout: default
 {% if page.gallery_bottom %}
 <div class="cs-gallery cs-gallery-bottom fade-up">
   {% for item in page.gallery_bottom %}
-  <div class="cs-gallery-item{% if item.wide %} wide{% endif %}">
+  <div class="cs-gallery-item{% if item.wide %} wide{% endif %}{% if item.type == "youtube" %} yt{% endif %}">
     {% if item.type == "video" %}
     <video src="{{ item.src | relative_url }}" poster="{{ item.poster | relative_url }}" autoplay muted loop playsinline></video>
+    {% elsif item.type == "youtube" %}
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ item.youtube_id }}?rel=0&amp;playsinline=1"
+            title="{{ item.title | default: page.title | escape }}"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
     {% else %}
     <img src="{{ item.src | relative_url }}" alt="{{ item.alt | default: page.title }}">
     {% endif %}

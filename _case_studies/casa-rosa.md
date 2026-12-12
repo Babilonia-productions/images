@@ -2,7 +2,7 @@
 title: "Casa Rosa"
 subtitle: "Rio Campaign"
 tag: "CASE STUDY · BRAZIL PRODUCTION"
-order: 6
+order: 7
 client: "Casa Rosa"
 year: "2026"
 case_tags: ["Fashion", "Branded Content", "Photography", "Campaign"]
