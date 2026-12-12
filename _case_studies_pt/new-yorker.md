@@ -1,11 +1,11 @@
 ---
 title: "New Yorker"
-subtitle: "Produção de Locação no Rio"
+subtitle: "Dois Dias na Favela"
 tag: "ESTUDO DE CASO · PRODUÇÃO DE LOCAÇÃO"
 order: 12
 client: "New Yorker"
-case_tags: ["Moda", "Vídeo", "Produção de Locação"]
-summary: "Produção de locação no Rio de Janeiro para a New Yorker: os lugares encontrados e a logística resolvida em campo, para que a filmagem pudesse se concentrar nas roupas."
+case_tags: ["Moda", "Vídeo", "Production Service", "Produção de Locação"]
+summary: "Para a marca alemã de moda New Yorker, a produtora Mawe Productions nos trouxe dois dias na favela: dez locações, piscina, bares e mirantes, catering e uma base central, fechando com cerveja num bar da comunidade."
 og_image: /assets/img/og/new-yorker.jpg
 og_image_alt: "Campanha New Yorker, modelo de jeans contra um muro gasto no Rio"
 gallery:
@@ -18,11 +18,23 @@ gallery:
 credits:
   - role: "Produção"
     name: "Babilônia Productions"
+  - role: "Produtora"
+    name: "Mawe Productions"
   - role: "Cliente"
     name: "New Yorker"
 ---
 
 ## O Contexto
-### O Rio para a New Yorker.
+### Dois Dias na Favela.
 
-A Babilônia cuidou da produção de locação no Rio de Janeiro para a New Yorker: a busca das locações, a liberação dos acessos e a logística em campo, para que a equipe pudesse chegar e filmar.
+A Mawe Productions chegou até nós com um briefing para a marca alemã de moda New Yorker: dois dias de filmagem na favela, com piscina, acesso a bares e vários mirantes, e espaço para transformar parte disso numa pequena festa diante da câmera.
+
+## A Abordagem
+### Dez Locações, Uma Base.
+
+Organizamos tudo. Dez locações nos dois dias, catering para toda a equipe e um grande espaço no meio de tudo onde a produção pudesse montar sua base, revisar as fotos e trabalhar entre um set e outro. Cada deslocamento partia dali, o que manteve os dois dias inteiros fluindo.
+
+## O Resultado
+### Fechando no Bar.
+
+A produção foi um enorme sucesso e terminou do jeito certo: todo mundo num bar da comunidade, com uma cerveja gelada. Todo mundo amou.

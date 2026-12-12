@@ -1,11 +1,11 @@
 ---
 title: "New Yorker"
-subtitle: "Location Production in Rio"
+subtitle: "Two Days in the Favela"
 tag: "CASE STUDY · LOCATION PRODUCTION"
 order: 12
 client: "New Yorker"
-case_tags: ["Fashion", "Video", "Location Production"]
-summary: "Location production in Rio de Janeiro for New Yorker: the places found and the logistics run on the ground, so the shoot could focus on the clothes."
+case_tags: ["Fashion", "Video", "Production Service", "Location Production"]
+summary: "For German fashion brand New Yorker, production company Mawe Productions brought us two days in the favela: ten locations, a pool, bars and viewpoints, catering and a central base, wrapped with beers at a local bar."
 og_image: /assets/img/og/new-yorker.jpg
 og_image_alt: "New Yorker campaign, model in denim against a weathered wall in Rio"
 gallery:
@@ -18,11 +18,23 @@ gallery:
 credits:
   - role: "Production"
     name: "Babilônia Productions"
+  - role: "Production Company"
+    name: "Mawe Productions"
   - role: "Client"
     name: "New Yorker"
 ---
 
 ## The Context
-### Rio for New Yorker.
+### Two Days in the Favela.
 
-Babilônia handled location production in Rio de Janeiro for New Yorker: scouting the places, securing access and running the logistics on the ground, so the crew could arrive and shoot.
+Mawe Productions came to us with a brief for the German fashion brand New Yorker: two days of shooting in the favela, with a pool, access to bars and a range of viewpoints, and room to turn part of it into a small party on camera.
+
+## The Approach
+### Ten Locations, One Base.
+
+We organized all of it. Ten locations across the two days, catering for the whole crew, and a large venue in the middle of it all where the production team could set up base, review photos and work between setups. Every move between locations started from there, which kept two full days running smoothly.
+
+## The Outcome
+### Ending at the Bar.
+
+The shoot was a huge success, and it ended the right way: everyone at a bar in the community with a cold beer. Everybody loved it.
