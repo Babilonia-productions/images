@@ -168,6 +168,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/nike-nocta/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/work/prostandard-dar-grau/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/prostandard-dar-grau/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/prostandard-dar-grau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/prostandard-dar-grau/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/work/prostandard-flamengo/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/prostandard-flamengo/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/prostandard-flamengo/"/>
@@ -220,6 +226,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/nike-nocta/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/nike-nocta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/nike-nocta/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/pt/work/prostandard-dar-grau/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/prostandard-dar-grau/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/prostandard-dar-grau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/prostandard-dar-grau/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/pt/work/prostandard-flamengo/</loc>
