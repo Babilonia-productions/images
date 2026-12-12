@@ -14,6 +14,8 @@ gallery:
     src: /assets/img/corona-01.jpg
     alt: "Corona campaign, a bottle raised over the crowd on Copacabana beach on concert day"
 credits:
+  - role: "Direction"
+    name: "Gabriel Novis"
   - role: "Production"
     name: "Babilônia Productions"
   - role: "Client"

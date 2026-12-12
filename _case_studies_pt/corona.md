@@ -14,6 +14,8 @@ gallery:
     src: /assets/img/corona-01.jpg
     alt: "Campanha Corona, uma garrafa erguida sobre a multidão na praia de Copacabana no dia do show"
 credits:
+  - role: "Direção"
+    name: "Gabriel Novis"
   - role: "Produção"
     name: "Babilônia Productions"
   - role: "Cliente"
