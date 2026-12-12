@@ -49,6 +49,6 @@ We also line-produced [My Name Is Nativo]({{ '/blog/my-name-is-nativo-best-docum
 ## Why Brazil
 ### Beach, Rainforest and City in One Trip.
 
-Brazil gives a travel shoot range: Rio's beaches and viewpoints, the Atlantic Forest a short drive away, colonial towns, the islands and the Northeast coast. We scout properties and locations [beyond the postcard]({{ '/blog/rio-locations-beyond-ipanema/' | relative_url }}), find the light at the right time of year and cast real people, guests, hosts and locals, so the content looks lived in rather than staged.
+Brazil gives a travel shoot range: Rio's beaches and viewpoints, the Atlantic Forest a short drive away, colonial towns, the islands and the Northeast coast. We scout properties and locations [beyond the postcard]({{ '/blog/rio-locations-beyond-ipanema/' | relative_url }}), find the light at the right time of year and cast real people, guests, hosts and locals, so the content looks lived in.
 
 We handle the practical side too: permits, [drone authorizations]({{ '/blog/flying-a-drone-in-brazil/' | relative_url }}), image releases, travel and crew across Brazil's 26 states.

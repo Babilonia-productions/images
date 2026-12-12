@@ -16,7 +16,7 @@ But there's a bigger opportunity most brands haven't touched yet, and it's the o
 
 Carnival didn't come from nowhere. There's so much ancestry and history behind it, in samba and in Brazil itself, and not a lot of brands have explored that yet. A campaign that connects to where Carnival comes from has something the usual glitter-and-crowds content doesn't: a story worth telling.
 
-It needs care. History and heritage are subjects to handle with sensitivity, and the people whose culture it is should be part of making it, not just in front of the camera. We've written about [why that matters]({{ '/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}) when shooting in Rio's communities.
+It needs care. History and heritage are subjects to handle with sensitivity, and the people whose culture it is should be part of making it, behind the camera as well as in front of it. We've written about [why that matters]({{ '/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}) when shooting in Rio's communities.
 
 ## Collaborate with Brazilian talent
 

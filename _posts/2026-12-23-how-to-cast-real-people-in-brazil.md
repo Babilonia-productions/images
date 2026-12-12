@@ -8,7 +8,7 @@ og_image: /assets/img/og/nike-nocta.jpg
 og_image_alt: "Nike NOCTA campaign key art shot in Rio"
 services: [fashion-production, music-video-production, casting]
 ---
-Not long ago we were producing a music video for an actor who lives in France but comes from Brazil. The video was about reconnecting with where he's from, so he needed a real, typical Brazilian family on screen, not a cast that looked like one. Ten people, all ages, the kind of family you'd actually meet here.
+Not long ago we were producing a music video for an actor who lives in France but comes from Brazil. The video was about reconnecting with where he's from, so he needed an actual Brazilian family on screen. Ten people, all ages, the kind of family you'd actually meet here.
 
 We found them really quickly. That's the part about casting in Brazil that surprises people: when you have the access, real people are often easier to find than models.
 

@@ -42,7 +42,7 @@ Rio gives a fashion campaign what a studio can't: sun-bleached rock and tree cov
 Beyond campaigns, we produce lookbooks, e-commerce shoots and behind-the-scenes content.
 
 ## The Team Around You
-### The Right Creative, Not the Usual One.
+### The Right Creative for Each Project.
 
 We have stylists, hair and makeup artists, photographers and videographers we work with regularly. But every creative sees the world in their own way, so we don't default to the same names. We look at your style, what the project needs and your budget, and find the best fit.
 

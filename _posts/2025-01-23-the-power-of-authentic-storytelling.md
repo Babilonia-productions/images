@@ -46,7 +46,7 @@ For straightforward messages like "Buy this soda!" or "Click here for a discount
 
 How often do you skip a YouTube ad the second you're allowed to? That's the challenge brands face today.
 
-The takeaway for brands is clear: it's time to focus on connecting, not just promoting. Instead of ringing the sales bell, brands must create content that people genuinely want to watch.
+For brands, that means putting connection ahead of promotion and making content people genuinely want to watch.
 
 Enter the era of authenticity.
 

@@ -33,14 +33,14 @@ faq:
 related_posts: [image-rights-brazil-model-release, how-to-cast-real-people-in-brazil, brazil-is-having-a-moment]
 ---
 ## The Service
-### Real Voices, Not Just Reach.
+### Creators Their Audiences Trust.
 
 People trust the people they follow. We help brands find Brazilian creators and influencers whose audiences actually fit, and we run the partnership from first message to results: sourcing, outreach, fees and contracts, briefing, gifting and seeding, affiliate programs like ShopMy and LTK, the content itself and reporting. We've run creator work for brands including [ProStandard]({{ '/work/prostandard-flamengo/' | relative_url }}) and LOX.
 
 ## The Network
 ### Rooted in Rio's Creative Community.
 
-Our community lead Fabio Ventura has lived in Rio for 40 years and knows everyone. He's a local influencer himself, and his network of talent, models, videographers and creators is the one we cast and crew from. Our producer Helene Doetsch brings a background in marketing and PR, so each partnership is planned to fit your wider marketing, not run on its own.
+Our community lead Fabio Ventura has lived in Rio for 40 years and knows everyone. He's a local influencer himself, and his network of talent, models, videographers and creators is the one we cast and crew from. Our producer Helene Doetsch brings a background in marketing and PR, so each partnership is planned as part of your wider marketing.
 
 ## Content and Activations
 ### From the Feed to the Real World.

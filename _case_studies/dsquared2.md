@@ -52,7 +52,7 @@ credits:
 ---
 
 ## The Context
-### Rio Never Sleeps. Neither Do We.
+### A Night Shoot in the Babilônia Favela.
 
 For its SS26 swimwear and underwear campaign, DSQUARED2 wanted something the brand is known for chasing: heat, boldness, and a setting that can't be replicated in a studio. Rafael Moura and Gustavo Migliora of Mawe Productions partnered with Babilônia Productions to deliver exactly that, a campaign shot after dark in Rio, where the city's energy doesn't fade with the sun. The challenge was finding locations that could carry both sensuality and edge, and making a nighttime shoot in the favela feel as cinematic as it deserved to be.
 

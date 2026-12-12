@@ -11,11 +11,11 @@ Between [Rabanne's electric summer campaign in Rio](https://fashion.rabanne.com/
 
 ## Why Brazil
 
-Brazil isn't just photogenic, it's alive. From samba and capoeira to funk music born in the favelas, from busy street food markets to tropical beaches, it's a country where every frame feels cinematic.
+Brazil photographs well, and there's always something happening in the frame. From samba and capoeira to funk music born in the favelas, from busy street food markets to tropical beaches, it's a country where every frame feels cinematic.
 
 For all of these reasons, Brazil's en vogue with everyone right now. In 2025, Brazil has welcomed [nearly 9 million international tourists](https://moodiedavittreport.com/brazil-welcomes-record-nine-million-international-tourist-arrivals-in-2025/), and the luxury market keeps climbing: [Bain & Company and Vogue Brasil](https://www.bain.com/pt-br/insights/o-mercado-de-luxo-no-brasil/) estimated it reached R$98 billion in 2024, up 12% year over year. It's no surprise fashion and lifestyle brands are lining up to shoot here as well.
 
-Brands from all over the world shoot global campaigns across diverse environments, not just to look beautiful and fun but, in fact, to tell human stories. Brazil's expressive culture helps seek [authentic narratives](/blog/the-power-of-authentic-storytelling/) with a universal pull.
+Brands from all over the world shoot global campaigns across diverse environments to tell human stories. Brazil's expressive culture helps seek [authentic narratives](/blog/the-power-of-authentic-storytelling/) with a universal pull.
 
 Shooting in Brazil has become part of content marketing itself: a way to bring unique emotion, culture, and storytelling to life for global audiences.
 
@@ -56,7 +56,7 @@ Once the logistics are set, define the heart of your campaign. Is it photo-drive
 
 ### 4. Build Your Crew
 
-In your next step, it's time to find photographers, videographers, and models that align with your concept, and not just in style but in spirit as well. Check their work, following, and collaboration style. Local producers and agencies can connect you with trusted professionals or rising talent making waves on Instagram.
+In your next step, it's time to find photographers, videographers, and models who match your concept in spirit as well as in style. Check their work, following, and collaboration style. Local producers and agencies can connect you with trusted professionals or rising talent making waves on Instagram.
 
 Once the team is set, book your flights and accommodation near your shoot locations. Plan a couple of days to settle in and another one or two to experience Brazil as a traveler, it always feeds the creative energy of the shoot.
 
@@ -73,7 +73,7 @@ Producing in Brazil is smooth once you understand the basics:
 - **Safety & Security:** For shoots in favelas or public urban areas, coordinate with your co-producer to hire local security and community liaisons.
 - **Contracts:** A Brazilian production company can manage contracts, payroll, and social security compliance.
 - **Indigenous Lands:** Require consent from Indigenous communities and [FUNAI](https://www.gov.br/funai/pt-br).
-- **Cultural Sensitivity:** Work with local teams, not just for logistics, but to ensure authenticity and respect for Brazil's diverse cultures.
+- **Cultural Sensitivity:** Work with local teams for the logistics, and for authenticity and respect for Brazil's diverse cultures.
 
 ## Why Work With a Local Partner
 

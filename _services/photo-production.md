@@ -46,7 +46,7 @@ Most of our productions deliver stills and motion together from one crew. For [S
 [Coolway's]({{ '/work/coolway/' | relative_url }}) footwear campaign moved from the Copacabana seawall to a neighborhood soccer court. [Casa Rosa]({{ '/work/casa-rosa/' | relative_url }}) set vintage silhouettes into the sand, rock and greenery of Praia Vermelha and Flamengo. In Rio, the location does half the work.
 
 ## Product and Still Life
-### It's About the Feeling, Not the Product.
+### Shooting the Feeling Around the Product.
 
 We produce product and still-life photography too: accessories for Burga, hair products for LOX, Hidratei and Cantao, sun protection, skincare and more. In the end, a product shot is about creating a feeling, so we place products in real Rio spaces like hotels and cafés, or in a studio when the brief calls for it. Right now we're producing a still-life series for photographer Anna Pihan at the [Santa Teresa Hotel](https://www.santateresahotelrio.com/){:target="_blank" rel="noopener noreferrer"} and Chez Gregorio. Studios also make sense when you need a lookbook and a lifestyle campaign at the same time.
 

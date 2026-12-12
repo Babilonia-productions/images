@@ -8,7 +8,7 @@ og_image: /assets/img/og/prostandard-flamengo.jpg
 og_image_alt: "The full ProStandard NFL × Flamengo cast on the Rio beachfront under the palms"
 services: [campaign-production, production-services-brazil]
 ---
-The question we get most isn't about permits, safety or the weather. It's "how much?", and it usually arrives with a number already attached, one that was decided before anyone in Brazil was asked.
+The question we get most is "how much?", and it usually arrives with a number already attached, one that was decided before anyone in Brazil was asked.
 
 Here are real numbers, and what sits behind them.
 
