@@ -2,6 +2,7 @@
   Service chips by slug, in the page's language:
   {% include related-services.html slugs=page.services %}
 {%- endcomment -%}
+{%- include i18n.html -%}
 {%- assign rs_coll = "services" | append: t.suffix -%}
 {%- assign rs_all = site[rs_coll] -%}
 {%- if include.slugs %}

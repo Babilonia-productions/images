@@ -2,6 +2,7 @@
   Case study cards by slug, in the page's language:
   {% include related-work.html slugs=page.related label="Related Work" %}
 {%- endcomment -%}
+{%- include i18n.html -%}
 {%- assign rw_coll = "case_studies" | append: t.suffix -%}
 {%- assign rw_studies = site[rw_coll] -%}
 {%- if include.slugs %}

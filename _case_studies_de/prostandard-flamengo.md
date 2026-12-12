@@ -1,0 +1,112 @@
+---
+title: "ProStandard"
+subtitle: "NFL × Flamengo, von der Idee zur Produktion in sieben Tagen"
+tag: "CASE STUDY · KOMPLETTPRODUKTION"
+order: 0
+client: "ProStandard"
+year: "2026"
+case_tags: ["Sportswear", "Branded Content", "Fotografie", "Kampagne"]
+summary: "Eine NFL × Flamengo Kollektion für ProStandard, gebaut um die eine Frage, die sich jeder Carioca längst stellte – American Football oder Futebol – und gedreht im echten Rio, sieben Tage nach dem ersten Gespräch."
+og_image: /assets/img/og/prostandard-flamengo.jpg
+og_image_alt: "Der komplette Cast von ProStandard NFL × Flamengo an der Strandpromenade von Rio unter Palmen"
+stats:
+  - "Qual Jogo? Os Dois"
+  - "6 Gesichter · Echtes Rio"
+  - "7 Tage von der Idee zur Produktion"
+gallery:
+  - type: image
+    src: /assets/img/prostandard-01.jpg
+    alt: "Kampagne ProStandard NFL × Flamengo, der komplette sechsköpfige Cast an der Strandpromenade unter Palmen"
+    wide: true
+  - type: image
+    src: /assets/img/prostandard-02.jpg
+    alt: "Kampagne ProStandard NFL × Flamengo, zwei Models im schwarzen CRF-Baseballtrikot und im roten NFL-Hoodie"
+  - type: image
+    src: /assets/img/prostandard-03.jpg
+    alt: "Kampagne ProStandard NFL × Flamengo, Model mit einem American Football auf einem Platz im Viertel, dahinter die Crew"
+    wide: true
+  - type: image
+    src: /assets/img/prostandard-04.jpg
+    alt: "Kampagne ProStandard NFL × Flamengo, zwei Models am Zaun des Platzes in rotem CRF- und schwarzem Teamtrikot"
+films:
+  - youtube_id: Pbv7KlYsyIA
+    wide: true
+    title: "ProStandard NFL × Flamengo — hero film"
+  - youtube_id: gllhZb_gohY
+    title: "ProStandard NFL × Flamengo — campaign film"
+  - youtube_id: 728yxQ4An2c
+    title: "ProStandard NFL × Flamengo — campaign film"
+gallery_bottom:
+  - type: image
+    src: /assets/img/prostandard-05.jpg
+    alt: "Kampagne ProStandard NFL × Flamengo, vier Models vor einer Backsteinmauer, dahinter der Hang"
+    wide: true
+  - type: image
+    src: /assets/img/prostandard-06.jpg
+    alt: "Kampagne ProStandard NFL × Flamengo, das rote CRF-Trikot mit dem NFL-Schild in Nahaufnahme"
+  - type: image
+    src: /assets/img/prostandard-07.jpg
+    alt: "Kampagne ProStandard NFL × Flamengo, Porträt mit Sonnenbrille und schwarzem Flamengo-Hoodie am Meer"
+  - type: image
+    src: /assets/img/prostandard-08.jpg
+    alt: "Kampagne ProStandard NFL × Flamengo, Model im roten Baseballtrikot auf einer Balustrade am Wasser"
+  - type: image
+    src: /assets/img/prostandard-09.jpg
+    alt: "Kampagne ProStandard NFL × Flamengo, das NFL × Flamengo Spieltrikot auf den Felsen am Wasser"
+credits:
+  - role: "Produktion"
+    name: "Babilônia Productions"
+  - role: "Executive Producer"
+    name: "Helene Doetsch"
+  - role: "Producer"
+    name: "Lucia Pilar"
+  - role: "Regie"
+    name: "Roger Castillo"
+  - role: "Bildgestaltung"
+    name: "Fernando Duarte"
+  - role: "Fotografie"
+    name: "Victor Pollak"
+  - role: "Schnitt"
+    name: "Richard Camilo"
+  - role: "Assistenz"
+    name: "Renan"
+  - role: "Zweite Assistenz"
+    name: "Walter"
+  - role: "Produktionsunterstützung"
+    name: "Douglas Nogueira"
+  - role: "Talent"
+    name: "Ighor Albuquerque, Taylaine Santos de Oliveira, Pedro Chagas Fortes, Juan Pablo Penha Freitas"
+  - role: "Kunde"
+    name: "ProStandard"
+  - role: "Kollaboration"
+    name: "NFL × Flamengo"
+---
+
+## Der Kontext
+### Qual Jogo? Os Dois.
+
+American Football oder Futebol. Für eine NFL × Flamengo Kollektion war das die Frage, die sich jeder Carioca längst stellte – halb Witz, halb echter Loyalitätstest –, und sie zu beantworten war das Briefing. Nicht, sie zu entscheiden. Sie zu beantworten: os dois.
+
+Die Herausforderung kam gleich mit. Sieben Tage vom ersten Gespräch bis zur laufenden Kamera, und in diesem Zeitfenster Konzept, Casting, Locations und der gesamte Drehplan – die Zeit, die die meisten Produktionen dieser Größe allein für die Pre-Production brauchen. Die Idee musste also im ersten Anlauf sitzen, denn einen zweiten gab es nicht.
+
+## Der Ansatz
+### Das echte Rio, kein Set.
+
+Mit Regisseur Roger Castillo und DoP Fernando Duarte haben wir die Kollektion hinaus in die Stadt gebracht, statt drinnen eine Version der Stadt nachzubauen. Ein Dach über dem Hang. Ein Platz in der Favela. Spots, die jeder von hier auf den ersten Blick erkennt. Ipanema, so unverwechselbar wie nur möglich.
+
+Sechs Gesichter tragen die Teile, und hinter jedem Bild läuft der Alltag weiter – keine abgesperrten Straßen, keine eingekleideten Statisten, kein Versuch, Rio zu einer aufgeräumten Kulisse zu machen. Die Stadt bleibt, wie sie ist, und die Kollektion muss sich in ihr behaupten.
+
+Das Finish bleibt vor all dem hochwertig und minimalistisch: High Fashion vor echtem Leben, die Kleidung bekommt Raum, während die Straße in Bewegung bleibt. Genau um diesen Kontrast geht es, und ein Studio hätte ihn plattgemacht.
+
+Bei diesem Zeitplan hält das nur auf Heimterrain. Zu wissen, welches Dach den richtigen Bildausschnitt liefert, wen man auf einem Platz um Zugang bittet, wie der Strand zu welcher Uhrzeit wirkt und wie lange der Weg zwischen zwei Punkten wirklich dauert, statt wie lange die Karte behauptet – das sorgt dafür, dass ein so voller Tag ein Tag bleibt und keine Woche wird.
+
+Irgendwo mittendrin: Mittagessen, ein richtiges Churrasco, die ganze Crew drumherum. Kein Detail, das wir normalerweise in eine Case Study schreiben würden, nur ist es tatsächlich Teil dessen, was den Tag zusammengehalten hat. Schnelle Produktionen fallen auseinander, wenn die Leute auf leerem Magen laufen. Diese nicht.
+
+Womit wir nicht gerechnet hatten: dass die Teile den Verkehr anhalten würden. Rot und Schwarz auf Rios Straßen mitten an einem Werktag, an jeder Location drehten sich Köpfe, und Leute kamen herüber, um zu fragen, wo man das kaufen kann – Wochen bevor die Kollektion auf den Markt kam. Wenn Fremde dem Model das Produkt am liebsten direkt abkaufen würden, wirkt die Kampagne bereits.
+
+## Das Ergebnis
+### Beide Spiele, eine Stadt.
+
+Sieben Tage von der Idee bis zur Produktion, und nichts an der fertigen Arbeit lässt es ahnen: zwei der bekanntesten Identitäten im Sport auf denselben Straßen, im selben Licht, mit denselben sechs Gesichtern. Verwurzelt in Rio, statt dort nur inszeniert.
+
+Und die Frage bekommt ihre Antwort in der letzten Einstellung, wenn alle gemeinsam aufs Spielfeld kommen. Qual jogo? Os dois.

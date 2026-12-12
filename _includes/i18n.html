@@ -13,7 +13,12 @@
 
   A translation counts only if a page or document is actually built at
   that URL, so hreflang, the switcher and the sitemap never point at a 404.
+
+  Page content renders before its layouts, so includes used from page
+  content (related-*.html, cta-strip.html) include this too. It only does
+  the work once per page.
 {%- endcomment -%}
+{%- if i18n_done_for != page.url -%}
 {%- assign lang = page.lang | default: "en" -%}
 {%- assign t = site.data.i18n[lang] -%}
 {%- assign lang_prefix = t.prefix -%}
@@ -37,3 +42,5 @@
 {%- endcapture -%}
 {%- assign alt_langs = alt_langs_csv | split: "," -%}
 {%- assign alt_urls = alt_urls_csv | split: "," -%}
+{%- assign i18n_done_for = page.url -%}
+{%- endif -%}

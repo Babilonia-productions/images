@@ -5,6 +5,7 @@
   Other languages use their translation when one exists, and otherwise
   link the English post with a note saying so.
 {%- endcomment -%}
+{%- include i18n.html -%}
 {%- capture rp_items -%}
 {%- for s in include.slugs -%}
   {%- assign rp_post = site.posts | where: "slug", s | where: "lang", "en" | first -%}

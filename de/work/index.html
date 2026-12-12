@@ -1,0 +1,34 @@
+---
+layout: default
+title: "Unsere Arbeit | Babilônia Productions"
+description: "Case Studies von Babilônia Productions: echter Zugang, echte Locations, echte Energie aus Brasilien."
+og_image: /assets/img/og/work.jpg
+og_image_alt: "Der komplette Cast von ProStandard NFL × Flamengo an der Strandpromenade von Rio unter Palmen"
+permalink: /de/work/
+---
+<section class="work" id="work-index" style="padding-top:160px;">
+  <div class="work-header fade-up">
+    <h1 class="work-title">Unsere <em>Arbeit.</em></h1>
+    <p class="work-intro">Wir finden und erzählen Geschichten, keine Stock-Inhalte. Entdecken Sie aktuelle Produktionen und sehen Sie, wie wir arbeiten: echter Zugang, echte Locations, echte Energie aus Brasilien.</p>
+  </div>
+
+  <div class="index-grid fade-up">
+    {% assign studies = site.case_studies_de | sort: "order" %}
+    {% for cs in studies %}
+    <a class="index-card" href="{{ cs.url | relative_url }}">
+      <div class="index-card-media">
+        {% assign thumb = cs.gallery[0] %}
+        {% if thumb.type == "video" %}
+        <video src="{{ thumb.src | relative_url }}" poster="{{ thumb.poster | relative_url }}" autoplay muted loop playsinline></video>
+        {% else %}
+        <img src="{{ thumb.src | relative_url }}" alt="{{ cs.title }}">
+        {% endif %}
+      </div>
+      <div class="index-card-tag">{{ cs.tag }}</div>
+      <h3 class="index-card-title">{{ cs.title }}</h3>
+      <p class="index-card-excerpt">{{ cs.summary }}</p>
+    </a>
+    {% endfor %}
+  </div>
+
+</section>
