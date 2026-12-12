@@ -40,7 +40,7 @@ Menschen vertrauen den Menschen, denen sie folgen. Wir helfen Marken, brasiliani
 ## Das Netzwerk
 ### Verwurzelt in Rios Kreativszene.
 
-Unser Community Lead Fabio Ventura lebt seit 40 Jahren in Rio und kennt alle. Er ist selbst ein lokaler Influencer, und sein Netzwerk aus Talenten, Models, Videografen und Creators ist der Pool, aus dem wir Cast und Crew zusammenstellen. Unsere Producerin Helene Doetsch bringt einen Hintergrund in Marketing und PR mit, sodass jede Partnerschaft als Teil Ihres gesamten Marketings geplant wird.
+Unser Community Lead Fabio Ventura lebt seit 40 Jahren in Rio und kennt alle. Er ist selbst ein lokaler Influencer, und sein Netzwerk aus Talenten, Models, Videografen und Creators ist der Pool, aus dem wir Cast und Crew zusammenstellen. Unsere Mitgründerin Helene Doetsch bringt einen Hintergrund in Marketing und PR mit, sodass jede Partnerschaft als Teil Ihres gesamten Marketings geplant wird.
 
 ## Content und Aktivierungen
 ### Vom Feed in die echte Welt.

@@ -39,7 +39,7 @@ related_posts: [how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-product
 
 Babilônia Productions est une société de production basée à Rio de Janeiro. Nous produisons des campagnes de marque de A à Z, du concept, du casting et des lieux jusqu'à l'équipe, au tournage et à la livraison, pour des marques et des agences à Rio et dans les 26 États du Brésil.
 
-La création et la production font partie de la même équipe : rien ne se perd entre le brief et le fichier final. Notre productrice Helene Doetsch est une ancienne journaliste et documentariste, avec une expérience en marketing et en relations presse : l'histoire est donc construite autour de ce que votre marque a besoin de dire. Nous aimons les idées neuves et nous ne copions pas ce qui a déjà été fait. La plupart de nos campagnes livrent vidéo et photo ensemble, avec une seule équipe, plutôt que sous la forme de deux productions séparées.
+La création et la production font partie de la même équipe : rien ne se perd entre le brief et le fichier final. Notre cofondatrice Helene Doetsch est une ancienne journaliste et documentariste, avec une expérience en marketing et en relations presse : l'histoire est donc construite autour de ce que votre marque a besoin de dire. Nous aimons les idées neuves et nous ne copions pas ce qui a déjà été fait. La plupart de nos campagnes livrent vidéo et photo ensemble, avec une seule équipe, plutôt que sous la forme de deux productions séparées.
 
 ## Comment ça marche
 ### Du premier e-mail à la livraison finale.

@@ -40,7 +40,7 @@ As pessoas confiam em quem elas seguem. Ajudamos marcas a encontrar creators e i
 ## A Rede
 ### Enraizada na Cena Criativa do Rio.
 
-Nosso líder comunitário Fabio Ventura vive no Rio há 40 anos e conhece todo mundo. Ele é um influenciador local, e a rede dele de talentos, modelos, videomakers e creators é a mesma com que fazemos casting e montamos equipes. Nossa produtora Helene Dotsch traz experiência em marketing e relações públicas, então cada parceria é planejada como parte do seu marketing como um todo.
+Nosso líder comunitário Fabio Ventura vive no Rio há 40 anos e conhece todo mundo. Ele é um influenciador local, e a rede dele de talentos, modelos, videomakers e creators é a mesma com que fazemos casting e montamos equipes. Nossa cofundadora Helene Dotsch traz experiência em marketing e relações públicas, então cada parceria é planejada como parte do seu marketing como um todo.
 
 ## Conteúdo e Ativações
 ### Do Feed para o Mundo Real.

@@ -52,8 +52,11 @@ if (langMore) {
 }
 window.matchMedia('(min-width: 901px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
 
+// Reveal as soon as an element's top is in view. A ratio threshold would
+// never fire for blocks taller than ~10 screens, like the portfolio grid
+// on phones.
 const fadeEls = document.querySelectorAll('.fade-up');
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-}, { threshold: 0.1 });
+}, { threshold: 0, rootMargin: '0px 0px -10% 0px' });
 fadeEls.forEach(el => observer.observe(el));

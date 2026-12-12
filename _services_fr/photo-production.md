@@ -30,7 +30,7 @@ faq:
   - q: "Pouvez-vous fournir un studio ?"
     a: "Oui. Nous travaillons régulièrement en studio, notamment pour nos projets liés aux Latin Grammys, et nous combinons souvent un lookbook en studio avec un shooting lifestyle en extérieur."
   - q: "Photographiez-vous en argentique ?"
-    a: "Oui. Notre productrice Helene est photographe argentique, et nous tournons en 16 mm, 8 mm et grand format."
+    a: "Oui. Notre cofondatrice Helene est photographe argentique, et nous tournons en 16 mm, 8 mm et grand format."
 related_posts: [shooting-on-film-in-brazil, rio-locations-beyond-ipanema, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro]
 ---
 ## Le service
@@ -53,4 +53,4 @@ Nous produisons aussi de la photographie produit et de la nature morte : des acc
 ## Sur pellicule
 ### L'argentique, fait dans les règles de l'art.
 
-Notre productrice Helene est photographe argentique, et nous sommes en lien avec les meilleurs photographes argentiques de Rio. Nous tournons en 16 mm, 8 mm et grand format quand le concept le demande.
+Notre cofondatrice Helene est photographe argentique, et nous sommes en lien avec les meilleurs photographes argentiques de Rio. Nous tournons en 16 mm, 8 mm et grand format quand le concept le demande.

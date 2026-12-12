@@ -35,7 +35,7 @@ related_posts: [the-power-of-authentic-storytelling, shooting-on-film-in-brazil,
 ## Le service
 ### Des films à l'instinct documentaire.
 
-Nous produisons des films de campagne, des clips musicaux, des films de mode, des documentaires de marque et des contenus pour les réseaux sociaux à Rio de Janeiro et dans tout le Brésil. Notre approche allie un instinct documentaire à un accès local, avec des personnes et des lieux de Rio, et des histoires qui vont au-delà de l'évidence. Notre productrice Helene vient du journalisme et du documentaire, et sait quelles histoires fonctionnent vraiment pour une marque.
+Nous produisons des films de campagne, des clips musicaux, des films de mode, des documentaires de marque et des contenus pour les réseaux sociaux à Rio de Janeiro et dans tout le Brésil. Notre approche allie un instinct documentaire à un accès local, avec des personnes et des lieux de Rio, et des histoires qui vont au-delà de l'évidence. Notre cofondatrice Helene vient du journalisme et du documentaire, et sait quelles histoires fonctionnent vraiment pour une marque.
 
 Nous tournons en numérique, ou en pellicule quand le concept l'exige. La campagne SS26 de [Floyd]({{ '/fr/work/floyd/' | relative_url }}) a posé un échiquier sur la plage d'Ipanema et a été entièrement tournée en 16 mm. Pour [Nike × NOCTA]({{ '/fr/work/nike-nocta/' | relative_url }}), les images en 16 mm sont ensuite devenues une partie des visuels photo de la campagne.
 

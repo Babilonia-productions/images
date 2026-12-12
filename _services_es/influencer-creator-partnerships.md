@@ -40,7 +40,7 @@ La gente confía en las personas que sigue. Ayudamos a las marcas a encontrar cr
 ## La red
 ### Arraigados en la comunidad creativa de Río.
 
-Nuestro responsable de comunidad, Fabio Ventura, vive en Río desde hace 40 años y conoce a todo el mundo. Es él mismo un influencer local, y su red de talento, modelos, videógrafos y creadores es de donde sacamos nuestros castings y equipos. Nuestra productora Helene Doetsch aporta experiencia en marketing y relaciones públicas, así que cada colaboración se planifica como parte de tu marketing general.
+Nuestro responsable de comunidad, Fabio Ventura, vive en Río desde hace 40 años y conoce a todo el mundo. Es él mismo un influencer local, y su red de talento, modelos, videógrafos y creadores es de donde sacamos nuestros castings y equipos. Nuestra cofundadora Helene Doetsch aporta experiencia en marketing y relaciones públicas, así que cada colaboración se planifica como parte de tu marketing general.
 
 ## Contenido y activaciones
 ### Del feed al mundo real.

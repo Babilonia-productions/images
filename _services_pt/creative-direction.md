@@ -32,7 +32,7 @@ related_posts: [how-to-write-a-production-brief, the-power-of-authentic-storytel
 
 Toda boa campanha começa com uma decisão sobre o que vale a pena produzir. Ajudamos marcas e agências a tomar essa decisão: qual é a história, quem vai contá-la, onde ela acontece e como ela se parece, em filme, foto e redes sociais.
 
-A direção criativa é liderada por Helene Dotsch, produtora, diretora, ex-jornalista e documentarista, com experiência em marketing e relações públicas. Ela sabe o que faz uma boa história e quais histórias realmente funcionam para uma marca dentro do seu plano de marketing. Gostamos de ideias novas e não copiamos o trabalho dos outros, então somos a escolha certa se você quer contar uma história que ainda não foi contada.
+A direção criativa é liderada por Helene Dotsch, nossa cofundadora e diretora de produção, diretora, ex-jornalista e documentarista, com experiência em marketing e relações públicas. Ela sabe o que faz uma boa história e quais histórias realmente funcionam para uma marca dentro do seu plano de marketing. Gostamos de ideias novas e não copiamos o trabalho dos outros, então somos a escolha certa se você quer contar uma história que ainda não foi contada.
 
 ## Como Funciona
 ### Do Briefing ao Roteiro.

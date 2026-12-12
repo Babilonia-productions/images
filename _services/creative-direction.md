@@ -32,7 +32,7 @@ related_posts: [how-to-write-a-production-brief, the-power-of-authentic-storytel
 
 Every good campaign starts with a decision about what's worth making. We help brands and agencies make that decision: what the story is, who should carry it, where it lives and how it looks, across film, stills and social.
 
-Creative direction is led by Helene Doetsch, a producer, director and former journalist and documentary filmmaker with a background in marketing and PR. She knows what makes a good story, and which stories actually work for a brand inside its wider marketing plan. We like new ideas and we don't copy other people's work, so we're the right fit if you want to tell a story that hasn't been told yet.
+Creative direction is led by Helene Doetsch, our co-founder and head of production, a director and former journalist and documentary filmmaker with a background in marketing and PR. She knows what makes a good story, and which stories actually work for a brand inside its wider marketing plan. We like new ideas and we don't copy other people's work, so we're the right fit if you want to tell a story that hasn't been told yet.
 
 ## How It Works
 ### From Brief to Treatment.

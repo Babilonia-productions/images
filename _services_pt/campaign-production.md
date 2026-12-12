@@ -39,7 +39,7 @@ related_posts: [how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-product
 
 A Babilônia Productions é uma produtora com base no Rio de Janeiro. Produzimos campanhas de marca de ponta a ponta, do conceito, casting e locações à equipe, filmagem e entrega, para marcas e agências no Rio e em todos os 26 estados do Brasil.
 
-Criação e produção ficam na mesma equipe, então nada se perde entre o briefing e o arquivo final. Nossa produtora Helene Dotsch é ex-jornalista e documentarista, com experiência em marketing e assessoria de imprensa, então a história é construída em torno do que a sua marca precisa dizer. Gostamos de ideias novas e não copiamos o que já foi feito. A maioria das nossas campanhas entrega vídeo e foto juntos, com uma só equipe, em vez de duas contratações separadas.
+Criação e produção ficam na mesma equipe, então nada se perde entre o briefing e o arquivo final. Nossa cofundadora Helene Dotsch é ex-jornalista e documentarista, com experiência em marketing e assessoria de imprensa, então a história é construída em torno do que a sua marca precisa dizer. Gostamos de ideias novas e não copiamos o que já foi feito. A maioria das nossas campanhas entrega vídeo e foto juntos, com uma só equipe, em vez de duas contratações separadas.
 
 ## Como Funciona
 ### Do Primeiro E-mail à Entrega Final.
