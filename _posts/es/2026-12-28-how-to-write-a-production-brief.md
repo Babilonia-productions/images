@@ -5,12 +5,12 @@ permalink: /es/blog/how-to-write-a-production-brief/
 date: 2026-12-28 08:00:00 -0300
 author: helene
 description: "Qué incluir en un brief de producción para recibir rápido una cotización precisa: modelos, días, locaciones, objetos, equipo, entregables y el presupuesto que tienes en mente."
-excerpt: "No necesitas una presentación de 20 páginas para conseguir una cotización. Necesitas unas seis respuestas, y una de ellas es la cifra que preferirías no decir en voz alta."
+excerpt: "Para conseguir una cotización necesitas unas seis respuestas, y una de ellas es la cifra que preferirías no decir en voz alta."
 og_image: /assets/img/og/soli-sun.jpg
 og_image_alt: "Campaña de Soli&Sun, el bolso en un mercado callejero de Río"
 services: [campaign-production, photo-production, remote-production]
 ---
-No necesitas una presentación de 20 páginas para conseguir una buena cotización. Necesitas un puñado de respuestas, y una de ellas es la cifra que la mayoría preferiría no decir en voz alta.
+Una buena cotización requiere un puñado de respuestas, y una de ellas es la cifra que la mayoría preferiría no decir en voz alta.
 
 Esto es lo que realmente necesitamos, y así es como una idea sencilla se convierte en un plan de producción.
 

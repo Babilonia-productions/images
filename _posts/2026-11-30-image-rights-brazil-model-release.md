@@ -37,7 +37,7 @@ Usage terms are part of the deal with the talent, and TV really does make a diff
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Nike NOCTA campaign image of a model jumping over a Brazilian flag painted on a favela court, heading a football">
-  <figcaption>Nike × NOCTA, cast straight from the favela. Real people, so real releases.</figcaption>
+  <figcaption>Nike × NOCTA, cast straight from the favela, with a release for everyone on camera.</figcaption>
 </figure>
 
 ## What happens when a brand gets it wrong
@@ -48,7 +48,7 @@ Best case, you're asked to take the images down, which hurts enough mid-campaign
 
 This is the part foreign crews miss most. You can't just film anyone in public. Brazil is strict about image rights, so people who are recognizable on camera need to give their consent, and locations need the right clearances too.
 
-On a busy beach or in a favela, plan for it. Know which shots will have bystanders in them, and have someone on the ground whose job is getting consent and paperwork while you shoot. When we cast from communities, like we did for [Nike × NOCTA]({{ '/work/nike-nocta/' | relative_url }}), the releases are part of the casting, not an afterthought. We've written more about doing this respectfully in [Shooting in the Favela]({{ '/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
+On a busy beach or in a favela, plan for it. Know which shots will have bystanders in them, and have someone on the ground whose job is getting consent and paperwork while you shoot. When we cast from communities, like we did for [Nike × NOCTA]({{ '/work/nike-nocta/' | relative_url }}), the releases are part of the casting itself. We've written more about doing this respectfully in [Shooting in the Favela]({{ '/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
 
 ## Why we sort it out first
 

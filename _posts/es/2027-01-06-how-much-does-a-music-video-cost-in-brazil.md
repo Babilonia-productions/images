@@ -16,11 +16,11 @@ Así se reparten en la práctica los niveles de presupuesto, con el dólar a uno
 
 ## El mínimo: unos R$8.000
 
-Unos R$8.000 (aproximadamente $1.430) son el piso para algo suficientemente bueno. Cubre un buen videógrafo, una locación y algo de estilismo, y poco más. Puede funcionar, pero es limitado. No hay mucho margen para más locaciones, más personas o más luz.
+Unos R$8.000 (aproximadamente $1.430) son el piso para algo suficientemente bueno. Cubre un buen videógrafo, una locación y algo de estilismo, y poco más. Puede funcionar, pero es limitado. No hay mucho margen para sumar locaciones, personas o luz.
 
 ## El extremo bajo de lo bueno: de R$10.000 a R$12.000 por un día
 
-Lo ideal sería tener más, y de R$10.000 a R$12.000 (unos $1.800 a $2.100) por un día de trabajo es donde un videoclip empieza a tener algo de aire. Sigue siendo el extremo bajo, pero es un día de rodaje de verdad con un equipo como corresponde.
+Lo ideal sería tener más, y de R$10.000 a R$12.000 (unos $1.800 a $2.100) por un día de trabajo es donde un videoclip empieza a tener algo de aire. Sigue siendo el extremo bajo, y cubre un día de rodaje completo con un equipo como corresponde.
 
 ## Una producción completa: al menos $10.000
 
@@ -28,7 +28,7 @@ Aquí todo depende realmente de la visión creativa. Si quieres gente, varios d�
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/og/nike-nocta.jpg' | relative_url }}" alt="Key art de la campaña Nike NOCTA filmada en Río">
-  <figcaption>En Río, la gente real y los lugares reales sostienen buena parte del look, y ahí es donde el presupuesto rinde más.</figcaption>
+  <figcaption>En Río, la gente y los lugares de la ciudad sostienen buena parte del look, y ahí es donde el presupuesto rinde más.</figcaption>
 </figure>
 
 ## Qué hace subir la cifra

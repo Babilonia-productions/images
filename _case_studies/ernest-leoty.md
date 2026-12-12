@@ -63,9 +63,9 @@ credits:
 ---
 
 ## The Context
-### No Studio. No Set. Just Rio.
+### Grumari as the Set.
 
-For Ernest Leoty's SS26 campaign, the brief called for something a studio can't fake: real light, real texture, real landscape. Working with agency 2manyriders, Babilônia took on full production for a location-driven shoot built around Rio's raw materials, sun-bleached rock, tree cover, and open sky standing in for walls and backdrops. The location we chose made it ambitious: Grumari, a protected beach two hours outside the city, far from roads, crowds, and convenience.
+For Ernest Leoty's SS26 campaign, the brief asked for the light, texture and landscape of an actual coastline, something a studio can't fake. Working with agency 2manyriders, Babilônia took on full production for a location-driven shoot built around Rio's raw materials, sun-bleached rock, tree cover, and open sky standing in for walls and backdrops. The location we chose made it ambitious: Grumari, a protected beach two hours outside the city, far from roads, crowds, and convenience.
 
 ## The Approach
 ### Let Nature Do the Set Design.
@@ -77,4 +77,4 @@ Shooting that far off the grid meant production carried the weight: moving a ful
 ## The Outcome
 ### A Campaign Carried by Nature.
 
-The result is a piece driven entirely by its environment, imagery where the collection and the coastline feel inseparable, shot in a location most productions would never attempt to reach. For Ernest Leoty, it delivered a campaign with a sense of place that can't be replicated. For Babilônia, it's proof that the best set in Rio isn't in Rio at all, you just need a crew that knows how to get there.
+The result is a piece driven entirely by its environment, imagery where the collection and the coastline feel inseparable, shot in a location most productions would never attempt to reach. For Ernest Leoty, it delivered a campaign with a sense of place that can't be replicated. For Babilônia, it showed that some of the best sets in Rio are two hours outside the city, for a crew that knows how to get there.

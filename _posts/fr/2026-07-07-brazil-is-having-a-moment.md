@@ -9,15 +9,15 @@ services: [campaign-production, production-services-brazil]
 ---
 Le Brésil a le vent en poupe.
 
-Entre [la campagne estivale électrique de Rabanne à Rio](https://fashion.rabanne.com/en-us/pages/high-summer-2025-campaign) et [« Alto Astral » de Byredo](https://www.byredo.com/us_en/alto-astral-campaign), les marques internationales redécouvrent l'énergie colorée du pays, ses paysages luxuriants et sa joie de vivre inébranlable. La campagne de Byredo présentait le Brésil comme bien plus qu'une destination – c'est un état d'esprit. *Alto astral* signifie littéralement « bonne humeur », et cela résume ce qui attire ici les créatifs du monde entier : une culture où la nature, le rythme et l'émotion se mêlent sans effort.
+Entre [la campagne estivale électrique de Rabanne à Rio](https://fashion.rabanne.com/en-us/pages/high-summer-2025-campaign) et [« Alto Astral » de Byredo](https://www.byredo.com/us_en/alto-astral-campaign), les marques internationales redécouvrent l'énergie colorée du pays, ses paysages luxuriants et sa joie de vivre inébranlable. La campagne de Byredo présentait le Brésil comme un état d'esprit autant qu'une destination. *Alto astral* signifie littéralement « bonne humeur », et cela résume ce qui attire ici les créatifs du monde entier : une culture où la nature, le rythme et l'émotion se mêlent sans effort.
 
 ## Pourquoi le Brésil
 
-Le Brésil n'est pas seulement photogénique, il est vivant. De la samba et de la capoeira au funk né dans les favelas, des marchés de street food animés aux plages tropicales, c'est un pays où chaque plan a l'air sorti d'un film.
+Le Brésil est photogénique, et il se passe toujours quelque chose dans le cadre. De la samba et de la capoeira au funk né dans les favelas, des marchés de street food animés aux plages tropicales, c'est un pays où chaque plan a l'air sorti d'un film.
 
 Pour toutes ces raisons, le Brésil est en vogue auprès de tout le monde en ce moment. En 2025, le Brésil a accueilli [près de 9 millions de touristes internationaux](https://moodiedavittreport.com/brazil-welcomes-record-nine-million-international-tourist-arrivals-in-2025/), et le marché du luxe ne cesse de grimper : [Bain & Company et Vogue Brasil](https://www.bain.com/pt-br/insights/o-mercado-de-luxo-no-brasil/) estiment qu'il a atteint 98 milliards de R$ en 2024, en hausse de 12 % sur un an. Rien d'étonnant à ce que les marques de mode et de lifestyle se bousculent elles aussi pour y tourner.
 
-Les marques du monde entier tournent leurs campagnes globales dans des environnements variés, non seulement pour faire beau et fun, mais surtout pour raconter des histoires humaines. La culture expressive du Brésil aide à trouver des [récits authentiques](/fr/blog/the-power-of-authentic-storytelling/) à la portée universelle.
+Les marques du monde entier tournent leurs campagnes globales dans des environnements variés pour raconter des histoires humaines. La culture expressive du Brésil aide à trouver des [récits authentiques](/fr/blog/the-power-of-authentic-storytelling/) à la portée universelle.
 
 Tourner au Brésil est devenu une part du content marketing lui-même : une façon de donner vie à une émotion, une culture et un storytelling uniques pour un public mondial.
 
@@ -58,7 +58,7 @@ Une fois la logistique calée, définissez le cœur de votre campagne. Est-elle 
 
 ### 4. Constituez votre équipe
 
-Étape suivante : trouver des photographes, des vidéastes et des mannequins en phase avec votre concept, pas seulement dans le style mais aussi dans l'esprit. Regardez leur travail, leur audience et leur façon de collaborer. Les producteurs et agences locaux peuvent vous mettre en contact avec des professionnels de confiance ou des talents émergents qui font sensation sur Instagram.
+Étape suivante : trouver des photographes, des vidéastes et des mannequins en phase avec votre concept, dans l'esprit comme dans le style. Regardez leur travail, leur audience et leur façon de collaborer. Les producteurs et agences locaux peuvent vous mettre en contact avec des professionnels de confiance ou des talents émergents qui font sensation sur Instagram.
 
 Une fois l'équipe constituée, réservez vos vols et votre hébergement près de vos lieux de tournage. Prévoyez quelques jours pour vous installer, et un ou deux de plus pour découvrir le Brésil en voyageur : cela nourrit toujours l'énergie créative du tournage.
 
@@ -75,7 +75,7 @@ Produire au Brésil se passe bien une fois les bases comprises :
 - **Sûreté et sécurité :** pour les tournages dans les favelas ou dans les espaces urbains publics, coordonnez-vous avec votre coproducteur pour engager une sécurité locale et des médiateurs communautaires.
 - **Contrats :** une société de production brésilienne peut gérer les contrats, la paie et la conformité en matière de sécurité sociale.
 - **Terres autochtones :** elles exigent le consentement des communautés autochtones et de la [FUNAI](https://www.gov.br/funai/pt-br).
-- **Sensibilité culturelle :** travaillez avec des équipes locales, pas seulement pour la logistique, mais pour garantir l'authenticité et le respect de la diversité des cultures brésiliennes.
+- **Sensibilité culturelle :** travaillez avec des équipes locales pour la logistique, ainsi que pour l'authenticité et le respect de la diversité des cultures brésiliennes.
 
 ## Pourquoi travailler avec un partenaire local
 

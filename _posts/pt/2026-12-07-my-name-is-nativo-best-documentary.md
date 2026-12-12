@@ -8,7 +8,7 @@ og_image: /assets/img/og/default.jpg
 og_image_alt: "Babilônia Productions"
 lang: pt
 permalink: /pt/blog/my-name-is-nativo-best-documentary/
-services: [video-production, community-projects]
+services: [video-production, travel-hospitality, community-projects]
 ---
 Ontem à noite, nosso filme *My Name Is Nativo* venceu Melhor Documentário no São Paulo Film Festival!!! Eu não poderia estar mais orgulhosa da equipe inteira ❤️
 
@@ -54,7 +54,7 @@ Muito animada com essa fase e com as comemorações que vêm por aí ❤️ Esta
 
 ## Créditos
 
-**Roteiro e direção** [Helene Doetsch](https://www.instagram.com/lenitatropical/)
+**Roteiro e direção** [Helene Dotsch](https://www.instagram.com/lenitatropical/)
 
 **Com** [Fábio Ventura](https://www.instagram.com/999_nt/) e [Renan Ferreira Barboza](https://www.instagram.com/renann.dx/)
 
@@ -66,7 +66,7 @@ Muito animada com essa fase e com as comemorações que vêm por aí ❤️ Esta
 
 - **Produtor Executivo Principal:** [Gabriel Agranoff](https://www.instagram.com/gabrielagranoff/)
 - **Produtor Executivo da Produção de Linha:** [Vitor Nastari](https://www.instagram.com/v.nastari/)
-- **Diretoras de Produção:** [Ludmilla Cabral](https://www.instagram.com/aludcabral/) e [Helene Doetsch](https://www.instagram.com/lenitatropical/)
+- **Diretoras de Produção:** [Ludmilla Cabral](https://www.instagram.com/aludcabral/) e [Helene Dotsch](https://www.instagram.com/lenitatropical/)
 - **Assistente de Produção:** [Lucia Pilar Gonzalez](https://www.instagram.com/lulipilar/)
 
 **Fotografia**

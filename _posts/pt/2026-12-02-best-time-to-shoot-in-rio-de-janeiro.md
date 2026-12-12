@@ -45,7 +45,7 @@ Se você quer filmar o Carnaval, fale com a gente agora, não em janeiro.
 
 Depois do Carnaval, a cidade se acalma um pouco. As multidões diminuem e a luz continua incrível, o que faz desse período uma ótima janela se você quer o visual do Rio sem disputar espaço na areia.
 
-## De maio a outubro: mais fresco, não fechado
+## De maio a outubro: mais fresco, e ainda uma boa época para filmar
 
 O Rio não tem exatamente uma estação chuvosa. Mais ou menos de maio a outubro fica um pouco mais fresco e um pouco mais chuvoso, e é basicamente isso. Muitas filmagens funcionam bem nesses meses, e o nosso guia anterior sobre [como produzir uma campanha no Brasil]({{ '/pt/blog/brazil-is-having-a-moment/' | relative_url }}) mostra como as estações se comportam no resto do país.
 

@@ -10,7 +10,7 @@ lang: fr
 permalink: /fr/blog/how-much-does-it-cost-to-shoot-in-brazil/
 services: [campaign-production, production-services-brazil]
 ---
-La question qu'on nous pose le plus ne porte ni sur les autorisations, ni sur la sécurité, ni sur la météo. C'est « combien ? », et elle arrive généralement avec un chiffre déjà en tête, décidé avant même que quiconque au Brésil ait été consulté.
+La question qu'on nous pose le plus, c'est « combien ? », et elle arrive généralement avec un chiffre déjà en tête, décidé avant même que quiconque au Brésil ait été consulté.
 
 Voici des chiffres réels, et ce qu'il y a derrière.
 
@@ -49,9 +49,9 @@ Les trois postes que les clients oublient le plus souvent de budgéter sont le c
 
 ## Pourquoi le Brésil coûte plus cher que prévu
 
-Bien faire les choses a un prix. Une production étrangère qui tourne au Brésil doit passer par une société de production brésilienne enregistrée auprès de l'ANCINE, l'agence nationale du cinéma. La ville de Rio exige une autorisation pour filmer dans tout lieu public, ce qui prend 7 à 15 jours ouvrés. Chaque personne reconnaissable à l'image doit signer une autorisation de droit à l'image qui précise où et pendant combien de temps son visage sera utilisé. Rien de tout cela n'est facultatif, et rien n'est gratuit. C'est aussi ce qui permet de publier votre campagne en toute sécurité.
+Bien faire les choses a un prix. Une production étrangère qui tourne au Brésil doit passer par une société de production brésilienne enregistrée auprès de l'ANCINE, l'agence nationale du cinéma. La ville de Rio exige une autorisation pour filmer dans tout lieu public, ce qui prend 7 à 15 jours ouvrés. Chaque personne reconnaissable à l'image doit signer une autorisation de droit à l'image qui précise où et pendant combien de temps son visage sera utilisé. Tout cela est obligatoire et tout cela a un coût, et c'est aussi ce qui permet de publier votre campagne en toute sécurité.
 
-Un bon matériel est un investissement partout. Pour chaque projet, nous louons caméra, lumière et machinerie auprès de loueurs à Rio, pour que vous ayez le bon kit plutôt que ce que nous aurions sous la main. Un équipement de qualité coûte cher où que vous tourniez, et le Brésil ne fait pas exception.
+Un bon matériel est un investissement partout. Pour chaque projet, nous louons caméra, lumière et machinerie auprès de loueurs à Rio, pour que le kit soit choisi en fonction de votre tournage. Un équipement de qualité coûte cher où que vous tourniez, et le Brésil ne fait pas exception.
 
 Et nous payons les gens correctement. Les mannequins et les talents au Brésil ont des tarifs professionnels, et les équipes méritent une rémunération juste. Sous-payer les gens n'est pas éthique, alors nous ne construisons pas nos budgets de cette façon.
 

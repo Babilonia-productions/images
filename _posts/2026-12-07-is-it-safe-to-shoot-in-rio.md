@@ -16,7 +16,7 @@ That story isn't unusual, and it's the clearest way we know to answer the questi
 
 Sometimes it's worth paying the $50 to get people you can trust. A driver we know, a lockable car, a local who walks with you into a neighborhood. Next to the value of a camera package, or a shoot day lost, that's nothing.
 
-We've built up trusted people in every place we work, so nobody gets lost and nobody walks into a sensitive area without security alongside them. And because we know the city, we know where problems tend to come up and where they don't.
+We've built up trusted people in every place we work, so the crew always knows where it is and only goes into a sensitive area with security alongside. And because we know the city, we know where problems tend to come up and where they don't.
 
 ## Our routine on a shoot day
 

@@ -4,7 +4,7 @@ short_title: "Produção de Moda"
 seo_title: "Produção de Moda e Ensaios no Rio de Janeiro | Babilônia"
 description: "Produção de campanhas, lookbooks e e-commerce de moda no Rio de Janeiro para marcas globais: casting, locações, styling e equipe, de Ipanema às lajes da favela."
 tag: "SERVIÇO · MODA"
-subtitle: "O Rio de verdade como cenário. Sem estúdio."
+subtitle: "As ruas, as praias e as lajes do Rio como cenário."
 card_text: "Campanhas, fashion films, lookbooks e e-commerce para marcas da DSQUARED2 a labels independentes, em locações reais do Rio."
 order: 3
 related: [dsquared2, magali-pascal, casa-rosa, ernest-leoty]
@@ -45,11 +45,11 @@ O Rio dá a uma campanha de moda o que um estúdio não dá: pedra queimada de s
 Além de campanhas, produzimos lookbooks, fotos para e-commerce, conteúdo de bastidores e, para marcas brasileiras, cobertura de desfiles e backstage.
 
 ## A Equipe ao Seu Redor
-### O Criativo Certo, Não o de Sempre.
+### O Criativo Certo para Cada Projeto.
 
 Temos stylists, cabeleireiros e maquiadores, fotógrafos e videomakers com quem trabalhamos com frequência. Mas cada criativo enxerga o mundo do seu jeito, então não usamos sempre os mesmos nomes. Olhamos o seu estilo, o que o projeto precisa e o seu orçamento, e encontramos quem combina melhor.
 
-Entre os parceiros frequentes estão o stylist Gabriel Menezes, o cabeleireiro Igor Oliveira e os fotógrafos Victor Pollock e [Rafael Moura](https://www.instagram.com/rafael_moura/){:target="_blank" rel="noopener noreferrer"}. No vídeo, muitas vezes é a nossa Helene Doetsch atrás da câmera.
+Entre os parceiros frequentes estão o stylist Gabriel Menezes, o cabeleireiro Igor Oliveira e os fotógrafos Victor Pollock e [Rafael Moura](https://www.instagram.com/rafael_moura/){:target="_blank" rel="noopener noreferrer"}. No vídeo, muitas vezes é a nossa Helene Dotsch atrás da câmera.
 
 ## Por Que o Rio
 ### A Cidade Faz o Styling.

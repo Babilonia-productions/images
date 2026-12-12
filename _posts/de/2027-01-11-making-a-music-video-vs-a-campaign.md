@@ -1,5 +1,5 @@
 ---
-title: "Ein Musikvideo in Rio drehen: Warum es nicht einfach eine Kampagne mit Song ist"
+title: "Ein Musikvideo in Rio drehen: Was es von einer Kampagne unterscheidet"
 lang: de
 permalink: /de/blog/making-a-music-video-vs-a-campaign/
 date: 2027-01-11 08:00:00 -0300
@@ -10,7 +10,7 @@ og_image: /assets/img/og/nike-nocta.jpg
 og_image_alt: "Key Art der Nike-NOCTA-Kampagne, aufgenommen in Rio"
 services: [music-video-production]
 ---
-Wir produzieren Kampagnen und Musikvideos mit vielen derselben Leute, demselben Equipment und in derselben Stadt. Trotzdem sind es sehr unterschiedliche Jobs, und es hilft, den Grund zu kennen, bevor Sie mit der Planung beginnen.
+Wir produzieren Kampagnen und Musikvideos in derselben Stadt, oft mit demselben Team und Equipment. Trotzdem sind es sehr unterschiedliche Jobs, und es hilft, den Grund zu kennen, bevor Sie mit der Planung beginnen.
 
 ## Es geht um die Künstler
 
@@ -20,13 +20,13 @@ Manche Themen brauchen mehr Fingerspitzengefühl, als ein Produktdreh es je verl
 
 ## Alle müssen sich über die Kunst einig sein
 
-Bei einer Kampagne gibt es ein Briefing und ein Markenteam. Bei einem Musikvideo gibt es die Künstlerin oder den Künstler, oft eine Regie, die sie vertritt, und manchmal ein Label. Unsere Aufgabe ist es, mit allen dreien so zu arbeiten, dass am Ende ein Video steht, das die Kunst repräsentiert, nicht nur ein hübscher Dreh.
+Bei einer Kampagne gibt es ein Briefing und ein Markenteam. Bei einem Musikvideo gibt es die Künstlerin oder den Künstler, oft eine Regie, die sie vertritt, und manchmal ein Label. Unsere Aufgabe ist es, mit allen dreien so zu arbeiten, dass am Ende ein Video steht, das die Kunst repräsentiert.
 
 ## Styling immer, Art Direction meistens
 
 Bei einem Musikvideo haben wir immer einen Stylisten dabei, weil das einen riesigen Teil des Ergebnisses ausmacht. Und meistens holen wir einen Art Director dazu.
 
-Das ist einer der deutlichsten Unterschiede zu unseren Kampagnen. Bei einer Kampagne verzichten wir oft auf den Art Director, weil die lokale Umgebung den Look tragen soll: die echte Straße, der echte Strand, die echte Laje. Ein Musikvideo braucht fast immer jemanden, der über die Kunst nachdenkt.
+Das ist einer der deutlichsten Unterschiede zu unseren Kampagnen. Bei einer Kampagne verzichten wir oft auf den Art Director, weil die lokale Umgebung den Look tragen soll: die Straße, der Strand, die Laje. Ein Musikvideo braucht fast immer jemanden, der über die Kunst nachdenkt.
 
 ## Ton ist einfacher
 

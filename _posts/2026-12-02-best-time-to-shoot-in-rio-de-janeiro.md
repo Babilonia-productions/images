@@ -43,7 +43,7 @@ If you want to shoot Carnival, talk to us now rather than in January.
 
 After Carnival, the city calms down a little. The crowds thin out and the light is still amazing, which makes this a great window if you want Rio's look without fighting for space on the sand.
 
-## May to October: cooler, not closed
+## May to October: cooler, and still a good time to shoot
 
 Rio doesn't really have a rainy season. From around May to October it's a bit cooler and a bit rainier, and that's about it. Plenty of shoots work well in these months, and our earlier guide on [shooting in Brazil]({{ '/blog/brazil-is-having-a-moment/' | relative_url }}) covers how the seasons play out across the rest of the country.
 

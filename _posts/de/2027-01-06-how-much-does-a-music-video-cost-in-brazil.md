@@ -20,7 +20,7 @@ Etwa R$8.000 (rund 1.430 $) sind die Untergrenze für etwas, das gut genug ist. 
 
 ## Das untere Ende von gut: R$10.000 bis R$12.000 für einen Tag
 
-Idealerweise haben Sie mehr, und mit R$10.000 bis R$12.000 (etwa 1.800 bis 2.100 $) für einen Arbeitstag bekommt ein Musikvideo etwas Luft zum Atmen. Das ist immer noch das untere Ende, aber es ist ein echter Drehtag mit einem richtigen Team.
+Idealerweise haben Sie mehr, und mit R$10.000 bis R$12.000 (etwa 1.800 bis 2.100 $) für einen Arbeitstag bekommt ein Musikvideo etwas Luft zum Atmen. Das ist immer noch das untere Ende, und es deckt einen vollen Drehtag mit einem richtigen Team ab.
 
 ## Eine komplette Produktion: mindestens 10.000 $
 
@@ -28,7 +28,7 @@ Hier kommt es wirklich auf die kreative Vision an. Wenn Sie Menschen im Video ha
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/og/nike-nocta.jpg' | relative_url }}" alt="Key Art der Nike-NOCTA-Kampagne, aufgenommen in Rio">
-  <figcaption>Echte Menschen und echte Orte tragen in Rio einen großen Teil des Looks, und genau da reicht ein Budget weiter.</figcaption>
+  <figcaption>Die Menschen und Orte der Stadt tragen in Rio einen großen Teil des Looks, und genau da reicht ein Budget weiter.</figcaption>
 </figure>
 
 ## Was die Zahl nach oben treibt

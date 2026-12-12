@@ -209,7 +209,8 @@
       {%- if post_author %}
       "author": {
         "@type": "Person",
-        "name": {{ post_author.name | jsonify }},
+        {%- assign post_author_name_key = "name_" | append: lang %}
+        "name": {{ post_author[post_author_name_key] | default: post_author.name | jsonify }},
         {%- assign post_author_role_key = "role_" | append: lang %}
         "jobTitle": {{ post_author[post_author_role_key] | default: post_author.role_en | jsonify }},
         "worksFor": { "@id": {{ org_id | jsonify }} }

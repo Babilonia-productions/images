@@ -57,7 +57,7 @@ credits:
   - role: "Produção"
     name: "Babilônia Productions"
   - role: "Produção Executiva"
-    name: "Helene Doetsch"
+    name: "Helene Dotsch"
   - role: "Produtora"
     name: "Lucia Pilar"
   - role: "Direção"
@@ -85,28 +85,28 @@ credits:
 ## O Contexto
 ### Qual Jogo? Os Dois.
 
-Futebol americano ou futebol. Para uma coleção NFL × Flamengo, era a pergunta que todo carioca já estava fazendo — metade piada, metade teste de lealdade de verdade — e responder a ela era o briefing. Não resolver a disputa. Responder: os dois.
+Futebol americano ou futebol. Para uma coleção NFL × Flamengo, era a pergunta que todo carioca já estava fazendo — metade piada, metade teste de lealdade de verdade. A resposta do briefing foi: os dois.
 
 O desafio veio junto. Sete dias entre a primeira conversa e a câmera rodando, com o conceito, o casting, as locações e todo o cronograma dentro dessa janela — o tempo que a maioria das produções desse porte gasta só na pré-produção. Ou seja: a ideia precisava estar certa de primeira, porque não havia segunda.
 
 ## A Abordagem
-### O Rio de Verdade, Não um Cenário.
+### Pelas Ruas da Cidade.
 
-Com o diretor Roger Castillo e o DOP Fernando Duarte, levamos a coleção para a cidade em vez de construir uma versão da cidade dentro de um estúdio. Um rooftop acima do morro. Uma quadra de favela. Pontos que qualquer um daqui reconhece de primeira. Ipanema no seu registro mais inconfundível.
+Com o diretor Roger Castillo e o DOP Fernando Duarte, levamos a coleção para a cidade. Um rooftop acima do morro. Uma quadra de favela. Pontos que qualquer um daqui reconhece de primeira. Ipanema no seu registro mais inconfundível.
 
-Seis rostos vestindo as peças, e a vida cotidiana passando atrás de cada quadro — nenhuma rua fechada, nenhum figurante vestido, nenhuma tentativa de arrumar o Rio para virar fundo. A cidade continua sendo ela mesma, e a coleção tem que se sustentar dentro disso.
+Seis rostos vestindo as peças, e a vida cotidiana passando atrás de cada quadro. Deixamos as ruas abertas e as pessoas nelas como estavam, então a coleção tem que se sustentar dentro da cidade como ela é.
 
 O acabamento se mantém premium e minimalista em cima de tudo isso: alta moda contra a vida real, com espaço para as peças enquanto a rua segue andando. Esse contraste é o ponto, e um estúdio teria achatado tudo.
 
-Nesse cronograma, só se sustenta em casa. Saber qual rooftop entrega o frame, a quem pedir acesso numa quadra, como a praia rende em cada horário e quanto tempo o deslocamento entre dois pontos realmente leva — não o que o mapa promete — é o que faz um dia tão cheio continuar sendo um dia, e não uma semana.
+Nesse cronograma, só se sustenta em casa. Saber qual rooftop entrega o frame, a quem pedir acesso numa quadra, como a praia rende em cada horário e quanto tempo o deslocamento entre dois pontos realmente leva, diga o mapa o que disser: é esse conhecimento que impediu um dia tão cheio de virar uma semana.
 
-No meio de tudo, o almoço: churrasco de verdade, a equipe inteira em volta. Não é o tipo de detalhe que normalmente entra num estudo de caso, mas faz parte de como o dia se sustentou. Produção rápida desanda quando as pessoas estão na reserva. Essa não desandou.
+No meio de tudo, o almoço: churrasco de verdade, a equipe inteira em volta. A gente normalmente não colocaria o almoço num estudo de caso, mas ele faz parte de verdade de como o dia se sustentou: produção rápida desanda quando as pessoas estão na reserva, e essa equipe se manteve bem alimentada.
 
 O que a gente não tinha previsto foi as peças pararem a rua. Vermelho e preto no Rio em plena hora útil, todo mundo virando para olhar em cada locação, gente chegando perto para perguntar onde comprava — semanas antes de a coleção lançar. Quando estranhos querem tirar a peça das costas do modelo, a campanha já está funcionando.
 
 ## O Resultado
 ### Os Dois Jogos, Uma Cidade.
 
-Sete dias da ideia à produção, e nada no resultado final que entregue isso: duas das identidades mais reconhecíveis do esporte dividindo as mesmas ruas, a mesma luz, os mesmos seis rostos. Enraizada no Rio, não montada nele.
+Sete dias da ideia à produção, e nada no resultado final que entregue isso: duas das identidades mais reconhecíveis do esporte dividindo seis rostos, uma luz e as ruas do Rio.
 
 E a pergunta ganha resposta no último plano, quando todo mundo entra em campo junto. Qual jogo? Os dois.

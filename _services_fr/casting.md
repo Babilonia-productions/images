@@ -17,7 +17,7 @@ handles:
   - "Casting à Rio et dans tout le pays"
 faq:
   - q: "Pouvez-vous faire du casting sauvage dans les favelas de Rio ?"
-    a: "Oui. Pour Nike × NOCTA, nous avons fait le casting directement dans la favela, sans agences ni composites. Ce type de repérage ne fonctionne qu'avec la confiance, et nous venons du quartier."
+    a: "Oui. Pour Nike × NOCTA, nous avons fait le casting directement dans la favela. Ce type de repérage ne fonctionne qu'avec la confiance, et nous venons du quartier."
   - q: "Pouvez-vous faire du casting en dehors de Rio de Janeiro ?"
     a: "Oui. Nous faisons du casting à Rio de Janeiro et dans tout le pays."
   - q: "En combien de temps pouvez-vous boucler un casting ?"
@@ -33,7 +33,7 @@ related_posts: [how-to-cast-real-people-in-brazil, image-rights-brazil-model-rel
 
 Nous castons des talents pour des campagnes, des films et des shootings à Rio de Janeiro et dans tout le Brésil, des mannequins d'agence aux vraies personnes trouvées dans la rue, sur les terrains de sport et dans les communautés. L'essentiel passe par Fabio, qui vit à Rio depuis 40 ans et dont le réseau de talents, de mannequins et de créateurs est celui dans lequel nous puisons.
 
-Pour [Nike × NOCTA]({{ '/fr/work/nike-nocta/' | relative_url }}), le casting s'est fait directement dans la favela : pas d'agences, pas de composites, des visages trouvés grâce à la communauté elle-même. Pour [la capsule NFL × Flamengo de ProStandard]({{ '/fr/work/prostandard-flamengo/' | relative_url }}), six visages du vrai Rio ont été castés et filmés sept jours après la première conversation.
+Pour [Nike × NOCTA]({{ '/fr/work/nike-nocta/' | relative_url }}), nous avons fait le casting directement dans la favela et trouvé les visages grâce à la communauté elle-même. Pour [la capsule NFL × Flamengo de ProStandard]({{ '/fr/work/prostandard-flamengo/' | relative_url }}), six visages du vrai Rio ont été castés et filmés sept jours après la première conversation.
 
 ## Notre façon de caster
 ### Appel ouvert, visages connus ou grandes agences.

@@ -10,7 +10,7 @@ og_image: /assets/img/og/prostandard-flamengo.jpg
 og_image_alt: "Todo el elenco de ProStandard NFL × Flamengo en la orilla de Río, bajo las palmeras"
 services: [production-services-brazil, location-scouting]
 ---
-Sí. La ciudad de Río exige un permiso para filmar en cualquier espacio público. La mejor noticia es que aquí los permisos rara vez son difíciles de conseguir. Según nuestra experiencia, nunca es realmente una cuestión de dificultad. Es una cuestión de tiempo y de costo.
+Sí. La ciudad de Río exige un permiso para filmar en cualquier espacio público. La mejor noticia es que aquí los permisos rara vez son difíciles de conseguir. Según nuestra experiencia, lo que de verdad cuenta es el tiempo y el costo.
 
 ## La regla oficial
 
@@ -25,13 +25,13 @@ Así que, si tu rodaje incluye una playa pública o una calle, como la mayoría 
 
 ## Favelas: la asociación de vecinos
 
-Rodar en una favela funciona de otra manera. Necesitas el permiso de la asociación de vecinos local, y eso es una relación, no un formulario. Te ayudamos con eso, y es una razón más para nunca filmar en una favela sin alguien de ahí que conozca a las personas involucradas.
+Rodar en una favela funciona de otra manera. Necesitas el permiso de la asociación de vecinos local, y ese permiso nace de una relación con la comunidad. Te ayudamos con eso, y es una razón más para nunca filmar en una favela sin alguien de ahí que conozca a las personas involucradas.
 
 ## Museos, jardines y otras instituciones
 
 Los museos, el Jardim Botânico y otras instituciones tienen cada uno su propio proceso. Vamos directamente a cada uno, porque sabemos con quién hablar, y eso ahorra muchas idas y vueltas.
 
-Fuera de Río pasa lo mismo. En São Paulo, por ejemplo, el Parque Ibirapuera no es difícil de conseguir, solo es caro. Eso resume bastante bien los permisos en Brasil.
+Fuera de Río pasa lo mismo. En São Paulo, por ejemplo, el Parque Ibirapuera es fácil de conseguir, solo que caro. Eso resume bastante bien los permisos en Brasil.
 
 ## Cuánto cuesta y cuánto tarda
 

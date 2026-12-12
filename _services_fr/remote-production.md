@@ -4,7 +4,7 @@ short_title: "Production à distance"
 seo_title: "Production à distance au Brésil | Babilônia Productions"
 description: "Tournez votre campagne au Brésil sans faire voyager d'équipe : nous castons, repérons, stylisons et tournons à Rio, vous dirigez à distance. Photo et vidéo, une seule équipe."
 tag: "SERVICE · PRODUCTION À DISTANCE"
-subtitle: "Votre campagne à Rio. Zéro vol."
+subtitle: "Votre campagne tournée à Rio, sans prendre l'avion."
 card_text: "Dirigez depuis n'importe où, ou envoyez-nous simplement le produit. Notre équipe caste, repère, stylise et tourne sur le terrain au Brésil."
 order: 8
 related: [soli-sun]
@@ -31,7 +31,7 @@ faq:
 related_posts: [remote-production-in-brazil, how-to-write-a-production-brief, bringing-camera-gear-to-brazil]
 ---
 ## Le service
-### Toute l'ambition. Aucun vol.
+### Tout le tournage, dirigé depuis chez vous.
 
 La production à distance permet à une marque de tourner au Brésil sans faire traverser l'Atlantique à une équipe. Vous dirigez où que vous soyez, et notre équipe gère sur le terrain chaque élément en mouvement : le casting, les lieux, le stylisme, l'équipe et le tournage lui-même.
 
@@ -43,6 +43,6 @@ La plupart des clients n'ont pas besoin de suivre le tournage en direct, mais il
 Certaines missions à distance se résument à nous envoyer le produit. LOX, Hidratei et Cantao, ainsi que plusieurs marques plus modestes, nous ont envoyé leurs produits à photographier à Rio, sans personne de la marque sur le plateau.
 
 ## La preuve
-### Un sac. Une ville. Zéro vol.
+### Un sac, shooté à Rio depuis l'Europe.
 
 [Soli&Sun]({{ '/fr/work/soli-sun/' | relative_url }}), qui pilotait tout depuis l'Europe, avait besoin de tourner sa campagne à Rio sans que personne ne prenne l'avion. Avec Seasky Productions comme producteur exécutif, nous avons pris en charge le volet brésilien : casting, lieux, stylisme et équipe, tout en interne. La photo et la vidéo sont issues d'une seule production, exécutée conformément au brief à des milliers de kilomètres de distance.

@@ -75,7 +75,7 @@ Une communauté plus petite où nous avons tourné, et un bon exemple de tout ce
 
 ## Comment choisir
 
-Partez de l'émotion, pas de la carte postale. Si le brief dit « liberté », regardez Grumari. S'il dit « chaleur et tension », pensez aux favelas de nuit. S'il dit « vraie vie », allez dans une foire gastronomique de Botafogo. Décrivez-nous l'ambiance et nous vous enverrons des options, en photos, en vidéo ou en direct lors d'un appel depuis le lieu.
+Partez de l'émotion que vous recherchez. Si le brief dit « liberté », regardez Grumari. S'il dit « chaleur et tension », pensez aux favelas de nuit. S'il dit « vraie vie », allez dans une foire gastronomique de Botafogo. Décrivez-nous l'ambiance et nous vous enverrons des options, en photos, en vidéo ou en direct lors d'un appel depuis le lieu.
 
 Et si vous voulez aussi les classiques, rien de plus simple. Ipanema, Copacabana et le Pão de Açúcar sont toujours là.
 

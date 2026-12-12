@@ -10,7 +10,7 @@ lang: pt
 permalink: /pt/blog/how-much-does-it-cost-to-shoot-in-brazil/
 services: [campaign-production, production-services-brazil]
 ---
-A pergunta que mais recebemos não é sobre autorizações, segurança ou clima. É "quanto custa?", e ela geralmente chega com um número já definido, decidido antes de alguém no Brasil ser consultado.
+A pergunta que mais recebemos é "quanto custa?", e ela geralmente chega com um número já definido, decidido antes de alguém no Brasil ser consultado.
 
 Aqui vão números reais, e o que está por trás deles.
 
@@ -49,9 +49,9 @@ As três coisas que os clientes mais esquecem de orçar são catering, transport
 
 ## Por que o Brasil custa mais do que você espera
 
-Fazer do jeito certo tem um preço. Uma produção estrangeira filmando no Brasil precisa estar sob responsabilidade de uma produtora brasileira registrada na ANCINE. A prefeitura do Rio exige autorização para filmar em qualquer espaço público, e isso leva de 7 a 15 dias úteis. Toda pessoa reconhecível na câmera precisa de um termo de uso de imagem que diga onde e por quanto tempo o rosto dela vai ser usado. Nada disso é opcional, e nada disso é de graça. É também o que torna a sua campanha segura para publicar.
+Fazer do jeito certo tem um preço. Uma produção estrangeira filmando no Brasil precisa estar sob responsabilidade de uma produtora brasileira registrada na ANCINE. A prefeitura do Rio exige autorização para filmar em qualquer espaço público, e isso leva de 7 a 15 dias úteis. Toda pessoa reconhecível na câmera precisa de um termo de uso de imagem que diga onde e por quanto tempo o rosto dela vai ser usado. Tudo isso é obrigatório e tem custo, e é também o que torna a sua campanha segura para publicar.
 
-Bons equipamentos são um investimento em qualquer lugar. Alugamos câmera, luz e maquinária em locadoras do Rio para cada trabalho, para que você tenha o kit certo, e não o que por acaso a gente tem. Equipamento de qualidade custa caro onde quer que você filme, e o Brasil não é exceção.
+Bons equipamentos são um investimento em qualquer lugar. Alugamos câmera, luz e maquinária em locadoras do Rio para cada trabalho, para que o kit seja escolhido para a sua filmagem. Equipamento de qualidade custa caro onde quer que você filme, e o Brasil não é exceção.
 
 E pagamos as pessoas direito. Modelos e talentos no Brasil têm cachês profissionais, e a equipe merece uma remuneração justa. Não é ético pagar mal as pessoas, então não montamos orçamentos assim.
 

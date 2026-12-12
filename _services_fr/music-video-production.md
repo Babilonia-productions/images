@@ -4,7 +4,7 @@ short_title: "Production de clips"
 seo_title: "Production de clips musicaux à Rio de Janeiro | Babilônia"
 description: "Production de clips musicaux à Rio de Janeiro et dans tout le Brésil pour artistes, réalisateurs et labels : concept, stylisme, direction artistique, danseurs, lieux et équipe."
 tag: "SERVICE · CLIP MUSICAL"
-subtitle: "Pensé autour de l'artiste, pas d'un modèle tout fait."
+subtitle: "Pensé autour de l'artiste."
 card_text: "Des clips musicaux pour artistes, réalisateurs et labels, du tournage sur un seul lieu aux productions de plusieurs jours à travers Rio."
 order: 5.5
 related: [nike-nocta, floyd]

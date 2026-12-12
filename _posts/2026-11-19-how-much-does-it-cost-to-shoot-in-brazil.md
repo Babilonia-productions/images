@@ -8,7 +8,7 @@ og_image: /assets/img/og/prostandard-flamengo.jpg
 og_image_alt: "The full ProStandard NFL × Flamengo cast on the Rio beachfront under the palms"
 services: [campaign-production, production-services-brazil]
 ---
-The question we get most isn't about permits, safety or the weather. It's "how much?", and it usually arrives with a number already attached, one that was decided before anyone in Brazil was asked.
+The question we get most is "how much?", and it usually arrives with a number already attached, one that was decided before anyone in Brazil was asked.
 
 Here are real numbers, and what sits behind them.
 
@@ -47,9 +47,9 @@ The three things clients forget to budget for most often are catering, transport
 
 ## Why Brazil costs more than you expect
 
-Doing it properly has a price. A foreign production filming in Brazil has to run under a Brazilian production company registered with ANCINE, the national film agency. The city of Rio requires a permit to film in any public location, and that takes 7 to 15 working days. Every recognizable person on camera needs an image release that spells out where and for how long their face will be used. None of this is optional, and none of it is free. It's also what makes your campaign safe to publish.
+Doing it properly has a price. A foreign production filming in Brazil has to run under a Brazilian production company registered with ANCINE, the national film agency. The city of Rio requires a permit to film in any public location, and that takes 7 to 15 working days. Every recognizable person on camera needs an image release that spells out where and for how long their face will be used. All of it is required and all of it costs money, and it's also what makes your campaign safe to publish.
 
-Good gear is an investment everywhere. We rent camera, lighting and grip from rental houses in Rio for each job, so you get the right kit rather than whatever we happen to own. Quality equipment costs real money wherever you shoot, and Brazil is no exception.
+Good gear is an investment everywhere. We rent camera, lighting and grip from rental houses in Rio for each job, so the kit is chosen for your shoot. Quality equipment costs real money wherever you shoot, and Brazil is no exception.
 
 And we pay people properly. Models and talent in Brazil have professional rates, and crew deserve fair pay. It's not ethical to underpay people, so we don't build budgets that way.
 

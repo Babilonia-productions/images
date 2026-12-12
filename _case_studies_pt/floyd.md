@@ -31,7 +31,7 @@ credits:
   - role: "Produção"
     name: "Babilônia Productions"
   - role: "Produtores"
-    name: "Helene Doetsch & Fabio Ventura"
+    name: "Helene Dotsch & Fabio Ventura"
   - role: "Assistente de Produção"
     name: "Lucia Pilar"
   - role: "Edição & Cor"
@@ -62,7 +62,7 @@ Quando a agência parisiense 2manyriders precisou de uma parceira de produção 
 
 O conceito era simples e irresistível: pegar o espírito ensolarado da Ipanema dos anos 80, as cores, a confiança, a leveza, e filtrá-lo por uma lente contemporânea. No centro de tudo, a mala, atravessando a areia como se sempre tivesse pertencido àquele lugar.
 
-Filmar em 16mm deu à campanha sua textura, grão, calor e aquele brilho analógico inconfundível que nenhum preset consegue imitar. Trabalhar enxuto significou trabalhar de forma inteligente: luz natural, locações reais e uma equipe que se movia como quem é de casa, porque era. A praia não era cenário, era personagem.
+Filmar em 16mm deu à campanha sua textura, grão, calor e aquele brilho analógico inconfundível que nenhum preset consegue imitar. Trabalhamos com uma equipe enxuta e local, luz natural e locações que conhecemos bem, e a própria Ipanema virou parte da história.
 
 A entrega completa: três filmes principais, três reels adicionais e um conjunto de 25 fotografias, um ecossistema de conteúdo completo, feito para o lançamento da campanha e para a narrativa social-first.
 

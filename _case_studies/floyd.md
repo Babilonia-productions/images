@@ -62,7 +62,7 @@ When Paris-based agency 2manyriders needed a production partner on the ground in
 
 The concept was simple and irresistible: take the sun-soaked spirit of 80s Ipanema, the colors, the confidence, the ease, and filter it through a contemporary lens. At the center of it all, the suitcase, carried across the sand like it belonged there all along.
 
-Shooting on 16mm gave the campaign its texture, grain, warmth, and that unmistakable analog glow that no preset can fake. Working lean meant working smart: natural light, real locations, and a crew that moved like locals because they were. The beach wasn't a backdrop, it was a character.
+Shooting on 16mm gave the campaign its texture, grain, warmth, and that unmistakable analog glow that no preset can fake. We worked lean, with natural light, locations we know well and a crew of locals, and Ipanema itself became part of the story.
 
 The full delivery: three hero films, three additional reels, and a set of 25 photographs, a complete content ecosystem built for campaign rollout and social-first storytelling.
 

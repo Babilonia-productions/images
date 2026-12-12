@@ -4,7 +4,7 @@ short_title: "Producción de moda"
 seo_title: "Producción de sesiones de moda en Río de Janeiro | Babilônia"
 description: "Producción de campañas de moda, lookbooks y e-commerce en Río de Janeiro para marcas globales: casting, locaciones, estilismo y equipo, de Ipanema a las favelas."
 tag: "SERVICIO · MODA"
-subtitle: "El Río real como set. Sin necesidad de estudio."
+subtitle: "Las calles, playas y azoteas de Río como set."
 card_text: "Campañas, fashion films, lookbooks y e-commerce para marcas desde DSQUARED2 hasta firmas independientes, rodados en locaciones reales de Río."
 order: 3
 related: [dsquared2, magali-pascal, casa-rosa, ernest-leoty]
@@ -42,7 +42,7 @@ Río le da a una campaña de moda lo que un estudio no puede: roca blanqueada po
 Más allá de las campañas, producimos lookbooks, sesiones para e-commerce y contenido de detrás de cámaras.
 
 ## El equipo a tu alrededor
-### El creativo adecuado, no el de siempre.
+### El creativo adecuado para cada proyecto.
 
 Tenemos estilistas, peluqueros y maquilladores, fotógrafos y videógrafos con los que trabajamos habitualmente. Pero cada creativo ve el mundo a su manera, así que no recurrimos siempre a los mismos nombres. Miramos tu estilo, lo que necesita el proyecto y tu presupuesto, y encontramos a quien mejor encaja.
 

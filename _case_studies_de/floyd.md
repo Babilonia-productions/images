@@ -62,7 +62,7 @@ Als die Pariser Agentur 2manyriders für ihren Kunden Floyd einen Produktionspar
 
 Das Konzept war einfach und unwiderstehlich: den sonnendurchfluteten Spirit des Ipanema der 80er nehmen, die Farben, das Selbstbewusstsein, die Leichtigkeit, und ihn durch eine zeitgenössische Linse filtern. Im Mittelpunkt von allem: der Koffer, über den Sand getragen, als hätte er schon immer dorthin gehört.
 
-Der Dreh auf 16 mm gab der Kampagne ihre Textur, Korn, Wärme und dieses unverkennbare analoge Leuchten, das kein Preset vortäuschen kann. Schlank zu arbeiten hieß, klug zu arbeiten: natürliches Licht, echte Locations und eine Crew, die sich wie Einheimische bewegte, weil sie welche waren. Der Strand war keine Kulisse, er war eine Figur.
+Der Dreh auf 16 mm gab der Kampagne ihre Textur, Korn, Wärme und dieses unverkennbare analoge Leuchten, das kein Preset vortäuschen kann. Wir haben schlank gearbeitet, mit natürlichem Licht, Locations, die wir gut kennen, und einer Crew aus Einheimischen, und Ipanema selbst wurde Teil der Geschichte.
 
 Der komplette Lieferumfang: drei Hero-Filme, drei zusätzliche Reels und ein Set aus 25 Fotos, ein vollständiges Content-Ökosystem für den Kampagnen-Rollout und Social-first-Storytelling.
 

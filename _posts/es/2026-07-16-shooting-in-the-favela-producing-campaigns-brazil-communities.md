@@ -1,6 +1,6 @@
 ---
 title: "Rodar en la favela: ¿sí o no a producir campañas en las comunidades de Brasil?"
-excerpt: "La Porta do Céu de Rocinha fue durante años solo una laje con buena vista. Hoy es uno de los fondos más compartidos de Río, y las marcas no dejan de llegar. La verdadera pregunta no es si rodar en la favela. Es a quién se contrata, se acredita y se paga."
+excerpt: "La Porta do Céu de Rocinha fue durante años solo una laje con buena vista. Hoy es uno de los fondos más compartidos de Río, y las marcas no dejan de llegar. La pregunta que vale la pena hacerse es a quién se contrata, se acredita y se paga."
 og_image: /assets/img/og/post-favela.jpg
 og_image_alt: "Una campaña de moda rodada de noche en una favela de Río"
 lang: es
@@ -16,27 +16,27 @@ La Porta do Céu de Rocinha fue durante años solo una laje (una azotea) con bue
 
 Por eso mismo las marcas también siguen llegando. El funk, el color de las calles, la luz, la belleza de la gente que vive allí: nada de eso se puede fingir sobre un fondo de estudio, y todo el mundo quiere haber rodado allí. La campaña [«Sunset to Sunrise» de Rabanne en 2025](https://www.meioemensagem.com.br/cannes/marcas-que-crescem-com-a-favela-constroem-presenca), filmada en Rocinha con una banda sonora de funk carioca, es la prueba de ese apetito: millones de visualizaciones, prensa global y el funk de la favela frente a un público de lujo que había pasado décadas mirando hacia otro lado.
 
-Esa parte no es el problema. La visibilidad, bien hecha, es justo lo que estas comunidades quieren y merecen, y es increíble cuando sucede.
+La visibilidad, bien hecha, es justo lo que estas comunidades quieren y merecen, y es increíble cuando sucede.
 
-Lo que pasó después con esa campaña merece contarse con precisión, porque la polémica no fue realmente por el hecho de que Rabanne rodara allí. Fue por quién quedó fuera una vez que las cámaras empezaron a grabar. Como señalaron algunos periodistas, el equipo creativo acreditado era, según la mayoría de las versiones, completamente extranjero y blanco, salvo por un único nombre brasileño. Ningún modelo, estilista ni productor local de la favela figuraba en los créditos junto a ellos. Los comentaristas señalaron que se vendía un frasco de perfume de R$549 a costa de un barrio que la mayoría de sus compradores nunca visitará, sin que nada volviera a él. Una investigadora de la cultura de Río, reaccionando a la campaña, lo resumió bien: el problema no es que una marca tome prestado un "batidão", sino que una industria se lucre con símbolos nacidos en territorios de exclusión sin que las personas que crearon esos símbolos participen, decidan o ganen con ellos.
+Lo que pasó después con esa campaña merece contarse con precisión, porque la polémica giró en torno a quién quedó fuera una vez que las cámaras empezaron a grabar. Como señalaron algunos periodistas, el equipo creativo acreditado era, según la mayoría de las versiones, completamente extranjero y blanco, salvo por un único nombre brasileño. Ningún modelo, estilista ni productor local de la favela figuraba en los créditos junto a ellos. Los comentaristas señalaron que se vendía un frasco de perfume de R$549 a costa de un barrio que la mayoría de sus compradores nunca visitará, sin que nada volviera a él. Una investigadora de la cultura de Río, reaccionando a la campaña, lo resumió bien: el problema no es que una marca tome prestado un "batidão", sino que una industria se lucre con símbolos nacidos en territorios de exclusión sin que las personas que crearon esos símbolos participen, decidan o ganen con ellos.
 
-Eso no es un argumento en contra de rodar en la favela. Es una lista de lo que realmente faltó: gente local a ambos lados de la cámara, créditos reales y dinero que llegue a la comunidad en lugar de quedarse en la factura de la agencia.
+Léelo como una lista de lo que faltó: gente local a ambos lados de la cámara, créditos reales y dinero que llegue a la comunidad en lugar de quedarse en la factura de la agencia.
 
 <figure class="post-figure">
   <img src="/assets/img/dsquared2-04.jpg" alt="Modelos bailando de noche en una azotea durante la campaña de DSQUARED2 rodada en la favela de Babilônia">
   <figcaption>La campaña SS26 de DSQUARED2, rodada de noche por todo Babilônia: locaciones que la mayoría de las producciones nunca encuentran, abiertas gracias a la confianza.</figcaption>
 </figure>
 
-Construimos Babilônia para cerrar esa brecha, no para evitar el rodaje.
+Construimos Babilônia para cerrar esa brecha.
 
-Nuestro fundador, Fabio Ventura, es de Babilônia, una favela de la Zona Sul de Río, y ante todo es un líder comunitario, lo que significa que cada producción empieza con él gestionando las expectativas de ambos lados: lo que una marca puede pedir de forma realista y lo que la comunidad está dispuesta a ofrecer. En nuestras campañas para [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) y [Nike](https://www.instagram.com/p/DYhkKU1Ef5j/), ese enfoque generó más de 50 empleos locales (modelos, equipo técnico, fixers, conductores, catering), no como un favor, sino como punto de partida. Que los chicos del barrio se vean acreditados, y no solo elegidos en el casting, es un verdadero motivo de orgullo, y debería ser lo normal, no la excepción.
+Nuestro cofundador, Fabio Ventura, es de Babilônia, una favela de la Zona Sul de Río, y ante todo es un líder comunitario, lo que significa que cada producción empieza con él gestionando las expectativas de ambos lados: lo que una marca puede pedir de forma realista y lo que la comunidad está dispuesta a ofrecer. En nuestras campañas para [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) y [Nike](https://www.instagram.com/p/DYhkKU1Ef5j/), ese enfoque generó más de 50 empleos locales (modelos, equipo técnico, fixers, conductores y catering), como base de nuestra forma de trabajar. Que los chicos del barrio se vean acreditados, además de elegidos en el casting, es un verdadero motivo de orgullo, y debería ser lo normal.
 
 <figure class="post-figure">
   <img src="/assets/img/nike-nocta-01.png" alt="Imagen de la campaña Nike NOCTA de un modelo saltando sobre una bandera de Brasil pintada en una cancha de la favela, cabeceando un balón">
-  <figcaption>Nike × NOCTA, con casting directo de la favela: sin agencias, sin books de modelos, rodada en las canchas y en las casas de la gente.</figcaption>
+  <figcaption>Nike × NOCTA, con casting directo de la favela y rodada en las canchas y en las casas de la gente.</figcaption>
 </figure>
 
-Aquí también hay una pregunta más grande. Si una marca global va a construir una campaña, y un precio, sobre la estética de una comunidad, podría devolverle un porcentaje de lo que esa campaña gana: a ONG locales, escuelas o proyectos culturales. No lo consideramos caridad, sino la decencia mínima de hacer negocios en la casa de otros.
+Aquí también hay una pregunta más grande. Si una marca global va a construir una campaña, y un precio, sobre la estética de una comunidad, podría devolverle un porcentaje de lo que esa campaña gana: a ONG locales, escuelas o proyectos culturales. Lo vemos como la decencia mínima de hacer negocios en la casa de otros.
 
 Por eso Babilônia también mantiene su propio fondo social junto a cada producción, con el que apoyamos a artistas, proyectos y educación locales, para que la responsabilidad no dependa de que una marca se acuerde de ser generosa.
 

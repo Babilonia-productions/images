@@ -1,5 +1,5 @@
 ---
-title: "Como Fazer Casting de Pessoas Reais no Brasil (Não Só Modelos)"
+title: "Como Fazer Casting de Pessoas Reais no Brasil"
 lang: pt
 permalink: /pt/blog/how-to-cast-real-people-in-brazil/
 date: 2026-12-23 08:00:00 -0300
@@ -10,7 +10,7 @@ og_image: /assets/img/og/nike-nocta.jpg
 og_image_alt: "Key art da campanha Nike NOCTA fotografada no Rio"
 services: [fashion-production, music-video-production, casting]
 ---
-Há pouco tempo produzimos um videoclipe para um ator que mora na França, mas é brasileiro. O clipe falava sobre se reconectar com as suas origens, então ele precisava de uma família brasileira de verdade, típica, na tela, e não de um elenco que parecesse uma. Dez pessoas, de todas as idades, o tipo de família que você encontra de fato por aqui.
+Há pouco tempo produzimos um videoclipe para um ator que mora na França, mas é brasileiro. O clipe falava sobre se reconectar com as suas origens, então ele precisava de uma família brasileira de verdade na tela. Dez pessoas, de todas as idades, o tipo de família que você encontra de fato por aqui.
 
 Encontramos rapidinho. Essa é a parte do casting no Brasil que surpreende as pessoas: quando você tem acesso, pessoas reais costumam ser mais fáceis de encontrar do que modelos.
 
@@ -18,7 +18,7 @@ Encontramos rapidinho. Essa é a parte do casting no Brasil que surpreende as pe
 
 Para uma pegada crua, documental, nada supera. Rostos que não foram treinados para a câmera trazem algo que um modelo não consegue fingir, e o público sente a diferença.
 
-Fazemos casting de não modelos o tempo todo: influenciadores, moradores, famílias, pessoas de todas as idades. Pedidos recentes incluem essa família de dez pessoas, uma mulher de 65 anos para outro ensaio, e gestantes e mães com bebês para o projeto social da Narah Baptista. Para [Nike × NOCTA]({{ '/pt/work/nike-nocta/' | relative_url }}), o elenco inteiro saiu direto da favela, sem agências e sem composites.
+Fazemos casting de não modelos o tempo todo: influenciadores, moradores, famílias, pessoas de todas as idades. Pedidos recentes incluem essa família de dez pessoas, uma mulher de 65 anos para outro ensaio, e gestantes e mães com bebês para o projeto social da Narah Baptista. Para [Nike × NOCTA]({{ '/pt/work/nike-nocta/' | relative_url }}), o elenco inteiro saiu direto da favela.
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/prostandard-02.jpg' | relative_url }}" alt="Campanha ProStandard NFL × Flamengo, dois modelos com a camisa de beisebol preta do CRF e o moletom vermelho da NFL">
@@ -35,7 +35,7 @@ Quando queremos ver muitos rostos, fazemos um casting de rua aberto. Divulgamos 
 
 ### Um perfil específico
 
-Muitas vezes o cliente descreve exatamente quem precisa, e a gente já sabe quem é essa pessoa. É aí que anos de relacionamento na cidade fazem diferença, e é assim que um elenco pode se formar em dias, e não em semanas.
+Muitas vezes o cliente descreve exatamente quem precisa, e a gente já sabe quem é essa pessoa. É aí que anos de relacionamento na cidade fazem diferença, e é assim que um elenco pode se formar em poucos dias.
 
 ### Agências
 

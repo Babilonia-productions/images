@@ -18,7 +18,7 @@ Mais il existe une opportunité plus grande, que la plupart des marques n'ont pa
 
 Le Carnaval ne sort pas de nulle part. Il y a tellement d'héritage et d'histoire derrière, dans la samba et dans le Brésil lui-même, et peu de marques s'y sont encore intéressées. Une campagne qui se connecte aux origines du Carnaval a quelque chose que les contenus habituels de paillettes et de foules n'ont pas : une histoire qui mérite d'être racontée.
 
-Ça demande du soin. L'histoire et le patrimoine sont des sujets à aborder avec sensibilité, et les personnes dont c'est la culture doivent participer à la création, pas seulement être devant la caméra. Nous avons expliqué [pourquoi c'est important]({{ '/fr/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}) quand on tourne dans les communautés de Rio.
+Ça demande du soin. L'histoire et le patrimoine sont des sujets à aborder avec sensibilité, et les personnes dont c'est la culture doivent participer à la création, derrière la caméra comme devant. Nous avons expliqué [pourquoi c'est important]({{ '/fr/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}) quand on tourne dans les communautés de Rio.
 
 ## Collaborer avec des talents brésiliens
 

@@ -10,7 +10,7 @@ summary: "Un fashion film pour ProStandard avec les motoboys de Rio et leurs cas
 og_image: /assets/img/og/prostandard-dar-grau.jpg
 og_image_alt: "ProStandard Dar Grau, quatre mannequins en blousons et maillots de ligues sportives pendant qu’un pilote lève sa roue avant derrière eux"
 stats:
-  - "De vrais motoboys · Du vrai grau"
+  - "Des motoboys qui font du grau"
   - "4 jours de préparation"
   - "1 jour de tournage"
 gallery:
@@ -96,7 +96,7 @@ credits:
 ## Le contexte
 ### Dar Grau.
 
-À Rio, *dar grau* signifie lever la roue avant et rouler ainsi, une culture de rue qui appartient aux motoboys qui sillonnent la ville toute la journée sur deux roues. Pour ProStandard, le brief consistait à faire entrer cette énergie dans un fashion film : pas des pilotes jouant un rôle, mais les vrais, portant la collection.
+À Rio, *dar grau* signifie lever la roue avant et rouler ainsi, une culture de rue qui appartient aux motoboys qui sillonnent la ville toute la journée sur deux roues. Pour ProStandard, le brief consistait à faire entrer cette énergie dans un fashion film, avec les motoboys eux-mêmes qui roulent vêtus de la collection.
 
 L’équipe créative était la même que celle de notre campagne ProStandard NFL × Flamengo. Ce qui changeait, c’était le casting, et le chrono : quatre jours pour préparer, une seule journée pour tourner.
 

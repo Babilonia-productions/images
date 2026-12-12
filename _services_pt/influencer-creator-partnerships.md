@@ -33,14 +33,14 @@ faq:
 related_posts: [image-rights-brazil-model-release, how-to-cast-real-people-in-brazil, brazil-is-having-a-moment]
 ---
 ## O Serviço
-### Vozes Reais, Não Só Alcance.
+### Creators em Quem o Público Confia.
 
 As pessoas confiam em quem elas seguem. Ajudamos marcas a encontrar creators e influenciadores brasileiros cujo público realmente combina com elas, e cuidamos da parceria da primeira mensagem aos resultados: curadoria, contato, cachês e contratos, briefing, envio de produtos e seeding, programas de afiliados como ShopMy e LTK, o conteúdo em si e os relatórios. Já fizemos trabalhos com creators para marcas como a [ProStandard]({{ '/pt/work/prostandard-flamengo/' | relative_url }}) e a LOX.
 
 ## A Rede
 ### Enraizada na Cena Criativa do Rio.
 
-Nosso líder comunitário Fabio Ventura vive no Rio há 40 anos e conhece todo mundo. Ele é um influenciador local, e a rede dele de talentos, modelos, videomakers e creators é a mesma com que fazemos casting e montamos equipes. Nossa produtora Helene Doetsch traz experiência em marketing e relações públicas, então cada parceria é planejada para se encaixar no seu marketing como um todo, e não acontecer isolada.
+Nosso líder comunitário Fabio Ventura vive no Rio há 40 anos e conhece todo mundo. Ele é um influenciador local, e a rede dele de talentos, modelos, videomakers e creators é a mesma com que fazemos casting e montamos equipes. Nossa produtora Helene Dotsch traz experiência em marketing e relações públicas, então cada parceria é planejada como parte do seu marketing como um todo.
 
 ## Conteúdo e Ativações
 ### Do Feed para o Mundo Real.

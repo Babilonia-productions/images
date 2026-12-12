@@ -24,7 +24,7 @@ A fixer is the right call when it's you, a camera and maybe one assistant. Think
 
 We fix for people outside audiovisual production too: travelers who need something specific, influencers, content creators and artists.
 
-What a good fixer gives you is knowledge you can't google: the streets, the people, who to ask for access, and how long the move between two places really takes. Our team is multilingual, so language is rarely an issue. What a fixer isn't is a production. If you need a crew, casting and permits running in parallel, you've outgrown one.
+What a good fixer gives you is knowledge you can't google: the streets, the people, who to ask for access, and how long the move between two places really takes. Our team is multilingual, so language is rarely an issue. If you need a crew, casting and permits running in parallel, you need a production, and you've outgrown a fixer.
 
 If you need creative direction, a photographer, or someone to shape the overall project, you've moved past a fixer. That's even more true if you're making a film rather than just taking photos.
 

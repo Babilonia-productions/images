@@ -4,7 +4,7 @@ short_title: "Fashion-Produktion"
 seo_title: "Fashion-Shooting-Produktion in Rio de Janeiro | Babilônia"
 description: "Fashion-Kampagnen, Lookbooks und E-Commerce-Produktion in Rio de Janeiro für globale Labels: Casting, Locations, Styling und Crew, von Ipanema bis zu Favela-Dächern."
 tag: "LEISTUNG · FASHION"
-subtitle: "Das echte Rio als Set. Kein Studio nötig."
+subtitle: "Rios Straßen, Strände und Dächer als Set."
 card_text: "Kampagnen, Fashion-Filme, Lookbooks und E-Commerce für Labels von DSQUARED2 bis zu unabhängigen Marken, gedreht an Rios echten Locations."
 order: 3
 related: [dsquared2, magali-pascal, casa-rosa, ernest-leoty]
@@ -42,7 +42,7 @@ Rio gibt einer Fashion-Kampagne, was kein Studio kann: sonnengebleichter Fels un
 Über Kampagnen hinaus produzieren wir Lookbooks, E-Commerce-Shootings und Behind-the-Scenes-Content.
 
 ## Das Team um Sie herum
-### Die richtigen Kreativen, nicht die üblichen.
+### Die richtigen Kreativen für jedes Projekt.
 
 Wir haben Stylisten, Hair- und Make-up-Artists, Fotografen und Videografen, mit denen wir regelmäßig arbeiten. Aber jeder Kreative sieht die Welt auf seine eigene Art, deshalb greifen wir nicht automatisch auf dieselben Namen zurück. Wir schauen uns Ihren Stil an, was das Projekt braucht und Ihr Budget, und finden die beste Besetzung.
 

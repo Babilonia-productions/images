@@ -72,7 +72,7 @@ credits:
 ## Der Kontext
 ### Schuhe für die Straße. Straßen, die liefern.
 
-Coolway kam über die Agentur 2manyriders nach Rio, für eine Footwear-Kampagne, die mehr brauchte als ein Postkartenmotiv: Sie brauchte die ganze Bandbreite der Stadt. Babilônia übernahm die Produktion eines Shootings, das sich in einem einzigen Bogen durch Rio bewegte: von der Ufermauer der Copacabana bei Sonnenaufgang hinauf zu einem Aussichtspunkt in einer Favela und ihrem Fußballplatz, und durch die Seitenstraßen dazwischen. Drei Welten, eine Stadt, ein Paar Schuhe, das die Geschichte trägt.
+Coolway kam über die Agentur 2manyriders nach Rio, für eine Footwear-Kampagne, die die ganze Bandbreite der Stadt brauchte. Babilônia übernahm die Produktion eines Shootings, das sich in einem einzigen Bogen durch Rio bewegte: von der Ufermauer der Copacabana bei Sonnenaufgang hinauf zu einem Aussichtspunkt in einer Favela und ihrem Fußballplatz, und durch die Seitenstraßen dazwischen. Ein Paar Schuhe trug die Geschichte durch alle drei Schauplätze.
 
 ## Der Ansatz
 ### Von der Ufermauer zum Aussichtspunkt.
@@ -82,6 +82,6 @@ Die Route war das Konzept. Schuhe leben auf dem Boden, also haben wir die Kampag
 Eine Produktion in knappen Zeitfenstern durch so viele Locations zu bewegen, erfordert lokale Souveränität: das richtige Timing für den Sonnenaufgang an der Ufermauer, Zugang und Vertrauen in der Favela und eine Crew, die schnell zusammenpacken und weiterziehen kann, ohne das Licht zu verlieren. Die Talents Graziela Gandra und Rafa Fonseca gaben der Kampagne Gesichter, die in jedes dieser Settings gehören, und der Mix aus Bewegtbild und Fotos zeigte ein Produkt, das auf Rios Boden wirklich zu Hause ist.
 
 ## Das Ergebnis
-### Eine Stadt. Jeder Untergrund abgedeckt.
+### Ufermauer, Aussichtspunkt und Seitenstraßen an einem Tag.
 
 Die Kampagne gab Coolway eine Footwear-Story mit echter Bandbreite, Strandglamour, Straßenhärte und Community-Energie in einer einzigen stimmigen Bildserie, die man unmöglich für eine Studioproduktion halten kann. Für Babilônia ist sie ein weiteres Kapitel in einer wachsenden Reihe internationaler Kampagnen, die wir von A bis Z auf unserem Heimterrain produzieren: Die Agenturen bringen die Marke, wir bringen die Stadt.

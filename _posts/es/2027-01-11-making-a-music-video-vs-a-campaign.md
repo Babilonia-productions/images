@@ -1,5 +1,5 @@
 ---
-title: "Hacer un videoclip en Río: por qué no es solo una campaña con canción"
+title: "Hacer un videoclip en Río: en qué se diferencia de una campaña"
 lang: es
 permalink: /es/blog/making-a-music-video-vs-a-campaign/
 date: 2027-01-11 08:00:00 -0300
@@ -10,7 +10,7 @@ og_image: /assets/img/og/nike-nocta.jpg
 og_image_alt: "Key art de la campaña Nike NOCTA filmada en Río"
 services: [music-video-production]
 ---
-Producimos campañas y videoclips con buena parte de la misma gente, el mismo equipo y la misma ciudad. Aun así, son trabajos muy distintos, y conviene saber por qué antes de empezar a planificar uno.
+Producimos campañas y videoclips en la misma ciudad, a menudo con la misma gente y el mismo equipo técnico. Aun así, son trabajos muy distintos, y conviene saber por qué antes de empezar a planificar uno.
 
 ## Gira en torno al artista
 
@@ -20,13 +20,13 @@ Algunos temas requieren más sensibilidad de la que jamás necesita un rodaje de
 
 ## Todos tienen que estar de acuerdo con el arte
 
-En una campaña hay un brief y un equipo de marca. En un videoclip está el artista, a menudo un director que lo representa y, a veces, un sello discográfico. Nuestro trabajo es colaborar con los tres para que todo sume en un video que represente el arte, no solo en un rodaje bonito.
+En una campaña hay un brief y un equipo de marca. En un videoclip está el artista, a menudo un director que lo representa y, a veces, un sello discográfico. Nuestro trabajo es colaborar con los tres para que todo sume en un video que represente el arte.
 
 ## Estilismo siempre, dirección de arte casi siempre
 
 En un videoclip siempre tenemos un estilista, porque es responsable de una parte enorme del resultado. Y normalmente sumamos a un director de arte.
 
-Esa es una de las diferencias más claras con nuestras campañas. En una campaña, a menudo prescindimos del director de arte, porque queremos que el entorno local lleve el look: la calle real, la playa real, la laje real. Un videoclip casi siempre necesita a alguien pensando en el arte.
+Esa es una de las diferencias más claras con nuestras campañas. En una campaña, a menudo prescindimos del director de arte, porque queremos que el entorno local lleve el look: la calle, la playa, la laje. Un videoclip casi siempre necesita a alguien pensando en el arte.
 
 ## El sonido es más fácil
 

@@ -26,7 +26,7 @@ El día del rodaje, la mayoría de los clientes no lo siguen en vivo, pero se ma
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Modelo de moda en traje de baño posando sobre un barco de pesca en una playa de Copacabana llena de gente en Río de Janeiro, con sombrillas y edificios detrás">
-  <figcaption>Soli&amp;Sun, dirigida desde Europa y filmada en Río. Sin vuelos.</figcaption>
+  <figcaption>Soli&amp;Sun, dirigida desde Europa y filmada en Río sin que nadie de la marca tomara un vuelo.</figcaption>
 </figure>
 
 ## La lección: la aduana

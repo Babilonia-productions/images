@@ -63,9 +63,9 @@ credits:
 ---
 
 ## El contexto
-### Sin estudio. Sin set. Solo Río.
+### Grumari como set.
 
-Para la campaña SS26 de Ernest Leoty, el brief pedía algo que un estudio no puede fingir: luz real, textura real, paisaje real. Junto a la agencia 2manyriders, Babilônia asumió la producción completa de un rodaje en locación construido con las materias primas de Río: roca blanqueada por el sol, arboleda y cielo abierto en lugar de paredes y fondos. La locación que elegimos lo volvió ambicioso: Grumari, una playa protegida a dos horas de la ciudad, lejos de las carreteras, las multitudes y las comodidades.
+Para la campaña SS26 de Ernest Leoty, el brief pedía la luz, la textura y el paisaje de una costa de verdad, algo que un estudio no puede fingir. Junto a la agencia 2manyriders, Babilônia asumió la producción completa de un rodaje en locación construido con las materias primas de Río: roca blanqueada por el sol, arboleda y cielo abierto en lugar de paredes y fondos. La locación que elegimos lo volvió ambicioso: Grumari, una playa protegida a dos horas de la ciudad, lejos de las carreteras, las multitudes y las comodidades.
 
 ## El enfoque
 ### Que la naturaleza haga la escenografía.
@@ -77,4 +77,4 @@ Filmar tan lejos de todo significó que la producción cargara con el peso: llev
 ## El resultado
 ### Una campaña sostenida por la naturaleza.
 
-El resultado es una pieza impulsada por completo por su entorno: imágenes en las que la colección y la costa se sienten inseparables, filmadas en una locación que la mayoría de las producciones ni siquiera intentaría alcanzar. A Ernest Leoty le dio una campaña con un sentido del lugar imposible de replicar. Para Babilônia, es la prueba de que el mejor set de Río ni siquiera está en Río: solo necesitas un equipo que sepa cómo llegar.
+El resultado es una pieza impulsada por completo por su entorno: imágenes en las que la colección y la costa se sienten inseparables, filmadas en una locación que la mayoría de las producciones ni siquiera intentaría alcanzar. A Ernest Leoty le dio una campaña con un sentido del lugar imposible de replicar. Para Babilônia, demostró que algunos de los mejores sets de Río están a dos horas de la ciudad, para un equipo que sepa cómo llegar.

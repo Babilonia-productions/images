@@ -17,7 +17,7 @@ Toma como ejemplo el documental de Patagonia *The Last Observers*. En los coment
 
 ¿Un impacto así? Ese es el verdadero poder del storytelling.
 
-Los documentales de marca elevan el viejo arte de contar historias y crean algo que no solo vende un producto, sino que deja una huella duradera.
+Los documentales de marca elevan el viejo arte de contar historias y crean algo que vende un producto y deja una huella duradera.
 
 Estas películas conectan con nosotros a un nivel más profundo y despiertan empatía y comprensión. Son una herramienta relativamente nueva para la mayoría de los equipos de marketing y ventas, pero ya han demostrado su capacidad para captar la atención como ningún otro contenido audiovisual.
 
@@ -25,7 +25,7 @@ Pero antes de ver por qué los documentales de marca son tan poderosos, veamos p
 
 ## Volvamos a lo básico: ¿qué son los documentales de marca?
 
-*Athlete in Progress: Dina Asher-Smith* de Nike, *Blue Heart* de Patagonia Films y proyectos similares son ejemplos perfectos de documentales de marca. Estas películas van más allá de contar la historia de un producto: cuentan la historia de algo significativo, a menudo relacionado con el producto de una forma sutil y más natural.
+*Athlete in Progress: Dina Asher-Smith* de Nike, *Blue Heart* de Patagonia Films y proyectos similares son ejemplos perfectos de documentales de marca. Estas películas cuentan la historia de algo significativo, a menudo relacionado con el producto de una forma sutil y más natural.
 
 Nike, por ejemplo, comparte los recorridos personales de sus atletas y destaca sus luchas y sus triunfos. Patagonia Films se centra en historias de aventura y en la conexión de las personas con la naturaleza.
 
@@ -48,7 +48,7 @@ Para mensajes sencillos como "¡Compra este refresco!" o "Haz clic aquí para ob
 
 ¿Cuántas veces te saltas un anuncio de YouTube en cuanto te lo permiten? Ese es el reto al que se enfrentan hoy las marcas.
 
-La conclusión para las marcas es clara: es hora de centrarse en conectar, no solo en promocionar. En lugar de hacer sonar la campana de las ventas, las marcas tienen que crear contenido que la gente quiera ver de verdad.
+Para las marcas, eso significa poner la conexión por delante de la promoción y crear contenido que la gente quiera ver de verdad.
 
 Bienvenidos a la era de la autenticidad.
 

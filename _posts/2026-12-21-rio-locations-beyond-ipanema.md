@@ -73,7 +73,7 @@ A smaller community we've shot in, and a good example of how much Rio has beyond
 
 ## How to choose
 
-Start with the feeling, not the postcard. If the brief says "freedom", look at Grumari. If it says "heat and edge", look at the favelas at night. If it says "real life", go to a food fair in Botafogo. Tell us the mood and we'll send you options, as photos, video or live on a call from the spot.
+Start with the feeling you want. If the brief says "freedom", look at Grumari. If it says "heat and edge", look at the favelas at night. If it says "real life", go to a food fair in Botafogo. Tell us the mood and we'll send you options, as photos, video or live on a call from the spot.
 
 And if you want the classics too, that's easy. Ipanema, Copacabana and Sugarloaf are always there.
 

@@ -39,7 +39,7 @@ Die Nutzungsbedingungen sind Teil der Vereinbarung mit dem Talent, und TV macht 
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Bild der Nike-NOCTA-Kampagne: Ein Model springt über eine auf einen Favela-Platz gemalte brasilianische Flagge und köpft einen Fußball">
-  <figcaption>Nike × NOCTA, direkt aus der Favela gecastet. Echte Menschen, also echte Releases.</figcaption>
+  <figcaption>Nike × NOCTA, direkt aus der Favela gecastet, mit Releases für alle, die vor der Kamera stehen.</figcaption>
 </figure>
 
 ## Was passiert, wenn eine Marke es falsch macht
@@ -50,7 +50,7 @@ Im besten Fall werden Sie aufgefordert, die Bilder zu entfernen – was mitten i
 
 Das ist der Teil, den ausländische Crews am häufigsten übersehen. Sie können nicht einfach jeden im öffentlichen Raum filmen. Brasilien ist beim Recht am eigenen Bild streng: Personen, die vor der Kamera erkennbar sind, müssen ihre Einwilligung geben, und auch Locations brauchen die richtigen Freigaben.
 
-An einem vollen Strand oder in einer Favela sollten Sie das einplanen. Wissen Sie, in welchen Einstellungen Passanten zu sehen sein werden, und haben Sie jemanden vor Ort, dessen Job es ist, während des Drehs Einwilligungen und Unterlagen einzuholen. Wenn wir aus Communities casten, wie bei [Nike × NOCTA]({{ '/de/work/nike-nocta/' | relative_url }}), sind die Releases Teil des Castings und kein nachträglicher Gedanke. Mehr dazu, wie man das respektvoll macht, haben wir in [Drehen in der Favela]({{ '/de/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}) geschrieben.
+An einem vollen Strand oder in einer Favela sollten Sie das einplanen. Wissen Sie, in welchen Einstellungen Passanten zu sehen sein werden, und haben Sie jemanden vor Ort, dessen Job es ist, während des Drehs Einwilligungen und Unterlagen einzuholen. Wenn wir aus Communities casten, wie bei [Nike × NOCTA]({{ '/de/work/nike-nocta/' | relative_url }}), sind die Releases Teil des Castings selbst. Mehr dazu, wie man das respektvoll macht, haben wir in [Drehen in der Favela]({{ '/de/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}) geschrieben.
 
 ## Warum wir das zuerst klären
 

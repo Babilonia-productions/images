@@ -10,7 +10,7 @@ og_image: /assets/img/og/prostandard-flamengo.jpg
 og_image_alt: "Der komplette Cast von ProStandard NFL × Flamengo an der Strandpromenade von Rio unter Palmen"
 services: [campaign-production, production-services-brazil]
 ---
-Die Frage, die wir am häufigsten hören, dreht sich nicht um Genehmigungen, Sicherheit oder das Wetter. Sie lautet „Wie viel?“ – und meist kommt sie schon mit einer Zahl im Gepäck, die feststand, bevor irgendjemand in Brasilien gefragt wurde.
+Die Frage, die wir am häufigsten hören, lautet „Wie viel?“ – und meist kommt sie schon mit einer Zahl im Gepäck, die feststand, bevor irgendjemand in Brasilien gefragt wurde.
 
 Hier sind echte Zahlen und was dahintersteckt.
 
@@ -49,9 +49,9 @@ Die drei Posten, die Kunden am häufigsten vergessen einzuplanen, sind Catering,
 
 ## Warum Brasilien mehr kostet, als Sie erwarten
 
-Es richtig zu machen, hat seinen Preis. Eine ausländische Produktion, die in Brasilien dreht, muss über eine brasilianische Produktionsfirma laufen, die bei der ANCINE, der nationalen Filmbehörde, registriert ist. Die Stadt Rio verlangt für Dreharbeiten an jedem öffentlichen Ort eine Genehmigung, und die dauert 7 bis 15 Werktage. Jede erkennbare Person vor der Kamera braucht eine Bildrechtefreigabe, in der festgehalten ist, wo und wie lange ihr Gesicht verwendet wird. Nichts davon ist optional, und nichts davon ist kostenlos. Genau das macht Ihre Kampagne aber auch sicher veröffentlichbar.
+Es richtig zu machen, hat seinen Preis. Eine ausländische Produktion, die in Brasilien dreht, muss über eine brasilianische Produktionsfirma laufen, die bei der ANCINE, der nationalen Filmbehörde, registriert ist. Die Stadt Rio verlangt für Dreharbeiten an jedem öffentlichen Ort eine Genehmigung, und die dauert 7 bis 15 Werktage. Jede erkennbare Person vor der Kamera braucht eine Bildrechtefreigabe, in der festgehalten ist, wo und wie lange ihr Gesicht verwendet wird. All das ist vorgeschrieben und kostet Geld, und genau das macht Ihre Kampagne auch sicher veröffentlichbar.
 
-Gutes Equipment ist überall eine Investition. Wir mieten Kamera, Licht und Grip für jeden Job bei Verleihfirmen in Rio, damit Sie das richtige Kit bekommen und nicht einfach das, was wir zufällig besitzen. Hochwertiges Equipment kostet echtes Geld, egal wo Sie drehen, und Brasilien ist da keine Ausnahme.
+Gutes Equipment ist überall eine Investition. Wir mieten Kamera, Licht und Grip für jeden Job bei Verleihfirmen in Rio, damit das Kit für Ihren Dreh ausgewählt wird. Hochwertiges Equipment kostet echtes Geld, egal wo Sie drehen, und Brasilien ist da keine Ausnahme.
 
 Und wir bezahlen Menschen anständig. Models und Talents in Brasilien haben professionelle Tagessätze, und die Crew verdient eine faire Bezahlung. Menschen unterzubezahlen ist nicht ethisch, deshalb kalkulieren wir Budgets nicht so.
 

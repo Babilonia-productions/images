@@ -4,7 +4,7 @@ short_title: "Production mode"
 seo_title: "Production de shootings mode à Rio de Janeiro | Babilônia"
 description: "Production de campagnes mode, lookbooks et e-commerce à Rio de Janeiro pour des marques internationales : casting, lieux, stylisme et équipe, d'Ipanema aux toits des favelas."
 tag: "SERVICE · MODE"
-subtitle: "Le vrai Rio comme décor. Pas besoin de studio."
+subtitle: "Les rues, les plages et les toits de Rio comme décor."
 card_text: "Campagnes, films de mode, lookbooks et e-commerce pour des marques allant de DSQUARED2 aux labels indépendants, tournés dans les vrais lieux de Rio."
 order: 3
 related: [dsquared2, magali-pascal, casa-rosa, ernest-leoty]
@@ -42,7 +42,7 @@ Rio offre à une campagne mode ce qu'aucun studio ne peut offrir : la roche blan
 Au-delà des campagnes, nous produisons des lookbooks, des shootings e-commerce et du contenu making-of.
 
 ## L'équipe autour de vous
-### Le bon créatif, pas toujours le même.
+### Le bon créatif pour chaque projet.
 
 Nous avons des stylistes, des coiffeurs et maquilleurs, des photographes et des vidéastes avec qui nous travaillons régulièrement. Mais chaque créatif voit le monde à sa manière, alors nous ne revenons pas systématiquement aux mêmes noms. Nous regardons votre style, ce dont le projet a besoin et votre budget, et nous trouvons le meilleur profil.
 

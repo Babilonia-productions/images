@@ -52,7 +52,7 @@ credits:
 ---
 
 ## El contexto
-### Río nunca duerme. Nosotros tampoco.
+### Un rodaje nocturno en la favela Babilônia.
 
 Para su campaña de baño y ropa interior SS26, DSQUARED2 buscaba lo que la marca siempre persigue: calor, audacia y un escenario imposible de replicar en un estudio. Rafael Moura y Gustavo Migliora, de Mawe Productions, se aliaron con Babilônia Productions para lograr exactamente eso: una campaña filmada de noche en Río, donde la energía de la ciudad no se apaga con el sol. El reto era encontrar locaciones capaces de transmitir a la vez sensualidad y filo, y hacer que un rodaje nocturno en la favela se viera tan cinematográfico como merecía.
 

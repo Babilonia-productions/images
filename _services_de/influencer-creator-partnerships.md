@@ -23,7 +23,7 @@ faq:
   - q: "Was umfasst Influencer Relations?"
     a: "Alles: die passenden Creators für Ihre Marke finden, Ansprache, Honorare und Verträge, Briefing, Gifting und Product Seeding, Affiliate-Programme wie ShopMy und LTK sowie das Reporting der Ergebnisse."
   - q: "Können Sie den Content mit den Creators produzieren?"
-    a: "Ja. Wir können Creators in Ihr Kampagnen-Shooting holen oder eigenen Creator-Content mit derselben Crew, denselben Locations und demselben Styling produzieren."
+    a: "Ja. Wir können Creators in Ihr Kampagnen-Shooting holen oder eigenen Creator-Content produzieren, bei dem Crew, Locations und Styling dieselben bleiben."
   - q: "Mit welchen Creators arbeiten Sie?"
     a: "Derzeit mit brasilianischen Creators. Unser Netzwerk läuft über Rios Kreativszene, und unser Community Lead Fabio Ventura ist selbst ein lokaler Influencer."
   - q: "Für wen haben Sie Creator-Projekte umgesetzt?"
@@ -33,14 +33,14 @@ faq:
 related_posts: [image-rights-brazil-model-release, how-to-cast-real-people-in-brazil, brazil-is-having-a-moment]
 ---
 ## Die Leistung
-### Echte Stimmen, nicht nur Reichweite.
+### Creators, denen ihr Publikum vertraut.
 
 Menschen vertrauen den Menschen, denen sie folgen. Wir helfen Marken, brasilianische Creators und Influencer zu finden, deren Publikum wirklich passt, und betreuen die Partnerschaft von der ersten Nachricht bis zu den Ergebnissen: Auswahl, Ansprache, Honorare und Verträge, Briefing, Gifting und Seeding, Affiliate-Programme wie ShopMy und LTK, den Content selbst und das Reporting. Wir haben Creator-Projekte für Marken wie [ProStandard]({{ '/de/work/prostandard-flamengo/' | relative_url }}) und LOX umgesetzt.
 
 ## Das Netzwerk
 ### Verwurzelt in Rios Kreativszene.
 
-Unser Community Lead Fabio Ventura lebt seit 40 Jahren in Rio und kennt alle. Er ist selbst ein lokaler Influencer, und sein Netzwerk aus Talenten, Models, Videografen und Creators ist der Pool, aus dem wir Cast und Crew zusammenstellen. Unsere Producerin Helene Doetsch bringt einen Hintergrund in Marketing und PR mit, sodass jede Partnerschaft so geplant wird, dass sie in Ihr gesamtes Marketing passt, statt isoliert zu laufen.
+Unser Community Lead Fabio Ventura lebt seit 40 Jahren in Rio und kennt alle. Er ist selbst ein lokaler Influencer, und sein Netzwerk aus Talenten, Models, Videografen und Creators ist der Pool, aus dem wir Cast und Crew zusammenstellen. Unsere Producerin Helene Doetsch bringt einen Hintergrund in Marketing und PR mit, sodass jede Partnerschaft als Teil Ihres gesamten Marketings geplant wird.
 
 ## Content und Aktivierungen
 ### Vom Feed in die echte Welt.

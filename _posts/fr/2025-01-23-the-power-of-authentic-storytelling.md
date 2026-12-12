@@ -17,7 +17,7 @@ Prenez le documentaire de Patagonia *The Last Observers*. Dans les commentaires,
 
 Un impact pareil ? Voilà le vrai pouvoir du storytelling.
 
-Le documentaire de marque élève l'art millénaire du récit et crée quelque chose qui ne se contente pas de vendre un produit, mais laisse une empreinte durable.
+Le documentaire de marque élève l'art millénaire du récit et crée quelque chose qui vend un produit et laisse une empreinte durable.
 
 Ces films nous touchent plus profondément, éveillent l'empathie et la compréhension. Ils sont un outil relativement nouveau pour la plupart des marketeurs et des équipes commerciales, mais ils ont déjà prouvé leur capacité à capter l'attention comme aucun autre contenu audiovisuel.
 
@@ -25,7 +25,7 @@ Mais avant de voir pourquoi le documentaire de marque est si puissant, commenço
 
 ## Retour aux bases : qu'est-ce qu'un documentaire de marque ?
 
-*Athlete in Progress: Dina Asher-Smith* de Nike, *Blue Heart* de Patagonia Films et d'autres projets similaires sont des exemples parfaits de documentaires de marque. Ces films vont au-delà de l'histoire d'un produit : ils racontent quelque chose qui a du sens, souvent lié au produit de manière subtile et plus naturelle.
+*Athlete in Progress: Dina Asher-Smith* de Nike, *Blue Heart* de Patagonia Films et d'autres projets similaires sont des exemples parfaits de documentaires de marque. Ces films racontent quelque chose qui a du sens, souvent lié au produit de manière subtile et plus naturelle.
 
 Nike, par exemple, partage le parcours personnel d'athlètes, en mettant en lumière leurs combats et leurs victoires. Patagonia Films se concentre sur des histoires d'aventure et sur le lien entre les gens et la nature.
 
@@ -48,7 +48,7 @@ Pour des messages simples comme « Achetez ce soda ! » ou « Cliquez ici pour u
 
 Combien de fois passez-vous une publicité YouTube dès que le bouton apparaît ? C'est exactement le défi auquel les marques font face aujourd'hui.
 
-La leçon pour les marques est claire : il est temps de miser sur le lien, pas seulement sur la promotion. Au lieu de sonner la cloche des ventes, les marques doivent créer des contenus que les gens ont réellement envie de regarder.
+Pour les marques, cela veut dire faire passer le lien avant la promotion, et créer des contenus que les gens ont réellement envie de regarder.
 
 Bienvenue dans l'ère de l'authenticité.
 

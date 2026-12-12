@@ -39,7 +39,7 @@ Les conditions d'utilisation font partie de l'accord avec le talent, et la tél�
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Image de la campagne Nike NOCTA : un mannequin saute au-dessus d'un drapeau brésilien peint sur un terrain de la favela et fait une tête avec un ballon">
-  <figcaption>Nike × NOCTA, casté directement dans la favela. De vraies personnes, donc de vraies autorisations.</figcaption>
+  <figcaption>Nike × NOCTA, casté directement dans la favela, avec une autorisation de droit à l'image pour chaque personne à l'écran.</figcaption>
 </figure>
 
 ## Ce qui se passe quand une marque se trompe
@@ -50,7 +50,7 @@ Dans le meilleur des cas, on vous demande de retirer les images, ce qui fait dé
 
 C'est le point que les équipes étrangères négligent le plus. Vous ne pouvez pas filmer n'importe qui dans l'espace public. Le Brésil est strict en matière de droit à l'image : les personnes reconnaissables à l'image doivent donner leur consentement, et les lieux doivent aussi avoir les autorisations nécessaires.
 
-Sur une plage bondée ou dans une favela, anticipez. Sachez quels plans incluront des passants, et prévoyez sur place une personne dont le rôle est d'obtenir les consentements et les documents pendant que vous tournez. Quand nous castons dans les communautés, comme nous l'avons fait pour [Nike × NOCTA]({{ '/fr/work/nike-nocta/' | relative_url }}), les autorisations font partie du casting, ce n'est pas une réflexion après coup. Nous avons développé la façon de le faire avec respect dans [Tourner dans la favela]({{ '/fr/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
+Sur une plage bondée ou dans une favela, anticipez. Sachez quels plans incluront des passants, et prévoyez sur place une personne dont le rôle est d'obtenir les consentements et les documents pendant que vous tournez. Quand nous castons dans les communautés, comme nous l'avons fait pour [Nike × NOCTA]({{ '/fr/work/nike-nocta/' | relative_url }}), les autorisations font partie du casting lui-même. Nous avons développé la façon de le faire avec respect dans [Tourner dans la favela]({{ '/fr/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
 
 ## Pourquoi nous réglons cela en premier
 

@@ -15,7 +15,7 @@ handles:
   - "Location, casting and styling direction"
   - "Shot lists and storyboards"
   - "Campaign narrative across film, stills and social"
-  - "Creative that fits your budget, not the other way round"
+  - "Creative scaled to your budget"
 faq:
   - q: "Can you come up with the concept, or do we need to bring one?"
     a: "Either. Creative direction is led by Helene Doetsch, and many clients arrive with a brief and a moodboard; others arrive with a product and a date. We come back with ideas, location options and model options, tied to your budget."

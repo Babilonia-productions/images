@@ -6,7 +6,7 @@ order: 4
 client: "Nike / NOCTA"
 year: "2026"
 case_tags: ["Talent Scouting", "Location Production", "Fashion", "Campaign"]
-summary: "We helped produce Nike's NOCTA Cardinal Summer campaign in Rio. Cast straight from the favela, no agencies, no model cards."
+summary: "We helped produce Nike's NOCTA Cardinal Summer campaign in Rio, with a cast found straight from the favela."
 og_image: /assets/img/og/nike-nocta.jpg
 og_image_alt: "Nike NOCTA campaign portraits, cast straight from the favela in Rio"
 stats:
@@ -52,20 +52,20 @@ credits:
   - role: "Client"
     name: "Nike Sportswear / NOCTA"
   - role: "With"
-    name: "AP Studio, Felipe Franco, Lucas Beau Bernard, Felipe Ventura, Helene Dotsch"
+    name: "AP Studio, Felipe Franco, Lucas Beau Bernard, Felipe Ventura, Helene Doetsch"
 ---
 
 ## The Context
-### No Agencies, No Model Cards.
+### Talent Scouting and Locations for Nike.
 
-For the NOCTA Cardinal Stock Summer campaign, Nike wanted Rio, not a postcard version of it, but the real thing. Babilônia Productions came on board for talent scouting and location production, with executive production by Eden.br. The brief demanded authenticity that can't be cast through an agency: real people, real places, and access to a side of the city that most productions never reach.
+For the NOCTA Cardinal Stock Summer campaign, Nike wanted the Rio that people actually live in. Babilônia Productions came on board for talent scouting and location production, with executive production by Eden.br. The brief asked for people you can't book through an agency, the places they live, and access to a side of the city that most productions never reach.
 
 ## The Approach
 ### Cast From the Street. Shot at Their Homes.
 
-The casting happened where the culture lives: straight from the favela. No agencies, no model cards, faces found on the courts, in the streets, through the community itself. That's the kind of scouting that only works with trust, and trust is what Babilônia brings, we didn't arrive in the neighborhood for this shoot, we come from it.
+We cast straight from the favela, finding faces on the courts, in the streets and through the community itself. That kind of scouting only works with trust. Babilônia comes from the neighborhood, so the trust was there long before the shoot.
 
-The locations followed the same logic. The campaign was shot inside people's homes, on the courts, and in the streets at night, spaces that gave the collection a lived-in energy no set could replicate. Shot on 16mm, the moving image later became part of the campaign stills, texture, grain, and motion carrying through the entire visual identity. The result feels less like a campaign and more like a document of a summer in Rio.
+The locations followed the same logic. The campaign was shot inside people's homes, on the courts, and in the streets at night, spaces that gave the collection a lived-in energy no set could replicate. Shot on 16mm, the moving image later became part of the campaign stills, texture, grain, and motion carrying through the entire visual identity. The result feels like a document of a summer in Rio.
 
 ## The Outcome
 ### Rio, Seen and Shared.

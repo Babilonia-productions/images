@@ -17,7 +17,7 @@ Nehmen wir die Patagonia-Dokumentation *The Last Observers* als Beispiel. In den
 
 Eine solche Wirkung? Das ist die wahre Kraft des Storytellings.
 
-Branded Documentaries heben die uralte Kunst des Geschichtenerzählens auf ein neues Level. Sie schaffen etwas, das nicht nur ein Produkt verkauft, sondern einen bleibenden Eindruck hinterlässt.
+Branded Documentaries heben die uralte Kunst des Geschichtenerzählens auf ein neues Level. Sie schaffen etwas, das ein Produkt verkauft und einen bleibenden Eindruck hinterlässt.
 
 Diese Filme berühren uns auf einer tieferen Ebene und wecken Empathie und Verständnis. Für die meisten Marketer und Vertriebsteams sind sie ein relativ neues Werkzeug – und doch haben sie bereits bewiesen, dass sie Aufmerksamkeit binden wie kein anderer audiovisueller Content.
 
@@ -25,7 +25,7 @@ Doch bevor wir uns anschauen, warum Branded Documentaries so wirkungsvoll sind, 
 
 ## Zurück zu den Grundlagen: Was sind Branded Documentaries?
 
-Nikes *Athlete in Progress: Dina Asher-Smith*, *Blue Heart* von Patagonia Films und ähnliche Projekte sind Paradebeispiele für Branded Documentaries. Diese Filme erzählen nicht einfach die Geschichte eines Produkts, sondern die Geschichte von etwas Bedeutsamem – oft auf subtile, natürliche Weise mit dem Produkt verbunden.
+Nikes *Athlete in Progress: Dina Asher-Smith*, *Blue Heart* von Patagonia Films und ähnliche Projekte sind Paradebeispiele für Branded Documentaries. Diese Filme erzählen die Geschichte von etwas Bedeutsamem – oft auf subtile, natürliche Weise mit dem Produkt verbunden.
 
 Nike etwa erzählt die persönlichen Wege von Athletinnen und Athleten und zeigt ihre Kämpfe und Triumphe. Patagonia Films konzentriert sich auf Abenteuergeschichten und die Verbindung der Menschen zur Natur.
 
@@ -48,7 +48,7 @@ Für einfache Botschaften wie „Kauf diese Limo!“ oder „Hier klicken für R
 
 Wie oft überspringen Sie eine YouTube-Anzeige in der Sekunde, in der es möglich ist? Genau vor dieser Herausforderung stehen Marken heute.
 
-Die Erkenntnis für Marken ist klar: Es ist Zeit, auf Verbindung zu setzen, nicht nur auf Promotion. Statt die Verkaufsglocke zu läuten, müssen Marken Content schaffen, den Menschen wirklich sehen wollen.
+Für Marken heißt das: Verbindung geht vor Promotion, und gefragt ist Content, den Menschen wirklich sehen wollen.
 
 Willkommen im Zeitalter der Authentizität.
 

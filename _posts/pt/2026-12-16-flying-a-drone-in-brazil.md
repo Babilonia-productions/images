@@ -10,7 +10,7 @@ og_image: /assets/img/og/magali-pascal.jpg
 og_image_alt: "Campanha ALEGRIA da Magali Pascal fotografada no Rio"
 services: [video-production, location-scouting]
 ---
-Sim, você pode trazer o seu próprio drone para o Brasil. A gente também tem drones. De um jeito ou de outro, uma tomada de drone aqui envolve três órgãos do governo e uma autorização para cada voo, e as regras mudaram em 2026, então muita coisa que está na internet está desatualizada.
+Sim, você pode trazer o seu próprio drone para o Brasil. A gente também pode trazer um operador de drone local de confiança. De um jeito ou de outro, uma tomada de drone aqui envolve três órgãos do governo e uma autorização para cada voo, e as regras mudaram em 2026, então muita coisa que está na internet está desatualizada.
 
 É assim que funciona agora. As regras para drones mudam rápido, então confirme os detalhes com a gente antes de voar.
 
@@ -41,7 +41,7 @@ Não dá para voar perto de aeroportos nem dentro da zona de um aeroporto. No Ri
 
 ## Nossa visão
 
-Se as aéreas são centrais para a ideia, pode ser mais fácil usar um dos nossos drones e um operador local que já tem os cadastros em dia. Se você vai trazer o seu, mande o modelo e as locações com antecedência, e a gente resolve a papelada junto com você.
+Se as aéreas são centrais para a ideia, pode ser mais fácil trabalhar com um operador local que já tem o drone e os cadastros em dia. Se você vai trazer o seu, mande o modelo e as locações com antecedência, e a gente resolve a papelada junto com você.
 
 Autorizações em terra são outra história. Falamos delas em [Precisa de Autorização para Filmar no Rio?]({{ '/pt/blog/do-you-need-a-permit-to-film-in-rio/' | relative_url }})
 

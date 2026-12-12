@@ -8,7 +8,7 @@ og_image: /assets/img/og/prostandard-flamengo.jpg
 og_image_alt: "The full ProStandard NFL × Flamengo cast on the Rio beachfront under the palms"
 services: [production-services-brazil, location-scouting]
 ---
-Yes. The city of Rio requires a permit to film in any public location. The better news is that permits here are rarely hard to get. In our experience it's never really about difficulty. It's about time and cost.
+Yes. The city of Rio requires a permit to film in any public location. The better news is that permits here are rarely hard to get. In our experience the real factors are time and cost.
 
 ## The official rule
 
@@ -23,13 +23,13 @@ So if your shoot involves a public beach or a street, which most of ours do, bui
 
 ## Favelas: the residents' association
 
-Shooting in a favela works differently. You need permission from the local residents' association, and that's a relationship, not a form. We help with that, and it's one more reason never to film in a favela without a local who knows the people involved.
+Shooting in a favela works differently. You need permission from the local residents' association, and that permission comes from a relationship with the people there. We help with that, and it's one more reason never to film in a favela without a local who knows the people involved.
 
 ## Museums, gardens and other institutions
 
 Museums, the Jardim Botânico and other institutions each have their own process. We go to each one directly, because we know who to talk to, which saves a lot of back and forth.
 
-It's the same story outside Rio. In São Paulo, for example, Ibirapuera Park isn't hard to get, it's just expensive. That sums up permits in Brazil pretty well.
+It's the same story outside Rio. In São Paulo, for example, Ibirapuera Park is easy to get, just expensive. That sums up permits in Brazil pretty well.
 
 ## What it costs and how long it takes
 

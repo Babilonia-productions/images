@@ -21,7 +21,7 @@ faq:
   - q: "What does a typical campaign look like?"
     a: "Usually two to three shoot days with a crew of 20 to 25 people. Deliverables are a hero film, shorts and reels for social media, and photography. For a music video, it's the video plus stills and behind-the-scenes content."
   - q: "How quickly can you produce a campaign?"
-    a: "It follows the project. Our NFL × Flamengo capsule for ProStandard went from the first conversation to the camera rolling in seven days. Campaigns built for impact rather than volume get months of prep when they need it."
+    a: "It follows the project. Our NFL × Flamengo capsule for ProStandard went from the first conversation to the camera rolling in seven days. Campaigns that need more prep and detail get months when they need it."
   - q: "Do you only produce in Rio de Janeiro?"
     a: "Rio is our base, and we produce across all 26 Brazilian states."
   - q: "How do we start?"
@@ -39,7 +39,7 @@ related_posts: [how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-product
 
 Babilônia Productions is a production company based in Rio de Janeiro. We produce brand campaigns end to end, from concept, casting and locations to crew, shoot and delivery, for brands and agencies in Rio and across all 26 Brazilian states.
 
-Creative and production sit in the same team, so nothing gets lost between the brief and the final file. Our producer Helene Doetsch is a former journalist and documentary filmmaker with a marketing and PR background, so the story is built to work for your brand, not just to look good. We like new ideas and we don't copy what's already been done. Most of our campaigns deliver motion and stills together, from one crew, rather than as two separate bookings.
+Creative and production sit in the same team, so nothing gets lost between the brief and the final file. Our producer Helene Doetsch is a former journalist and documentary filmmaker with a marketing and PR background, so the story is built around what your brand needs to say. We like new ideas and we don't copy what's already been done. Most of our campaigns deliver motion and stills together, from one crew, rather than as two separate bookings.
 
 ## How It Works
 ### From First Email to Final Delivery.
@@ -52,6 +52,6 @@ Creative and production sit in the same team, so nothing gets lost between the b
 ## Timing
 ### Fast When It Has to Be. Careful When It Should Be.
 
-Every production follows the project, not a template. Our NFL × Flamengo capsule for [ProStandard]({{ '/work/prostandard-flamengo/' | relative_url }}) went from the first conversation to the camera rolling in seven days. Other campaigns get months of prep, because they are built for impact rather than volume.
+We shape every production around the project. Our NFL × Flamengo capsule for [ProStandard]({{ '/work/prostandard-flamengo/' | relative_url }}) went from the first conversation to the camera rolling in seven days. Other campaigns get months of prep when they need that much detail.
 
 We have produced more than 30 campaigns for brands including Nike, DSQUARED2, Coolway, Farm, Havaianas and Arezzo. Start with whatever you have, whether that's a brief, a moodboard or just a date, and we come back with an approach and a budget.

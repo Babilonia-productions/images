@@ -6,7 +6,7 @@ description: "Our documentary My Name Is Nativo, the story of Fábio Ventura, wo
 excerpt: "Last night, our film My Name Is Nativo won Best Documentary at the São Paulo Film Festival. Here's the story behind it, and the team who made it."
 og_image: /assets/img/og/default.jpg
 og_image_alt: "Babilônia Productions"
-services: [video-production, community-projects]
+services: [video-production, travel-hospitality, community-projects]
 ---
 Last night, our film *My Name Is Nativo* won Best Documentary at the São Paulo Film Festival!!! I couldn't be any prouder of the entire team ❤️
 

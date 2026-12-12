@@ -4,7 +4,7 @@ short_title: "Music Video Production"
 seo_title: "Music Video Production in Rio de Janeiro | Babilônia"
 description: "Music video production in Rio de Janeiro and across Brazil for artists, directors and labels: concept, styling, art direction, dancers, locations and crew."
 tag: "SERVICE · MUSIC VIDEO"
-subtitle: "Made around the artist, not a template."
+subtitle: "Made around the artist."
 card_text: "Music videos for artists, directors and labels, from one-location shoots to multi-day productions across Rio."
 order: 5.5
 related: [nike-nocta, floyd]

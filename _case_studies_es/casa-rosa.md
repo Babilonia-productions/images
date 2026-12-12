@@ -73,6 +73,6 @@ La colección marcó el tono: un look de los 80 y los 90 que pedía un escenario
 Praia Vermelha aportó la intimidad, una pequeña cala enmarcada por el granito del Pão de Açúcar y resguardada del ritmo de la ciudad, mientras que Flamengo sumó su arboleda y su frente marítimo abierto. Filmar en estas locaciones más tranquilas implicaba trabajar en torno al espacio público, a una luz cambiante y a ventanas de tiempo ajustadas, el tipo de coreografía que fluye cuando el equipo conoce el terreno de memoria.
 
 ## El resultado
-### Una campaña que se siente recordada, no montada.
+### Una campaña que se siente recordada.
 
-El resultado es un conjunto de imágenes con una suavidad poco común en las campañas de moda: imágenes oníricas, lavadas por el sol, donde la ropa y la costa comparten la misma época. A Casa Rosa le dio una identidad visual propia, construida sobre la atmósfera y no sobre el espectáculo. Y para Babilônia, completa el abanico: de las noches en la favela a las playas remotas y las calas tranquilas que hay entre medio, no hay versión de Río que no podamos producir.
+El resultado es un conjunto de imágenes con una suavidad poco común en las campañas de moda: imágenes oníricas, lavadas por el sol, donde la ropa y la costa comparten la misma época. A Casa Rosa le dio una identidad visual propia, construida sobre la atmósfera. Y para Babilônia, completa el abanico: podemos producir Río en todas sus versiones, de las noches en la favela a las playas remotas y las calas tranquilas que hay entre medio.

@@ -15,7 +15,7 @@ Take Patagonia's documentary *The Last Observers* as an example. In the comments
 
 An impact like that? That's the real power of storytelling.
 
-Branded documentaries elevate the age-old art of storytelling, creating something that doesn't just sell a product but leaves a lasting impression.
+Branded documentaries elevate the age-old art of storytelling, creating something that sells a product and leaves a lasting impression.
 
 These films connect with us on a deeper level, sparking empathy and understanding. They're a relatively new go-to tool for most marketers and sales teams, yet they've already proven their ability to capture attention in a way no other audiovisual content can.
 
@@ -23,7 +23,7 @@ But before we dive into why branded documentaries are so powerful, let's break d
 
 ## Back to the basics: what are branded documentaries?
 
-Nike's *Athlete in Progress: Dina Asher-Smith*, Patagonia Films' *Blue Heart*, and similar projects are prime examples of branded documentaries. These films go beyond telling the story of a product; they tell the story of something meaningful, often related to the product in a subtle and more natural way.
+Nike's *Athlete in Progress: Dina Asher-Smith*, Patagonia Films' *Blue Heart*, and similar projects are prime examples of branded documentaries. These films tell the story of something meaningful, often tied to the product in a subtle and more natural way.
 
 Nike, for instance, shares athletes' personal journeys, highlighting their struggles and triumphs. Patagonia Films focuses on stories of adventure and people's connection to nature.
 
@@ -46,7 +46,7 @@ For straightforward messages like "Buy this soda!" or "Click here for a discount
 
 How often do you skip a YouTube ad the second you're allowed to? That's the challenge brands face today.
 
-The takeaway for brands is clear: it's time to focus on connecting, not just promoting. Instead of ringing the sales bell, brands must create content that people genuinely want to watch.
+For brands, that means putting connection ahead of promotion and making content people genuinely want to watch.
 
 Enter the era of authenticity.
 

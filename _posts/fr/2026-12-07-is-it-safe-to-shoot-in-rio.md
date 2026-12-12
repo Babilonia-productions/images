@@ -18,7 +18,7 @@ Cette histoire n'a rien d'exceptionnel, et c'est la façon la plus claire que no
 
 Parfois, ça vaut la peine de payer ces 50 $ pour avoir des gens de confiance. Un chauffeur que nous connaissons, une voiture qui ferme à clé, une personne du coin qui vous accompagne dans un quartier. À côté de la valeur d'un kit caméra, ou d'une journée de tournage perdue, ce n'est rien.
 
-Nous avons constitué un réseau de personnes de confiance partout où nous travaillons, pour que personne ne se perde et que personne n'entre dans une zone sensible sans sécurité à ses côtés. Et parce que nous connaissons la ville, nous savons où les problèmes ont tendance à survenir et où ce n'est pas le cas.
+Nous avons constitué un réseau de personnes de confiance partout où nous travaillons, pour que l'équipe sache toujours où elle se trouve et n'entre dans une zone sensible qu'accompagnée d'une sécurité. Et parce que nous connaissons la ville, nous savons où les problèmes ont tendance à survenir et où ce n'est pas le cas.
 
 ## Notre routine un jour de tournage
 

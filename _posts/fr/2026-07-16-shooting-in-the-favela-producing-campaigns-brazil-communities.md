@@ -1,6 +1,6 @@
 ---
 title: "Tourner dans la favela : oui ou non aux campagnes produites dans les communautés du Brésil ?"
-excerpt: "La Porta do Céu de Rocinha n'a longtemps été qu'une laje avec une belle vue. C'est aujourd'hui l'un des décors les plus partagés de Rio — et les marques ne cessent d'y venir. La vraie question n'est pas de savoir s'il faut tourner dans la favela. C'est de savoir qui est embauché, crédité et payé."
+excerpt: "La Porta do Céu de Rocinha n'a longtemps été qu'une laje avec une belle vue. C'est aujourd'hui l'un des décors les plus partagés de Rio — et les marques ne cessent d'y venir. La question qui mérite d'être posée, c'est de savoir qui est embauché, crédité et payé."
 og_image: /assets/img/og/post-favela.jpg
 og_image_alt: "Une campagne de mode tournée de nuit dans une favela de Rio"
 lang: fr
@@ -16,27 +16,27 @@ La Porta do Céu de Rocinha n'a longtemps été qu'une laje avec une belle vue. 
 
 C'est exactement pour ça que les marques, elles aussi, ne cessent d'y venir. Le funk, la couleur des rues, la lumière, la beauté des gens qui y vivent : rien de tout cela ne peut être imité sur un fond de studio, et tout le monde veut y avoir tourné. La campagne [« Sunset to Sunrise » de Rabanne en 2025](https://www.meioemensagem.com.br/cannes/marcas-que-crescem-com-a-favela-constroem-presenca), filmée à Rocinha sur une bande-son de funk carioca, en est la preuve : des millions de vues, une presse mondiale, le funk des favelas devant un public du luxe qui l'avait ignoré pendant des décennies.
 
-Ce n'est pas ça, le problème. La visibilité, quand elle est bien faite, est exactement ce que ces communautés veulent et méritent, et c'est formidable quand ça arrive.
+La visibilité, quand elle est bien faite, est exactement ce que ces communautés veulent et méritent, et c'est formidable quand ça arrive.
 
-Ce qui s'est passé ensuite avec cette campagne mérite d'être décrit avec précision, car la polémique ne portait pas vraiment sur le fait que Rabanne y ait tourné. Elle portait sur ceux qui ont été laissés de côté une fois les caméras lancées. Comme l'ont souligné certains journalistes, l'équipe créative créditée était, selon la plupart des sources, entièrement étrangère et blanche, à un seul nom brésilien près. Aucun mannequin, styliste ou producteur local issu de la favela n'apparaissait à leurs côtés. Des commentateurs ont relevé qu'un flacon de parfum à 549 R$ était vendu sur le dos d'un quartier que la plupart de ses acheteurs ne visiteront jamais, sans que rien ne lui revienne. Une chercheuse en culture de Rio, réagissant à la campagne, l'a bien résumé : le problème n'est pas qu'une marque emprunte un « batidão », c'est une industrie qui profite de symboles nés dans des territoires d'exclusion sans que les personnes qui ont créé ces symboles participent, décident ou en tirent un revenu.
+Ce qui s'est passé ensuite avec cette campagne mérite d'être décrit avec précision, car la polémique s'est concentrée sur ceux qui ont été laissés de côté une fois les caméras lancées. Comme l'ont souligné certains journalistes, l'équipe créative créditée était, selon la plupart des sources, entièrement étrangère et blanche, à un seul nom brésilien près. Aucun mannequin, styliste ou producteur local issu de la favela n'apparaissait à leurs côtés. Des commentateurs ont relevé qu'un flacon de parfum à 549 R$ était vendu sur le dos d'un quartier que la plupart de ses acheteurs ne visiteront jamais, sans que rien ne lui revienne. Une chercheuse en culture de Rio, réagissant à la campagne, l'a bien résumé : le problème n'est pas qu'une marque emprunte un « batidão », c'est une industrie qui profite de symboles nés dans des territoires d'exclusion sans que les personnes qui ont créé ces symboles participent, décident ou en tirent un revenu.
 
-Ce n'est pas un argument contre le tournage dans la favela. C'est la liste de ce qui manquait réellement : des gens du quartier des deux côtés de la caméra, un vrai crédit, et de l'argent qui atteint la communauté au lieu de s'arrêter à la facture de l'agence.
+Lisez-y la liste de ce qui manquait : des gens du quartier des deux côtés de la caméra, un vrai crédit, et de l'argent qui atteint la communauté au lieu de s'arrêter à la facture de l'agence.
 
 <figure class="post-figure">
   <img src="/assets/img/dsquared2-04.jpg" alt="Des mannequins dansant de nuit sur un toit pendant la campagne DSQUARED2 tournée dans la favela de Babilônia">
   <figcaption>La campagne SS26 de DSQUARED2, tournée de nuit à travers Babilônia — des lieux que la plupart des productions ne trouvent jamais, ouverts grâce à la confiance.</figcaption>
 </figure>
 
-Nous avons construit Babilônia pour combler ce fossé, pas pour éviter le tournage.
+Nous avons construit Babilônia pour combler ce fossé.
 
-Notre fondateur, Fabio Ventura, vient de Babilônia, une favela de la Zona Sul de Rio, et il est avant tout un leader communautaire : chaque production commence donc par son travail de gestion des attentes des deux côtés — ce qu'une marque peut raisonnablement demander, et ce que la communauté est prête à donner. Sur nos campagnes [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) et [Nike](https://www.instagram.com/p/DYhkKU1Ef5j/), cette approche a créé plus de 50 emplois locaux — mannequins, équipe technique, fixeurs, chauffeurs, traiteurs — non pas comme une faveur, mais comme un minimum. Des jeunes du quartier qui se voient crédités, et pas seulement castés, c'est une vraie source de fierté, et ça devrait être la norme, pas l'exception.
+Notre cofondateur, Fabio Ventura, vient de Babilônia, une favela de la Zona Sul de Rio, et il est avant tout un leader communautaire : chaque production commence donc par son travail de gestion des attentes des deux côtés — ce qu'une marque peut raisonnablement demander, et ce que la communauté est prête à donner. Sur nos campagnes [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) et [Nike](https://www.instagram.com/p/DYhkKU1Ef5j/), cette approche a créé plus de 50 emplois locaux (mannequins, équipe technique, fixeurs, chauffeurs, traiteurs), et c'est le socle de notre façon de travailler. Des jeunes du quartier qui se voient crédités autant que castés, c'est une vraie source de fierté, et ça devrait être la norme.
 
 <figure class="post-figure">
   <img src="/assets/img/nike-nocta-01.png" alt="Image de la campagne Nike NOCTA : un mannequin saute au-dessus d'un drapeau brésilien peint sur un terrain de la favela et fait une tête avec un ballon">
-  <figcaption>Nike × NOCTA, casté directement dans la favela — sans agences, sans books de mannequins, tourné sur les terrains et chez les habitants.</figcaption>
+  <figcaption>Nike × NOCTA, casté directement dans la favela et tourné sur les terrains et chez les habitants.</figcaption>
 </figure>
 
-Il y a aussi une question plus large. Si une marque mondiale construit une campagne, et un prix, sur l'esthétique d'une communauté, elle pourrait réinvestir un pourcentage de ce que rapporte cette campagne dans cette même communauté : ONG locales, écoles ou projets culturels. Nous ne voyons pas cela comme de la charité, mais comme la décence élémentaire quand on fait des affaires chez quelqu'un d'autre.
+Il y a aussi une question plus large. Si une marque mondiale construit une campagne, et un prix, sur l'esthétique d'une communauté, elle pourrait réinvestir un pourcentage de ce que rapporte cette campagne dans cette même communauté : ONG locales, écoles ou projets culturels. Pour nous, c'est la décence élémentaire quand on fait des affaires chez quelqu'un d'autre.
 
 C'est aussi pourquoi Babilônia gère son propre fonds social en parallèle de chaque production, grâce auquel nous soutenons des artistes, des projets et l'éducation au niveau local, afin que cette responsabilité ne dépende pas de la bonne volonté d'une marque qui penserait à se montrer généreuse.
 

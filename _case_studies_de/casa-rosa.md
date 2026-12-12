@@ -70,9 +70,9 @@ Nicht jede Kampagne in Rio braucht Menschenmassen und Lärm. Für Casa Rosa, in 
 
 Die Kollektion gab den Ton vor: ein Look der 80er und 90er, der nach einer Umgebung verlangte, die seiner Nostalgie gerecht wird. Statt die Ära mit Requisiten und Sets nachzubauen, haben wir sie mitten in Rios ursprüngliche Natur gesetzt, wo Sand, Fels und Grün leisten, was ein inszenierter Hintergrund nie könnte. Die Vintage-Silhouetten fügten sich in die Landschaft, als wären sie schon immer dort gewesen, und gaben der Kampagne das Gefühl eines gefundenen Fotos statt eines produzierten.
 
-Die Praia Vermelha lieferte die Intimität, eine kleine Bucht, eingerahmt vom Granit des Zuckerhuts und geschützt vor dem Tempo der Stadt, während Flamengo seine Baumkronen und die offene Uferpromenade beisteuerte. An diesen ruhigeren Orten zu drehen hieß, mit öffentlichem Raum, wechselndem Licht und knappen Zeitfenstern zu arbeiten, eine Choreografie, die nur dann reibungslos läuft, wenn die Crew das Terrain in- und auswendig kennt.
+Die Praia Vermelha lieferte die Intimität, eine kleine Bucht, eingerahmt vom Granit des Zuckerhuts und geschützt vor dem Tempo der Stadt, während Flamengo seine Baumkronen und die offene Uferpromenade beisteuerte. An diesen ruhigeren Orten zu drehen hieß, mit öffentlichem Raum, wechselndem Licht und knappen Zeitfenstern zu arbeiten, eine Choreografie, die reibungslos läuft, wenn die Crew das Terrain in- und auswendig kennt.
 
 ## Das Ergebnis
-### Eine Kampagne wie eine Erinnerung, nicht wie eine Inszenierung.
+### Eine Kampagne wie eine Erinnerung.
 
-Das Ergebnis ist eine Bildserie mit einer Sanftheit, die in Fashion-Kampagnen selten ist: traumartige, sonnengebleichte Bilder, in denen Kleidung und Küste aus derselben Zeit zu stammen scheinen. Für Casa Rosa entstand so eine eigenständige visuelle Identität, die auf Stimmung statt auf Spektakel setzt. Und für Babilônia rundet sie das Spektrum ab: von Nächten in der Favela über abgelegene Strände bis zu den stillen Buchten dazwischen gibt es keine Version von Rio, die wir nicht produzieren können.
+Das Ergebnis ist eine Bildserie mit einer Sanftheit, die in Fashion-Kampagnen selten ist: traumartige, sonnengebleichte Bilder, in denen Kleidung und Küste aus derselben Zeit zu stammen scheinen. Für Casa Rosa entstand so eine eigenständige visuelle Identität, die auf Stimmung setzt. Und für Babilônia rundet sie das Spektrum ab: Wir können Rio in all seinen Facetten produzieren, von Nächten in der Favela über abgelegene Strände bis zu den stillen Buchten dazwischen.

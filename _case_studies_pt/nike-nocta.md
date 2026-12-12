@@ -6,7 +6,7 @@ order: 4
 client: "Nike / NOCTA"
 year: "2026"
 case_tags: ["Scout de Talentos", "Produção de Locação", "Moda", "Campanha"]
-summary: "Ajudamos a produzir a campanha NOCTA Cardinal Summer da Nike no Rio. Casting direto da favela, sem agências, sem model cards."
+summary: "Ajudamos a produzir a campanha NOCTA Cardinal Summer da Nike no Rio, com um elenco encontrado direto na favela."
 og_image: /assets/img/og/nike-nocta.jpg
 og_image_alt: "Retratos da campanha Nike NOCTA, com casting direto da favela no Rio"
 stats:
@@ -56,16 +56,16 @@ credits:
 ---
 
 ## O Contexto
-### Sem Agências, Sem Model Cards.
+### Scout de Talentos e Locações para a Nike.
 
-Para a campanha NOCTA Cardinal Stock Summer, a Nike queria o Rio, não a versão de cartão-postal, mas o Rio de verdade. A Babilônia Productions entrou para o scout de talentos e a produção de locação, com produção executiva da Eden.br. O briefing exigia uma autenticidade impossível de encontrar em agência: pessoas reais, lugares reais e acesso a um lado da cidade que a maioria das produções nunca alcança.
+Para a campanha NOCTA Cardinal Stock Summer, a Nike queria o Rio onde as pessoas vivem de fato. A Babilônia Productions entrou para o scout de talentos e a produção de locação, com produção executiva da Eden.br. O briefing pedia pessoas que não se encontram em agência, os lugares onde elas vivem e acesso a um lado da cidade que a maioria das produções nunca alcança.
 
 ## A Abordagem
 ### Casting na Rua. Fotografado Dentro de Casa.
 
-O casting aconteceu onde a cultura vive: direto da favela. Sem agências, sem model cards, rostos encontrados nas quadras, nas ruas, através da própria comunidade. Esse tipo de scouting só funciona com confiança, e confiança é o que a Babilônia traz: não chegamos ao bairro para essa filmagem, nós viemos dele.
+Fizemos o casting direto na favela, encontrando rostos nas quadras, nas ruas e através da própria comunidade. Esse tipo de scouting só funciona com confiança. A Babilônia vem do bairro, então a confiança já existia muito antes da filmagem.
 
-As locações seguiram a mesma lógica. A campanha foi fotografada dentro das casas das pessoas, nas quadras e nas ruas à noite, espaços que deram à coleção uma energia vivida que nenhum set conseguiria replicar. Rodada em 16mm, a imagem em movimento depois virou parte dos stills da campanha: textura, grão e movimento atravessando toda a identidade visual. O resultado parece menos uma campanha e mais um documento de um verão no Rio.
+As locações seguiram a mesma lógica. A campanha foi fotografada dentro das casas das pessoas, nas quadras e nas ruas à noite, espaços que deram à coleção uma energia vivida que nenhum set conseguiria replicar. Rodada em 16mm, a imagem em movimento depois virou parte dos stills da campanha: textura, grão e movimento atravessando toda a identidade visual. O resultado parece um documento de um verão no Rio.
 
 ## O Resultado
 ### O Rio, Visto e Compartilhado.

@@ -62,7 +62,7 @@ Quand l’agence parisienne 2manyriders a eu besoin d’un partenaire de product
 
 Le concept était simple et irrésistible : reprendre l’esprit baigné de soleil de l’Ipanema des années 80, ses couleurs, son assurance, sa légèreté, et le passer au filtre d’un regard contemporain. Au centre de tout, la valise, portée à travers le sable comme si elle y avait toujours eu sa place.
 
-Tourner en 16 mm a donné sa texture à la campagne : le grain, la chaleur et cette lueur analogique inimitable qu’aucun preset ne peut reproduire. Travailler léger voulait dire travailler malin : lumière naturelle, vrais lieux et une équipe qui se déplaçait comme des locaux, parce qu’elle en était. La plage n’était pas un décor, c’était un personnage.
+Tourner en 16 mm a donné sa texture à la campagne : le grain, la chaleur et cette lueur analogique inimitable qu’aucun preset ne peut reproduire. Nous avons travaillé léger, avec la lumière naturelle, des lieux que nous connaissons bien et une équipe de locaux, et Ipanema elle-même est devenue un élément de l’histoire.
 
 La livraison complète : trois films principaux, trois reels supplémentaires et une série de 25 photographies, un écosystème de contenus complet conçu pour le déploiement de la campagne et une narration pensée d’abord pour les réseaux sociaux.
 

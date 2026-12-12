@@ -6,7 +6,7 @@ order: 4
 client: "Nike / NOCTA"
 year: "2026"
 case_tags: ["Repérage de talents", "Production sur site", "Mode", "Campagne"]
-summary: "Nous avons participé à la production de la campagne NOCTA Cardinal Summer de Nike à Rio. Un casting directement issu de la favela, sans agences ni books de mannequins."
+summary: "Nous avons participé à la production de la campagne NOCTA Cardinal Summer de Nike à Rio, avec un casting trouvé directement dans la favela."
 og_image: /assets/img/og/nike-nocta.jpg
 og_image_alt: "Portraits de la campagne Nike NOCTA, casting directement issu de la favela à Rio"
 stats:
@@ -52,20 +52,20 @@ credits:
   - role: "Client"
     name: "Nike Sportswear / NOCTA"
   - role: "Avec"
-    name: "AP Studio, Felipe Franco, Lucas Beau Bernard, Felipe Ventura, Helene Dotsch"
+    name: "AP Studio, Felipe Franco, Lucas Beau Bernard, Felipe Ventura, Helene Doetsch"
 ---
 
 ## Le contexte
-### Sans agences, sans books.
+### Repérage de talents et de lieux pour Nike.
 
-Pour la campagne NOCTA Cardinal Stock Summer, Nike voulait Rio, pas sa version carte postale, mais le vrai. Babilônia Productions a rejoint le projet pour le repérage de talents et la production sur site, avec Eden.br à la production exécutive. Le brief exigeait une authenticité qu’aucune agence ne peut fournir : de vraies personnes, de vrais lieux, et l’accès à une facette de la ville que la plupart des productions n’atteignent jamais.
+Pour la campagne NOCTA Cardinal Stock Summer, Nike voulait le Rio où les gens vivent vraiment. Babilônia Productions a rejoint le projet pour le repérage de talents et la production sur site, avec Eden.br à la production exécutive. Le brief demandait des personnes qu’aucune agence ne peut proposer, les lieux où elles vivent, et l’accès à une facette de la ville que la plupart des productions n’atteignent jamais.
 
 ## L’approche
 ### Castés dans la rue. Photographiés chez eux.
 
-Le casting s’est fait là où vit la culture : directement dans la favela. Pas d’agences, pas de books, des visages trouvés sur les terrains, dans les rues, au sein même de la communauté. C’est le genre de repérage qui ne fonctionne qu’avec la confiance, et la confiance, c’est ce qu’apporte Babilônia : nous ne sommes pas arrivés dans le quartier pour ce tournage, nous en venons.
+Le casting s’est fait directement dans la favela, avec des visages trouvés sur les terrains, dans les rues et au sein même de la communauté. Ce genre de repérage ne fonctionne qu’avec la confiance. Babilônia vient du quartier, et cette confiance existait donc bien avant le tournage.
 
-Les lieux ont suivi la même logique. La campagne a été tournée chez les gens, sur les terrains et dans les rues la nuit, des espaces qui ont donné à la collection une énergie vécue qu’aucun décor ne pourrait reproduire. Tournées en 16 mm, les images animées sont ensuite devenues une partie des visuels fixes de la campagne, la texture, le grain et le mouvement traversant toute l’identité visuelle. Le résultat ressemble moins à une campagne qu’au document d’un été à Rio.
+Les lieux ont suivi la même logique. La campagne a été tournée chez les gens, sur les terrains et dans les rues la nuit, des espaces qui ont donné à la collection une énergie vécue qu’aucun décor ne pourrait reproduire. Tournées en 16 mm, les images animées sont ensuite devenues une partie des visuels fixes de la campagne, la texture, le grain et le mouvement traversant toute l’identité visuelle. Le résultat a l’allure du document d’un été à Rio.
 
 ## Le résultat
 ### Rio, vu et partagé.

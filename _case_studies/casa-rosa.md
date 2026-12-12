@@ -73,6 +73,6 @@ The collection set the tone: an 80s and 90s look that asked for a setting to mat
 Praia Vermelha delivered the intimacy, a small cove framed by the Sugarloaf's granite, sheltered from the city's pace, while Flamengo added its tree cover and open waterfront. Shooting in these quieter locations meant working around public space, changing light, and tight windows, the kind of choreography that runs smoothly when the crew knows the terrain by heart.
 
 ## The Outcome
-### A Campaign That Feels Remembered, Not Staged.
+### A Campaign That Feels Remembered.
 
-The result is a body of work with a softness rare in fashion campaigns, dreamlike, sun-washed imagery where the clothes and the coastline share the same era. For Casa Rosa, it delivered a distinct visual identity built on mood rather than spectacle. And for Babilônia, it rounds out the range: from favela nights to remote beaches to the quiet coves in between, there's no version of Rio we can't produce.
+The result is a body of work with a softness rare in fashion campaigns, dreamlike, sun-washed imagery where the clothes and the coastline share the same era. For Casa Rosa, it delivered a distinct visual identity built on mood. And for Babilônia, it rounds out the range: we can produce Rio in all its versions, from favela nights to remote beaches to the quiet coves in between.

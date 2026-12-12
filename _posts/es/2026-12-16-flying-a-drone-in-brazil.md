@@ -10,7 +10,7 @@ og_image: /assets/img/og/magali-pascal.jpg
 og_image_alt: "Campaña ALEGRIA de Magali Pascal filmada en Río"
 services: [video-production, location-scouting]
 ---
-Sí, puedes traer tu propio dron a Brasil. También tenemos drones propios. En cualquier caso, una toma con dron aquí involucra a tres organismos públicos y una autorización para cada vuelo, y las reglas cambiaron en 2026, así que mucho de lo que encuentras en internet está desactualizado.
+Sí, puedes traer tu propio dron a Brasil. También podemos sumar a un operador de dron local de confianza. En cualquier caso, una toma con dron aquí involucra a tres organismos públicos y una autorización para cada vuelo, y las reglas cambiaron en 2026, así que mucho de lo que encuentras en internet está desactualizado.
 
 Así funciona ahora. Las reglas para drones cambian rápido, así que confirma los detalles con nosotros antes de volar.
 
@@ -41,7 +41,7 @@ No puedes volar cerca de un aeropuerto ni dentro de una zona aeroportuaria. En R
 
 ## Nuestra opinión
 
-Si las tomas aéreas son centrales para la idea, puede ser más fácil usar uno de nuestros drones y un operador local que ya tenga los registros en regla. Si traes el tuyo, envíanos el modelo y tus locaciones con antelación, y resolveremos el papeleo contigo.
+Si las tomas aéreas son centrales para la idea, puede ser más fácil trabajar con un operador local que ya tenga el dron y los registros en regla. Si traes el tuyo, envíanos el modelo y tus locaciones con antelación, y resolveremos el papeleo contigo.
 
 Los permisos en tierra son otra historia. Los tratamos en [¿Necesitas un permiso para filmar en Río?]({{ '/es/blog/do-you-need-a-permit-to-film-in-rio/' | relative_url }})
 

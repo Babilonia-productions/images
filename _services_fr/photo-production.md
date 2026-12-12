@@ -26,7 +26,7 @@ faq:
   - q: "Où tournez-vous à Rio ?"
     a: "Là où le concept l'exige : des plages comme Ipanema, Copacabana et Praia Vermelha, le Centro Histórico, Urca, les terrains de quartier et les favelas de Rio, ainsi que des lieux dans les 26 États du Brésil."
   - q: "Produisez-vous de la photographie produit et de la nature morte ?"
-    a: "Oui. Nous avons photographié des accessoires pour Burga, des produits capillaires pour LOX, Hidratei et Cantao, des protections solaires et des soins de la peau, généralement mis en scène dans de vrais lieux de Rio pour créer une émotion plutôt qu'une photo de catalogue."
+    a: "Oui. Nous avons photographié des accessoires pour Burga, des produits capillaires pour LOX, Hidratei et Cantao, des protections solaires et des soins de la peau, généralement mis en scène dans des lieux de Rio comme des hôtels et des cafés, pour que la photo transmette une émotion."
   - q: "Pouvez-vous fournir un studio ?"
     a: "Oui. Nous travaillons régulièrement en studio, notamment pour nos projets liés aux Latin Grammys, et nous combinons souvent un lookbook en studio avec un shooting lifestyle en extérieur."
   - q: "Photographiez-vous en argentique ?"
@@ -46,7 +46,7 @@ La plupart de nos productions livrent photo et vidéo ensemble, avec une seule �
 La campagne chaussures de [Coolway]({{ '/fr/work/coolway/' | relative_url }}) est passée du front de mer de Copacabana à un terrain de foot de quartier. [Casa Rosa]({{ '/fr/work/casa-rosa/' | relative_url }}) a placé ses silhouettes vintage dans le sable, la roche et la verdure de Praia Vermelha et de Flamengo. À Rio, le lieu fait la moitié du travail.
 
 ## Produit et nature morte
-### C'est une question d'émotion, pas de produit.
+### Photographier l'émotion autour du produit.
 
 Nous produisons aussi de la photographie produit et de la nature morte : des accessoires pour Burga, des produits capillaires pour LOX, Hidratei et Cantao, des protections solaires, des soins de la peau et bien plus. Au fond, une photo produit sert à créer une émotion : nous plaçons donc les produits dans de vrais lieux de Rio, comme des hôtels et des cafés, ou en studio quand le brief le demande. En ce moment, nous produisons une série de natures mortes pour la photographe Anna Pihan au [Santa Teresa Hotel](https://www.santateresahotelrio.com/){:target="_blank" rel="noopener noreferrer"} et au Chez Gregorio. Le studio est aussi pertinent quand vous avez besoin d'un lookbook et d'une campagne lifestyle en même temps.
 

@@ -26,7 +26,7 @@ No dia, a maioria dos clientes não assiste ao vivo, mas fica por dentro de tudo
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Modelo de moda praia posando num barco de pesca numa praia de Copacabana lotada, no Rio de Janeiro, com guarda-sóis e prédios ao fundo">
-  <figcaption>Soli&amp;Sun, dirigida da Europa e filmada no Rio. Nenhum voo.</figcaption>
+  <figcaption>Soli&amp;Sun, dirigida da Europa e filmada no Rio sem ninguém da marca pegar um avião.</figcaption>
 </figure>
 
 ## A lição: alfândega

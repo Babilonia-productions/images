@@ -27,7 +27,7 @@ faq:
   - q: "Vocês produzem videoclipes?"
     a: "Sim. Um videoclipe normalmente vem com fotos e conteúdo de bastidores da mesma filmagem."
   - q: "Vocês têm diretores internos?"
-    a: "Sim. A Helene Doetsch dirige internamente, como na LOX e na ProStandard. Em outros projetos trazemos o melhor diretor e a melhor equipe para o trabalho."
+    a: "Sim. A Helene Dotsch dirige internamente, como na LOX e na ProStandard. Em outros projetos trazemos o melhor diretor e a melhor equipe para o trabalho."
   - q: "Vocês fornecem drones e câmeras de cinema?"
     a: "Sim, por meio de parceiros. As imagens aéreas vêm de um operador de drone de confiança, e câmera, luz e maquinária de locadoras do Rio."
 related_posts: [the-power-of-authentic-storytelling, shooting-on-film-in-brazil, flying-a-drone-in-brazil, how-much-does-a-music-video-cost-in-brazil]
@@ -35,14 +35,14 @@ related_posts: [the-power-of-authentic-storytelling, shooting-on-film-in-brazil,
 ## O Serviço
 ### Filmes Com Instinto Documental.
 
-Produzimos filmes de campanha, videoclipes, fashion films, documentários de marca e conteúdo para redes no Rio de Janeiro e em todo o Brasil. Nossa abordagem une instinto documental e acesso local: pessoas reais, lugares reais e histórias que vão além do óbvio. Nossa produtora Helene vem do jornalismo e do documentário, e sabe quais histórias de fato funcionam para uma marca.
+Produzimos filmes de campanha, videoclipes, fashion films, documentários de marca e conteúdo para redes no Rio de Janeiro e em todo o Brasil. Nossa abordagem une instinto documental e acesso local, com pessoas e lugares que conhecemos de perto e histórias que vão além do óbvio. Nossa produtora Helene vem do jornalismo e do documentário, e sabe quais histórias de fato funcionam para uma marca.
 
 Filmamos em digital, ou em película quando o conceito pede. A campanha SS26 da [Floyd]({{ '/pt/work/floyd/' | relative_url }}) montou um tabuleiro de xadrez na praia de Ipanema e foi filmada inteira em 16mm. Em [Nike × NOCTA]({{ '/pt/work/nike-nocta/' | relative_url }}), as imagens em 16mm viraram parte das fotos da campanha.
 
 ## Direção
 ### Interna Quando Faz Sentido. A Melhor Equipe Quando Não.
 
-O que mais fazemos: [videoclipes]({{ '/pt/services/music-video-production/' | relative_url }}), documentários e fashion films. A Helene Doetsch dirige internamente, como fez para a LOX e a ProStandard. Em produções maiores montamos a equipe em volta do projeto, e numa produção do tamanho da Nike, a própria equipe criativa da marca, de 15 a 20 pessoas, faz parte dela.
+O que mais fazemos: [videoclipes]({{ '/pt/services/music-video-production/' | relative_url }}), documentários e fashion films. A Helene Dotsch dirige internamente, como fez para a LOX e a ProStandard. Em produções maiores montamos a equipe em volta do projeto, e numa produção do tamanho da Nike, a própria equipe criativa da marca, de 15 a 20 pessoas, faz parte dela.
 
 Câmera, luz e maquinária vêm das locadoras do Rio, e as imagens aéreas de um operador de drone de confiança. Na pós, trabalhamos com frequência com os editores Richard Camilo, Jorge Araulli, Samuel Chuengue e Gabriel Camacho, e fazemos parcerias com produtoras como a [Dear Stranger Films](https://www.instagram.com/dearstranger.films/){:target="_blank" rel="noopener noreferrer"}.
 
