@@ -3,6 +3,11 @@ description: "Babilônia Productions is a Rio de Janeiro-based production compan
 url: "https://babiloniaproductions.com"
 permalink: /blog/:title/
 
+# Site languages, in switcher order. English is the default and lives at the
+# root; every other language lives under /<code>/. Interface strings and
+# per-language settings are in _data/i18n.yml.
+languages: [en, pt, de, es, fr]
+
 collections:
   case_studies:
     output: true
@@ -16,6 +21,24 @@ collections:
   services_pt:
     output: true
     permalink: /pt/services/:path/
+  case_studies_de:
+    output: true
+    permalink: /de/work/:path/
+  services_de:
+    output: true
+    permalink: /de/services/:path/
+  case_studies_es:
+    output: true
+    permalink: /es/work/:path/
+  services_es:
+    output: true
+    permalink: /es/services/:path/
+  case_studies_fr:
+    output: true
+    permalink: /fr/work/:path/
+  services_fr:
+    output: true
+    permalink: /fr/services/:path/
 
 defaults:
   - scope:
@@ -44,6 +67,42 @@ defaults:
       lang: "pt"
   - scope:
       path: ""
+      type: "case_studies_de"
+    values:
+      layout: "case-study"
+      lang: "de"
+  - scope:
+      path: ""
+      type: "services_de"
+    values:
+      layout: "service"
+      lang: "de"
+  - scope:
+      path: ""
+      type: "case_studies_es"
+    values:
+      layout: "case-study"
+      lang: "es"
+  - scope:
+      path: ""
+      type: "services_es"
+    values:
+      layout: "service"
+      lang: "es"
+  - scope:
+      path: ""
+      type: "case_studies_fr"
+    values:
+      layout: "case-study"
+      lang: "fr"
+  - scope:
+      path: ""
+      type: "services_fr"
+    values:
+      layout: "service"
+      lang: "fr"
+  - scope:
+      path: ""
       type: "posts"
     values:
       layout: "post"
@@ -52,6 +111,33 @@ defaults:
       path: "pt"
     values:
       lang: "pt"
+  - scope:
+      path: "de"
+    values:
+      lang: "de"
+  - scope:
+      path: "_posts/de"
+      type: "posts"
+    values:
+      lang: "de"
+  - scope:
+      path: "es"
+    values:
+      lang: "es"
+  - scope:
+      path: "_posts/es"
+      type: "posts"
+    values:
+      lang: "es"
+  - scope:
+      path: "fr"
+    values:
+      lang: "fr"
+  - scope:
+      path: "_posts/fr"
+      type: "posts"
+    values:
+      lang: "fr"
   - scope:
       path: ""
     values:

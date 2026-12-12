@@ -1,0 +1,80 @@
+---
+title: "Ernest Leoty"
+subtitle: "SS26"
+tag: "CASE STUDY · SS26"
+order: 6
+client: "Ernest Leoty"
+year: "2026"
+case_tags: ["Fashion", "Komplettproduktion", "Fotografie", "Location-Shooting"]
+summary: "Ein Shooting, das ganz von seiner Location lebt und auf Rios eigene Texturen setzt: sonnengebleichter Fels, Baumkronen und offener Himmel statt Studio."
+og_image: /assets/img/og/ernest-leoty.jpg
+og_image_alt: "Ernest-Leoty-SS26-Kampagne auf den Felsen eines Strandes in Rio"
+gallery:
+  - type: video
+    src: /assets/video/ernest-leoty.mp4
+    poster: /assets/img/ernest-leoty-video-poster.jpg
+    wide: true
+  - type: video
+    src: /assets/video/ernest-leoty-02.mp4
+    poster: /assets/img/ernest-leoty-02-poster.jpg
+  - type: image
+    src: /assets/img/ernest-leoty-still.jpg
+    alt: "Ernest-Leoty-Kampagne, Model in silberner Hose am Strand"
+gallery_bottom:
+  - type: image
+    src: /assets/img/ERNEST%20LEOTY-12.jpg
+    alt: "Ernest-Leoty-Kampagne am Strand von Grumari"
+  - type: image
+    src: /assets/img/ERNEST%20LEOTY-45.jpg
+    alt: "Ernest-Leoty-Kampagne, Porträt vor den Felsen"
+  - type: image
+    src: /assets/img/ERNEST%20LEOTY-65.jpg
+    alt: "Ernest-Leoty-Kampagne, Bewegung an der Küste"
+  - type: image
+    src: /assets/img/ERNEST%20LEOTY-98.jpg
+    alt: "Ernest-Leoty-Kampagne, Look zur Golden Hour in Grumari"
+credits:
+  - role: "Regie & Bildgestaltung"
+    name: "Maxime Meucci"
+  - role: "Fotografie"
+    name: "Léa Prévot"
+  - role: "Produktion"
+    name: "Babilônia Productions"
+  - role: "Producer"
+    name: "Helene Doetsch & Fabio Ventura"
+  - role: "Produktionsassistenz"
+    name: "Lucia Pilar"
+  - role: "Schnitt & Color Grading"
+    name: "Maxime Meucci"
+  - role: "Styling"
+    name: "Gabriel Menezes de Sousa & Cinia Pietrocola"
+  - role: "Make-up"
+    name: "Ygor Oliveira"
+  - role: "Talent"
+    name: "Erica Luciana Izidoro de Souza"
+  - role: "Fixer"
+    name: "Fabio Ventura"
+  - role: "Assistenz"
+    name: "Alice de Miranda"
+  - role: "Security"
+    name: "Douglas Nogueira & Cleiton"
+  - role: "Agentur"
+    name: "2manyriders"
+---
+
+## Der Kontext
+### Kein Studio. Kein Set. Nur Rio.
+
+Für die SS26-Kampagne von Ernest Leoty verlangte das Briefing etwas, das kein Studio vortäuschen kann: echtes Licht, echte Texturen, echte Landschaft. In Zusammenarbeit mit der Agentur 2manyriders übernahm Babilônia die komplette Produktion eines Shootings, das ganz von seiner Location lebt und auf Rios Rohmaterial setzt: sonnengebleichter Fels, Baumkronen und offener Himmel statt Wänden und Hintergründen. Die gewählte Location machte das Projekt ambitioniert: Grumari, ein geschützter Strand zwei Stunden außerhalb der Stadt, fernab von Straßen, Menschenmassen und Komfort.
+
+## Der Ansatz
+### Das Set-Design übernimmt die Natur.
+
+Wir haben die Spots gescoutet, die Shotlist um das natürliche Licht herum gebaut und die Landschaft führen lassen. Grumari gab der Kollektion genau das, was sie brauchte: unberührte Küste, dramatische Felsformationen und eine Palette aus Grün, Gold und Blau, die keine Ausstattungsabteilung hätte verbessern können. Jedes Setup folgte der Sonne, statt gegen sie zu arbeiten.
+
+So weit abseits zu drehen hieß, dass die Produktion die Last trug: eine komplette Crew samt Equipment zwei Stunden aus Rio hinausbringen, an einem abgelegenen Strand ohne jede Infrastruktur aufbauen und die Genehmigungen und lokalen Vorschriften meistern, die ein Dreh in einem Schutzgebiet mit sich bringt. Das ist die unglamouröse Seite eines Location-Shootings, und genau hier zeigt ein lokaler Produktionspartner, was er wert ist. Die Marke bekam die Wildnis; wir kümmerten uns um die Logistik, die sie möglich machte.
+
+## Das Ergebnis
+### Eine Kampagne, getragen von der Natur.
+
+Das Ergebnis ist eine Arbeit, die ganz von ihrer Umgebung lebt: Bilder, in denen Kollektion und Küste untrennbar wirken, gedreht an einem Ort, den die meisten Produktionen gar nicht erst zu erreichen versuchen würden. Ernest Leoty bekam eine Kampagne mit einem Gespür für den Ort, das sich nicht kopieren lässt. Für Babilônia ist sie der Beweis, dass das beste Set in Rio gar nicht in Rio liegt, man braucht nur eine Crew, die weiß, wie man dorthin kommt.

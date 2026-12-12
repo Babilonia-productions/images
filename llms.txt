@@ -24,7 +24,9 @@ sitemap: false
 - Languages: English, Portuguese (pt-BR)
 - Contact: contact@babiloniaproductions.com · +55 21 97743-3092 (WhatsApp)
 - Founded: 2024
-- Portuguese version of this site: {{ "/pt/" | absolute_url }}
+{%- for l in site.languages %}{% assign L = site.data.i18n[l] %}{% if L.prefix != "" %}
+- {{ L.name_en }} version of this site: {{ L.prefix | append: "/" | absolute_url }}
+{%- endif %}{% endfor %}
 
 ## Services
 {% assign sorted_services = site.services | sort: "order" -%}
@@ -44,7 +46,7 @@ Academy. 30+ campaigns produced in Brazil.
 {%- endfor %}
 
 ## News
-{% assign recent_posts = site.posts | where_exp: "p", "p.lang != 'pt'" -%}
+{% assign recent_posts = site.posts | where: "lang", "en" -%}
 {%- for post in recent_posts limit: 15 %}
 - [{{ post.title }}]({{ post.url | absolute_url }}){% if post.description %}: {{ post.description | strip_html | normalize_whitespace | strip }}{% endif %}
 {%- endfor %}

@@ -34,7 +34,7 @@ Para marcas que buscam algo sem filtro. Encontramos as histórias, as pessoas e 
 ## Premiado
 ### My Name Is Nativo: Melhor Documentário, São Paulo Film Festival 2026.
 
-A história de Fábio Ventura: fé, boxe e comunidade no Rio. Feito com o fundo para criadores da Beautiful Destinations e filmado em quatro dias com uma equipe de 20 pessoas, de cenas subaquáticas a boxe nas lajes da Babilônia. Leia [a história por trás do filme]({{ '/blog/my-name-is-nativo-best-documentary/' | relative_url }}) (em inglês).
+A história de Fábio Ventura: fé, boxe e comunidade no Rio. Feito com o fundo para criadores da Beautiful Destinations e filmado em quatro dias com uma equipe de 20 pessoas, de cenas subaquáticas a boxe nas lajes da Babilônia. Leia [a história por trás do filme]({{ '/pt/blog/my-name-is-nativo-best-documentary/' | relative_url }}).
 
 ## Com a Comunidade
 ### LOX: Um Projeto Comunitário nas Cores da Marca.

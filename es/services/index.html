@@ -1,0 +1,71 @@
+---
+layout: default
+title: "Servicios de producción en Río de Janeiro y Brasil | Babilônia"
+description: "Servicios de una productora en Río de Janeiro: producción de campañas, moda, foto y cine, casting, locaciones, fixing, rodajes remotos y eventos."
+og_image: /assets/img/og/work.jpg
+og_image_alt: "El elenco completo de ProStandard NFL × Flamengo en el paseo marítimo de Río, bajo las palmeras"
+permalink: /es/services/
+---
+{% assign services = site.services_es | sort: "order" %}
+<section class="work services-index">
+  <div class="work-header fade-up">
+    <h1 class="work-title">Nuestros <em>servicios.</em></h1>
+    <p class="work-intro">Babilônia Productions es una productora en Río de Janeiro. Producimos campañas de cine y fotografía de principio a fin, o nos encargamos de la parte brasileña de la tuya, en Río y en los 26 estados de Brasil.</p>
+  </div>
+
+  <div class="service-grid fade-up">
+    {% for s in services %}
+    <a class="who-card service-card" href="{{ s.url | relative_url }}">
+      <div class="who-card-num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</div>
+      <h2 class="who-card-title">{{ s.short_title }}</h2>
+      <p class="who-card-text">{{ s.card_text }}</p>
+      <span class="service-card-link">Más información →</span>
+    </a>
+    {% endfor %}
+  </div>
+  <p class="services-faq-link fade-up">¿Planeas un rodaje? Lee <a href="{{ '/es/filming-in-brazil/' | relative_url }}">Filmar en Brasil: permisos, ANCINE, presupuestos y más →</a></p>
+</section>
+
+<section class="who service-team">
+  <div class="who-header fade-up">
+    <h2 class="who-title">Con quién<br>vas a <em>trabajar</em></h2>
+  </div>
+  <p class="service-team-intro fade-up">Somos un equipo pequeño y muy práctico, y nos gusta que el set sea divertido sin tomarnos el resultado menos en serio. Nos encantan las ideas nuevas y no copiamos el trabajo de otros, así que somos la opción ideal si quieres contar una historia que todavía no se ha contado, no una versión más de una que ya existe.</p>
+  <div class="who-grid service-team-grid fade-up">
+    <div class="who-card">
+      <div class="who-card-num">Fabio Ventura</div>
+      <div class="who-card-title">Líder comunitario y fixer local</div>
+      <p class="who-card-text">Fabio vive en Río desde hace 40 años y conoce a todo el mundo. Es un influencer local y la razón por la que se nos abren las puertas, desde locaciones de difícil acceso hasta comunidades lejos de la postal. Su red de talentos, modelos, videógrafos y equipos es de donde salen nuestros castings y crews.</p>
+    </div>
+    <div class="who-card">
+      <div class="who-card-num">Helene Doetsch</div>
+      <div class="who-card-title">Productora y directora</div>
+      <p class="who-card-text">Helene es productora, directora, videógrafa y fotógrafa analógica, además de experiodista y documentalista con experiencia en marketing y relaciones públicas. Sabe qué hace que una historia sea buena, y qué historias funcionan de verdad para una marca dentro de su plan de marketing más amplio.</p>
+    </div>
+    <div class="who-card">
+      <div class="who-card-num">Lucia Pilar Gonzalez</div>
+      <div class="who-card-title">Productora de línea</div>
+      <p class="who-card-text">Lucia es nuestra productora de línea. Trabaja detrás de cámaras desde el concepto hasta la ejecución, y mantiene cada etapa de la producción bajo control para que el día de rodaje salga tal como se planeó.</p>
+    </div>
+  </div>
+</section>
+
+{% assign latest_posts = site.posts | where: "lang", "es" %}
+<section class="work services-latest">
+  <div class="section-label fade-up">
+    <span class="section-label-line"></span>
+    <span class="section-label-text">Lo último del blog</span>
+  </div>
+  <div class="index-grid fade-up">
+    {% for post in latest_posts limit: 4 %}
+    <a class="index-card" href="{{ post.url | relative_url }}">
+      <div class="index-card-tag">{{ post.date | date: "%d/%m/%Y" }}</div>
+      <h3 class="index-card-title">{{ post.title }}</h3>
+      <p class="index-card-excerpt">{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
+    </a>
+    {% endfor %}
+  </div>
+  <a href="{{ '/es/blog/' | relative_url }}" class="btn-large work-teaser-cta fade-up">Lee el blog →</a>
+</section>
+
+{% include cta-strip.html %}

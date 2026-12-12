@@ -1,0 +1,46 @@
+{%- comment -%}
+  Language context for the current page. Included once at the top of
+  _layouts/default.html; the variables it sets are used by seo.html,
+  nav.html, footer.html and the layouts.
+
+    lang          this page's language key (en, pt, de, ...)
+    t             this language's strings from _data/i18n.yml
+    lang_prefix   "" for English, "/pt", "/de", ... otherwise
+    base_url      this page's URL without its language prefix
+    alt_langs     keys of the languages this page exists in (this one too),
+                  in site.languages order
+    alt_urls      the matching URLs, same order
+
+  A translation counts only if a page or document is actually built at
+  that URL, so hreflang, the switcher and the sitemap never point at a 404.
+
+  Page content renders before its layouts, so includes used from page
+  content (related-*.html, cta-strip.html) include this too. It only does
+  the work once per page.
+{%- endcomment -%}
+{%- if i18n_done_for != page.url -%}
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign lang_prefix = t.prefix -%}
+{%- assign base_url = page.url -%}
+{%- if lang_prefix != "" -%}
+  {%- assign base_url = page.url | remove_first: lang_prefix -%}
+  {%- if base_url == "" -%}{%- assign base_url = "/" -%}{%- endif -%}
+{%- endif -%}
+{%- assign i18n_urls = site.pages | concat: site.documents | map: "url" -%}
+{%- capture alt_langs_csv -%}
+  {%- for l in site.languages -%}
+    {%- assign l_url = site.data.i18n[l].prefix | append: base_url -%}
+    {%- if i18n_urls contains l_url -%}{{ l }},{%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- capture alt_urls_csv -%}
+  {%- for l in site.languages -%}
+    {%- assign l_url = site.data.i18n[l].prefix | append: base_url -%}
+    {%- if i18n_urls contains l_url -%}{{ l_url }},{%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign alt_langs = alt_langs_csv | split: "," -%}
+{%- assign alt_urls = alt_urls_csv | split: "," -%}
+{%- assign i18n_done_for = page.url -%}
+{%- endif -%}

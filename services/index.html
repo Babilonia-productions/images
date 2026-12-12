@@ -49,7 +49,7 @@ og_image_alt: "The full ProStandard NFL × Flamengo cast on the Rio beachfront u
   </div>
 </section>
 
-{% assign latest_posts = site.posts | where_exp: "p", "p.lang != 'pt'" %}
+{% assign latest_posts = site.posts | where: "lang", "en" %}
 <section class="work services-latest">
   <div class="section-label fade-up">
     <span class="section-label-line"></span>

@@ -1,0 +1,11 @@
+{%- comment -%}
+  Sets switch_url to this page in language include.lang: its translation if
+  one is built (alt_langs/alt_urls from i18n.html), otherwise that
+  language's blog index for a post, or its home page.
+{%- endcomment -%}
+{%- assign switch_url = "" -%}
+{%- for al in alt_langs -%}{%- if al == include.lang -%}{%- assign switch_url = alt_urls[forloop.index0] -%}{%- endif -%}{%- endfor -%}
+{%- if switch_url == "" -%}
+  {%- assign switch_prefix = site.data.i18n[include.lang].prefix -%}
+  {%- if page.collection == "posts" -%}{%- assign switch_url = switch_prefix | append: "/blog/" -%}{%- else -%}{%- assign switch_url = switch_prefix | append: "/" -%}{%- endif -%}
+{%- endif -%}

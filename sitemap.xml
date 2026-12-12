@@ -10,12 +10,12 @@ sitemap: false
   Lists every page whose URL is a directory (which excludes robots.txt and
   this file) and that hasn't opted out with `sitemap: false`. Each entry
   carries xhtml:link alternates when a translation actually exists, so
-  Google pairs the EN and PT versions instead of reading them as duplicates.
+  Google pairs the language versions instead of reading them as duplicates.
 
   changefreq and priority are deliberately omitted — Google and Bing ignore
   both. lastmod is emitted only where we have a real date to give.
 {%- endcomment -%}
-{%- assign all_docs = site.pages | concat: site.posts | concat: site.case_studies | concat: site.case_studies_pt | concat: site.services | concat: site.services_pt -%}
+{%- assign all_docs = site.pages | concat: site.documents -%}
 {%- assign all_urls = all_docs | map: "url" -%}
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -23,14 +23,25 @@ sitemap: false
 {%- for doc in all_docs -%}
 {%- assign last_char = doc.url | slice: -1 -%}
 {%- if doc.sitemap == false or last_char != "/" -%}{%- continue -%}{%- endif -%}
-{%- if doc.lang == "pt" -%}
-  {%- assign en_url = doc.url | remove_first: "/pt" -%}
-  {%- if en_url == "" -%}{%- assign en_url = "/" -%}{%- endif -%}
-  {%- assign pt_url = doc.url -%}
-{%- else -%}
-  {%- assign en_url = doc.url -%}
-  {%- capture pt_url %}/pt{{ doc.url }}{% endcapture -%}
+{%- assign doc_t = site.data.i18n[doc.lang] | default: site.data.i18n.en -%}
+{%- assign doc_base = doc.url -%}
+{%- if doc_t.prefix != "" -%}
+  {%- assign doc_base = doc.url | remove_first: doc_t.prefix -%}
+  {%- if doc_base == "" -%}{%- assign doc_base = "/" -%}{%- endif -%}
 {%- endif -%}
+{%- capture doc_alternates -%}
+  {%- assign doc_alt_count = 0 -%}
+  {%- for l in site.languages -%}
+    {%- assign l_url = site.data.i18n[l].prefix | append: doc_base -%}
+    {%- if all_urls contains l_url %}
+    <xhtml:link rel="alternate" hreflang="{{ site.data.i18n[l].code }}" href="{{ l_url | absolute_url | xml_escape }}"/>
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if all_urls contains doc_base %}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ doc_base | absolute_url | xml_escape }}"/>
+  {%- endif -%}
+{%- endcapture -%}
+{%- assign doc_alt_lines = doc_alternates | split: "<xhtml:link" | size -%}
 {%- comment -%}
   Only posts have a real date. Collection documents and pages inherit one
   from the build, so emitting that would hand Google a lastmod that changes
@@ -49,10 +60,8 @@ sitemap: false
 {%- if has_modified %}
     <lastmod>{{ modified | date_to_xmlschema }}</lastmod>
 {%- endif %}
-{%- if all_urls contains en_url and all_urls contains pt_url %}
-    <xhtml:link rel="alternate" hreflang="en" href="{{ en_url | absolute_url | xml_escape }}"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="{{ pt_url | absolute_url | xml_escape }}"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url | xml_escape }}"/>
+{%- comment -%} One link is the page itself, one is x-default: only list alternates when a translation exists. {%- endcomment -%}
+{%- if doc_alt_lines > 3 %}{{ doc_alternates }}
 {%- endif %}
   </url>
 {%- endfor %}

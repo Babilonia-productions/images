@@ -49,4 +49,4 @@ Câmera, luz e maquinária vêm das locadoras do Rio, e as imagens aéreas de um
 ## Documentário de Marca
 ### Histórias Que as Pessoas Escolhem Assistir.
 
-O público segue, compra e compartilha as marcas cujo trabalho parece real. Um filme com pegada documental conquista essa atenção em vez de interromper. Nosso documentário *My Name Is Nativo*, para a Beautiful Destinations, [ganhou o prêmio de Melhor Documentário no Festival de Cinema de São Paulo]({{ '/blog/my-name-is-nativo-best-documentary/' | relative_url }}). Leia [por que as marcas estão investindo em documentários]({{ '/pt/blog/the-power-of-authentic-storytelling/' | relative_url }}).
+O público segue, compra e compartilha as marcas cujo trabalho parece real. Um filme com pegada documental conquista essa atenção em vez de interromper. Nosso documentário *My Name Is Nativo*, para a Beautiful Destinations, [ganhou o prêmio de Melhor Documentário no Festival de Cinema de São Paulo]({{ '/pt/blog/my-name-is-nativo-best-documentary/' | relative_url }}). Leia [por que as marcas estão investindo em documentários]({{ '/pt/blog/the-power-of-authentic-storytelling/' | relative_url }}).

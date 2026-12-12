@@ -47,4 +47,4 @@ Nosso líder comunitário Fabio Ventura vive no Rio há 40 anos e conhece todo m
 
 Creators podem participar da gravação da sua campanha ou ter a sua própria diária de conteúdo, com o mesmo padrão de produção do resto da campanha. Também produzimos ativações menores com influenciadores no Rio, de uma palestra ou apresentação a uma performance de música ou dança, para até cerca de 100 convidados. Veja [Projetos Comunitários e Pequenos Eventos]({{ '/pt/services/community-projects/' | relative_url }}).
 
-Direito de imagem é levado a sério no Brasil, então uso e autorizações ficam resolvidos desde o início. Saiba mais no nosso guia sobre [direito de imagem no Brasil]({{ '/blog/image-rights-brazil-model-release/' | relative_url }}) (em inglês).
+Direito de imagem é levado a sério no Brasil, então uso e autorizações ficam resolvidos desde o início. Saiba mais no nosso guia sobre [direito de imagem no Brasil]({{ '/pt/blog/image-rights-brazil-model-release/' | relative_url }}).

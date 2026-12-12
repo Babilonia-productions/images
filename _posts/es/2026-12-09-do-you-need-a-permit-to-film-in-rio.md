@@ -1,0 +1,50 @@
+---
+title: "¿Necesitas un permiso para filmar en Río de Janeiro?"
+lang: es
+permalink: /es/blog/do-you-need-a-permit-to-film-in-rio/
+date: 2026-12-09 08:00:00 -0300
+author: helene
+description: "Cómo funcionan los permisos de filmación en Río de Janeiro: permisos municipales para espacios públicos, playas y parques, asociaciones de vecinos en las favelas, plazos de 7 a 15 días hábiles y costos habituales."
+excerpt: "Sí. En Río, filmar en cualquier espacio público requiere un permiso. La buena noticia es que rara vez es complicado. Casi siempre es solo cuestión de tiempo y de costo."
+og_image: /assets/img/og/prostandard-flamengo.jpg
+og_image_alt: "Todo el elenco de ProStandard NFL × Flamengo en la orilla de Río, bajo las palmeras"
+services: [production-services-brazil, location-scouting]
+---
+Sí. La ciudad de Río exige un permiso para filmar en cualquier espacio público. La mejor noticia es que aquí los permisos rara vez son difíciles de conseguir. Según nuestra experiencia, nunca es realmente una cuestión de dificultad. Es una cuestión de tiempo y de costo.
+
+## La regla oficial
+
+Según la Rio Film Commission, la oficina de cine de la ciudad, filmar en espacios públicos requiere autorización municipal. La solicitud se hace en línea con un único formulario, y el trámite tarda de 7 a 15 días hábiles. Las playas y los parques naturales los autoriza la Secretaría de Medio Ambiente de la ciudad.
+
+Así que, si tu rodaje incluye una playa pública o una calle, como la mayoría de los nuestros, incluye ese plazo en tu planificación.
+
+<figure class="post-figure">
+  <img src="{{ '/assets/img/prostandard-01.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo, el elenco completo de seis personas en la orilla, bajo las palmeras">
+  <figcaption>ProStandard en la orilla de Río. Las playas y calles públicas son donde ocurren la mayoría de nuestros rodajes.</figcaption>
+</figure>
+
+## Favelas: la asociación de vecinos
+
+Rodar en una favela funciona de otra manera. Necesitas el permiso de la asociación de vecinos local, y eso es una relación, no un formulario. Te ayudamos con eso, y es una razón más para nunca filmar en una favela sin alguien de ahí que conozca a las personas involucradas.
+
+## Museos, jardines y otras instituciones
+
+Los museos, el Jardim Botânico y otras instituciones tienen cada uno su propio proceso. Vamos directamente a cada uno, porque sabemos con quién hablar, y eso ahorra muchas idas y vueltas.
+
+Fuera de Río pasa lo mismo. En São Paulo, por ejemplo, el Parque Ibirapuera no es difícil de conseguir, solo es caro. Eso resume bastante bien los permisos en Brasil.
+
+## Cuánto cuesta y cuánto tarda
+
+Un permiso suele costar alrededor de R$1.000 (unos $180), a veces más y a veces menos según el lugar. Los permisos municipales tardan de 7 a 15 días hábiles, así que para cualquier rodaje con espacios públicos, danos al menos dos semanas, idealmente más.
+
+Los drones son un proceso aparte, con autorizaciones federales adicionales, y si eres una producción extranjera, también está el registro ante ANCINE del propio rodaje. Explicamos cómo funciona en [Fixer, production service o productora]({{ '/es/blog/fixer-production-service-or-production-company-brazil/' | relative_url }}).
+
+## Nuestra opinión
+
+No intentes saltarte los permisos para ganar tiempo. Planifícalos. Cuéntanos tus locaciones con antelación y te diremos qué necesita cada una, cuánto cuesta y cuánto tardará. Todas las preguntas sobre trámites están reunidas en nuestras [preguntas frecuentes sobre filmar en Brasil]({{ '/es/filming-in-brazil/' | relative_url }}).
+
+---
+
+Fuentes:
+
+* [Rio Film Commission: ¿Necesito un permiso para filmar en los espacios públicos de Río?](https://riofilmcommission.com/en/?p=22549)

@@ -2,12 +2,14 @@
   Service chips by slug, in the page's language:
   {% include related-services.html slugs=page.services %}
 {%- endcomment -%}
-{%- if page.lang == "pt" -%}{%- assign rs_all = site.services_pt -%}{%- else -%}{%- assign rs_all = site.services -%}{%- endif -%}
+{%- include i18n.html -%}
+{%- assign rs_coll = "services" | append: t.suffix -%}
+{%- assign rs_all = site[rs_coll] -%}
 {%- if include.slugs %}
 <section class="related-services fade-up">
   <div class="section-label">
     <span class="section-label-line"></span>
-    <span class="section-label-text">{% if page.lang == "pt" %}Serviços Relacionados{% else %}Related Services{% endif %}</span>
+    <span class="section-label-text">{{ t.related_services }}</span>
   </div>
   <ul class="service-chips">
     {%- for slug in include.slugs %}

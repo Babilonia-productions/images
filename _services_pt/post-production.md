@@ -43,7 +43,7 @@ A pós passa pela nossa rede de editores freelancers, entre eles Richard Camilo,
 ## Trabalhos
 ### De Campanhas a um Documentário Premiado.
 
-Richard Camilo editou a nossa campanha NFL × Flamengo para a [ProStandard]({{ '/pt/work/prostandard-flamengo/' | relative_url }}). Levamos o filme de marca da LOX, de cuidados com o cabelo, da gravação ao corte final. E o nosso documentário *My Name Is Nativo* [ganhou Melhor Documentário no São Paulo Film Festival]({{ '/blog/my-name-is-nativo-best-documentary/' | relative_url }}) (em inglês).
+Richard Camilo editou a nossa campanha NFL × Flamengo para a [ProStandard]({{ '/pt/work/prostandard-flamengo/' | relative_url }}). Levamos o filme de marca da LOX, de cuidados com o cabelo, da gravação ao corte final. E o nosso documentário *My Name Is Nativo* [ganhou Melhor Documentário no São Paulo Film Festival]({{ '/pt/blog/my-name-is-nativo-best-documentary/' | relative_url }}).
 
 ## Entrega
 ### Pensada para o Lançamento.
