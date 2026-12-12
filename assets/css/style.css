@@ -164,6 +164,33 @@
   }
   .nav-cta:hover { background: var(--crimson-dark); }
 
+  /* Over a light (cream) section, before the bar turns dark on scroll,
+     the logo and menu switch to dark ink. main.js sets nav.on-light. */
+  nav.on-light .nav-logo,
+  nav.on-light .nav-logo .brand-wordmark,
+  nav.on-light .nav-links a,
+  nav.on-light .nav-lang > a,
+  nav.on-light .nav-lang-extra a,
+  nav.on-light .nav-lang-more summary,
+  nav.on-light .social-links a { color: var(--black); }
+  nav.on-light .nav-links a,
+  nav.on-light .social-links a { opacity: 0.85; }
+  nav.on-light .nav-links a:hover,
+  nav.on-light .social-links a:hover { opacity: 1; }
+  nav.on-light .nav-lang > a,
+  nav.on-light .nav-lang-more summary { opacity: 0.65; }
+  nav.on-light .nav-lang > a:hover,
+  nav.on-light .nav-lang > a.active,
+  nav.on-light .nav-lang-more summary:hover,
+  nav.on-light .nav-lang-more[open] summary,
+  nav.on-light .nav-lang-more summary.active { opacity: 1; }
+  nav.on-light .nav-lang > a.active,
+  nav.on-light .nav-lang-more summary.active span { border-bottom-color: rgba(15,15,15,0.7); }
+  nav.on-light .nav-lang-sep { color: rgba(15,15,15,0.35); }
+  nav.on-light .nav-lang-more summary:focus-visible { outline-color: rgba(15,15,15,0.7); }
+  nav.on-light .nav-toggle span { background: var(--black); }
+  nav .nav-logo, nav .nav-links a, nav .nav-lang > a, nav .social-links a, nav .nav-toggle span { transition: color 0.3s, opacity 0.2s, background 0.3s; }
+
   /* HERO (VIDEO) */
   .hero {
     position: relative;
