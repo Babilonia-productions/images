@@ -1,7 +1,7 @@
 {%- comment -%}
-  Language links go to this page's translation when it exists (alt_langs,
-  from i18n.html). Otherwise they fall back to that language's blog index
-  for a post, or its home page for anything else, so they never 404.
+  Language switch: the "inline" languages of _data/i18n.yml (EN / PT) as
+  codes, the rest by name in a <details> dropdown. Each link goes to this
+  page's translation, or falls back via lang-url.html so it never 404s.
 {%- endcomment -%}
 <nav id="nav">
   <a href="{{ lang_prefix | append: '/' | relative_url }}" class="nav-logo">
@@ -19,19 +19,41 @@
   </ul>
   <div class="nav-right">
     <div class="nav-lang">
+      {%- assign lang_inline_first = true %}
       {%- for l in site.languages %}
       {%- assign L = site.data.i18n[l] %}
-      {%- if l == lang %}
-      <a href="{{ page.url | relative_url }}" class="active" hreflang="{{ L.code }}" lang="{{ L.code }}" title="{{ L.name }}" onclick="localStorage.setItem('lang','{{ l }}')">{{ L.label }}</a>
-      {%- else %}
-      {%- assign switch_url = "" %}
-      {%- for al in alt_langs %}{% if al == l %}{% assign switch_url = alt_urls[forloop.index0] %}{% endif %}{% endfor %}
-      {%- if switch_url == "" %}
-      {%- if page.collection == "posts" %}{% assign switch_url = L.prefix | append: "/blog/" %}{% else %}{% assign switch_url = L.prefix | append: "/" %}{% endif %}
-      {%- endif %}
-      <a href="{{ switch_url | relative_url }}" hreflang="{{ L.code }}" lang="{{ L.code }}" title="{{ L.name }}" onclick="localStorage.setItem('lang','{{ l }}')">{{ L.label }}</a>
-      {%- endif %}
-      {%- unless forloop.last %}<span class="nav-lang-sep">/</span>{% endunless %}
+      {%- if L.switcher != "inline" %}{% continue %}{% endif %}
+      {%- unless lang_inline_first %}<span class="nav-lang-sep">/</span>{% endunless %}
+      {%- assign lang_inline_first = false %}
+      {%- include lang-url.html lang=l %}
+      <a href="{{ switch_url | relative_url }}"{% if l == lang %} class="active" aria-current="true"{% endif %} hreflang="{{ L.code }}" lang="{{ L.code }}" title="{{ L.name }}" onclick="localStorage.setItem('lang','{{ l }}')">{{ L.label }}</a>
+      {%- endfor %}
+      <span class="nav-lang-sep nav-lang-more-sep">/</span>
+      <details class="nav-lang-more">
+        {%- assign lang_more_active = false %}
+        {%- if t.switcher == "more" %}{% assign lang_more_active = true %}{% endif %}
+        <summary{% if lang_more_active %} class="active"{% endif %} aria-label="{% if lang_more_active %}{{ t.name }}: {% endif %}{{ t.more_languages }}">
+          {%- if lang_more_active %}<span lang="{{ t.code }}">{{ t.label }}</span>
+          {%- else %}<svg class="nav-lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>
+          {%- endif %}<svg class="nav-lang-chevron" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg>
+        </summary>
+        <ul class="nav-lang-menu">
+          {%- for l in site.languages %}
+          {%- assign L = site.data.i18n[l] %}
+          {%- if L.switcher != "more" %}{% continue %}{% endif %}
+          {%- include lang-url.html lang=l %}
+          <li><a href="{{ switch_url | relative_url }}"{% if l == lang %} class="active" aria-current="true"{% endif %} hreflang="{{ L.code }}" lang="{{ L.code }}" onclick="localStorage.setItem('lang','{{ l }}')">{{ L.name }}</a></li>
+          {%- endfor %}
+        </ul>
+      </details>
+      {%- comment -%} Phones: the menu panel has room, so list the same languages as codes. {%- endcomment %}
+      {%- assign lang_extra_started = false %}
+      {%- for l in site.languages %}
+      {%- assign L = site.data.i18n[l] %}
+      {%- if L.switcher != "more" %}{% continue %}{% endif %}
+      {%- include lang-url.html lang=l %}
+      <span class="nav-lang-extra">{% if lang_extra_started %}<span class="nav-lang-sep">/</span>{% endif %}<a href="{{ switch_url | relative_url }}"{% if l == lang %} class="active" aria-current="true"{% endif %} hreflang="{{ L.code }}" lang="{{ L.code }}" title="{{ L.name }}" onclick="localStorage.setItem('lang','{{ l }}')">{{ L.label }}</a></span>
+      {%- assign lang_extra_started = true %}
       {%- endfor %}
     </div>
     <div class="social-links">

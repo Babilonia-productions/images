@@ -6,6 +6,8 @@
 #   og_locale  Open Graph locale
 #   label      short name shown in the language switcher
 #   name       the language's own name; name_en its English name
+#   switcher   "inline" to show the code next to EN in the nav, "more" to
+#              list the language by name in the nav's dropdown
 #   prefix     URL prefix of that language ("" for English, the default)
 #   suffix     collection suffix: case_studies<suffix>, services<suffix>
 #
@@ -19,7 +21,9 @@ en:
   label: "EN"
   name: "English"
   name_en: "English"
+  switcher: "inline"
   prefix: ""
+  more_languages: "More languages"
   suffix: ""
   date_format: "%B %-d, %Y"
   nav_about: "About"
@@ -82,7 +86,9 @@ pt:
   label: "PT"
   name: "Português"
   name_en: "Portuguese"
+  switcher: "inline"
   prefix: "/pt"
+  more_languages: "Mais idiomas"
   suffix: "_pt"
   date_format: "%d.%m.%Y"
   nav_about: "Sobre"
@@ -145,7 +151,9 @@ de:
   label: "DE"
   name: "Deutsch"
   name_en: "German"
+  switcher: "more"
   prefix: "/de"
+  more_languages: "Weitere Sprachen"
   suffix: "_de"
   date_format: "%d.%m.%Y"
   nav_about: "Über uns"
@@ -208,7 +216,9 @@ es:
   label: "ES"
   name: "Español"
   name_en: "Spanish"
+  switcher: "more"
   prefix: "/es"
+  more_languages: "Más idiomas"
   suffix: "_es"
   date_format: "%d/%m/%Y"
   nav_about: "Nosotros"
@@ -271,7 +281,9 @@ fr:
   label: "FR"
   name: "Français"
   name_en: "French"
+  switcher: "more"
   prefix: "/fr"
+  more_languages: "Autres langues"
   suffix: "_fr"
   date_format: "%d/%m/%Y"
   nav_about: "À propos"
