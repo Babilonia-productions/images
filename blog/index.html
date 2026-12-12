@@ -12,7 +12,7 @@ og_image_alt: "Floyd campaign, a chess game set up on Ipanema beach and shot on 
   </div>
 
   <div class="index-grid fade-up">
-    {% assign en_posts = site.posts | where_exp: "post", "post.lang != 'pt'" %}
+    {% assign en_posts = site.posts | where: "lang", "en" %}
     {% for post in en_posts %}
     <a class="index-card" href="{{ post.url | relative_url }}">
       <div class="index-card-tag">{{ post.date | date: "%B %-d, %Y" }}</div>

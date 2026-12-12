@@ -1,44 +1,27 @@
 ---
 layout: default
 ---
+{%- include i18n.html -%}
 {%- comment -%}
-  One page per service, from the services / services_pt collections.
+  One page per service, from the services / services_<lang> collections.
   Related work is looked up by case study slug in the same language, so a
   page never links across to the other locale.
 {%- endcomment -%}
-{% if page.lang == "pt" %}
-  {% assign sv_hub_url = "/pt/services/" %}
-  {% assign sv_back_label = "← Todos os Serviços" %}
-  {% assign sv_based_label = "Base" %}
-  {% assign sv_based = "Rio de Janeiro" %}
-  {% assign sv_reach_label = "Atuação" %}
-  {% assign sv_reach = "Todos os 26 estados do Brasil" %}
-  {% assign sv_lang_label = "Idiomas" %}
-  {% assign sv_lang = "Português / Inglês" %}
-  {% assign sv_handles_label = "O Que Resolvemos" %}
-  {% assign sv_work_label = "Trabalhos Relacionados" %}
-  {% assign sv_faq_label = "Perguntas Frequentes" %}
-  {% assign sv_more_label = "Outros Serviços" %}
-  {% assign sv_all_label = "Ver todos os serviços →" %}
-  {% assign sv_services = site.services_pt | sort: "order" %}
-  {% assign sv_studies = site.case_studies_pt %}
-{% else %}
-  {% assign sv_hub_url = "/services/" %}
-  {% assign sv_back_label = "← All Services" %}
-  {% assign sv_based_label = "Based in" %}
-  {% assign sv_based = "Rio de Janeiro" %}
-  {% assign sv_reach_label = "Coverage" %}
-  {% assign sv_reach = "All 26 Brazilian states" %}
-  {% assign sv_lang_label = "Languages" %}
-  {% assign sv_lang = "English / Portuguese" %}
-  {% assign sv_handles_label = "What We Handle" %}
-  {% assign sv_work_label = "Related Work" %}
-  {% assign sv_faq_label = "Common Questions" %}
-  {% assign sv_more_label = "More Services" %}
-  {% assign sv_all_label = "See all services →" %}
-  {% assign sv_services = site.services | sort: "order" %}
-  {% assign sv_studies = site.case_studies %}
-{% endif %}
+{% assign sv_hub_url = lang_prefix | append: "/services/" %}
+{% assign sv_back_label = t.sv_back %}
+{% assign sv_based_label = t.sv_based_label %}
+{% assign sv_based = t.sv_based %}
+{% assign sv_reach_label = t.sv_reach_label %}
+{% assign sv_reach = t.sv_reach %}
+{% assign sv_lang_label = t.sv_lang_label %}
+{% assign sv_lang = t.sv_lang %}
+{% assign sv_handles_label = t.sv_handles %}
+{% assign sv_work_label = t.sv_work %}
+{% assign sv_faq_label = t.sv_faq %}
+{% assign sv_more_label = t.sv_more %}
+{% assign sv_all_label = t.sv_all %}
+{% assign sv_services_coll = "services" | append: t.suffix %}
+{% assign sv_services = site[sv_services_coll] | sort: "order" %}
 <section class="page-hero fade-up">
   <a href="{{ sv_hub_url | relative_url }}" class="page-back">{{ sv_back_label }}</a>
   <div class="page-hero-tag">{{ page.tag }}</div>

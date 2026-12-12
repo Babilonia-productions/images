@@ -1,5 +1,6 @@
+{% include i18n.html -%}
 <!DOCTYPE html>
-<html lang="{% if page.lang == 'pt' %}pt-BR{% else %}en{% endif %}">
+<html lang="{{ t.code }}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,20 +9,20 @@
 {% include structured-data.html description=seo_description image=og_image %}
 
 {%- comment -%}
-  Send Portuguese-language browsers to the PT version, but only when one
-  exists; otherwise they would land on a 404.
+  Send a first-time visitor whose browser prefers another of the site's
+  languages to that version of the English page, but only when one exists;
+  otherwise they would land on a 404. A choice made in the language
+  switcher is remembered and always wins.
 {%- endcomment -%}
-{%- assign redirect_docs = site.pages | concat: site.posts | concat: site.case_studies | concat: site.case_studies_pt | concat: site.services | concat: site.services_pt -%}
-{%- assign redirect_urls = redirect_docs | map: "url" -%}
-{%- capture redirect_pt_url %}/pt{{ page.url }}{% endcapture -%}
-{% if page.lang != "pt" and redirect_urls contains redirect_pt_url %}
+{% if lang == "en" and alt_langs.size > 1 %}
 <script>
 (function () {
   try {
     if (localStorage.getItem('lang')) return;
-    var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
-    if (l.indexOf('pt') === 0) {
-      location.replace('{{ redirect_pt_url | relative_url }}' + location.search + location.hash);
+    var alts = { {% for l in alt_langs %}{% unless l == "en" %}{{ l | jsonify }}: {{ alt_urls[forloop.index0] | relative_url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endunless %}{% endfor %} };
+    var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase().slice(0, 2);
+    if (alts[l]) {
+      location.replace(alts[l] + location.search + location.hash);
     }
   } catch (e) {}
 })();

@@ -6,36 +6,26 @@
   the page itself — BlogPosting for posts, CreativeWork for case studies —
   and a BreadcrumbList for nested pages.
 
-  Called with explicit parameters so it never depends on assigns made in
-  other includes:
+  Called with explicit parameters for the page's own values:
     {% include structured-data.html description=... image=... %}
+  Language (t, lang, lang_prefix) comes from i18n.html, which
+  _layouts/default.html includes first.
 {%- endcomment -%}
 
 {%- assign org_id = "/#organization" | absolute_url -%}
 {%- assign site_id = "/#website" | absolute_url -%}
 {%- assign page_url = page.url | absolute_url -%}
 {%- assign page_image = include.image | absolute_url -%}
-{%- if page.lang == "pt" -%}
-  {%- assign content_language = "pt-BR" -%}
-  {%- assign home_label = "Início" -%}
-  {%- assign work_label = "Trabalho" -%}
-  {%- assign blog_label = "Notícias" -%}
-  {%- assign work_url = "/pt/work/" -%}
-  {%- assign blog_url = "/pt/blog/" -%}
-  {%- assign home_url = "/pt/" -%}
-  {%- assign services_label = "Serviços" -%}
-  {%- assign services_url = "/pt/services/" -%}
-{%- else -%}
-  {%- assign content_language = "en" -%}
-  {%- assign home_label = "Home" -%}
-  {%- assign work_label = "Work" -%}
-  {%- assign blog_label = "News" -%}
-  {%- assign work_url = "/work/" -%}
-  {%- assign blog_url = "/blog/" -%}
-  {%- assign home_url = "/" -%}
-  {%- assign services_label = "Services" -%}
-  {%- assign services_url = "/services/" -%}
-{%- endif -%}
+{%- assign content_language = t.code -%}
+{%- assign home_label = t.crumb_home -%}
+{%- assign work_label = t.crumb_work -%}
+{%- assign blog_label = t.crumb_blog -%}
+{%- assign services_label = t.crumb_services -%}
+{%- assign home_url = lang_prefix | append: "/" -%}
+{%- assign work_url = lang_prefix | append: "/work/" -%}
+{%- assign blog_url = lang_prefix | append: "/blog/" -%}
+{%- assign services_url = lang_prefix | append: "/services/" -%}
+{%- capture site_languages_json -%}[{% for l in site.languages %}{{ site.data.i18n[l].code | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]{%- endcapture -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -136,7 +126,7 @@
       "url": {{ "/" | absolute_url | jsonify }},
       "name": {{ site.title | jsonify }},
       "description": {{ site.description | jsonify }},
-      "inLanguage": ["en", "pt-BR"],
+      "inLanguage": {{ site_languages_json }},
       "publisher": { "@id": {{ org_id | jsonify }} }
     }
     {%- if page.layout == "case-study" -%},
@@ -220,7 +210,8 @@
       "author": {
         "@type": "Person",
         "name": {{ post_author.name | jsonify }},
-        "jobTitle": {{ post_author.role_en | jsonify }},
+        {%- assign post_author_role_key = "role_" | append: lang %}
+        "jobTitle": {{ post_author[post_author_role_key] | default: post_author.role_en | jsonify }},
         "worksFor": { "@id": {{ org_id | jsonify }} }
       },
       {%- else %}

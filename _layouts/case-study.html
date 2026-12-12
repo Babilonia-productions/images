@@ -1,23 +1,14 @@
 ---
 layout: default
 ---
-{% if page.lang == "pt" %}
-  {% assign cs_back_url = "/pt/work/" %}
-  {% assign cs_back_label = "← Todos os Estudos de Caso" %}
-  {% assign cs_client_label = "Cliente" %}
-  {% assign cs_year_label = "Ano" %}
-  {% assign cs_tags_label = "Tags" %}
-  {% assign cs_credits_label = "Créditos" %}
-  {% assign cs_films_label = "Os Filmes" %}
-{% else %}
-  {% assign cs_back_url = "/work/" %}
-  {% assign cs_back_label = "← All Case Studies" %}
-  {% assign cs_client_label = "Client" %}
-  {% assign cs_year_label = "Year" %}
-  {% assign cs_tags_label = "Tags" %}
-  {% assign cs_credits_label = "Credits" %}
-  {% assign cs_films_label = "The Films" %}
-{% endif %}
+{%- include i18n.html -%}
+{% assign cs_back_url = lang_prefix | append: "/work/" %}
+{% assign cs_back_label = t.cs_back %}
+{% assign cs_client_label = t.cs_client %}
+{% assign cs_year_label = t.cs_year %}
+{% assign cs_tags_label = t.cs_tags %}
+{% assign cs_credits_label = t.cs_credits %}
+{% assign cs_films_label = t.cs_films %}
 <section class="page-hero fade-up">
   <a href="{{ cs_back_url | relative_url }}" class="page-back">{{ cs_back_label }}</a>
   <div class="page-hero-tag">{{ page.tag }}</div>

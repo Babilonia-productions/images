@@ -44,13 +44,7 @@
   {%- assign og_type = "website" -%}
 {%- endif -%}
 
-{%- if page.lang == "pt" -%}
-  {%- assign og_locale = "pt_BR" -%}
-  {%- assign og_locale_alt = "en_US" -%}
-{%- else -%}
-  {%- assign og_locale = "en_US" -%}
-  {%- assign og_locale_alt = "pt_BR" -%}
-{%- endif -%}
+{%- assign og_locale = t.og_locale -%}
 
 <title>{{ seo_title }}</title>
 <meta name="description" content="{{ seo_description | escape }}">
@@ -66,25 +60,16 @@
 {%- endif %}
 
 {%- comment -%}
-  Only advertise a translation that actually exists — several EN posts have
-  no PT counterpart, and pointing hreflang at a 404 is worse than silence.
+  Only advertise translations that actually exist (alt_langs, from
+  i18n.html) — pointing hreflang at a 404 is worse than silence.
 {%- endcomment -%}
-{%- assign all_docs = site.pages | concat: site.posts | concat: site.case_studies | concat: site.case_studies_pt | concat: site.services | concat: site.services_pt -%}
-{%- assign all_urls = all_docs | map: "url" -%}
-{%- if page.lang == "pt" -%}
-  {%- assign en_url = page.url | remove_first: "/pt" -%}
-  {%- if en_url == "" -%}{%- assign en_url = "/" -%}{%- endif -%}
-  {%- assign pt_url = page.url -%}
-  {%- assign alternate_url = en_url -%}
-{%- else -%}
-  {%- assign en_url = page.url -%}
-  {%- capture pt_url %}/pt{{ page.url }}{% endcapture -%}
-  {%- assign alternate_url = pt_url -%}
-{%- endif -%}
-{%- if all_urls contains alternate_url %}
-<link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
-<link rel="alternate" hreflang="pt-BR" href="{{ pt_url | absolute_url }}">
-<link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url }}">
+{%- if alt_langs.size > 1 %}
+{%- for l in alt_langs %}
+<link rel="alternate" hreflang="{{ site.data.i18n[l].code }}" href="{{ alt_urls[forloop.index0] | absolute_url }}">
+{%- endfor %}
+{%- if alt_langs contains "en" %}
+<link rel="alternate" hreflang="x-default" href="{{ base_url | absolute_url }}">
+{%- endif %}
 {%- endif %}
 
 <meta property="og:type" content="{{ og_type }}">
@@ -93,9 +78,9 @@
 <meta property="og:description" content="{{ seo_description | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:locale" content="{{ og_locale }}">
-{%- if all_urls contains alternate_url %}
-<meta property="og:locale:alternate" content="{{ og_locale_alt }}">
-{%- endif %}
+{%- for l in alt_langs %}{%- unless l == lang %}
+<meta property="og:locale:alternate" content="{{ site.data.i18n[l].og_locale }}">
+{%- endunless %}{%- endfor %}
 <meta property="og:image" content="{{ og_image | absolute_url }}">
 <meta property="og:image:secure_url" content="{{ og_image | absolute_url }}">
 <meta property="og:image:type" content="image/jpeg">
