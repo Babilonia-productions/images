@@ -37,6 +37,9 @@ gallery_bottom:
   - type: image
     src: /assets/img/nike-nocta-07.png
     alt: "Campagne Nike NOCTA, foot sous la pluie"
+  - type: image
+    src: /assets/img/nike-nocta-08.jpg
+    alt: "Campagne Nike NOCTA, mannequin en ensemble jaune pâle sur un canapé contre un mur rouge"
 credits:
   - role: "Repérage de talents & production sur site à Babilônia"
     name: "Babilônia Productions"

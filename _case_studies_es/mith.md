@@ -51,30 +51,6 @@ gallery_bottom:
     src: /assets/img/mith-13.jpg
     alt: "Campaña de MITH, Nation, un salto desde las rocas al mar"
   - type: image
-    src: /assets/img/mith-14.jpg
-    alt: "Campaña de MITH, Global Rio, modelo con un vestido de lentejuelas verde menta recostada sobre una moto"
-  - type: image
-    src: /assets/img/mith-15.jpg
-    alt: "Campaña de MITH, Global Rio, modelo con un bolso de crochet contra el cielo, con el océano abajo"
-  - type: image
-    src: /assets/img/mith-16.jpg
-    alt: "Campaña de MITH, Global Rio, dos modelos con camisetas de fútbol de Brasil y Alemania en una cancha de barrio"
-  - type: image
-    src: /assets/img/mith-17.jpg
-    alt: "Campaña de MITH, Global Rio, modelo con un gorro pescador de Alemania y la camiseta número 10, agachado junto a una pelota"
-  - type: image
-    src: /assets/img/mith-18.jpg
-    alt: "Campaña de MITH, Global Rio, modelo con una camiseta sin mangas rosa en una azotea sobre el océano y la ciudad"
-  - type: image
-    src: /assets/img/mith-19.jpg
-    alt: "Campaña de MITH, Global Rio, la camiseta Not for Everyone de espaldas junto a una reja de alambre"
-  - type: image
-    src: /assets/img/mith-20.jpg
-    alt: "Campaña de MITH, Global Rio, modelo con un conjunto amarillo pálido en un sofá contra una pared roja"
-  - type: image
-    src: /assets/img/mith-21.jpg
-    alt: "Campaña de MITH, Global Rio, modelo con un conjunto de lentejuelas amarillo y el cerro detrás en la hora dorada"
-  - type: image
     src: /assets/img/mith-22.jpg
     alt: "Campaña de MITH, Comam Frutas 2.0, una modelo con el crop top azul y pantalón deportivo enmarcada por una ventana de azotea sobre la favela"
   - type: image
@@ -133,7 +109,7 @@ Nation trataba sobre el propio Brasil: muy local y con raíces profundas. El bri
 
 ### Global Rio, con Comam Frutas.
 
-Global Rio fue en la dirección contraria. Supercolorida, construida en torno a Comam Frutas y llevada a propósito al Río que todo el mundo reconoce: las vistas sobre el océano, la cancha de fútbol, el cerro en la hora dorada. El mensaje era simple. MITH es una marca brasileña, y este es su país.
+Global Rio fue en la dirección contraria. Supercolorida, construida en torno a Comam Frutas y llevada a propósito al Río que todo el mundo reconoce. El mensaje era simple. MITH es una marca brasileña, y este es su país.
 
 ### Comam Frutas 2.0.
 

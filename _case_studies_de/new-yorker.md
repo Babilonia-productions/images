@@ -22,6 +22,28 @@ gallery:
   - type: image
     src: /assets/img/newyorker-01.jpg
     alt: "New-Yorker-Kampagne, Model in Denim vor einer verwitterten Wand"
+gallery_bottom:
+  - type: image
+    src: /assets/img/newyorker-02.jpg
+    alt: "New-Yorker-Kampagne, Model in mintgrünem Paillettenkleid auf einem Motorrad liegend"
+  - type: image
+    src: /assets/img/newyorker-03.jpg
+    alt: "New-Yorker-Kampagne, Model mit Häkeltasche vor dem Himmel, darunter das Meer"
+  - type: image
+    src: /assets/img/newyorker-04.jpg
+    alt: "New-Yorker-Kampagne, zwei Models in Fußballtrikots von Brasilien und Deutschland auf einem Platz im Viertel"
+  - type: image
+    src: /assets/img/newyorker-05.jpg
+    alt: "New-Yorker-Kampagne, Model mit Deutschland-Bucket-Hat und Trikot mit der Nummer 10, neben einem Ball hockend"
+  - type: image
+    src: /assets/img/newyorker-06.jpg
+    alt: "New-Yorker-Kampagne, Model in rosa Tanktop auf einem Dach über Meer und Stadt"
+  - type: image
+    src: /assets/img/newyorker-07.jpg
+    alt: "New-Yorker-Kampagne, das Not-for-Everyone-Shirt von hinten an einem Maschendrahtzaun"
+  - type: image
+    src: /assets/img/newyorker-08.jpg
+    alt: "New-Yorker-Kampagne, Model in gelbem Paillettenset vor dem Hang zur Golden Hour"
 credits:
   - role: "Fotografie"
     name: "Rafael Moura"

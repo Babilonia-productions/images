@@ -37,6 +37,9 @@ gallery_bottom:
   - type: image
     src: /assets/img/nike-nocta-07.png
     alt: "Nike NOCTA campaign, soccer in the rain"
+  - type: image
+    src: /assets/img/nike-nocta-08.jpg
+    alt: "Nike NOCTA campaign, model in a pale yellow set on a sofa against a red wall"
 credits:
   - role: "Talent Scout Support & Location Production in Babilônia"
     name: "Babilônia Productions"
