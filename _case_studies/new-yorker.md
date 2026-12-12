@@ -23,6 +23,8 @@ gallery:
     src: /assets/img/newyorker-01.jpg
     alt: "New Yorker campaign, model in denim against a weathered wall"
 credits:
+  - role: "Photography"
+    name: "Rafael Moura"
   - role: "Production"
     name: "Babilônia Productions"
   - role: "Production Company"

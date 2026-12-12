@@ -23,6 +23,8 @@ gallery:
     src: /assets/img/newyorker-01.jpg
     alt: "Campanha New Yorker, modelo de jeans contra um muro gasto"
 credits:
+  - role: "Fotografia"
+    name: "Rafael Moura"
   - role: "Produção"
     name: "Babilônia Productions"
   - role: "Produtora"
