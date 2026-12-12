@@ -27,7 +27,7 @@ Read it as a checklist of what was missing: local people on both sides of the ca
 
 We built Babilônia around closing that gap.
 
-Our founder, Fabio Ventura, is from Babilônia, a favela in Rio's Zona Sul, and he's a community leader first, which means every production starts with him managing expectations on both sides: what a brand can realistically ask for, and what the community is comfortable giving. On our [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) and [Nike campaigns](https://www.instagram.com/p/DYhkKU1Ef5j/), that approach generated more than 50 local jobs, models, crew, fixers, drivers and caterers, as the baseline for how we work. Local kids seeing themselves credited as well as cast is a real source of pride, and it should be normal.
+Our co-founder, Fabio Ventura, is from Babilônia, a favela in Rio's Zona Sul, and he's a community leader first, which means every production starts with him managing expectations on both sides: what a brand can realistically ask for, and what the community is comfortable giving. On our [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) and [Nike campaigns](https://www.instagram.com/p/DYhkKU1Ef5j/), that approach generated more than 50 local jobs, models, crew, fixers, drivers and caterers, as the baseline for how we work. Local kids seeing themselves credited as well as cast is a real source of pride, and it should be normal.
 
 <figure class="post-figure">
   <img src="/assets/img/nike-nocta-01.png" alt="Nike NOCTA campaign image of a model jumping over a Brazilian flag painted on a favela court, heading a football">
