@@ -151,13 +151,14 @@
   .social-links svg { width: 18px; height: 18px; }
 
   .nav-cta {
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 500;
-    letter-spacing: 0.1em;
+    line-height: 1;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--white);
     background: var(--crimson);
-    padding: 10px 22px;
+    padding: 12px 20px;
     text-decoration: none;
     transition: background 0.2s;
     white-space: nowrap;
@@ -302,30 +303,37 @@
   }
   .btn-ghost:hover { color: var(--white); border-color: var(--white); }
 
+  /* Compact credential tag: figure and label side by side, split by a
+     hairline, so it reads as a stat rather than a second button. */
   .hero-badge {
     position: absolute;
     z-index: 1;
-    top: 110px;
+    top: 104px;
     right: 48px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
     background: var(--crimson);
-    padding: 16px 20px;
-    text-align: center;
-    min-width: 120px;
+    padding: 12px 18px 12px 16px;
   }
 
   .hero-badge-num {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 38px;
+    font-size: 40px;
+    line-height: 0.8;
+    padding-top: 4px;
     color: var(--white);
-    line-height: 1;
   }
 
   .hero-badge-label {
+    padding-left: 14px;
+    border-left: 1px solid rgba(255,255,255,0.35);
     font-size: 10px;
-    letter-spacing: 0.15em;
+    font-weight: 500;
+    line-height: 1.45;
+    letter-spacing: 0.16em;
     text-transform: uppercase;
-    color: rgba(255,255,255,0.65);
-    margin-top: 4px;
+    color: var(--white);
   }
 
   /* MARQUEE */
@@ -1510,8 +1518,9 @@
     .hero-content { width: 100%; padding: 0 24px 60px; }
     /* Fixed to a safe zone near the top (not tied to text length) so it
        never collides with the headline regardless of how many lines it wraps to. */
-    .hero-badge { top: 90px; bottom: auto; right: 16px; padding: 12px 14px; min-width: 84px; }
-    .hero-badge-num { font-size: 26px; }
+    .hero-badge { top: 90px; bottom: auto; right: 16px; flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px 14px; }
+    .hero-badge-num { font-size: 30px; }
+    .hero-badge-label { padding: 7px 0 0; border-left: 0; border-top: 1px solid rgba(255,255,255,0.35); font-size: 9px; }
     .hero-eyebrow, .hero-title { padding-right: 96px; }
     .hero-eyebrow { display: none; }
     .hero-cta-group .btn-primary { display: none; }
