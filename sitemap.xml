@@ -2,148 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://babiloniaproductions.com/es/work/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/work/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/work/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/es/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/blog/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/blog/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/blog/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/blog/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/blog/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/es/services/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/services/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/services/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/es/filming-in-brazil/</loc>
+    <loc>https://babiloniaproductions.com/pt/filming-in-brazil/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/filming-in-brazil/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/es/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/fr/work/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/work/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/work/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/fr/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/blog/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/blog/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/blog/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/blog/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/blog/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/fr/services/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/services/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/services/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/fr/filming-in-brazil/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/filming-in-brazil/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/fr/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/de/work/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/work/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/work/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/de/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/blog/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/blog/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/blog/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/blog/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/blog/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/de/services/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/services/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/services/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/de/filming-in-brazil/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/filming-in-brazil/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/de/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/pt/work/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/work/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/work/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/pt/blog/</loc>
@@ -164,7 +29,25 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/"/>
   </url>
   <url>
-    <loc>https://babiloniaproductions.com/pt/filming-in-brazil/</loc>
+    <loc>https://babiloniaproductions.com/pt/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/work/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/work/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/filming-in-brazil/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/filming-in-brazil/"/>
@@ -173,7 +56,151 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/filming-in-brazil/"/>
   </url>
   <url>
-    <loc>https://babiloniaproductions.com/pt/</loc>
+    <loc>https://babiloniaproductions.com/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/de/filming-in-brazil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/filming-in-brazil/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/de/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/de/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/de/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/work/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/work/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/es/filming-in-brazil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/filming-in-brazil/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/es/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/es/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/es/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/work/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/work/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/fr/filming-in-brazil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/filming-in-brazil/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/fr/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/fr/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/fr/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/work/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/work/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/work/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/fr/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/"/>
@@ -189,33 +216,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/work/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/work/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/work/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/blog/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/blog/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/blog/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/blog/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/blog/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/services/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/services/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/services/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/services/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/services/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/services/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/filming-in-brazil/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/pt/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/de/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/es/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/fr/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/filming-in-brazil/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/</loc>
