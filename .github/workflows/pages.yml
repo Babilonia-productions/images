@@ -47,8 +47,44 @@ jobs:
         if: github.event_name == 'pull_request'
         run: jekyll build --baseurl "/preview/pr-${{ github.event.pull_request.number }}"
 
+      # Production and every PR preview all push to the one gh-pages branch,
+      # in separate concurrency groups (see above), so two runs can push at
+      # the same moment and the second is rejected. Each attempt re-clones
+      # gh-pages, so a retry after a short random wait lands on top of the
+      # other run's commit instead of overwriting it.
       - name: Deploy production
+        id: prod1
         if: github.event_name != 'pull_request'
+        continue-on-error: true
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          keep_files: true
+          cname: babiloniaproductions.com
+
+      - name: Wait before retrying the deploy
+        if: github.event_name != 'pull_request' && steps.prod1.outcome == 'failure'
+        run: sleep $((RANDOM % 20 + 10))
+
+      - name: Deploy production (retry 1)
+        id: prod2
+        if: github.event_name != 'pull_request' && steps.prod1.outcome == 'failure'
+        continue-on-error: true
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          keep_files: true
+          cname: babiloniaproductions.com
+
+      - name: Wait before retrying the deploy
+        if: github.event_name != 'pull_request' && steps.prod2.outcome == 'failure'
+        run: sleep $((RANDOM % 20 + 10))
+
+      - name: Deploy production (retry 2)
+        id: prod3
+        if: github.event_name != 'pull_request' && steps.prod2.outcome == 'failure'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -57,7 +93,38 @@ jobs:
           cname: babiloniaproductions.com
 
       - name: Deploy PR preview
+        id: preview1
         if: github.event_name == 'pull_request'
+        continue-on-error: true
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          destination_dir: preview/pr-${{ github.event.pull_request.number }}
+          keep_files: true
+
+      - name: Wait before retrying the deploy
+        if: github.event_name == 'pull_request' && steps.preview1.outcome == 'failure'
+        run: sleep $((RANDOM % 20 + 10))
+
+      - name: Deploy PR preview (retry 1)
+        id: preview2
+        if: github.event_name == 'pull_request' && steps.preview1.outcome == 'failure'
+        continue-on-error: true
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          destination_dir: preview/pr-${{ github.event.pull_request.number }}
+          keep_files: true
+
+      - name: Wait before retrying the deploy
+        if: github.event_name == 'pull_request' && steps.preview2.outcome == 'failure'
+        run: sleep $((RANDOM % 20 + 10))
+
+      - name: Deploy PR preview (retry 2)
+        id: preview3
+        if: github.event_name == 'pull_request' && steps.preview2.outcome == 'failure'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -111,4 +178,10 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -m "Remove preview for PR #${{ github.event.pull_request.number }}"
-          git push
+          # Another run may push to gh-pages first; rebase onto it and retry.
+          for attempt in 1 2 3; do
+            git push && exit 0
+            sleep $((RANDOM % 20 + 10))
+            git pull --rebase origin gh-pages
+          done
+          exit 1
