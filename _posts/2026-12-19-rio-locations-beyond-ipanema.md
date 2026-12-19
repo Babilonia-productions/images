@@ -1,6 +1,6 @@
 ---
 title: "Rio Locations Beyond Ipanema: 12 Places We Love to Shoot"
-date: 2026-12-21 08:00:00 -0300
+date: 2026-12-19 00:00:00 -0300
 author: helene
 description: "Twelve Rio de Janeiro shoot locations beyond Ipanema, from wild West Zone beaches and the Tijuca rainforest to Centro, Lapa and the city's favelas, and what each one suits."
 excerpt: "Everyone asks for Ipanema first, and fair enough. But Rio has wild beaches, rainforest, old downtown streets and favelas with views most productions never see. Here are twelve we love."

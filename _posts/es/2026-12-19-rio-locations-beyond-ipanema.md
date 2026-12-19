@@ -2,7 +2,7 @@
 title: "Locaciones en Río más allá de Ipanema: 12 lugares donde nos encanta filmar"
 lang: es
 permalink: /es/blog/rio-locations-beyond-ipanema/
-date: 2026-12-21 08:00:00 -0300
+date: 2026-12-19 00:00:00 -0300
 author: helene
 description: "Doce locaciones de rodaje en Río de Janeiro más allá de Ipanema, desde playas salvajes de la Zona Oeste y la selva de Tijuca hasta el Centro, Lapa y las favelas, y para qué sirve cada una."
 excerpt: "Todo el mundo pide Ipanema primero, y con razón. Pero Río tiene playas salvajes, selva, calles del viejo centro y favelas con vistas que la mayoría de las producciones nunca ve. Aquí van doce que nos encantan."

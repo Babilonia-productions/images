@@ -1,8 +1,8 @@
 ---
-title: "Casting in Rio de Janeiro & Brazil"
+title: "Casting in Brazil & Rio de Janeiro"
 short_title: "Casting"
-seo_title: "Casting in Rio de Janeiro & Brazil | Babilônia Productions"
-description: "Model and street casting in Rio de Janeiro and across Brazil: agency talent and real people found in the community, for campaigns, films and photo shoots."
+seo_title: "Brazilian Casting: Models, Influencers & Real People | Babilônia"
+description: "Casting in Brazil, based in Rio de Janeiro: agency models, influencers, street casting and real people, for campaigns, documentaries, films and photo shoots."
 tag: "SERVICE · CASTING"
 subtitle: "Real faces, found where the culture lives."
 card_text: "Agency models and street casting, in Rio and nationwide, including real people from Rio's communities."
@@ -13,6 +13,8 @@ handles:
   - "Agency models and talent"
   - "Open calls and castings"
   - "Non-models: influencers, locals, families, every age"
+  - "Story casting for documentaries and hybrid docs"
+  - "Influencers and creators with real reach"
   - "Talent booking and coordination"
   - "Casting in Rio and nationwide"
 faq:
@@ -24,9 +26,15 @@ faq:
     a: "As fast as the project needs. ProStandard's six-person cast was found and shot within seven days of the first conversation."
   - q: "Can you cast non-models?"
     a: "Yes, often. Influencers, locals, families and people of every age. We recently cast a family of ten for a music video and a 65-year-old woman for another shoot."
+  - q: "What is story casting?"
+    a: "Casting for documentaries and hybrid docs, where the person's real life is the film. We look for presence, someone who talks well and is up for it, and a story that connects with what the brand believes."
+  - q: "Should I cast an influencer or a model?"
+    a: "Cast a model when the picture is the point. Cast an influencer when you want reach and engagement, or someone with a real skill or story, like a surfer, a footballer or a makeup artist."
+  - q: "How much do models cost in Brazil?"
+    a: "Roughly R$1,500 a day for beginners, R$3,000 to R$5,000 for experienced models, R$5,000 to R$10,000 for strong models with a following, and more for the very best. Usage changes the fee."
   - q: "Do you work with model agencies?"
     a: "Yes, especially for models at the top of their careers. For other briefs we run open street castings or go straight to people we already know."
-related_posts: [how-to-cast-real-people-in-brazil, image-rights-brazil-model-release, shooting-in-the-favela-producing-campaigns-brazil-communities]
+related_posts: [story-casting-documentaries-brazil, casting-influencers-brazil, casting-models-in-brazil, how-to-cast-real-people-in-brazil, image-rights-brazil-model-release, shooting-in-the-favela-producing-campaigns-brazil-communities]
 ---
 ## The Service
 ### Faces You Can't Book Through an Agency.
@@ -41,6 +49,15 @@ For [Nike × NOCTA]({{ '/work/nike-nocta/' | relative_url }}), we cast straight 
 It depends on what you need. We have run open street castings, inviting everyone in over two days. When you need a specific profile, we often already know who that person is. And for models at the top of their careers, we work through agencies.
 
 We cast non-models all the time, especially for a raw, documentary feel: influencers, locals, whoever the story needs. Recent requests include a family of ten for a music video, a 65-year-old woman, and pregnant women and mothers with toddlers for Narah Baptista's social project.
+
+## Story Casting
+### When Their Life Is the Film.
+
+For documentaries and hybrid docs, we cast the story as much as the face. We look for presence, someone who talks well and is up for it, and a life that connects with what the brand stands for. Then we script what's true, so people move through their own routines instead of acting out someone else's, and we never tell them exactly what to say. It's how we made [*My Name Is Nativo*]({{ '/blog/my-name-is-nativo-best-documentary/' | relative_url }}), which won Best Documentary at the São Paulo Film Festival.
+
+Influencers and creators work the same way. They bring reach, but also a skill or a story, and they're at their best when we let them engage their audience their own way rather than posing them like models.
+
+Everyone we cast gets a fair fee, a proper contract and straight answers about where the film will be seen. Many of them are people we already know.
 
 ## Why Brazil
 ### Range Is the Point.

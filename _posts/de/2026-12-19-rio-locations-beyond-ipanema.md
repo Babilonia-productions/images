@@ -2,7 +2,7 @@
 title: "Locations in Rio jenseits von Ipanema: 12 Orte, an denen wir am liebsten drehen"
 lang: de
 permalink: /de/blog/rio-locations-beyond-ipanema/
-date: 2026-12-21 08:00:00 -0300
+date: 2026-12-19 00:00:00 -0300
 author: helene
 description: "Zwölf Drehorte in Rio de Janeiro jenseits von Ipanema, von wilden Stränden der West Zone und dem Tijuca-Regenwald bis Centro, Lapa und den Favelas – und wofür sie sich eignen."
 excerpt: "Alle fragen zuerst nach Ipanema, verständlich. Aber Rio hat wilde Strände, Regenwald, alte Straßen in der Innenstadt und Favelas mit Aussichten, die die meisten Produktionen nie sehen. Hier sind zwölf, die wir lieben."

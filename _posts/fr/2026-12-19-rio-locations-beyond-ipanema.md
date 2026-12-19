@@ -1,6 +1,6 @@
 ---
 title: "Lieux de tournage à Rio au-delà d'Ipanema : 12 endroits que nous adorons"
-date: 2026-12-21 08:00:00 -0300
+date: 2026-12-19 00:00:00 -0300
 author: helene
 description: "Douze lieux de tournage à Rio de Janeiro au-delà d'Ipanema : plages sauvages de la Zone Ouest, forêt de Tijuca, Centro, Lapa, favelas, et ce que chacun apporte."
 excerpt: "Tout le monde demande d'abord Ipanema, et c'est normal. Mais Rio a des plages sauvages, une forêt tropicale, de vieilles rues du centre et des favelas avec des vues que la plupart des productions ne voient jamais. Voici douze lieux que nous adorons."
