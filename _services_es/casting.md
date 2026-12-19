@@ -13,6 +13,8 @@ handles:
   - "Modelos y talento de agencia"
   - "Convocatorias abiertas y castings"
   - "No modelos: influencers, gente local, familias, todas las edades"
+  - "Story casting para documentales y docs híbridos"
+  - "Influencers y creadores con alcance real"
   - "Contratación y coordinación de talento"
   - "Casting en Río y en todo el país"
 faq:
@@ -24,9 +26,15 @@ faq:
     a: "Tan rápido como el proyecto lo necesite. El elenco de seis personas de ProStandard se encontró y se fotografió en los siete días siguientes a la primera conversación."
   - q: "¿Pueden hacer casting de personas que no son modelos?"
     a: "Sí, a menudo. Influencers, gente local, familias y personas de todas las edades. Hace poco hicimos el casting de una familia de diez personas para un videoclip y de una mujer de 65 años para otra sesión."
+  - q: "¿Qué es el story casting?"
+    a: "Es el casting para documentales y docs híbridos, donde la vida real de la persona es la película. Buscamos presencia, alguien que hable bien y tenga ganas, y una historia que conecte con lo que la marca cree."
+  - q: "¿Debería elegir un influencer o un modelo?"
+    a: "Elige un modelo cuando la imagen es lo que importa. Elige un influencer cuando quieres alcance y engagement, o a alguien con una habilidad o una historia real, como un surfista, un futbolista o una maquilladora."
+  - q: "¿Cuánto cuestan los modelos en Brasil?"
+    a: "Aproximadamente R$1.500 por día para principiantes, de R$3.000 a R$5.000 para modelos con experiencia, de R$5.000 a R$10.000 para modelos fuertes con seguidores, y más para los mejores. El uso cambia la tarifa."
   - q: "¿Trabajan con agencias de modelos?"
     a: "Sí, sobre todo para modelos en la cima de su carrera. Para otros briefs organizamos street castings abiertos o vamos directamente a personas que ya conocemos."
-related_posts: [how-to-cast-real-people-in-brazil, image-rights-brazil-model-release, shooting-in-the-favela-producing-campaigns-brazil-communities]
+related_posts: [story-casting-documentaries-brazil, casting-influencers-brazil, casting-models-in-brazil, how-to-cast-real-people-in-brazil, image-rights-brazil-model-release, shooting-in-the-favela-producing-campaigns-brazil-communities]
 ---
 ## El servicio
 ### Rostros que no encuentras en una agencia.
@@ -41,6 +49,15 @@ Para [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}), hicimos el ca
 Depende de lo que necesites. Hemos organizado street castings abiertos, invitando a todo el mundo durante dos días. Cuando necesitas un perfil concreto, muchas veces ya sabemos quién es esa persona. Y para modelos en la cima de su carrera, trabajamos con agencias.
 
 Hacemos casting de no modelos todo el tiempo, sobre todo cuando se busca un estilo crudo y documental: influencers, gente local, quien la historia necesite. Entre los pedidos recientes hay una familia de diez personas para un videoclip, una mujer de 65 años, y mujeres embarazadas y madres con niños pequeños para el proyecto social de Narah Baptista.
+
+## Story casting
+### Cuando su vida es la película.
+
+Para documentales y docs híbridos, hacemos el casting de la historia tanto como el de la cara. Buscamos presencia, alguien que hable bien y tenga ganas, y una vida que conecte con lo que la marca defiende. Después guionizamos lo que es verdad, para que las personas se muevan por sus propias rutinas en lugar de actuar la vida de otro, y nunca les decimos exactamente qué decir. Así hicimos [*My Name Is Nativo*]({{ '/es/blog/my-name-is-nativo-best-documentary/' | relative_url }}), que ganó el premio al Mejor Documental en el São Paulo Film Festival.
+
+Con los influencers y creadores funciona igual. Traen alcance, pero también una habilidad o una historia, y dan lo mejor de sí cuando los dejamos conectar con su público a su manera, en lugar de ponerlos a posar como modelos.
+
+Todas las personas que elegimos reciben una tarifa justa, un contrato en regla y respuestas claras sobre dónde se va a ver la película. Muchas de ellas son gente que ya conocemos.
 
 ## Por qué Brasil
 ### La diversidad es la clave.
