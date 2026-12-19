@@ -4,8 +4,8 @@ date: 2027-01-08 08:00:00 -0300
 author: helene
 description: "Casting de mannequins au Brésil : tarifs de 1 500 à 10 000 R$ par jour et plus, les agences et partenaires avec qui nous travaillons, délais et castings ouverts."
 excerpt: "Une cinquantaine de personnes sont venues jouer au foot sur le terrain de Babilônia, et c'était notre casting pour Nike × NOCTA. Voici comment fonctionne le casting de mannequins au Brésil quand on a vraiment besoin d'une agence, et ce que ça coûte."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Visuel principal de la campagne Nike NOCTA tournée à Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Campagne Nike × NOCTA par Babilônia Productions, mannequin en sweat blanc NOCTA avec un tatouage sur la nuque entouré d’amis dans la favela Babilônia, en noir et blanc"
 lang: fr
 permalink: /fr/blog/casting-models-in-brazil/
 services: [casting, fashion-production, campaign-production]

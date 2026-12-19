@@ -6,8 +6,8 @@ date: 2026-12-25 08:00:00 -0300
 author: helene
 description: "Como fazemos story casting para documentários e docs híbridos no Brasil: o que buscamos numa pessoa, roteiro do que é verdade, quando alguém trava e confiança."
 excerpt: "Num documentário, a pessoa não é um rosto para o produto. A vida dela é o filme. Veja como a gente encontra essas pessoas, e como cuida delas quando a câmera liga."
-og_image: /assets/img/og/post-storytelling.jpg
-og_image_alt: "Retrato de campanha fotografado nas pedras de uma praia do Rio"
+og_image: /assets/img/og/babilonia-productions-ernest-leoty-grumari-rio.jpg
+og_image_alt: "Campanha Ernest Leoty pela Babilônia Productions, modelo de vestido regata branco segurando uma bandeira vermelha de Alto Risco nas pedras da praia de Grumari, Rio"
 services: [casting, branded-documentaries, community-projects]
 ---
 Quando fizemos *My Name Is Nativo*, não precisamos procurar longe. O Fábio Ventura é nosso sócio-fundador. Ele também é a pessoa no Rio que conhece todo mundo. Vive aqui há 40 anos, é um rosto conhecido na cidade, e a maioria das pessoas que escalamos chega pela rede dele.

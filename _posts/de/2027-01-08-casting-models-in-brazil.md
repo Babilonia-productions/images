@@ -6,8 +6,8 @@ date: 2027-01-08 08:00:00 -0300
 author: helene
 description: "Casting in Brasilien: Was Models kosten (R$1.500 bis R$10.000+ pro Tag), mit welchen Agenturen wir arbeiten, Vorlaufzeiten und Open Castings."
 excerpt: "Rund fünfzig Leute kamen zum Fußballspielen auf den Platz in Babilônia, und das war unser Casting für Nike × NOCTA. So funktioniert Model-Casting in Brasilien, wenn Sie doch eine Agentur brauchen, und das kostet es."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Key Art der Nike-NOCTA-Kampagne, aufgenommen in Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Nike × NOCTA Kampagne von Babilônia Productions, Model im weißen NOCTA-Hoodie mit Nackentattoo unter Freunden in der Favela Babilônia, in Schwarzweiß"
 services: [casting, fashion-production, campaign-production]
 ---
 Mein bisher liebster Castingtag kam ganz ohne Agentur aus.

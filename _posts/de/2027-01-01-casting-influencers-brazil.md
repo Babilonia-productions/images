@@ -6,8 +6,8 @@ date: 2027-01-01 08:00:00 -0300
 author: helene
 description: "Casting in Brasilien: Warum Marken Influencer statt Models casten, wie wir sie auswählen (Engagement, Markenfit, Authentizität) und der häufigste Fehler am Set."
 excerpt: "Brasilianer lieben das Internet und vertrauen den Menschen, denen sie folgen. Das macht brasilianische Creators zu einigen der stärksten Gesichter, die Sie casten können, solange Sie sie nicht wie Models behandeln."
-og_image: /assets/img/og/prostandard-dar-grau.jpg
-og_image_alt: "ProStandard Dar Grau, vier Models in Liga-Jacken und Trikots, während hinter ihnen ein Fahrer sein Vorderrad hebt"
+og_image: /assets/img/og/babilonia-productions-prostandard-dar-grau-wheelie-rio.jpg
+og_image_alt: "ProStandard-Dar-Grau-Kampagne von Babilônia Productions, vier Models in Teilen von Yankees, Lakers, Seahawks und Warriors, während ein Fahrer in Eagles-Jacke das Vorderrad hebt"
 services: [casting, influencer-creator-partnerships, campaign-production]
 ---
 Wir casten ständig Influencer. Bei Marken wie ProStandard sind viele der Gesichter vor der Kamera überhaupt keine Models. Es sind Surfer, Fußballer, Make-up-Artists, Menschen, die für etwas bekannt sind.

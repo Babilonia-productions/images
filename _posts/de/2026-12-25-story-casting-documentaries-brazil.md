@@ -6,8 +6,8 @@ date: 2026-12-25 08:00:00 -0300
 author: helene
 description: "Story Casting für (Hybrid-)Dokus in Brasilien: worauf wir achten, wie wir Wahres ins Drehbuch schreiben, was hilft, wenn jemand erstarrt, und wie Vertrauen entsteht."
 excerpt: "In einer Dokumentation ist der Mensch kein Gesicht für das Produkt. Sein Leben ist der Film. So finden wir diese Menschen, und so kümmern wir uns um sie, sobald die Kamera läuft."
-og_image: /assets/img/og/post-storytelling.jpg
-og_image_alt: "Ein Kampagnenporträt, aufgenommen auf den Felsen eines Strands in Rio"
+og_image: /assets/img/og/babilonia-productions-ernest-leoty-grumari-rio.jpg
+og_image_alt: "Ernest-Leoty-Kampagne von Babilônia Productions, Model im weißen Trägerkleid mit einer roten Alto-Risco-Flagge auf den Felsen am Strand von Grumari, Rio"
 services: [casting, branded-documentaries, community-projects]
 ---
 Als wir *My Name Is Nativo* gedreht haben, mussten wir nicht lange nach unserem Protagonisten suchen. Fábio Ventura ist unser Mitgründer. Er ist außerdem der Mensch in Rio, der einfach jeden kennt. Er lebt seit 40 Jahren hier, ist in der ganzen Stadt ein bekanntes Gesicht, und die meisten Menschen, die wir casten, kommen über sein Netzwerk zu uns.

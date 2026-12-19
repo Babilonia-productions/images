@@ -4,8 +4,8 @@ date: 2026-12-25 08:00:00 -0300
 author: helene
 description: "Story casting au Brésil pour documentaires et docs hybrides : ce que nous cherchons chez une personne, scénariser le vrai, le blocage face caméra, la confiance."
 excerpt: "Dans un documentaire, la personne n'est pas un visage au service du produit. Sa vie, c'est le film. Voici comment nous la trouvons, et comment nous prenons soin d'elle une fois la caméra allumée."
-og_image: /assets/img/og/post-storytelling.jpg
-og_image_alt: "Un portrait de campagne photographié sur les rochers d'une plage de Rio"
+og_image: /assets/img/og/babilonia-productions-ernest-leoty-grumari-rio.jpg
+og_image_alt: "Campagne Ernest Leoty par Babilônia Productions, mannequin en robe débardeur blanche tenant un drapeau rouge Alto Risco sur les rochers de la plage de Grumari, Rio"
 lang: fr
 permalink: /fr/blog/story-casting-documentaries-brazil/
 services: [casting, branded-documentaries, community-projects]

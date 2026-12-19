@@ -6,8 +6,8 @@ date: 2027-01-01 08:00:00 -0300
 author: helene
 description: "Por que escalar influenciadores em vez de modelos no Brasil, como escolhemos (engajamento, fit com a marca, autenticidade) e o erro de tratar creator como modelo."
 excerpt: "Brasileiro ama internet e confia em quem segue. Isso faz dos creators brasileiros alguns dos rostos mais poderosos que você pode escalar, desde que não os trate como modelos."
-og_image: /assets/img/og/prostandard-dar-grau.jpg
-og_image_alt: "ProStandard Dar Grau, quatro modelos com jaquetas e camisas de times enquanto um piloto empina a moto atrás deles"
+og_image: /assets/img/og/babilonia-productions-prostandard-dar-grau-wheelie-rio.jpg
+og_image_alt: "Campanha ProStandard Dar Grau pela Babilônia Productions, quatro modelos com peças dos Yankees, Lakers, Seahawks e Warriors enquanto um piloto de jaqueta dos Eagles empina a moto"
 services: [casting, influencer-creator-partnerships, campaign-production]
 ---
 Fazemos casting de influenciadores o tempo todo. Para marcas como a ProStandard, muitos dos rostos diante da câmera nem são modelos. São surfistas, jogadores de futebol, maquiadores, pessoas conhecidas por alguma coisa.

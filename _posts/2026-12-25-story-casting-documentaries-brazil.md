@@ -4,8 +4,8 @@ date: 2026-12-25 08:00:00 -0300
 author: helene
 description: "How we story-cast documentaries and hybrid docs in Brazil: what we look for in a person, how we script what's true, what to do when someone freezes on camera, and how we earn trust."
 excerpt: "In a documentary, the person isn't a face for the product. Their life is the film. Here's how we find them, and how we look after them once the camera is on."
-og_image: /assets/img/og/post-storytelling.jpg
-og_image_alt: "A campaign portrait shot on the rocks of a Rio beach"
+og_image: /assets/img/og/babilonia-productions-ernest-leoty-grumari-rio.jpg
+og_image_alt: "Ernest Leoty campaign by Babilônia Productions, model in a white tank dress holding a red Alto Risco flag on the rocks at Grumari beach, Rio"
 services: [casting, branded-documentaries, community-projects]
 ---
 When we made *My Name Is Nativo*, we didn't have to look far for our subject. Fábio Ventura is our co-founder. He's also the person in Rio who knows everyone. He's lived here for 40 years, he's a famous face around the city, and most of the people we cast come through his network.

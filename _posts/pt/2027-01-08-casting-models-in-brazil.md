@@ -6,8 +6,8 @@ date: 2027-01-08 08:00:00 -0300
 author: helene
 description: "Quanto custa e quanto tempo leva escalar modelos no Brasil: diárias de R$ 1.500 a R$ 10.000 ou mais, agências e parceiros, prazos e castings abertos."
 excerpt: "Cinquenta pessoas apareceram para jogar bola na quadra da Babilônia, e esse foi o nosso casting para Nike × NOCTA. Veja como funciona o casting de modelos no Brasil quando você precisa mesmo de uma agência, e quanto custa."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Key art da campanha Nike NOCTA fotografada no Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Campanha Nike × NOCTA pela Babilônia Productions, modelo de moletom branco NOCTA com tatuagem no pescoço entre amigos no Morro da Babilônia, em preto e branco"
 services: [casting, fashion-production, campaign-production]
 ---
 Meu dia de casting favorito até hoje não envolveu nenhuma agência.

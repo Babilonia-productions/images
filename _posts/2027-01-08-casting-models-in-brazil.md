@@ -4,8 +4,8 @@ date: 2027-01-08 08:00:00 -0300
 author: helene
 description: "What it costs and how long it takes to cast models in Brazil: day rates from R$1,500 to R$10,000 and up, the agencies and partners we work with, lead times, and open castings."
 excerpt: "Fifty people turned up to play football on Babilônia's court, and that was our casting for Nike × NOCTA. Here's how model casting in Brazil works when you do need an agency, and what it costs."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Nike NOCTA campaign key art shot in Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Nike × NOCTA campaign by Babilônia Productions, a model in a white NOCTA hoodie with a neck tattoo among friends in the Babilônia favela, in black and white"
 services: [casting, fashion-production, campaign-production]
 ---
 My favorite casting day so far didn't involve a single agency.

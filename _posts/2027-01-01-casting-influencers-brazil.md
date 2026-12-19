@@ -4,8 +4,8 @@ date: 2027-01-01 08:00:00 -0300
 author: helene
 description: "Why brands cast influencers instead of models for shoots in Brazil, how we choose them (engagement, brand fit, authenticity), and the mistake brands make when they put a creator on set."
 excerpt: "Brazilians love the internet and they trust the people they follow. That makes Brazilian creators some of the most powerful faces you can cast, as long as you don't treat them like models."
-og_image: /assets/img/og/prostandard-dar-grau.jpg
-og_image_alt: "ProStandard Dar Grau, four models in league jackets and jerseys while a rider lifts his front wheel behind them"
+og_image: /assets/img/og/babilonia-productions-prostandard-dar-grau-wheelie-rio.jpg
+og_image_alt: "ProStandard Dar Grau campaign by Babilônia Productions, four models in Yankees, Lakers, Seahawks and Warriors pieces while a rider in an Eagles jacket lifts his front wheel"
 services: [casting, influencer-creator-partnerships, campaign-production]
 ---
 We cast influencers all the time. For brands like ProStandard, a lot of the faces in front of the camera aren't models at all. They're surfers, footballers, makeup artists, people who are known for something.

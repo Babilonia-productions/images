@@ -4,8 +4,8 @@ date: 2027-01-01 08:00:00 -0300
 author: helene
 description: "Casting au Brésil : pourquoi choisir des influenceurs plutôt que des mannequins, comment nous les sélectionnons, et l'erreur que font les marques sur le plateau."
 excerpt: "Les Brésiliens adorent Internet, et ils font confiance aux personnes qu'ils suivent. Ça fait des créateurs brésiliens certains des visages les plus puissants que vous puissiez caster, à condition de ne pas les traiter comme des mannequins."
-og_image: /assets/img/og/prostandard-dar-grau.jpg
-og_image_alt: "ProStandard Dar Grau, quatre mannequins en blousons et maillots de ligues sportives pendant qu'un pilote lève sa roue avant derrière eux"
+og_image: /assets/img/og/babilonia-productions-prostandard-dar-grau-wheelie-rio.jpg
+og_image_alt: "Campagne ProStandard Dar Grau par Babilônia Productions, quatre mannequins en pièces Yankees, Lakers, Seahawks et Warriors pendant qu’un pilote en blouson Eagles lève sa roue avant"
 lang: fr
 permalink: /fr/blog/casting-influencers-brazil/
 services: [casting, influencer-creator-partnerships, campaign-production]
