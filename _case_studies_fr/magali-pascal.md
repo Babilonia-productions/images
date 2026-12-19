@@ -11,62 +11,62 @@ og_image: /assets/img/og/magali-pascal.jpg
 og_image_alt: "Campagne ALEGRIA de Magali Pascal à Praia Vermelha, au pied du Pão de Açúcar"
 gallery:
   - type: image
-    src: /assets/img/magali-pascal-03.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-laughing-ipanema-dois-irmaos.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, mannequin riant sur la plage d’Ipanema avec les Dois Irmãos en arrière-plan"
   - type: image
-    src: /assets/img/magali-pascal-05.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-crochet-look-praia-vermelha-sugarloaf.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, look en crochet à Praia Vermelha, au pied du Pão de Açúcar"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-13.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-dancing-street-rio-centro-historico.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, danse dans une rue du Centro Histórico de Rio"
   - type: image
-    src: /assets/img/magali-pascal-14.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-pink-slip-dress-red-wall.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, robe nuisette rose contre un mur rouge du Centro Histórico"
   - type: image
-    src: /assets/img/magali-pascal-17.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-ombre-shirt-arpoador-golden-hour.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, chemise ombrée à l’heure dorée sur les rochers d’Arpoador"
 gallery_bottom:
   - type: image
-    src: /assets/img/magali-pascal-01.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-umbrella-chairs-ipanema-beach.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, parasol et chaises sur la plage d’Ipanema"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-02.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-portrait-facing-sea-ipanema.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, portrait face à la mer à Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-04.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-crochet-dress-ipanema-beach.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, robe en crochet sur la plage d’Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-06.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-crochet-set-coconut-bag-praia-vermelha.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, ensemble en crochet et sac noix de coco à Praia Vermelha"
   - type: image
-    src: /assets/img/magali-pascal-08.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-crochet-trim-bikini-sugarloaf.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, bikini à bordure crochet avec le Pão de Açúcar en arrière-plan"
   - type: image
-    src: /assets/img/magali-pascal-07.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-crochet-bikini-detail.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, détail d’un bikini en crochet"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-09.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-bikini-balustrade-palms-urca.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, look bikini sur une balustrade sous les palmiers à Urca"
   - type: image
-    src: /assets/img/magali-pascal-10.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-bikini-look-white-wall-urca.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, look bikini sur un mur blanc à Urca"
   - type: image
-    src: /assets/img/magali-pascal-11.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-macrame-dress-balustrade-urca.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, robe en macramé près d’une balustrade à Urca"
   - type: image
-    src: /assets/img/magali-pascal-12.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-macrame-dress-portrait-praia-vermelha.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, portrait en robe en macramé à Praia Vermelha"
   - type: image
-    src: /assets/img/magali-pascal-15.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-yellow-floral-ipanema-sunset.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, look fleuri jaune sur la promenade d’Ipanema au coucher du soleil"
   - type: image
-    src: /assets/img/magali-pascal-16.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-bikini-beach-shower-ipanema.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, bikini sous une douche de plage à Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-18.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-ombre-shirt-palm-tree-beachfront.jpg
     alt: "Campagne ALEGRIA de Magali Pascal, chemise ombrée contre un palmier en bord de mer"
 credits:
   - role: "Photographie & direction créative"

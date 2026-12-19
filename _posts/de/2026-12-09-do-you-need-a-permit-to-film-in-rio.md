@@ -19,7 +19,7 @@ Laut der Rio Film Commission, dem Filmbüro der Stadt, braucht ein Dreh an öffe
 Wenn Ihr Dreh also an einem öffentlichen Strand oder auf einer Straße stattfindet, wie die meisten unserer Drehs, planen Sie diesen Zeitraum fest ein.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-01.jpg' | relative_url }}" alt="Kampagne ProStandard NFL × Flamengo, der komplette sechsköpfige Cast unter Palmen an der Strandpromenade">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-cast-beachfront-palms.jpg' | relative_url }}" alt="Kampagne ProStandard NFL × Flamengo, der komplette sechsköpfige Cast unter Palmen an der Strandpromenade">
   <figcaption>ProStandard an der Strandpromenade von Rio. Öffentliche Strände und Straßen sind die Orte, an denen die meisten unserer Drehs stattfinden.</figcaption>
 </figure>
 

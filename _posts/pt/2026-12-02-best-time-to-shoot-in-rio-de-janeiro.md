@@ -17,7 +17,7 @@ As pessoas nos perguntam quando vir como se existisse uma resposta errada. No Ri
 Mais ou menos de novembro até maio ou junho, o Rio fica quente e ensolarado, e os dias são longos. É o Rio que todo mundo imagina: praias cheias, gente na rua até tarde, pele e cor por toda parte. Se o seu briefing diz verão, é nessa época que realmente parece verão.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Modelo de moda praia posando em um barco de pesca numa praia de Copacabana lotada, no Rio de Janeiro, com guarda-sóis e prédios ao fundo">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg' | relative_url }}" alt="Modelo de moda praia posando em um barco de pesca numa praia de Copacabana lotada, no Rio de Janeiro, com guarda-sóis e prédios ao fundo">
   <figcaption>Soli&amp;Sun numa praia de Copacabana lotada. Na alta temporada, a multidão faz parte da imagem.</figcaption>
 </figure>
 

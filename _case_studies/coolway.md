@@ -11,37 +11,37 @@ og_image: /assets/img/og/coolway.jpg
 og_image_alt: "Coolway campaign, morning light on the Copacabana seawall"
 gallery:
   - type: image
-    src: /assets/img/COOLWAY-124.jpg
+    src: /assets/img/babilonia-productions-coolway-model-copacabana-seawall.jpg
     alt: "Coolway campaign, model on the Copacabana seawall"
     wide: true
   - type: video
     src: /assets/video/coolway-rio.mp4
-    poster: /assets/img/coolway-video-poster.jpg
+    poster: /assets/img/babilonia-productions-coolway-film-still.jpg
   - type: image
-    src: /assets/img/COOLWAY-100.jpg
+    src: /assets/img/babilonia-productions-coolway-model-rio-soccer-court.jpg
     alt: "Coolway campaign, model on a Rio soccer court"
   - type: image
-    src: /assets/img/COOLWAY-49.jpg
+    src: /assets/img/babilonia-productions-coolway-editorial-portrait-stoop.jpg
     alt: "Coolway campaign, editorial portrait on a stoop"
 gallery_bottom:
   - type: image
-    src: /assets/img/COOLWAY-19.jpg
-    alt: "Coolway campaign, morning light on the seawall"
+    src: /assets/img/babilonia-productions-coolway-green-track-pants-favela-brick-wall.jpg
+    alt: "Coolway campaign, model in green track pants leaning on a brick wall in a Rio favela"
   - type: image
-    src: /assets/img/COOLWAY-32.jpg
-    alt: "Coolway campaign, street style in Copacabana"
+    src: /assets/img/babilonia-productions-coolway-striped-football-shirt-rooftop-sea.jpg
+    alt: "Coolway campaign, model in a striped football shirt on a plastic chair, the sea behind"
   - type: image
-    src: /assets/img/COOLWAY-55.jpg
-    alt: "Coolway campaign, footwear detail"
+    src: /assets/img/babilonia-productions-coolway-model-concrete-stairs-brick-wall.jpg
+    alt: "Coolway campaign, model in sunglasses sitting on concrete stairs against a brick wall"
   - type: image
-    src: /assets/img/COOLWAY-62.jpg
-    alt: "Coolway campaign, in motion on the court"
+    src: /assets/img/babilonia-productions-coolway-model-holding-sneaker-hilltop-sea.jpg
+    alt: "Coolway campaign, shirtless model holding a sneaker on a hilltop above the sea"
   - type: image
-    src: /assets/img/COOLWAY-76.jpg
-    alt: "Coolway campaign, backstreets portrait"
+    src: /assets/img/babilonia-productions-coolway-legs-dangling-favela-rooftop-ocean.jpg
+    alt: "Coolway campaign, legs dangling from a laje rooftop in a Rio favela, the city and the ocean below"
   - type: image
-    src: /assets/img/COOLWAY-89.jpg
-    alt: "Coolway campaign, golden-hour look"
+    src: /assets/img/babilonia-productions-coolway-model-cap-fenced-neighborhood-court.jpg
+    alt: "Coolway campaign, model in a cap sitting on the wall of a fenced neighborhood court"
 credits:
   - role: "Direction & Director of Photography"
     name: "Maxime Meucci"

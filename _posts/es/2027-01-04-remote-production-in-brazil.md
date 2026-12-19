@@ -25,7 +25,7 @@ Hacemos los rodajes remotos igual que cualquier otro, solo que con más cosas po
 El día del rodaje, la mayoría de los clientes no lo siguen en vivo, pero se mantienen al tanto. Normalmente trabajamos por WhatsApp, enviamos actualizaciones sobre la marcha, y si quieres una transmisión de video en vivo desde el set, no hay problema. Tú decides cuánto quieres involucrarte.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Modelo de moda en traje de baño posando sobre un barco de pesca en una playa de Copacabana llena de gente en Río de Janeiro, con sombrillas y edificios detrás">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg' | relative_url }}" alt="Modelo de moda en traje de baño posando sobre un barco de pesca en una playa de Copacabana llena de gente en Río de Janeiro, con sombrillas y edificios detrás">
   <figcaption>Soli&amp;Sun, dirigida desde Europa y filmada en Río sin que nadie de la marca tomara un vuelo.</figcaption>
 </figure>
 

@@ -15,18 +15,18 @@ stats:
   - "7 Tage von der Idee zur Produktion"
 gallery:
   - type: image
-    src: /assets/img/prostandard-01.jpg
+    src: /assets/img/babilonia-productions-prostandard-flamengo-cast-beachfront-palms.jpg
     alt: "Kampagne ProStandard NFL × Flamengo, der komplette sechsköpfige Cast an der Strandpromenade unter Palmen"
     wide: true
   - type: image
-    src: /assets/img/prostandard-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-flamengo-crf-baseball-jersey-nfl-hoodie.jpg
     alt: "Kampagne ProStandard NFL × Flamengo, zwei Models im schwarzen CRF-Baseballtrikot und im roten NFL-Hoodie"
   - type: image
-    src: /assets/img/prostandard-03.jpg
+    src: /assets/img/babilonia-productions-prostandard-flamengo-american-football-neighborhood-court.jpg
     alt: "Kampagne ProStandard NFL × Flamengo, Model mit einem American Football auf einem Platz im Viertel, dahinter die Crew"
     wide: true
   - type: image
-    src: /assets/img/prostandard-04.jpg
+    src: /assets/img/babilonia-productions-prostandard-flamengo-court-fence-crf-jerseys.jpg
     alt: "Kampagne ProStandard NFL × Flamengo, zwei Models am Zaun des Platzes in rotem CRF- und schwarzem Teamtrikot"
 films:
   - youtube_id: Pbv7KlYsyIA
@@ -38,20 +38,20 @@ films:
     title: "ProStandard NFL × Flamengo — campaign film"
 gallery_bottom:
   - type: image
-    src: /assets/img/prostandard-05.jpg
+    src: /assets/img/babilonia-productions-prostandard-flamengo-four-models-brick-wall-hillside.jpg
     alt: "Kampagne ProStandard NFL × Flamengo, vier Models vor einer Backsteinmauer, dahinter der Hang"
     wide: true
   - type: image
-    src: /assets/img/prostandard-06.jpg
+    src: /assets/img/babilonia-productions-prostandard-flamengo-red-crf-jersey-close-up.jpg
     alt: "Kampagne ProStandard NFL × Flamengo, das rote CRF-Trikot mit dem NFL-Schild in Nahaufnahme"
   - type: image
-    src: /assets/img/prostandard-07.jpg
+    src: /assets/img/babilonia-productions-prostandard-flamengo-portrait-sunglasses-black-hoodie-sea.jpg
     alt: "Kampagne ProStandard NFL × Flamengo, Porträt mit Sonnenbrille und schwarzem Flamengo-Hoodie am Meer"
   - type: image
-    src: /assets/img/prostandard-08.jpg
+    src: /assets/img/babilonia-productions-prostandard-flamengo-red-jersey-waterfront-balustrade.jpg
     alt: "Kampagne ProStandard NFL × Flamengo, Model im roten Baseballtrikot auf einer Balustrade am Wasser"
   - type: image
-    src: /assets/img/prostandard-09.jpg
+    src: /assets/img/babilonia-productions-prostandard-flamengo-match-jersey-rocks-water-edge.jpg
     alt: "Kampagne ProStandard NFL × Flamengo, das NFL × Flamengo Spieltrikot auf den Felsen am Wasser"
 credits:
   - role: "Produktion"

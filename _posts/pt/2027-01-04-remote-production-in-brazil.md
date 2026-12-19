@@ -25,7 +25,7 @@ Tocamos filmagens remotas do mesmo jeito que qualquer outra, só que com mais co
 No dia, a maioria dos clientes não assiste ao vivo, mas fica por dentro de tudo. O WhatsApp é o nosso canal de sempre, mandamos atualizações ao longo do dia e, se você quiser uma transmissão de vídeo ao vivo do set, sem problema. Você decide o quanto quer se envolver.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Modelo de moda praia posando num barco de pesca numa praia de Copacabana lotada, no Rio de Janeiro, com guarda-sóis e prédios ao fundo">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg' | relative_url }}" alt="Modelo de moda praia posando num barco de pesca numa praia de Copacabana lotada, no Rio de Janeiro, com guarda-sóis e prédios ao fundo">
   <figcaption>Soli&amp;Sun, dirigida da Europa e filmada no Rio sem ninguém da marca pegar um avião.</figcaption>
 </figure>
 

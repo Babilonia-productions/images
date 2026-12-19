@@ -31,24 +31,24 @@ MAX_KB = 300
 # name -> (source image, focal_y)
 CARDS = {
     # Case studies
-    "prostandard-flamengo": ("assets/img/prostandard-01.jpg", 0.45),
-    "magali-pascal": ("assets/img/magali-pascal-05.jpg", 0.00),
-    "floyd": ("assets/img/floyd-03.jpg", 0.10),
-    "nike-nocta": ("assets/img/nike-nocta-02.png", 0.18),
-    "soli-sun": ("assets/img/soli-sun-02.jpg", 0.05),
-    "ernest-leoty": ("assets/img/ERNEST LEOTY-98.jpg", 0.20),
-    "casa-rosa": ("assets/img/CASA ROSA-7.jpg", 0.42),
-    "coolway": ("assets/img/COOLWAY-19.jpg", 0.38),
-    "dsquared2": ("assets/img/dsquared2-02.jpg", 0.00),
+    "prostandard-flamengo": ("assets/img/babilonia-productions-prostandard-flamengo-cast-beachfront-palms.jpg", 0.45),
+    "magali-pascal": ("assets/img/babilonia-productions-magali-pascal-crochet-look-praia-vermelha-sugarloaf.jpg", 0.00),
+    "floyd": ("assets/img/babilonia-productions-floyd-chessboard-ipanema-beach.jpg", 0.10),
+    "nike-nocta": ("assets/img/babilonia-productions-nike-nocta-neck-tattoo-portrait-black-white.png", 0.18),
+    "soli-sun": ("assets/img/babilonia-productions-soli-sun-model-crochet-dress-rio-street.jpg", 0.05),
+    "ernest-leoty": ("assets/img/babilonia-productions-ernest-leoty-white-dress-red-flag-grumari.jpg", 0.20),
+    "casa-rosa": ("assets/img/babilonia-productions-casa-rosa-circle-print-dress-red-graffiti-wall.jpg", 0.42),
+    "coolway": ("assets/img/babilonia-productions-coolway-green-track-pants-favela-brick-wall.jpg", 0.38),
+    "dsquared2": ("assets/img/babilonia-productions-dsquared2-models-dancing-night-party.jpg", 0.00),
     # Site-level cards
-    "default": ("assets/img/magali-pascal-05.jpg", 0.00),
-    "work": ("assets/img/prostandard-01.jpg", 0.45),
-    "blog": ("assets/img/floyd-03.jpg", 0.10),
+    "default": ("assets/img/babilonia-productions-magali-pascal-crochet-look-praia-vermelha-sugarloaf.jpg", 0.00),
+    "work": ("assets/img/babilonia-productions-prostandard-flamengo-cast-beachfront-palms.jpg", 0.45),
+    "blog": ("assets/img/babilonia-productions-floyd-chessboard-ipanema-beach.jpg", 0.10),
     # Blog posts
-    "post-brazil-moment": ("assets/img/magali-pascal-05.jpg", 0.00),
-    "post-ss2027": ("assets/img/prostandard-03.jpg", 0.45),
-    "post-favela": ("assets/img/dsquared2-04.jpg", 0.00),
-    "post-storytelling": ("assets/img/ERNEST LEOTY-98.jpg", 0.20),
+    "post-brazil-moment": ("assets/img/babilonia-productions-magali-pascal-crochet-look-praia-vermelha-sugarloaf.jpg", 0.00),
+    "post-ss2027": ("assets/img/babilonia-productions-prostandard-flamengo-american-football-neighborhood-court.jpg", 0.45),
+    "post-favela": ("assets/img/babilonia-productions-dsquared2-rooftop-night-babilonia-favela.jpg", 0.00),
+    "post-storytelling": ("assets/img/babilonia-productions-ernest-leoty-white-dress-red-flag-grumari.jpg", 0.20),
 }
 
 

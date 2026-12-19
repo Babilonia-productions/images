@@ -12,14 +12,14 @@ og_image_alt: "Floyd-Kampagne: ein Schachspiel am Strand von Ipanema, gedreht au
 gallery:
   - type: video
     src: /assets/video/floyd.mp4
-    poster: /assets/img/floyd-video-poster.jpg
+    poster: /assets/img/babilonia-productions-floyd-film-still.jpg
     wide: true
   - type: image
-    src: /assets/img/floyd-02.jpg
-    alt: "Floyd-Kampagne, Kokosnussverkäufer"
+    src: /assets/img/babilonia-productions-floyd-coconut-tote-ipanema-kiosk.jpg
+    alt: "Floyd-Kampagne, lachendes Model mit Kokosnuss und Floyd-Tasche an einem Strandkiosk in Ipanema"
 gallery_bottom:
   - type: image
-    src: /assets/img/floyd-03.jpg
+    src: /assets/img/babilonia-productions-floyd-chessboard-ipanema-beach.jpg
     alt: "Floyd-Kampagne, Schachbrett am Strand von Ipanema"
 credits:
   - role: "Regie"

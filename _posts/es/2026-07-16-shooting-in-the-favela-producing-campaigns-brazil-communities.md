@@ -10,7 +10,7 @@ services: [casting, location-scouting, community-projects]
 La Porta do Céu de Rocinha fue durante años solo una laje (una azotea) con buena vista. Hoy es uno de los fondos más compartidos de Río: las imágenes de dron de esa azotea, con el océano y el Dois Irmãos detrás, han circulado tanto en Instagram y TikTok que [The Telegraph y The Guardian publicaron reportajes](https://oglobo.globo.com/rio/noticia/2026/06/10/jornais-britanicos-repercutem-sucesso-turistico-da-rocinha-impulsionado-por-videos-de-drones-nas-redes-sociais.ghtml) sobre el boom turístico que está generando. Una vista que los de fuera archivaron durante décadas como "zona prohibida" es hoy una postal. Eso es lo que es posible cuando a una favela se le apunta con una cámara en lugar de con una etiqueta de advertencia.
 
 <figure class="post-figure">
-  <img src="/assets/img/COOLWAY-76.jpg" alt="Tres pares de piernas colgando desde una azotea en una favela de Río, con el barrio, las palmeras y el océano extendiéndose abajo">
+  <img src="/assets/img/babilonia-productions-coolway-legs-dangling-favela-rooftop-ocean.jpg" alt="Tres pares de piernas colgando desde una azotea en una favela de Río, con el barrio, las palmeras y el océano extendiéndose abajo">
   <figcaption>Una laje con vista, rodada en nuestra producción para Coolway, producida desde dentro de la comunidad.</figcaption>
 </figure>
 
@@ -23,7 +23,7 @@ Lo que pasó después con esa campaña merece contarse con precisión, porque la
 Léelo como una lista de lo que faltó: gente local a ambos lados de la cámara, créditos reales y dinero que llegue a la comunidad en lugar de quedarse en la factura de la agencia.
 
 <figure class="post-figure">
-  <img src="/assets/img/dsquared2-04.jpg" alt="Modelos bailando de noche en una azotea durante la campaña de DSQUARED2 rodada en la favela de Babilônia">
+  <img src="/assets/img/babilonia-productions-dsquared2-rooftop-night-babilonia-favela.jpg" alt="Modelos bailando de noche en una azotea durante la campaña de DSQUARED2 rodada en la favela de Babilônia">
   <figcaption>La campaña SS26 de DSQUARED2, rodada de noche por todo Babilônia: locaciones que la mayoría de las producciones nunca encuentran, abiertas gracias a la confianza.</figcaption>
 </figure>
 
@@ -32,7 +32,7 @@ Construimos Babilônia para cerrar esa brecha.
 Nuestro cofundador, Fabio Ventura, es de Babilônia, una favela de la Zona Sul de Río, y ante todo es un líder comunitario, lo que significa que cada producción empieza con él gestionando las expectativas de ambos lados: lo que una marca puede pedir de forma realista y lo que la comunidad está dispuesta a ofrecer. En nuestras campañas para [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) y [Nike](https://www.instagram.com/p/DYhkKU1Ef5j/), ese enfoque generó más de 50 empleos locales (modelos, equipo técnico, fixers, conductores y catering), como base de nuestra forma de trabajar. Que los chicos del barrio se vean acreditados, además de elegidos en el casting, es un verdadero motivo de orgullo, y debería ser lo normal.
 
 <figure class="post-figure">
-  <img src="/assets/img/nike-nocta-01.png" alt="Imagen de la campaña Nike NOCTA de un modelo saltando sobre una bandera de Brasil pintada en una cancha de la favela, cabeceando un balón">
+  <img src="/assets/img/babilonia-productions-nike-nocta-key-art-favela-court-rio.png" alt="Imagen de la campaña Nike NOCTA de un modelo saltando sobre una bandera de Brasil pintada en una cancha de la favela, cabeceando un balón">
   <figcaption>Nike × NOCTA, con casting directo de la favela y rodada en las canchas y en las casas de la gente.</figcaption>
 </figure>
 

@@ -11,7 +11,7 @@ og_image: /assets/img/og/corona.jpg
 og_image_alt: "Campanha Corona, uma garrafa erguida sobre a multidão na praia de Copacabana no dia do show"
 gallery:
   - type: image
-    src: /assets/img/corona-01.jpg
+    src: /assets/img/babilonia-productions-corona-bottle-raised-crowd-copacabana-beach.jpg
     alt: "Campanha Corona, uma garrafa erguida sobre a multidão na praia de Copacabana no dia do show"
 credits:
   - role: "Direção"

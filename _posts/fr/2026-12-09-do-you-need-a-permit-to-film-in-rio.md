@@ -19,7 +19,7 @@ Selon la Rio Film Commission, le bureau des tournages de la ville, filmer dans u
 Donc si votre tournage passe par une plage publique ou une rue, ce qui est le cas de la plupart des nôtres, intégrez ce délai à votre planning.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-01.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo, les six membres du casting sur le front de mer sous les palmiers">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-cast-beachfront-palms.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo, les six membres du casting sur le front de mer sous les palmiers">
   <figcaption>ProStandard sur le front de mer de Rio. Les plages et les rues publiques, c'est là que se déroulent la plupart de nos tournages.</figcaption>
 </figure>
 

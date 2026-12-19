@@ -31,7 +31,7 @@ Vous pouvez suivre les blocos officiels et voir ce qui se passe, ou vous pouvez 
 Dans les deux cas, planifiez. Même « on va juste filmer un bloco » demande de savoir où, quand, et comment y aller et en repartir.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Mannequins dansant de nuit sur un toit pendant la campagne DSQUARED2 tournée dans la favela de Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-rooftop-night-babilonia-favela.jpg' | relative_url }}" alt="Mannequins dansant de nuit sur un toit pendant la campagne DSQUARED2 tournée dans la favela de Babilônia">
   <figcaption>DSQUARED2 à la nuit tombée à Babilônia. L'énergie nocturne de Rio, c'est précisément ce que le Carnaval pousse à fond.</figcaption>
 </figure>
 

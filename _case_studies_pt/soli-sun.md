@@ -11,27 +11,27 @@ og_image: /assets/img/og/soli-sun.jpg
 og_image_alt: "Campanha da Soli&Sun: a bolsa em um mercado de rua no Rio"
 gallery:
   - type: image
-    src: /assets/img/soli-sun-01.jpg
+    src: /assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg
     alt: "Campanha Soli&Sun, modelo em um barco de pesca em Copacabana"
     wide: true
   - type: image
-    src: /assets/img/soli-sun-02.jpg
-    alt: "Campanha Soli&Sun, modelo em uma feira de rua do Rio"
+    src: /assets/img/babilonia-productions-soli-sun-model-crochet-dress-rio-street.jpg
+    alt: "Campanha Soli&Sun, modelo de vestido de crochê numa feira de rua do Rio"
   - type: image
-    src: /assets/img/soli-sun-03.jpg
+    src: /assets/img/babilonia-productions-soli-sun-beach-chair-bag-coconut.jpg
     alt: "Campanha Soli&Sun, cadeira de praia com a bolsa e um coco"
 gallery_bottom:
   - type: image
-    src: /assets/img/soli-sun-04.jpg
+    src: /assets/img/babilonia-productions-soli-sun-pink-bag-fishing-boat.jpg
     alt: "Campanha Soli&Sun, bolsa rosa em um barco de pesca"
   - type: image
-    src: /assets/img/soli-sun-05.jpg
+    src: /assets/img/babilonia-productions-soli-sun-green-pouch-market-truck.jpg
     alt: "Campanha Soli&Sun, nécessaire verde no caminhão da feira"
   - type: image
-    src: /assets/img/soli-sun-06.jpg
+    src: /assets/img/babilonia-productions-soli-sun-striped-tote-beach.jpg
     alt: "Campanha Soli&Sun, bolsa listrada na praia"
   - type: image
-    src: /assets/img/soli-sun-07.jpg
+    src: /assets/img/babilonia-productions-soli-sun-green-clutch-street.jpg
     alt: "Campanha Soli&Sun, clutch verde na rua"
 credits:
   - role: "Produção Executiva"

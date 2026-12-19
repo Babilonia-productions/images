@@ -11,27 +11,27 @@ og_image: /assets/img/og/soli-sun.jpg
 og_image_alt: "Soli&Sun-Kampagne, die Tasche auf einem Straßenmarkt in Rio"
 gallery:
   - type: image
-    src: /assets/img/soli-sun-01.jpg
+    src: /assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg
     alt: "Soli&Sun-Kampagne, Model auf einem Fischerboot in Copacabana"
     wide: true
   - type: image
-    src: /assets/img/soli-sun-02.jpg
-    alt: "Soli&Sun-Kampagne, Model auf einem Straßenmarkt in Rio"
+    src: /assets/img/babilonia-productions-soli-sun-model-crochet-dress-rio-street.jpg
+    alt: "Soli&Sun-Kampagne, Model im Häkelkleid auf einem Straßenmarkt in Rio"
   - type: image
-    src: /assets/img/soli-sun-03.jpg
+    src: /assets/img/babilonia-productions-soli-sun-beach-chair-bag-coconut.jpg
     alt: "Soli&Sun-Kampagne, Strandstuhl mit der Tasche und einer Kokosnuss"
 gallery_bottom:
   - type: image
-    src: /assets/img/soli-sun-04.jpg
+    src: /assets/img/babilonia-productions-soli-sun-pink-bag-fishing-boat.jpg
     alt: "Soli&Sun-Kampagne, rosa Tasche auf einem Fischerboot"
   - type: image
-    src: /assets/img/soli-sun-05.jpg
+    src: /assets/img/babilonia-productions-soli-sun-green-pouch-market-truck.jpg
     alt: "Soli&Sun-Kampagne, grünes Täschchen am Marktwagen"
   - type: image
-    src: /assets/img/soli-sun-06.jpg
+    src: /assets/img/babilonia-productions-soli-sun-striped-tote-beach.jpg
     alt: "Soli&Sun-Kampagne, gestreifte Tote Bag am Strand"
   - type: image
-    src: /assets/img/soli-sun-07.jpg
+    src: /assets/img/babilonia-productions-soli-sun-green-clutch-street.jpg
     alt: "Soli&Sun-Kampagne, grüne Clutch auf der Straße"
 credits:
   - role: "Executive Production"

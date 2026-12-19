@@ -19,7 +19,7 @@ There's no formal minimum. But if you're shooting a full day with a few models a
 Next to the same shoot in Europe or the US, that's cheap, by a lot. Next to what people picture when they think "a shoot in Rio", it often isn't, and most budget trouble lives in that gap.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-03.jpg' | relative_url }}" alt="Model holding an American football on a neighborhood court in Rio, with the ProStandard crew working behind him">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-american-football-neighborhood-court.jpg' | relative_url }}" alt="Model holding an American football on a neighborhood court in Rio, with the ProStandard crew working behind him">
   <figcaption>On set for ProStandard's NFL × Flamengo capsule: seven days from the first conversation to the camera rolling.</figcaption>
 </figure>
 

@@ -23,7 +23,7 @@ We run remote shoots the same way we run any other, just with more on paper. You
 On the day, most clients don't watch live, but they stay in the loop. WhatsApp is how we normally work, we send updates as we go, and if you want a live video stream from set, that's no problem. You decide how involved you want to be.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Fashion model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg' | relative_url }}" alt="Fashion model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
   <figcaption>Soli&amp;Sun, directed from Europe and shot in Rio. No flights.</figcaption>
 </figure>
 

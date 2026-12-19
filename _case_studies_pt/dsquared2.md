@@ -16,30 +16,30 @@ stats:
 gallery:
   - type: video
     src: /assets/video/dsquared2.mp4
-    poster: /assets/img/dsquared2-video-poster.jpg
+    poster: /assets/img/babilonia-productions-dsquared2-film-still.jpg
     wide: true
   - type: image
-    src: /assets/img/dsquared2-02.jpg
-    alt: "Campanha Dsquared2, retrato em grupo"
+    src: /assets/img/babilonia-productions-dsquared2-models-dancing-night-party.jpg
+    alt: "Campanha DSQUARED2, três modelos dançando juntos numa festa à noite"
 gallery_bottom:
   - type: image
-    src: /assets/img/dsquared2-03.jpg
-    alt: "Campanha Dsquared2, retrato junto à janela"
+    src: /assets/img/babilonia-productions-dsquared2-model-pale-blue-bra-window.jpg
+    alt: "Campanha DSQUARED2, modelo de sutiã azul-claro apoiada junto a uma janela de veneziana"
   - type: image
-    src: /assets/img/dsquared2-04.jpg
-    alt: "Campanha Dsquared2, laje à noite"
+    src: /assets/img/babilonia-productions-dsquared2-rooftop-night-babilonia-favela.jpg
+    alt: "Campanha DSQUARED2, modelos dançando numa laje à noite na favela da Babilônia"
   - type: image
-    src: /assets/img/dsquared2-05.jpg
-    alt: "Still da campanha Dsquared2"
+    src: /assets/img/babilonia-productions-dsquared2-pink-underwear-surfboard-mirror.jpg
+    alt: "Campanha DSQUARED2, modelo de lingerie rosa num quarto com uma prancha de surfe e um espelho redondo"
   - type: image
-    src: /assets/img/dsquared2-06.jpg
-    alt: "Campanha Dsquared2, grupo junto à janela"
+    src: /assets/img/babilonia-productions-dsquared2-models-underwear-lounging-sofa-window.jpg
+    alt: "Campanha DSQUARED2, três modelos de roupa íntima relaxando num sofá junto à janela"
   - type: image
-    src: /assets/img/dsquared2-07.jpg
-    alt: "Still da campanha Dsquared2"
+    src: /assets/img/babilonia-productions-dsquared2-models-armchairs-black-white.jpg
+    alt: "Campanha DSQUARED2, três modelos de lingerie em poltronas, em preto e branco"
   - type: image
-    src: /assets/img/dsquared2-08.jpg
-    alt: "Still da campanha Dsquared2"
+    src: /assets/img/babilonia-productions-dsquared2-models-dancing-night-party-2.jpg
+    alt: "Campanha DSQUARED2, três modelos dançando juntos numa festa à noite"
 credits:
   - role: "Direção & DF (Filme)"
     name: "Famke Van Hagen & Gabriel Novis"

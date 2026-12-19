@@ -11,28 +11,28 @@ og_image: /assets/img/og/casa-rosa.jpg
 og_image_alt: "Casa Rosa campaign, vintage silhouettes against a red wall in Rio"
 gallery:
   - type: image
-    src: /assets/img/work-graffiti.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-portrait-against-graffiti-wall.jpg
     alt: "Casa Rosa campaign, portrait against a graffiti wall"
     wide: true
   - type: image
-    src: /assets/img/CASA%20ROSA-11.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-model-rio-beach.jpg
     alt: "Casa Rosa campaign, model on a Rio beach"
   - type: image
-    src: /assets/img/CASA%20ROSA-22.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-close-portrait-rocks.jpg
     alt: "Casa Rosa campaign, close portrait on the rocks"
 gallery_bottom:
   - type: image
-    src: /assets/img/CASA%20ROSA-1.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-swimwear-look-coastline.jpg
     alt: "Casa Rosa campaign, swimwear look on the coastline"
   - type: image
-    src: /assets/img/CASA%20ROSA-7.jpg
-    alt: "Casa Rosa campaign, bold print by the water"
+    src: /assets/img/babilonia-productions-casa-rosa-circle-print-dress-red-graffiti-wall.jpg
+    alt: "Casa Rosa campaign, model in a circle-print dress against a red graffiti wall"
   - type: image
-    src: /assets/img/CASA%20ROSA-78.jpg
-    alt: "Casa Rosa campaign, sun-soaked portrait"
+    src: /assets/img/babilonia-productions-casa-rosa-printed-bandeau-top-papaya.jpg
+    alt: "Casa Rosa campaign, close-up of a printed bandeau top with papaya and bananas"
   - type: image
-    src: /assets/img/CASA%20ROSA-88.jpg
-    alt: "Casa Rosa campaign, editorial look on the rocks"
+    src: /assets/img/babilonia-productions-casa-rosa-printed-set-fruit-table-doorway.jpg
+    alt: "Casa Rosa campaign, model in a printed top and trousers beside a fruit table in an old stone doorway"
 credits:
   - role: "Direction & Director of Photography"
     name: "Maxime Meucci"

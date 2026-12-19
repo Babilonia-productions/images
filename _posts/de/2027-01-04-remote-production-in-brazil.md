@@ -25,7 +25,7 @@ Remote-Drehs organisieren wir genauso wie alle anderen, nur mit mehr auf Papier.
 Am Drehtag schauen die meisten Kunden nicht live zu, bleiben aber auf dem Laufenden. Wir arbeiten normalerweise über WhatsApp und schicken laufend Updates, und wenn Sie einen Live-Videostream vom Set möchten, ist das kein Problem. Sie entscheiden, wie sehr Sie eingebunden sein möchten.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Fashion-Model in Bademode posiert auf einem Fischerboot am vollen Strand der Copacabana in Rio de Janeiro, dahinter Sonnenschirme und Skyline">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg' | relative_url }}" alt="Fashion-Model in Bademode posiert auf einem Fischerboot am vollen Strand der Copacabana in Rio de Janeiro, dahinter Sonnenschirme und Skyline">
   <figcaption>Soli&amp;Sun, von Europa aus geleitet und in Rio gedreht. Ohne Flüge.</figcaption>
 </figure>
 

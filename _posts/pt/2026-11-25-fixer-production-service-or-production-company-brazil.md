@@ -37,7 +37,7 @@ Isso é para agências e marcas que chegam com seu próprio diretor ou equipe cr
 A maioria dos nossos clientes de production service vem da Europa e dos EUA. Fizemos isso ao lado da Mawe Productions na [campanha SS26 da DSQUARED2]({{ '/pt/work/dsquared2/' | relative_url }}), filmada à noite na favela da Babilônia, e com a Eden.br na produção executiva de [Nike × NOCTA]({{ '/pt/work/nike-nocta/' | relative_url }}), onde cuidamos do scouting de talentos e da produção de locações.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Modelos dançando numa laje à noite durante a campanha da DSQUARED2 filmada na favela da Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-rooftop-night-babilonia-favela.jpg' | relative_url }}" alt="Modelos dançando numa laje à noite durante a campanha da DSQUARED2 filmada na favela da Babilônia">
   <figcaption>DSQUARED2 SS26: a criação deles, o nosso campo. Lajes na Babilônia que a maioria das produções nunca encontraria.</figcaption>
 </figure>
 

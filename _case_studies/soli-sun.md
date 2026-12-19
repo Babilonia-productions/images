@@ -11,27 +11,27 @@ og_image: /assets/img/og/soli-sun.jpg
 og_image_alt: "Soli&Sun campaign, the bag at a Rio street market"
 gallery:
   - type: image
-    src: /assets/img/soli-sun-01.jpg
+    src: /assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg
     alt: "Soli&Sun campaign, model on a fishing boat in Copacabana"
     wide: true
   - type: image
-    src: /assets/img/soli-sun-02.jpg
-    alt: "Soli&Sun campaign, model at a Rio street market"
+    src: /assets/img/babilonia-productions-soli-sun-model-crochet-dress-rio-street.jpg
+    alt: "Soli&Sun campaign, model in a crochet dress at a Rio street market"
   - type: image
-    src: /assets/img/soli-sun-03.jpg
+    src: /assets/img/babilonia-productions-soli-sun-beach-chair-bag-coconut.jpg
     alt: "Soli&Sun campaign, beach chair with the bag and a coconut"
 gallery_bottom:
   - type: image
-    src: /assets/img/soli-sun-04.jpg
+    src: /assets/img/babilonia-productions-soli-sun-pink-bag-fishing-boat.jpg
     alt: "Soli&Sun campaign, pink bag on a fishing boat"
   - type: image
-    src: /assets/img/soli-sun-05.jpg
+    src: /assets/img/babilonia-productions-soli-sun-green-pouch-market-truck.jpg
     alt: "Soli&Sun campaign, green pouch at the market truck"
   - type: image
-    src: /assets/img/soli-sun-06.jpg
+    src: /assets/img/babilonia-productions-soli-sun-striped-tote-beach.jpg
     alt: "Soli&Sun campaign, striped tote on the beach"
   - type: image
-    src: /assets/img/soli-sun-07.jpg
+    src: /assets/img/babilonia-productions-soli-sun-green-clutch-street.jpg
     alt: "Soli&Sun campaign, green clutch in the street"
 credits:
   - role: "Executive Production"

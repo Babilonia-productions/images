@@ -14,7 +14,7 @@ C'est une question de stratégie avant d'être une question d'esthétique – et
 Voici les vrais arguments en faveur du Brésil, par une équipe qui y produit chaque semaine.
 
 <figure class="post-figure">
-  <img src="/assets/img/soli-sun-01.jpg" alt="Mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et skyline derrière elle">
+  <img src="/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg" alt="Mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et skyline derrière elle">
   <figcaption>En tournage à Rio, où la texture de la ville fait déjà partie du cadre.</figcaption>
 </figure>
 

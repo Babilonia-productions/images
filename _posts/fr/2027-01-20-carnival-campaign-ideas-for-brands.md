@@ -27,7 +27,7 @@ L'une des meilleures portes d'entrée, c'est la collaboration. Associez-vous à 
 Une campagne qui disait « nous sommes venus à Rio » devient alors une campagne faite avec Rio.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-04.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo, deux mannequins contre le grillage du terrain en maillots CRF rouge et noir">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-court-fence-crf-jerseys.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo, deux mannequins contre le grillage du terrain en maillots CRF rouge et noir">
   <figcaption>La capsule NFL × Flamengo de ProStandard, construite autour d'une passion que tout carioca partage déjà.</figcaption>
 </figure>
 

@@ -27,7 +27,7 @@ Una de las mejores formas de entrar es una colaboración. Asóciate con una marc
 Eso convierte una campaña de "vinimos a Río" en algo hecho con Río.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-04.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo, dos modelos junto a la reja de la cancha con las camisetas roja del CRF y negra del equipo">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-court-fence-crf-jerseys.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo, dos modelos junto a la reja de la cancha con las camisetas roja del CRF y negra del equipo">
   <figcaption>La cápsula NFL × Flamengo de ProStandard, construida en torno a algo que a todo carioca ya le importa.</figcaption>
 </figure>
 

@@ -27,7 +27,7 @@ Uma das formas mais fortes de entrar é uma colaboração. Faça uma parceria co
 Isso transforma uma campanha de "viemos ao Rio" em algo feito com o Rio.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-04.jpg' | relative_url }}" alt="Campanha ProStandard NFL × Flamengo, dois modelos no alambrado da quadra com as camisas vermelha do CRF e preta do time">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-court-fence-crf-jerseys.jpg' | relative_url }}" alt="Campanha ProStandard NFL × Flamengo, dois modelos no alambrado da quadra com as camisas vermelha do CRF e preta do time">
   <figcaption>A cápsula NFL × Flamengo da ProStandard, construída em volta de algo que todo carioca já ama.</figcaption>
 </figure>
 

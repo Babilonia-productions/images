@@ -17,7 +17,7 @@ According to the Rio Film Commission, the city's film office, filming in public 
 So if your shoot involves a public beach or a street, which most of ours do, build that timeline into your plan.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-01.jpg' | relative_url }}" alt="ProStandard NFL × Flamengo campaign, the full cast of six on the beachfront under the palms">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-cast-beachfront-palms.jpg' | relative_url }}" alt="ProStandard NFL × Flamengo campaign, the full cast of six on the beachfront under the palms">
   <figcaption>ProStandard on the Rio beachfront. Public beaches and streets are where most of our shoots happen.</figcaption>
 </figure>
 

@@ -11,28 +11,28 @@ og_image: /assets/img/og/casa-rosa.jpg
 og_image_alt: "Casa-Rosa-Kampagne, Vintage-Silhouetten vor einer roten Wand in Rio"
 gallery:
   - type: image
-    src: /assets/img/work-graffiti.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-portrait-against-graffiti-wall.jpg
     alt: "Casa-Rosa-Kampagne, Porträt vor einer Graffitiwand"
     wide: true
   - type: image
-    src: /assets/img/CASA%20ROSA-11.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-model-rio-beach.jpg
     alt: "Casa-Rosa-Kampagne, Model an einem Strand in Rio"
   - type: image
-    src: /assets/img/CASA%20ROSA-22.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-close-portrait-rocks.jpg
     alt: "Casa-Rosa-Kampagne, nahes Porträt auf den Felsen"
 gallery_bottom:
   - type: image
-    src: /assets/img/CASA%20ROSA-1.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-swimwear-look-coastline.jpg
     alt: "Casa-Rosa-Kampagne, Swimwear-Look an der Küste"
   - type: image
-    src: /assets/img/CASA%20ROSA-7.jpg
-    alt: "Casa-Rosa-Kampagne, kräftiger Print am Wasser"
+    src: /assets/img/babilonia-productions-casa-rosa-circle-print-dress-red-graffiti-wall.jpg
+    alt: "Casa-Rosa-Kampagne, Model im Kleid mit Kreismuster vor einer roten Graffitiwand"
   - type: image
-    src: /assets/img/CASA%20ROSA-78.jpg
-    alt: "Casa-Rosa-Kampagne, sonnendurchflutetes Porträt"
+    src: /assets/img/babilonia-productions-casa-rosa-printed-bandeau-top-papaya.jpg
+    alt: "Casa-Rosa-Kampagne, Nahaufnahme eines bedruckten Bandeau-Tops mit Papaya und Bananen"
   - type: image
-    src: /assets/img/CASA%20ROSA-88.jpg
-    alt: "Casa-Rosa-Kampagne, Editorial-Look auf den Felsen"
+    src: /assets/img/babilonia-productions-casa-rosa-printed-set-fruit-table-doorway.jpg
+    alt: "Casa-Rosa-Kampagne, Model in bedrucktem Top und Hose neben einem Obsttisch in einem alten Steinportal"
 credits:
   - role: "Regie & Bildgestaltung"
     name: "Maxime Meucci"

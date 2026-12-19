@@ -11,28 +11,28 @@ og_image: /assets/img/og/casa-rosa.jpg
 og_image_alt: "Campanha da Casa Rosa: silhuetas vintage diante de uma parede vermelha no Rio"
 gallery:
   - type: image
-    src: /assets/img/work-graffiti.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-portrait-against-graffiti-wall.jpg
     alt: "Campanha Casa Rosa, retrato diante de um muro grafitado"
     wide: true
   - type: image
-    src: /assets/img/CASA%20ROSA-11.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-model-rio-beach.jpg
     alt: "Campanha Casa Rosa, modelo em uma praia do Rio"
   - type: image
-    src: /assets/img/CASA%20ROSA-22.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-close-portrait-rocks.jpg
     alt: "Campanha Casa Rosa, retrato próximo nas pedras"
 gallery_bottom:
   - type: image
-    src: /assets/img/CASA%20ROSA-1.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-swimwear-look-coastline.jpg
     alt: "Campanha Casa Rosa, moda praia no litoral"
   - type: image
-    src: /assets/img/CASA%20ROSA-7.jpg
-    alt: "Campanha Casa Rosa, estampa marcante à beira-mar"
+    src: /assets/img/babilonia-productions-casa-rosa-circle-print-dress-red-graffiti-wall.jpg
+    alt: "Campanha Casa Rosa, modelo com vestido estampado de círculos diante de um muro vermelho grafitado"
   - type: image
-    src: /assets/img/CASA%20ROSA-78.jpg
-    alt: "Campanha Casa Rosa, retrato ensolarado"
+    src: /assets/img/babilonia-productions-casa-rosa-printed-bandeau-top-papaya.jpg
+    alt: "Campanha Casa Rosa, close de um top tomara que caia estampado com mamão e bananas"
   - type: image
-    src: /assets/img/CASA%20ROSA-88.jpg
-    alt: "Campanha Casa Rosa, look editorial nas pedras"
+    src: /assets/img/babilonia-productions-casa-rosa-printed-set-fruit-table-doorway.jpg
+    alt: "Campanha Casa Rosa, modelo de top e calça estampados ao lado de uma mesa de frutas numa porta antiga de pedra"
 credits:
   - role: "Direção & Direção de Fotografia"
     name: "Maxime Meucci"

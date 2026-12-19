@@ -25,7 +25,7 @@ One of the strongest ways in is a collaboration. Partner with a Brazilian brand,
 That turns a campaign from "we came to Rio" into something made with Rio.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-04.jpg' | relative_url }}" alt="ProStandard NFL × Flamengo campaign, two models at the court fence in the red CRF and black team jerseys">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-court-fence-crf-jerseys.jpg' | relative_url }}" alt="ProStandard NFL × Flamengo campaign, two models at the court fence in the red CRF and black team jerseys">
   <figcaption>ProStandard's NFL × Flamengo capsule, built around something every carioca already cares about.</figcaption>
 </figure>
 

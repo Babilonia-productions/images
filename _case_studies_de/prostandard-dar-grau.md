@@ -15,18 +15,18 @@ stats:
   - "1 Drehtag"
 gallery:
   - type: image
-    src: /assets/img/prostandard-grau-01.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-four-models-rider-wheelie.jpg
     alt: "ProStandard Dar Grau, vier Models in Teilen von Yankees, Lakers, Seahawks und Warriors, während ein Fahrer in Eagles-Jacke das Vorderrad hebt"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-rider-green-eagles-satin-jacket.jpg
     alt: "ProStandard Dar Grau, ein Fahrer in grüner Eagles-Satinjacke auf seinem Motorrad, von hinten"
   - type: image
-    src: /assets/img/prostandard-grau-03.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-boston-warriors-tees-wheelie.jpg
     alt: "ProStandard Dar Grau, zwei Models in Boston- und Warriors-Shirts, während hinter ihnen ein Fahrer einen Wheelie zieht, in Schwarz-Weiß"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-04.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-rider-eagles-jacket-black-white.jpg
     alt: "ProStandard Dar Grau, ein Fahrer in Eagles-Jacke auf seinem Motorrad blickt über die Schulter zurück, in Schwarz-Weiß"
 films:
   - youtube_id: xhbjAoaR2OU
@@ -34,39 +34,39 @@ films:
     title: "ProStandard: Dar Grau, Stunt Riding in Rio de Janeiro, Brazil"
 gallery_bottom:
   - type: image
-    src: /assets/img/prostandard-grau-05.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-two-riders-wheelies.jpg
     alt: "ProStandard Dar Grau, zwei Fahrer ziehen nebeneinander Wheelies vor den Häusern"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-06.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-model-black-lakers-satin-jacket.jpg
     alt: "ProStandard Dar Grau, Model in schwarzer Lakers-Satinjacke vor einem gelben Motorrad"
   - type: image
-    src: /assets/img/prostandard-grau-07.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-lakers-jacket-crop-tee-lamppost.jpg
     alt: "ProStandard Dar Grau, die Lakers-Jacke und das Lakers-Crop-Shirt an einem Laternenpfahl, daneben ein Motorrad"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-08.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-back-of-lakers-jacket.jpg
     alt: "ProStandard Dar Grau, die Rückseite der Lakers-Jacke, das Model daneben lehnt sich an seine Schulter"
   - type: image
-    src: /assets/img/prostandard-grau-09.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-neighbors-watching.jpg
     alt: "ProStandard Dar Grau, ein Fahrer hält einen Wheelie, während Nachbarn vom Gehweg aus zuschauen"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-10.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-rider-bulls-tee-leaning-motorcycle.jpg
     alt: "ProStandard Dar Grau, ein Fahrer im Bulls-Shirt lehnt an seinem Motorrad"
   - type: image
-    src: /assets/img/prostandard-grau-11.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-seahawks-jersey.jpg
     alt: "ProStandard Dar Grau, ein Fahrer mitten im Wheelie hinter einem Model im Seahawks-Trikot, in Schwarz-Weiß"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-12.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-76ers-jacket-blue-door.jpg
     alt: "ProStandard Dar Grau, Model in blauer 76ers-Jacke an einer blauen Tür in einer rosa Wand"
   - type: image
-    src: /assets/img/prostandard-grau-13.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-riders-seated-black-white.jpg
     alt: "ProStandard Dar Grau, zwei Fahrer sitzend für ein Porträt, in Schwarz-Weiß"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-14.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-blue-phila-satin-jacket.jpg
     alt: "ProStandard Dar Grau, Model in der blauen PHILA-Satinjacke"
 credits:
   - role: "Produktion"

@@ -19,7 +19,7 @@ Segundo a Rio Film Commission, filmar em espaços públicos exige autorização 
 Então, se a sua filmagem envolve uma praia pública ou uma rua, como a maioria das nossas, coloque esse prazo no seu planejamento.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-01.jpg' | relative_url }}" alt="Campanha ProStandard NFL × Flamengo, o elenco completo de seis pessoas na orla, sob as palmeiras">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-cast-beachfront-palms.jpg' | relative_url }}" alt="Campanha ProStandard NFL × Flamengo, o elenco completo de seis pessoas na orla, sob as palmeiras">
   <figcaption>ProStandard na orla do Rio. Praias e ruas públicas são onde acontece a maioria das nossas filmagens.</figcaption>
 </figure>
 

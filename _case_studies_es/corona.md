@@ -11,7 +11,7 @@ og_image: /assets/img/og/corona.jpg
 og_image_alt: "Campaña de Corona, una botella en alto sobre la multitud en la playa de Copacabana el día del concierto"
 gallery:
   - type: image
-    src: /assets/img/corona-01.jpg
+    src: /assets/img/babilonia-productions-corona-bottle-raised-crowd-copacabana-beach.jpg
     alt: "Campaña de Corona, una botella en alto sobre la multitud en la playa de Copacabana el día del concierto"
 credits:
   - role: "Dirección"

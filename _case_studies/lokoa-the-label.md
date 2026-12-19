@@ -11,53 +11,53 @@ og_image: /assets/img/og/lokoa-the-label.jpg
 og_image_alt: "Lokoa The Label campaign, model in a teal shirt at a Rio fruit stand"
 gallery:
   - type: image
-    src: /assets/img/lokoa-01.jpg
+    src: /assets/img/babilonia-productions-lokoa-teal-shirt-street-fruit-stand.jpg
     alt: "Lokoa The Label campaign, model in a teal shirt at a street fruit stand"
     wide: true
   - type: image
-    src: /assets/img/lokoa-02.jpg
+    src: /assets/img/babilonia-productions-lokoa-model-copacabana-kiosk.jpg
     alt: "Lokoa The Label campaign, model at a Copacabana kiosk"
   - type: image
-    src: /assets/img/lokoa-03.jpg
+    src: /assets/img/babilonia-productions-lokoa-wave-patterned-copacabana-promenade-palms.jpg
     alt: "Lokoa The Label campaign, the wave-patterned Copacabana promenade under the palms"
     wide: true
   - type: image
-    src: /assets/img/lokoa-04.jpg
+    src: /assets/img/babilonia-productions-lokoa-kiosk-copacabana-wave-pattern.jpg
     alt: "Lokoa The Label campaign, model in front of a kiosk painted in the Copacabana wave pattern"
 gallery_bottom:
   - type: image
-    src: /assets/img/lokoa-05.jpg
+    src: /assets/img/babilonia-productions-lokoa-yellow-look-doorway-crates.jpg
     alt: "Lokoa The Label campaign, model in a yellow look in a doorway stacked with crates"
     wide: true
   - type: image
-    src: /assets/img/lokoa-06.jpg
+    src: /assets/img/babilonia-productions-lokoa-model-newsstand-copacabana-corner.jpg
     alt: "Lokoa The Label campaign, model by a newsstand on a Copacabana corner"
   - type: image
-    src: /assets/img/lokoa-07.jpg
+    src: /assets/img/babilonia-productions-lokoa-model-orange-print-shirt-sand.jpg
     alt: "Lokoa The Label campaign, model in an orange print shirt on the sand"
   - type: image
-    src: /assets/img/lokoa-08.jpg
+    src: /assets/img/babilonia-productions-lokoa-model-against-blue-wall-stairway.jpg
     alt: "Lokoa The Label campaign, model against a blue wall beside a stairway"
   - type: image
-    src: /assets/img/lokoa-09.jpg
+    src: /assets/img/babilonia-productions-lokoa-model-painted-steps-green-yellow.jpg
     alt: "Lokoa The Label campaign, model sitting on steps painted green, yellow and blue"
   - type: image
-    src: /assets/img/lokoa-10.jpg
+    src: /assets/img/babilonia-productions-lokoa-orange-print-dress-fruit-stall.jpg
     alt: "Lokoa The Label campaign, model in an orange print dress at a fruit stall"
   - type: image
-    src: /assets/img/lokoa-11.jpg
+    src: /assets/img/babilonia-productions-lokoa-yellow-teal-striped-two-piece-beach.jpg
     alt: "Lokoa The Label campaign, yellow and teal striped two-piece on the beach"
   - type: image
-    src: /assets/img/lokoa-12.jpg
+    src: /assets/img/babilonia-productions-lokoa-model-cream-print-set-sand.jpg
     alt: "Lokoa The Label campaign, model in a cream print set on the sand"
   - type: image
-    src: /assets/img/lokoa-13.jpg
+    src: /assets/img/babilonia-productions-lokoa-model-floral-dress-beach-umbrella.jpg
     alt: "Lokoa The Label campaign, model in a floral dress under a beach umbrella"
   - type: image
-    src: /assets/img/lokoa-14.jpg
+    src: /assets/img/babilonia-productions-lokoa-floral-dress-beach-copacabana-skyline.jpg
     alt: "Lokoa The Label campaign, floral dress on the beach with the Copacabana skyline behind"
   - type: image
-    src: /assets/img/lokoa-15.jpg
+    src: /assets/img/babilonia-productions-lokoa-blue-look-wave-pattern-wall.jpg
     alt: "Lokoa The Label campaign, blue look against the wave-pattern wall"
 credits:
   - role: "Photography"

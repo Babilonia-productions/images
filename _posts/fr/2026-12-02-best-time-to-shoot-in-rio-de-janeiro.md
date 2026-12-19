@@ -17,7 +17,7 @@ On nous demande quand venir comme s'il existait une mauvaise réponse. À Rio, i
 En gros, de novembre jusqu'à mai ou juin, Rio est chaude et ensoleillée, et les journées sont longues. C'est le Rio que tout le monde imagine : des plages animées, des gens dehors jusque tard, de la peau et de la couleur partout. Si votre brief parle d'été, c'est le moment où ça ressemble vraiment à l'été.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et skyline derrière elle">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg' | relative_url }}" alt="Mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et skyline derrière elle">
   <figcaption>Soli&amp;Sun sur une plage de Copacabana bondée. En saison, la foule fait partie de l'image.</figcaption>
 </figure>
 
