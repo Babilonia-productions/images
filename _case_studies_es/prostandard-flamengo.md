@@ -80,6 +80,15 @@ credits:
     name: "ProStandard"
   - role: "Colaboración"
     name: "NFL × Flamengo"
+bts:
+  - src: /assets/img/babilonia-productions-prostandard-flamengo-bts-young-cast-camera-rooftop-rio.jpg
+    alt: "Detrás de cámaras de la campaña ProStandard NFL × Flamengo producida por Babilônia Productions: un joven del elenco con una cámara entre tomas en una azotea de la favela"
+  - src: /assets/img/babilonia-productions-prostandard-flamengo-bts-cast-flamengo-jerseys-rooftop-rio.jpg
+    alt: "Detrás de cámaras de la campaña ProStandard NFL × Flamengo producida por Babilônia Productions: el elenco con camisetas del Flamengo preparándose en una azotea de la favela"
+  - src: /assets/img/babilonia-productions-prostandard-flamengo-bts-styling-flamengo-jacket-rio.jpg
+    alt: "Detrás de cámaras de la campaña ProStandard NFL × Flamengo producida por Babilônia Productions: una estilista con un joven del elenco junto a la chaqueta roja del Flamengo"
+  - src: /assets/img/babilonia-productions-prostandard-flamengo-bts-makeup-chair-rio.jpg
+    alt: "Detrás de cámaras de la campaña ProStandard NFL × Flamengo producida por Babilônia Productions: una modelo en la silla de maquillaje antes de la sesión"
 ---
 
 ## El contexto

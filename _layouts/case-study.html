@@ -9,6 +9,7 @@ layout: default
 {% assign cs_tags_label = t.cs_tags %}
 {% assign cs_credits_label = t.cs_credits %}
 {% assign cs_films_label = t.cs_films %}
+{% assign cs_bts_label = t.cs_bts %}
 <section class="page-hero fade-up">
   <a href="{{ cs_back_url | relative_url }}" class="page-back">{{ cs_back_label }}</a>
   <div class="page-hero-tag">{{ page.tag }}</div>
@@ -73,6 +74,20 @@ layout: default
     {% endif %}
   </div>
   {% endfor %}
+</div>
+{% endif %}
+
+{% if page.bts %}
+<div class="cs-bts fade-up">
+  <div class="section-label cs-bts-label">
+    <span class="section-label-line"></span>
+    <span class="section-label-text">{{ cs_bts_label }}</span>
+  </div>
+  <div class="cs-bts-grid">
+    {% for shot in page.bts %}
+    <div class="cs-bts-item"><img src="{{ shot.src | relative_url }}" alt="{{ shot.alt | default: page.title | escape }}" loading="lazy" decoding="async"></div>
+    {% endfor %}
+  </div>
 </div>
 {% endif %}
 
