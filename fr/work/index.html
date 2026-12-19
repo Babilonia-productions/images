@@ -21,7 +21,7 @@ permalink: /fr/work/
         {% if thumb.type == "video" %}
         <video src="{{ thumb.src | relative_url }}" poster="{{ thumb.poster | relative_url }}" autoplay muted loop playsinline></video>
         {% else %}
-        <img src="{{ thumb.src | relative_url }}" alt="{{ cs.title }}">
+        <img src="{{ thumb.src | relative_url }}" alt="{{ thumb.alt | default: cs.title }}">
         {% endif %}
       </div>
       <div class="index-card-tag">{{ cs.tag }}</div>

@@ -12,37 +12,37 @@ og_image_alt: "Campanha New Yorker, modelo de jeans contra um muro gasto no Rio"
 gallery:
   - type: video
     src: /assets/video/new-yorker.mp4
-    poster: /assets/img/new-yorker-video-poster.jpg
+    poster: /assets/img/babilonia-productions-new-yorker-film-still.jpg
   - type: video
     src: /assets/video/new-yorker-02.mp4
-    poster: /assets/img/new-yorker-02-video-poster.jpg
+    poster: /assets/img/babilonia-productions-new-yorker-film-still-2.jpg
   - type: video
     src: /assets/video/new-yorker-03.mp4
-    poster: /assets/img/new-yorker-03-video-poster.jpg
+    poster: /assets/img/babilonia-productions-new-yorker-film-still-3.jpg
   - type: image
-    src: /assets/img/newyorker-01.jpg
+    src: /assets/img/babilonia-productions-new-yorker-model-denim-against-weathered-wall.jpg
     alt: "Campanha New Yorker, modelo de jeans contra um muro gasto"
 gallery_bottom:
   - type: image
-    src: /assets/img/newyorker-02.jpg
+    src: /assets/img/babilonia-productions-new-yorker-mint-sequin-dress-motorcycle.jpg
     alt: "Campanha New Yorker, modelo de vestido de paetês verde-menta recostada numa moto"
   - type: image
-    src: /assets/img/newyorker-03.jpg
+    src: /assets/img/babilonia-productions-new-yorker-crochet-bag-sky-ocean.jpg
     alt: "Campanha New Yorker, modelo com bolsa de crochê contra o céu, o mar lá embaixo"
   - type: image
-    src: /assets/img/newyorker-04.jpg
+    src: /assets/img/babilonia-productions-new-yorker-models-brazil-germany-football-shirts.jpg
     alt: "Campanha New Yorker, dois modelos de camisas do Brasil e da Alemanha numa quadra de bairro"
   - type: image
-    src: /assets/img/newyorker-05.jpg
+    src: /assets/img/babilonia-productions-new-yorker-germany-bucket-hat-number-10.jpg
     alt: "Campanha New Yorker, modelo de bucket da Alemanha e camisa 10 agachado junto à bola"
   - type: image
-    src: /assets/img/newyorker-06.jpg
+    src: /assets/img/babilonia-productions-new-yorker-model-pink-tank-top-rooftop.jpg
     alt: "Campanha New Yorker, modelo de regata rosa numa laje sobre o mar e a cidade"
   - type: image
-    src: /assets/img/newyorker-07.jpg
+    src: /assets/img/babilonia-productions-new-yorker-not-for-everyone-shirt-fence.jpg
     alt: "Campanha New Yorker, a camisa Not for Everyone de costas junto a um alambrado"
   - type: image
-    src: /assets/img/newyorker-08.jpg
+    src: /assets/img/babilonia-productions-new-yorker-model-yellow-sequin-set-hillside.jpg
     alt: "Campanha New Yorker, modelo de conjunto de paetês amarelo com o morro ao fundo na golden hour"
 credits:
   - role: "Fotografia"

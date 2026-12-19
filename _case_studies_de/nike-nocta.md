@@ -15,30 +15,30 @@ stats:
   - "689 Shares"
 gallery:
   - type: image
-    src: /assets/img/nike-nocta-01.png
+    src: /assets/img/babilonia-productions-nike-nocta-key-art-favela-court-rio.png
     alt: "Key Art der Nike-NOCTA-Kampagne, fotografiert in Rio"
     wide: true
   - type: image
-    src: /assets/img/nike-nocta-02.png
-    alt: "Nike-NOCTA-Kampagne, Backstage-Porträt"
+    src: /assets/img/babilonia-productions-nike-nocta-neck-tattoo-portrait-black-white.png
+    alt: "Nike-NOCTA-Kampagne, Schwarz-Weiß-Porträt von hinten, Nackentattoo und NOCTA-Shirt"
   - type: image
-    src: /assets/img/nike-nocta-03.png
-    alt: "Nike-NOCTA-Kampagne, Lifestyle-Porträt"
+    src: /assets/img/babilonia-productions-nike-nocta-pale-yellow-set-green-sofa.png
+    alt: "Nike-NOCTA-Kampagne, Model im hellgelben Set auf einem grünen Sofa vor einer roten Wand"
 gallery_bottom:
   - type: image
-    src: /assets/img/nike-nocta-04.png
+    src: /assets/img/babilonia-productions-nike-nocta-portrait-black-white.png
     alt: "Nike-NOCTA-Kampagne, Schwarz-Weiß-Porträt in NOCTA-Kleidung"
   - type: image
-    src: /assets/img/nike-nocta-05.png
+    src: /assets/img/babilonia-productions-nike-nocta-night-portrait-cap.png
     alt: "Nike-NOCTA-Kampagne, Nachtporträt mit NOCTA-Cap"
   - type: image
-    src: /assets/img/nike-nocta-06.png
+    src: /assets/img/babilonia-productions-nike-nocta-group-courts-night.png
     alt: "Nike-NOCTA-Kampagne, Gruppe auf den Plätzen bei Nacht"
   - type: image
-    src: /assets/img/nike-nocta-07.png
-    alt: "Nike-NOCTA-Kampagne, Fußball im Regen"
+    src: /assets/img/babilonia-productions-nike-nocta-players-rain-favela-pitch.png
+    alt: "Nike-NOCTA-Kampagne, zwei Spieler mit nacktem Oberkörper im Regen auf einem Favela-Platz"
   - type: image
-    src: /assets/img/nike-nocta-08.jpg
+    src: /assets/img/babilonia-productions-nike-nocta-pale-yellow-set-red-wall.jpg
     alt: "Nike-NOCTA-Kampagne, Model in blassgelbem Set auf einem Sofa vor einer roten Wand"
 credits:
   - role: "Talent-Scouting-Support & Location-Produktion in Babilônia"

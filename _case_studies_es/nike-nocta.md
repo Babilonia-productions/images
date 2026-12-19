@@ -15,30 +15,30 @@ stats:
   - "689 compartidos"
 gallery:
   - type: image
-    src: /assets/img/nike-nocta-01.png
+    src: /assets/img/babilonia-productions-nike-nocta-key-art-favela-court-rio.png
     alt: "Key art de la campaña Nike NOCTA filmada en Río"
     wide: true
   - type: image
-    src: /assets/img/nike-nocta-02.png
-    alt: "Campaña Nike NOCTA, retrato en backstage"
+    src: /assets/img/babilonia-productions-nike-nocta-neck-tattoo-portrait-black-white.png
+    alt: "Campaña Nike NOCTA, retrato en blanco y negro de espaldas, con un tatuaje en el cuello y una camiseta NOCTA"
   - type: image
-    src: /assets/img/nike-nocta-03.png
-    alt: "Campaña Nike NOCTA, retrato lifestyle"
+    src: /assets/img/babilonia-productions-nike-nocta-pale-yellow-set-green-sofa.png
+    alt: "Campaña Nike NOCTA, modelo con conjunto amarillo pálido en un sofá verde frente a una pared roja"
 gallery_bottom:
   - type: image
-    src: /assets/img/nike-nocta-04.png
+    src: /assets/img/babilonia-productions-nike-nocta-portrait-black-white.png
     alt: "Campaña Nike NOCTA, retrato en blanco y negro con ropa NOCTA"
   - type: image
-    src: /assets/img/nike-nocta-05.png
+    src: /assets/img/babilonia-productions-nike-nocta-night-portrait-cap.png
     alt: "Campaña Nike NOCTA, retrato nocturno con gorra NOCTA"
   - type: image
-    src: /assets/img/nike-nocta-06.png
+    src: /assets/img/babilonia-productions-nike-nocta-group-courts-night.png
     alt: "Campaña Nike NOCTA, grupo en las canchas de noche"
   - type: image
-    src: /assets/img/nike-nocta-07.png
-    alt: "Campaña Nike NOCTA, fútbol bajo la lluvia"
+    src: /assets/img/babilonia-productions-nike-nocta-players-rain-favela-pitch.png
+    alt: "Campaña Nike NOCTA, dos jugadores sin camiseta bajo la lluvia en una cancha de la favela"
   - type: image
-    src: /assets/img/nike-nocta-08.jpg
+    src: /assets/img/babilonia-productions-nike-nocta-pale-yellow-set-red-wall.jpg
     alt: "Campaña Nike NOCTA, modelo con un conjunto amarillo pálido en un sofá contra una pared roja"
 credits:
   - role: "Apoyo en scouting de talento & producción en locación en Babilônia"

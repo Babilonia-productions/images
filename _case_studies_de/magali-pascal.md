@@ -11,62 +11,62 @@ og_image: /assets/img/og/magali-pascal.jpg
 og_image_alt: "Magali-Pascal-Kampagne ALEGRIA an der Praia Vermelha unterhalb des Pão de Açúcar"
 gallery:
   - type: image
-    src: /assets/img/magali-pascal-03.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-laughing-ipanema-dois-irmaos.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, lachendes Model am Strand von Ipanema mit dem Dois Irmãos im Hintergrund"
   - type: image
-    src: /assets/img/magali-pascal-05.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-crochet-look-praia-vermelha-sugarloaf.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Häkel-Look an der Praia Vermelha unterhalb des Pão de Açúcar"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-13.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-dancing-street-rio-centro-historico.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Tanz in einer Straße im Centro Histórico von Rio"
   - type: image
-    src: /assets/img/magali-pascal-14.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-pink-slip-dress-red-wall.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, rosa Slipdress vor einer roten Wand im Centro Histórico"
   - type: image
-    src: /assets/img/magali-pascal-17.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-ombre-shirt-arpoador-golden-hour.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Hemd mit Farbverlauf zur Golden Hour auf den Felsen von Arpoador"
 gallery_bottom:
   - type: image
-    src: /assets/img/magali-pascal-01.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-umbrella-chairs-ipanema-beach.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Sonnenschirm und Stühle am Strand von Ipanema"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-02.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-portrait-facing-sea-ipanema.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Porträt mit Blick aufs Meer in Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-04.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-crochet-dress-ipanema-beach.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Häkelkleid am Strand von Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-06.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-crochet-set-coconut-bag-praia-vermelha.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Häkel-Set mit Kokostasche an der Praia Vermelha"
   - type: image
-    src: /assets/img/magali-pascal-08.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-crochet-trim-bikini-sugarloaf.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Bikini mit Häkelbesatz vor dem Pão de Açúcar"
   - type: image
-    src: /assets/img/magali-pascal-07.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-crochet-bikini-detail.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Detail eines Häkelbikinis"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-09.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-bikini-balustrade-palms-urca.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Bikini-Look auf einer Balustrade unter Palmen in Urca"
   - type: image
-    src: /assets/img/magali-pascal-10.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-bikini-look-white-wall-urca.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Bikini-Look an einer weißen Mauer in Urca"
   - type: image
-    src: /assets/img/magali-pascal-11.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-macrame-dress-balustrade-urca.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Makramee-Kleid an einer Balustrade in Urca"
   - type: image
-    src: /assets/img/magali-pascal-12.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-macrame-dress-portrait-praia-vermelha.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Porträt im Makramee-Kleid an der Praia Vermelha"
   - type: image
-    src: /assets/img/magali-pascal-15.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-yellow-floral-ipanema-sunset.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, gelber Blumen-Look auf der Strandpromenade von Ipanema bei Sonnenuntergang"
   - type: image
-    src: /assets/img/magali-pascal-16.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-bikini-beach-shower-ipanema.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Bikini an einer Stranddusche in Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-18.jpg
+    src: /assets/img/babilonia-productions-magali-pascal-ombre-shirt-palm-tree-beachfront.jpg
     alt: "Magali-Pascal-Kampagne ALEGRIA, Hemd mit Farbverlauf vor einer Palme an der Strandpromenade"
 credits:
   - role: "Fotografie & Creative Direction"

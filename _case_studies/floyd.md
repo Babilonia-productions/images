@@ -12,14 +12,14 @@ og_image_alt: "Floyd campaign, a chess game set up on Ipanema beach and shot on 
 gallery:
   - type: video
     src: /assets/video/floyd.mp4
-    poster: /assets/img/floyd-video-poster.jpg
+    poster: /assets/img/babilonia-productions-floyd-film-still.jpg
     wide: true
   - type: image
-    src: /assets/img/floyd-02.jpg
-    alt: "Floyd campaign, coconut vendor"
+    src: /assets/img/babilonia-productions-floyd-coconut-tote-ipanema-kiosk.jpg
+    alt: "Floyd campaign, model laughing with a coconut and a Floyd tote at an Ipanema beach kiosk"
 gallery_bottom:
   - type: image
-    src: /assets/img/floyd-03.jpg
+    src: /assets/img/babilonia-productions-floyd-chessboard-ipanema-beach.jpg
     alt: "Floyd campaign, chessboard on Ipanema beach"
 credits:
   - role: "Direction"

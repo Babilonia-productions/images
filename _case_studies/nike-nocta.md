@@ -15,30 +15,30 @@ stats:
   - "689 shares"
 gallery:
   - type: image
-    src: /assets/img/nike-nocta-01.png
+    src: /assets/img/babilonia-productions-nike-nocta-key-art-favela-court-rio.png
     alt: "Nike NOCTA campaign key art shot in Rio"
     wide: true
   - type: image
-    src: /assets/img/nike-nocta-02.png
-    alt: "Nike NOCTA campaign, backstage portrait"
+    src: /assets/img/babilonia-productions-nike-nocta-neck-tattoo-portrait-black-white.png
+    alt: "Nike NOCTA campaign, black-and-white portrait from behind, a neck tattoo and a NOCTA tee"
   - type: image
-    src: /assets/img/nike-nocta-03.png
-    alt: "Nike NOCTA campaign, lifestyle portrait"
+    src: /assets/img/babilonia-productions-nike-nocta-pale-yellow-set-green-sofa.png
+    alt: "Nike NOCTA campaign, model in a pale yellow set on a green sofa against a red wall"
 gallery_bottom:
   - type: image
-    src: /assets/img/nike-nocta-04.png
+    src: /assets/img/babilonia-productions-nike-nocta-portrait-black-white.png
     alt: "Nike NOCTA campaign, black-and-white portrait in NOCTA gear"
   - type: image
-    src: /assets/img/nike-nocta-05.png
+    src: /assets/img/babilonia-productions-nike-nocta-night-portrait-cap.png
     alt: "Nike NOCTA campaign, night portrait with NOCTA cap"
   - type: image
-    src: /assets/img/nike-nocta-06.png
+    src: /assets/img/babilonia-productions-nike-nocta-group-courts-night.png
     alt: "Nike NOCTA campaign, group on the courts at night"
   - type: image
-    src: /assets/img/nike-nocta-07.png
-    alt: "Nike NOCTA campaign, soccer in the rain"
+    src: /assets/img/babilonia-productions-nike-nocta-players-rain-favela-pitch.png
+    alt: "Nike NOCTA campaign, two players shirtless in the rain on a favela pitch"
   - type: image
-    src: /assets/img/nike-nocta-08.jpg
+    src: /assets/img/babilonia-productions-nike-nocta-pale-yellow-set-red-wall.jpg
     alt: "Nike NOCTA campaign, model in a pale yellow set on a sofa against a red wall"
 credits:
   - role: "Talent Scout Support & Location Production in Babilônia"

@@ -27,7 +27,7 @@ Einer der stärksten Zugänge ist eine Kollaboration. Tun Sie sich mit einer bra
 So wird aus einer Kampagne nach dem Motto „Wir waren in Rio“ etwas, das gemeinsam mit Rio entstanden ist.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-04.jpg' | relative_url }}" alt="Kampagne ProStandard NFL × Flamengo, zwei Models am Zaun eines Sportplatzes im roten CRF- und im schwarzen Teamtrikot">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-court-fence-crf-jerseys.jpg' | relative_url }}" alt="Kampagne ProStandard NFL × Flamengo, zwei Models am Zaun eines Sportplatzes im roten CRF- und im schwarzen Teamtrikot">
   <figcaption>Die NFL-×-Flamengo-Capsule von ProStandard, aufgebaut auf etwas, das jedem carioca ohnehin am Herzen liegt.</figcaption>
 </figure>
 

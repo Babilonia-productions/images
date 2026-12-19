@@ -21,7 +21,7 @@ Il n'y a pas de minimum officiel. Mais si vous tournez une journée complète av
 Comparé au même tournage en Europe ou aux États-Unis, c'est bon marché, et de loin. Comparé à ce que les gens imaginent quand ils pensent « un tournage à Rio », ça ne l'est souvent pas, et c'est dans cet écart que se nichent la plupart des problèmes de budget.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-03.jpg' | relative_url }}" alt="Un mannequin tenant un ballon de football américain sur un terrain de quartier à Rio, avec l'équipe ProStandard au travail derrière lui">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-american-football-neighborhood-court.jpg' | relative_url }}" alt="Un mannequin tenant un ballon de football américain sur un terrain de quartier à Rio, avec l'équipe ProStandard au travail derrière lui">
   <figcaption>Sur le plateau de la capsule NFL × Flamengo de ProStandard : sept jours entre la première conversation et le premier tour de caméra.</figcaption>
 </figure>
 

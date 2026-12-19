@@ -11,7 +11,7 @@ og_image: /assets/img/og/corona.jpg
 og_image_alt: "Corona-Kampagne, eine Flasche über der Menge am Strand der Copacabana am Konzerttag"
 gallery:
   - type: image
-    src: /assets/img/corona-01.jpg
+    src: /assets/img/babilonia-productions-corona-bottle-raised-crowd-copacabana-beach.jpg
     alt: "Corona-Kampagne, eine Flasche über der Menge am Strand der Copacabana am Konzerttag"
 credits:
   - role: "Regie"

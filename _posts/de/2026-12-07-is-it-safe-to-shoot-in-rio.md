@@ -30,7 +30,7 @@ Sie ist nicht kompliziert, und sie funktioniert:
 - **Es gibt eine lokale Ansprechperson**, und wir behalten vor und während des Drehs im Auge, was vor sich geht – einschließlich etwaiger Anliegen von Anwohnern oder Fragen der öffentlichen Sicherheit.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/COOLWAY-76.jpg' | relative_url }}" alt="Drei Beinpaare baumeln von einer Laje-Dachterrasse in einer Favela in Rio, darunter erstrecken sich das Viertel, Palmen und das Meer">
+  <img src="{{ '/assets/img/babilonia-productions-coolway-legs-dangling-favela-rooftop-ocean.jpg' | relative_url }}" alt="Drei Beinpaare baumeln von einer Laje-Dachterrasse in einer Favela in Rio, darunter erstrecken sich das Viertel, Palmen und das Meer">
   <figcaption>Coolway, gedreht von einer Laje. Produziert aus der Community heraus, mit Leuten vor Ort, die sie kennen.</figcaption>
 </figure>
 

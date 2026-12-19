@@ -21,7 +21,7 @@ Es gibt kein offizielles Minimum. Wenn Sie aber einen ganzen Tag mit ein paar Mo
 Verglichen mit demselben Dreh in Europa oder den USA ist das günstig, und zwar deutlich. Verglichen mit dem, was man sich unter „einem Dreh in Rio“ vorstellt, oft nicht – und genau in dieser Lücke entstehen die meisten Budgetprobleme.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-03.jpg' | relative_url }}" alt="Model mit einem American Football auf einem Platz in einem Viertel von Rio, hinter ihm arbeitet die ProStandard-Crew">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-american-football-neighborhood-court.jpg' | relative_url }}" alt="Model mit einem American Football auf einem Platz in einem Viertel von Rio, hinter ihm arbeitet die ProStandard-Crew">
   <figcaption>Am Set der NFL × Flamengo Capsule von ProStandard: sieben Tage vom ersten Gespräch bis zur laufenden Kamera.</figcaption>
 </figure>
 

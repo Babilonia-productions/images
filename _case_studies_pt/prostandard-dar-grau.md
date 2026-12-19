@@ -15,18 +15,18 @@ stats:
   - "1 Dia de Filmagem"
 gallery:
   - type: image
-    src: /assets/img/prostandard-grau-01.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-four-models-rider-wheelie.jpg
     alt: "ProStandard Dar Grau, quatro modelos com peças dos Yankees, Lakers, Seahawks e Warriors enquanto um piloto de jaqueta dos Eagles empina a moto"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-rider-green-eagles-satin-jacket.jpg
     alt: "ProStandard Dar Grau, piloto de jaqueta verde dos Eagles em sua moto, visto de costas"
   - type: image
-    src: /assets/img/prostandard-grau-03.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-boston-warriors-tees-wheelie.jpg
     alt: "ProStandard Dar Grau, dois modelos com camisetas Boston e Warriors enquanto um piloto dá grau atrás deles, em preto e branco"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-04.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-rider-eagles-jacket-black-white.jpg
     alt: "ProStandard Dar Grau, piloto de jaqueta dos Eagles em sua moto olhando por cima do ombro, em preto e branco"
 films:
   - youtube_id: xhbjAoaR2OU
@@ -34,39 +34,39 @@ films:
     title: "ProStandard: Dar Grau, manobras de moto no Rio de Janeiro"
 gallery_bottom:
   - type: image
-    src: /assets/img/prostandard-grau-05.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-two-riders-wheelies.jpg
     alt: "ProStandard Dar Grau, dois pilotos dando grau lado a lado em frente às casas"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-06.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-model-black-lakers-satin-jacket.jpg
     alt: "ProStandard Dar Grau, modelo de jaqueta de cetim preta dos Lakers diante de uma moto amarela"
   - type: image
-    src: /assets/img/prostandard-grau-07.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-lakers-jacket-crop-tee-lamppost.jpg
     alt: "ProStandard Dar Grau, a jaqueta e o cropped dos Lakers junto a um poste, com uma moto ao lado"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-08.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-back-of-lakers-jacket.jpg
     alt: "ProStandard Dar Grau, as costas da jaqueta dos Lakers, a modelo apoiada no ombro dele"
   - type: image
-    src: /assets/img/prostandard-grau-09.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-neighbors-watching.jpg
     alt: "ProStandard Dar Grau, piloto empinando enquanto os vizinhos assistem da calçada"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-10.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-rider-bulls-tee-leaning-motorcycle.jpg
     alt: "ProStandard Dar Grau, piloto de camiseta dos Bulls encostado na moto"
   - type: image
-    src: /assets/img/prostandard-grau-11.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-seahawks-jersey.jpg
     alt: "ProStandard Dar Grau, piloto dando grau atrás de um modelo de camisa dos Seahawks, em preto e branco"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-12.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-76ers-jacket-blue-door.jpg
     alt: "ProStandard Dar Grau, modelo de jaqueta azul dos 76ers junto a uma porta azul num muro rosa"
   - type: image
-    src: /assets/img/prostandard-grau-13.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-riders-seated-black-white.jpg
     alt: "ProStandard Dar Grau, dois pilotos sentados para um retrato, em preto e branco"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-14.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-blue-phila-satin-jacket.jpg
     alt: "ProStandard Dar Grau, modelo com a jaqueta de cetim azul PHILA"
 credits:
   - role: "Produção"

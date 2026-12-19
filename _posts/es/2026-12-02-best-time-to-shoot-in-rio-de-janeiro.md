@@ -17,7 +17,7 @@ La gente nos pregunta cuándo venir como si hubiera una respuesta equivocada. En
 Más o menos de noviembre a mayo o junio, Río está cálido y soleado, y los días son largos. Es el Río que todo el mundo se imagina: playas llenas, gente en la calle hasta tarde, piel y color por todas partes. Si tu brief dice verano, esta es la época en que de verdad parece verano.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Modelo en traje de baño posando sobre un barco de pesca en una abarrotada playa de Copacabana en Río de Janeiro, con sombrillas y edificios detrás">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg' | relative_url }}" alt="Modelo en traje de baño posando sobre un barco de pesca en una abarrotada playa de Copacabana en Río de Janeiro, con sombrillas y edificios detrás">
   <figcaption>Soli&amp;Sun en una abarrotada playa de Copacabana. En temporada, la multitud forma parte de la imagen.</figcaption>
 </figure>
 

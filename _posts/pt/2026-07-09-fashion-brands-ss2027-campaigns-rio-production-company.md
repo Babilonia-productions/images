@@ -14,7 +14,7 @@ Isso é um problema de estratégia antes de ser um problema de estética – e �
 Aqui vão os argumentos honestos a favor do Brasil, de uma equipe que produz aqui toda semana.
 
 <figure class="post-figure">
-  <img src="/assets/img/soli-sun-01.jpg" alt="Modelo de moda praia posando em um barco de pesca numa praia de Copacabana lotada, no Rio de Janeiro, com guarda-sóis e prédios ao fundo">
+  <img src="/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg" alt="Modelo de moda praia posando em um barco de pesca numa praia de Copacabana lotada, no Rio de Janeiro, com guarda-sóis e prédios ao fundo">
   <figcaption>Em locação no Rio, onde a textura da cidade já faz parte do quadro.</figcaption>
 </figure>
 

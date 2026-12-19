@@ -15,30 +15,30 @@ stats:
   - "689 compartilhamentos"
 gallery:
   - type: image
-    src: /assets/img/nike-nocta-01.png
+    src: /assets/img/babilonia-productions-nike-nocta-key-art-favela-court-rio.png
     alt: "Arte principal da campanha Nike NOCTA, fotografada no Rio"
     wide: true
   - type: image
-    src: /assets/img/nike-nocta-02.png
-    alt: "Campanha Nike NOCTA, retrato de bastidores"
+    src: /assets/img/babilonia-productions-nike-nocta-neck-tattoo-portrait-black-white.png
+    alt: "Campanha Nike NOCTA, retrato em preto e branco de costas, com tatuagem no pescoço e camiseta NOCTA"
   - type: image
-    src: /assets/img/nike-nocta-03.png
-    alt: "Campanha Nike NOCTA, retrato lifestyle"
+    src: /assets/img/babilonia-productions-nike-nocta-pale-yellow-set-green-sofa.png
+    alt: "Campanha Nike NOCTA, modelo com conjunto amarelo-claro num sofá verde diante de uma parede vermelha"
 gallery_bottom:
   - type: image
-    src: /assets/img/nike-nocta-04.png
+    src: /assets/img/babilonia-productions-nike-nocta-portrait-black-white.png
     alt: "Campanha Nike NOCTA, retrato em preto e branco com peças NOCTA"
   - type: image
-    src: /assets/img/nike-nocta-05.png
+    src: /assets/img/babilonia-productions-nike-nocta-night-portrait-cap.png
     alt: "Campanha Nike NOCTA, retrato noturno com boné NOCTA"
   - type: image
-    src: /assets/img/nike-nocta-06.png
+    src: /assets/img/babilonia-productions-nike-nocta-group-courts-night.png
     alt: "Campanha Nike NOCTA, grupo na quadra à noite"
   - type: image
-    src: /assets/img/nike-nocta-07.png
-    alt: "Campanha Nike NOCTA, futebol na chuva"
+    src: /assets/img/babilonia-productions-nike-nocta-players-rain-favela-pitch.png
+    alt: "Campanha Nike NOCTA, dois jogadores sem camisa na chuva num campo de favela"
   - type: image
-    src: /assets/img/nike-nocta-08.jpg
+    src: /assets/img/babilonia-productions-nike-nocta-pale-yellow-set-red-wall.jpg
     alt: "Campanha Nike NOCTA, modelo de conjunto amarelo-claro num sofá diante de uma parede vermelha"
 credits:
   - role: "Scout de Talentos & Produção de Locação na Babilônia"

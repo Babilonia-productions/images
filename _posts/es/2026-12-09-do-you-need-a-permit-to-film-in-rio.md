@@ -19,7 +19,7 @@ Según la Rio Film Commission, la oficina de cine de la ciudad, filmar en espaci
 Así que, si tu rodaje incluye una playa pública o una calle, como la mayoría de los nuestros, incluye ese plazo en tu planificación.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-01.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo, el elenco completo de seis personas en la orilla, bajo las palmeras">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-cast-beachfront-palms.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo, el elenco completo de seis personas en la orilla, bajo las palmeras">
   <figcaption>ProStandard en la orilla de Río. Las playas y calles públicas son donde ocurren la mayoría de nuestros rodajes.</figcaption>
 </figure>
 

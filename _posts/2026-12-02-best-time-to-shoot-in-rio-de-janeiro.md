@@ -15,7 +15,7 @@ People ask us when to come as if there's a wrong answer. In Rio there mostly isn
 Roughly from November through May or June, Rio is warm and sunny and the days are long. It's the Rio everyone pictures: busy beaches, people out until late, skin and color everywhere. If your brief says summer, this is when it actually looks like summer.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Fashion model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg' | relative_url }}" alt="Fashion model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
   <figcaption>Soli&amp;Sun on a packed Copacabana beach. In season, the crowd is part of the picture.</figcaption>
 </figure>
 

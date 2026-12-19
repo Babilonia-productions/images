@@ -31,7 +31,7 @@ Sie können mit den offiziellen Blocos mitgehen und schauen, was passiert, oder 
 So oder so: Planen Sie es. Selbst „Wir gehen einfach zu einem Bloco und filmen“ braucht einen Plan für das Wo, das Wann und dafür, wie Sie hin- und wieder wegkommen.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Models tanzen nachts auf einer Dachterrasse beim DSQUARED2-Kampagnendreh in der Favela Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-rooftop-night-babilonia-favela.jpg' | relative_url }}" alt="Models tanzen nachts auf einer Dachterrasse beim DSQUARED2-Kampagnendreh in der Favela Babilônia">
   <figcaption>DSQUARED2 nach Einbruch der Dunkelheit in Babilônia. Rios Energie bei Nacht ist genau das, was der Karneval voll aufdreht.</figcaption>
 </figure>
 

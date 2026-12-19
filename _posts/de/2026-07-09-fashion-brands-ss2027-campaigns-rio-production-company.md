@@ -14,7 +14,7 @@ Das ist zuerst eine Strategiefrage und erst dann eine Frage der Ästhetik – un
 Hier die ehrlichen Argumente für Brasilien – von einem Team, das dort jede Woche produziert.
 
 <figure class="post-figure">
-  <img src="/assets/img/soli-sun-01.jpg" alt="Model in Bademode posiert auf einem Fischerboot am vollen Strand der Copacabana in Rio de Janeiro, hinter ihr Sonnenschirme und Skyline">
+  <img src="/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg" alt="Model in Bademode posiert auf einem Fischerboot am vollen Strand der Copacabana in Rio de Janeiro, hinter ihr Sonnenschirme und Skyline">
   <figcaption>On Location in Rio, wo die Textur der Stadt schon Teil des Bildes ist.</figcaption>
 </figure>
 

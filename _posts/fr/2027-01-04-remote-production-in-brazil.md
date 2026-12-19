@@ -25,7 +25,7 @@ Nous menons les tournages à distance comme n'importe quel autre, simplement ave
 Le jour J, la plupart des clients ne suivent pas en direct, mais ils restent informés. Nous travaillons normalement sur WhatsApp, nous envoyons des nouvelles au fil de la journée, et si vous voulez un flux vidéo en direct depuis le plateau, aucun problème. C'est vous qui décidez à quel point vous voulez être impliqué.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et immeubles en arrière-plan">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg' | relative_url }}" alt="Mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et immeubles en arrière-plan">
   <figcaption>Soli&amp;Sun, dirigé depuis l'Europe et tourné à Rio. Sans un seul vol.</figcaption>
 </figure>
 

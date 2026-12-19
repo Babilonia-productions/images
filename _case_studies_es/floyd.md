@@ -12,14 +12,14 @@ og_image_alt: "Campaña de Floyd, una partida de ajedrez montada en la playa de 
 gallery:
   - type: video
     src: /assets/video/floyd.mp4
-    poster: /assets/img/floyd-video-poster.jpg
+    poster: /assets/img/babilonia-productions-floyd-film-still.jpg
     wide: true
   - type: image
-    src: /assets/img/floyd-02.jpg
-    alt: "Campaña de Floyd, vendedor de cocos"
+    src: /assets/img/babilonia-productions-floyd-coconut-tote-ipanema-kiosk.jpg
+    alt: "Campaña de Floyd, modelo riendo con un coco y una bolsa de Floyd en un quiosco de la playa de Ipanema"
 gallery_bottom:
   - type: image
-    src: /assets/img/floyd-03.jpg
+    src: /assets/img/babilonia-productions-floyd-chessboard-ipanema-beach.jpg
     alt: "Campaña de Floyd, tablero de ajedrez en la playa de Ipanema"
 credits:
   - role: "Dirección"

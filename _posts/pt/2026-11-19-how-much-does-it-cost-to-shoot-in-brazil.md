@@ -21,7 +21,7 @@ Não há mínimo formal. Mas se você vai filmar um dia inteiro com alguns model
 Comparado à mesma filmagem na Europa ou nos EUA, é barato, e muito. Comparado ao que as pessoas imaginam quando pensam em "uma filmagem no Rio", muitas vezes não é, e a maior parte dos problemas de orçamento mora nessa diferença.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-03.jpg' | relative_url }}" alt="Modelo segurando uma bola de futebol americano numa quadra de bairro no Rio, com a equipe da ProStandard trabalhando atrás dele">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-flamengo-american-football-neighborhood-court.jpg' | relative_url }}" alt="Modelo segurando uma bola de futebol americano numa quadra de bairro no Rio, com a equipe da ProStandard trabalhando atrás dele">
   <figcaption>No set da cápsula NFL × Flamengo da ProStandard: sete dias da primeira conversa até a câmera rodar.</figcaption>
 </figure>
 

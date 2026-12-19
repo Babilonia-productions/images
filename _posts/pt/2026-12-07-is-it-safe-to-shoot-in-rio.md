@@ -30,7 +30,7 @@ Não é complicado, e funciona:
 - **Há um ponto de contato local**, e acompanhamos a situação antes e durante a filmagem, incluindo qualquer preocupação dos moradores ou de segurança pública.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/COOLWAY-76.jpg' | relative_url }}" alt="Três pares de pernas balançando na beira de uma laje numa favela do Rio, com o bairro, palmeiras e o mar se estendendo lá embaixo">
+  <img src="{{ '/assets/img/babilonia-productions-coolway-legs-dangling-favela-rooftop-ocean.jpg' | relative_url }}" alt="Três pares de pernas balançando na beira de uma laje numa favela do Rio, com o bairro, palmeiras e o mar se estendendo lá embaixo">
   <figcaption>Coolway, filmada de uma laje. Produzida de dentro da comunidade, com gente em campo que a conhece.</figcaption>
 </figure>
 

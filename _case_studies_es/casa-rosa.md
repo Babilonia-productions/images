@@ -11,28 +11,28 @@ og_image: /assets/img/og/casa-rosa.jpg
 og_image_alt: "Campaña de Casa Rosa, siluetas vintage frente a una pared roja en Río"
 gallery:
   - type: image
-    src: /assets/img/work-graffiti.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-portrait-against-graffiti-wall.jpg
     alt: "Campaña de Casa Rosa, retrato frente a un muro con grafitis"
     wide: true
   - type: image
-    src: /assets/img/CASA%20ROSA-11.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-model-rio-beach.jpg
     alt: "Campaña de Casa Rosa, modelo en una playa de Río"
   - type: image
-    src: /assets/img/CASA%20ROSA-22.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-close-portrait-rocks.jpg
     alt: "Campaña de Casa Rosa, retrato cercano sobre las rocas"
 gallery_bottom:
   - type: image
-    src: /assets/img/CASA%20ROSA-1.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-swimwear-look-coastline.jpg
     alt: "Campaña de Casa Rosa, look de baño en la costa"
   - type: image
-    src: /assets/img/CASA%20ROSA-7.jpg
-    alt: "Campaña de Casa Rosa, estampado llamativo junto al agua"
+    src: /assets/img/babilonia-productions-casa-rosa-circle-print-dress-red-graffiti-wall.jpg
+    alt: "Campaña de Casa Rosa, modelo con vestido de estampado de círculos frente a un muro rojo con grafitis"
   - type: image
-    src: /assets/img/CASA%20ROSA-78.jpg
-    alt: "Campaña de Casa Rosa, retrato bañado de sol"
+    src: /assets/img/babilonia-productions-casa-rosa-printed-bandeau-top-papaya.jpg
+    alt: "Campaña de Casa Rosa, primer plano de un top bandeau estampado con papaya y plátanos"
   - type: image
-    src: /assets/img/CASA%20ROSA-88.jpg
-    alt: "Campaña de Casa Rosa, look editorial sobre las rocas"
+    src: /assets/img/babilonia-productions-casa-rosa-printed-set-fruit-table-doorway.jpg
+    alt: "Campaña de Casa Rosa, modelo con top y pantalón estampados junto a una mesa de frutas en un antiguo portal de piedra"
 credits:
   - role: "Dirección & dirección de fotografía"
     name: "Maxime Meucci"

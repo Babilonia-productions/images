@@ -14,7 +14,7 @@ Eso es un problema de estrategia antes que de estética, y es exactamente por es
 Estos son los argumentos honestos a favor de Brasil, de la mano de un equipo que produce allí cada semana.
 
 <figure class="post-figure">
-  <img src="/assets/img/soli-sun-01.jpg" alt="Modelo en traje de baño posando sobre un barco de pesca en una abarrotada playa de Copacabana en Río de Janeiro, con sombrillas y edificios detrás">
+  <img src="/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg" alt="Modelo en traje de baño posando sobre un barco de pesca en una abarrotada playa de Copacabana en Río de Janeiro, con sombrillas y edificios detrás">
   <figcaption>En locación en Río, donde la textura de la ciudad ya forma parte del encuadre.</figcaption>
 </figure>
 

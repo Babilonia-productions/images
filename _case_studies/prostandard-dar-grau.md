@@ -15,18 +15,18 @@ stats:
   - "1 Shoot Day"
 gallery:
   - type: image
-    src: /assets/img/prostandard-grau-01.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-four-models-rider-wheelie.jpg
     alt: "ProStandard Dar Grau, four models in Yankees, Lakers, Seahawks and Warriors pieces while a rider in an Eagles jacket lifts his front wheel"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-rider-green-eagles-satin-jacket.jpg
     alt: "ProStandard Dar Grau, a rider in a green Eagles satin jacket on his bike, seen from behind"
   - type: image
-    src: /assets/img/prostandard-grau-03.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-boston-warriors-tees-wheelie.jpg
     alt: "ProStandard Dar Grau, two models in Boston and Warriors tees while a rider pulls a wheelie behind them, in black and white"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-04.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-rider-eagles-jacket-black-white.jpg
     alt: "ProStandard Dar Grau, a rider in an Eagles jacket on his bike looking back over his shoulder, in black and white"
 films:
   - youtube_id: xhbjAoaR2OU
@@ -34,39 +34,39 @@ films:
     title: "ProStandard: Dar Grau, Stunt Riding in Rio de Janeiro, Brazil"
 gallery_bottom:
   - type: image
-    src: /assets/img/prostandard-grau-05.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-two-riders-wheelies.jpg
     alt: "ProStandard Dar Grau, two riders pulling wheelies side by side in front of the houses"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-06.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-model-black-lakers-satin-jacket.jpg
     alt: "ProStandard Dar Grau, model in a black Lakers satin jacket in front of a yellow motorcycle"
   - type: image
-    src: /assets/img/prostandard-grau-07.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-lakers-jacket-crop-tee-lamppost.jpg
     alt: "ProStandard Dar Grau, the Lakers jacket and Lakers crop tee by a lamppost, a motorcycle beside them"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-08.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-back-of-lakers-jacket.jpg
     alt: "ProStandard Dar Grau, the back of the Lakers jacket, the model beside him leaning on his shoulder"
   - type: image
-    src: /assets/img/prostandard-grau-09.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-neighbors-watching.jpg
     alt: "ProStandard Dar Grau, a rider holding a wheelie as neighbors watch from the sidewalk"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-10.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-rider-bulls-tee-leaning-motorcycle.jpg
     alt: "ProStandard Dar Grau, a rider in a Bulls tee leaning on his motorcycle"
   - type: image
-    src: /assets/img/prostandard-grau-11.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-seahawks-jersey.jpg
     alt: "ProStandard Dar Grau, a rider mid-wheelie behind a model in a Seahawks jersey, in black and white"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-12.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-76ers-jacket-blue-door.jpg
     alt: "ProStandard Dar Grau, model in a blue 76ers jacket by a blue door on a pink wall"
   - type: image
-    src: /assets/img/prostandard-grau-13.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-riders-seated-black-white.jpg
     alt: "ProStandard Dar Grau, two riders seated for a portrait, in black and white"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-14.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-blue-phila-satin-jacket.jpg
     alt: "ProStandard Dar Grau, model in the blue PHILA satin jacket"
 credits:
   - role: "Production"

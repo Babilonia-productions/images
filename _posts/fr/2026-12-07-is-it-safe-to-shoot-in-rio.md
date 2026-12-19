@@ -30,7 +30,7 @@ Ce n'est pas compliqué, et ça marche :
 - **Il y a un contact local**, et nous suivons ce qui se passe avant et pendant le tournage, y compris les inquiétudes des habitants ou les questions de sécurité publique.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/COOLWAY-76.jpg' | relative_url }}" alt="Trois paires de jambes pendant du bord d'une laje dans une favela de Rio, avec le quartier, des palmiers et l'océan qui s'étendent en contrebas">
+  <img src="{{ '/assets/img/babilonia-productions-coolway-legs-dangling-favela-rooftop-ocean.jpg' | relative_url }}" alt="Trois paires de jambes pendant du bord d'une laje dans une favela de Rio, avec le quartier, des palmiers et l'océan qui s'étendent en contrebas">
   <figcaption>Coolway, tourné depuis une laje. Produit depuis l'intérieur de la communauté, avec sur place des gens qui la connaissent.</figcaption>
 </figure>
 

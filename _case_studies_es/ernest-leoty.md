@@ -12,27 +12,27 @@ og_image_alt: "Campaña SS26 de Ernest Leoty sobre las rocas de una playa de Rí
 gallery:
   - type: video
     src: /assets/video/ernest-leoty.mp4
-    poster: /assets/img/ernest-leoty-video-poster.jpg
+    poster: /assets/img/babilonia-productions-ernest-leoty-film-still.jpg
     wide: true
   - type: video
     src: /assets/video/ernest-leoty-02.mp4
-    poster: /assets/img/ernest-leoty-02-poster.jpg
+    poster: /assets/img/babilonia-productions-ernest-leoty-film-still-grumari.jpg
   - type: image
-    src: /assets/img/ernest-leoty-still.jpg
+    src: /assets/img/babilonia-productions-ernest-leoty-model-silver-pants-beach.jpg
     alt: "Campaña de Ernest Leoty, modelo con pantalón plateado en la playa"
 gallery_bottom:
   - type: image
-    src: /assets/img/ERNEST%20LEOTY-12.jpg
+    src: /assets/img/babilonia-productions-ernest-leoty-grumari-beach.jpg
     alt: "Campaña de Ernest Leoty en la playa de Grumari"
   - type: image
-    src: /assets/img/ERNEST%20LEOTY-45.jpg
-    alt: "Campaña de Ernest Leoty, retrato contra las rocas"
+    src: /assets/img/babilonia-productions-ernest-leoty-plum-slip-dress-blue-sky.jpg
+    alt: "Campaña de Ernest Leoty, vestido lencero color ciruela contra el cielo azul"
   - type: image
-    src: /assets/img/ERNEST%20LEOTY-65.jpg
-    alt: "Campaña de Ernest Leoty, movimiento en la costa"
+    src: /assets/img/babilonia-productions-ernest-leoty-red-dress-plastic-chair-plants.jpg
+    alt: "Campaña de Ernest Leoty, modelo con vestido rojo de pie sobre una silla de plástico entre plantas tropicales"
   - type: image
-    src: /assets/img/ERNEST%20LEOTY-98.jpg
-    alt: "Campaña de Ernest Leoty, look en la hora dorada en Grumari"
+    src: /assets/img/babilonia-productions-ernest-leoty-white-dress-red-flag-grumari.jpg
+    alt: "Campaña de Ernest Leoty, modelo con vestido blanco sosteniendo una bandera roja de Alto Risco en la playa de Grumari"
 credits:
   - role: "Dirección & dirección de fotografía"
     name: "Maxime Meucci"

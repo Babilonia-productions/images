@@ -11,7 +11,7 @@ og_image: /assets/img/og/corona.jpg
 og_image_alt: "Corona campaign, a bottle raised over the crowd on Copacabana beach on concert day"
 gallery:
   - type: image
-    src: /assets/img/corona-01.jpg
+    src: /assets/img/babilonia-productions-corona-bottle-raised-crowd-copacabana-beach.jpg
     alt: "Corona campaign, a bottle raised over the crowd on Copacabana beach on concert day"
 credits:
   - role: "Direction"

@@ -11,37 +11,37 @@ og_image: /assets/img/og/coolway.jpg
 og_image_alt: "Campanha da Coolway: luz da manhã no calçadão de Copacabana"
 gallery:
   - type: image
-    src: /assets/img/COOLWAY-124.jpg
+    src: /assets/img/babilonia-productions-coolway-model-copacabana-seawall.jpg
     alt: "Campanha Coolway, modelo no calçadão de Copacabana"
     wide: true
   - type: video
     src: /assets/video/coolway-rio.mp4
-    poster: /assets/img/coolway-video-poster.jpg
+    poster: /assets/img/babilonia-productions-coolway-film-still.jpg
   - type: image
-    src: /assets/img/COOLWAY-100.jpg
+    src: /assets/img/babilonia-productions-coolway-model-rio-soccer-court.jpg
     alt: "Campanha Coolway, modelo em uma quadra de futebol do Rio"
   - type: image
-    src: /assets/img/COOLWAY-49.jpg
+    src: /assets/img/babilonia-productions-coolway-editorial-portrait-stoop.jpg
     alt: "Campanha Coolway, retrato editorial em uma escada"
 gallery_bottom:
   - type: image
-    src: /assets/img/COOLWAY-19.jpg
-    alt: "Campanha Coolway, luz da manhã no calçadão"
+    src: /assets/img/babilonia-productions-coolway-green-track-pants-favela-brick-wall.jpg
+    alt: "Campanha Coolway, modelo de calça esportiva verde encostada num muro de tijolos numa favela do Rio"
   - type: image
-    src: /assets/img/COOLWAY-32.jpg
-    alt: "Campanha Coolway, street style em Copacabana"
+    src: /assets/img/babilonia-productions-coolway-striped-football-shirt-rooftop-sea.jpg
+    alt: "Campanha Coolway, modelo de camisa de futebol listrada numa cadeira de plástico, com o mar ao fundo"
   - type: image
-    src: /assets/img/COOLWAY-55.jpg
-    alt: "Campanha Coolway, detalhe do calçado"
+    src: /assets/img/babilonia-productions-coolway-model-concrete-stairs-brick-wall.jpg
+    alt: "Campanha Coolway, modelo de óculos escuros sentada numa escada de concreto diante de um muro de tijolos"
   - type: image
-    src: /assets/img/COOLWAY-62.jpg
-    alt: "Campanha Coolway, em movimento na quadra"
+    src: /assets/img/babilonia-productions-coolway-model-holding-sneaker-hilltop-sea.jpg
+    alt: "Campanha Coolway, modelo sem camisa segurando um tênis no alto de um morro sobre o mar"
   - type: image
-    src: /assets/img/COOLWAY-76.jpg
-    alt: "Campanha Coolway, retrato nas ruas"
+    src: /assets/img/babilonia-productions-coolway-legs-dangling-favela-rooftop-ocean.jpg
+    alt: "Campanha Coolway, pernas balançando na beira de uma laje numa favela do Rio, com a cidade e o mar lá embaixo"
   - type: image
-    src: /assets/img/COOLWAY-89.jpg
-    alt: "Campanha Coolway, look na golden hour"
+    src: /assets/img/babilonia-productions-coolway-model-cap-fenced-neighborhood-court.jpg
+    alt: "Campanha Coolway, modelo de boné sentado na mureta de uma quadra de bairro cercada por alambrado"
 credits:
   - role: "Direção & Direção de Fotografia"
     name: "Maxime Meucci"

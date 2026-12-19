@@ -29,7 +29,7 @@ You can go with the official blocos and see what happens, or you can set somethi
 Either way, plan it. Even "let's just go to a bloco and film" needs a plan for where, when and how to get there and out again.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Models dancing on a rooftop at night during the DSQUARED2 campaign shot in the Babilônia favela">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-rooftop-night-babilonia-favela.jpg' | relative_url }}" alt="Models dancing on a rooftop at night during the DSQUARED2 campaign shot in the Babilônia favela">
   <figcaption>DSQUARED2 after dark in Babilônia. Rio's energy at night is what Carnival turns all the way up.</figcaption>
 </figure>
 

@@ -15,30 +15,30 @@ stats:
   - "689 partages"
 gallery:
   - type: image
-    src: /assets/img/nike-nocta-01.png
+    src: /assets/img/babilonia-productions-nike-nocta-key-art-favela-court-rio.png
     alt: "Visuel principal de la campagne Nike NOCTA, shooté à Rio"
     wide: true
   - type: image
-    src: /assets/img/nike-nocta-02.png
-    alt: "Campagne Nike NOCTA, portrait en coulisses"
+    src: /assets/img/babilonia-productions-nike-nocta-neck-tattoo-portrait-black-white.png
+    alt: "Campagne Nike NOCTA, portrait de dos en noir et blanc, tatouage sur la nuque et tee-shirt NOCTA"
   - type: image
-    src: /assets/img/nike-nocta-03.png
-    alt: "Campagne Nike NOCTA, portrait lifestyle"
+    src: /assets/img/babilonia-productions-nike-nocta-pale-yellow-set-green-sofa.png
+    alt: "Campagne Nike NOCTA, mannequin en ensemble jaune pâle sur un canapé vert devant un mur rouge"
 gallery_bottom:
   - type: image
-    src: /assets/img/nike-nocta-04.png
+    src: /assets/img/babilonia-productions-nike-nocta-portrait-black-white.png
     alt: "Campagne Nike NOCTA, portrait en noir et blanc en tenue NOCTA"
   - type: image
-    src: /assets/img/nike-nocta-05.png
+    src: /assets/img/babilonia-productions-nike-nocta-night-portrait-cap.png
     alt: "Campagne Nike NOCTA, portrait de nuit avec casquette NOCTA"
   - type: image
-    src: /assets/img/nike-nocta-06.png
+    src: /assets/img/babilonia-productions-nike-nocta-group-courts-night.png
     alt: "Campagne Nike NOCTA, groupe sur les terrains la nuit"
   - type: image
-    src: /assets/img/nike-nocta-07.png
-    alt: "Campagne Nike NOCTA, foot sous la pluie"
+    src: /assets/img/babilonia-productions-nike-nocta-players-rain-favela-pitch.png
+    alt: "Campagne Nike NOCTA, deux joueurs torse nu sous la pluie sur un terrain de favela"
   - type: image
-    src: /assets/img/nike-nocta-08.jpg
+    src: /assets/img/babilonia-productions-nike-nocta-pale-yellow-set-red-wall.jpg
     alt: "Campagne Nike NOCTA, mannequin en ensemble jaune pâle sur un canapé contre un mur rouge"
 credits:
   - role: "Repérage de talents & production sur site à Babilônia"

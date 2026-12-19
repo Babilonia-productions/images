@@ -17,7 +17,7 @@ Man fragt uns, wann man kommen soll, als gäbe es eine falsche Antwort. In Rio g
 Ungefähr von November bis Mai oder Juni ist Rio warm und sonnig, und die Tage sind lang. Es ist das Rio, das sich alle vorstellen: volle Strände, Menschen bis spät in die Nacht unterwegs, überall Haut und Farbe. Wenn in Ihrem Briefing Sommer steht, dann sieht es jetzt auch wirklich nach Sommer aus.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Model in Bademode posiert auf einem Fischerboot am vollen Strand der Copacabana in Rio de Janeiro, hinter ihr Sonnenschirme und Skyline">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg' | relative_url }}" alt="Model in Bademode posiert auf einem Fischerboot am vollen Strand der Copacabana in Rio de Janeiro, hinter ihr Sonnenschirme und Skyline">
   <figcaption>Soli&amp;Sun am vollen Strand der Copacabana. In der Saison ist die Menge Teil des Bildes.</figcaption>
 </figure>
 

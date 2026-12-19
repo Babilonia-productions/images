@@ -12,7 +12,7 @@ That's a strategy problem before it's a beauty problem – and it's exactly why 
 Here's the honest case for Brazil, from a team that produces there every week.
 
 <figure class="post-figure">
-  <img src="/assets/img/soli-sun-01.jpg" alt="Fashion model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
+  <img src="/assets/img/babilonia-productions-soli-sun-model-fishing-boat-copacabana.jpg" alt="Fashion model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
   <figcaption>On location in Rio, where the city's texture is already part of the frame.</figcaption>
 </figure>
 

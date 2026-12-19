@@ -38,7 +38,7 @@ Wenn die Nutzungsdauer endet, können Sie neu verhandeln. Eine Verlängerung kos
 Die Nutzungsbedingungen sind Teil der Vereinbarung mit dem Talent, und TV macht wirklich einen Unterschied. Entscheiden Sie vor dem Casting, wo die Kampagne laufen soll – nicht danach.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Bild der Nike-NOCTA-Kampagne: Ein Model springt über eine auf einen Favela-Platz gemalte brasilianische Flagge und köpft einen Fußball">
+  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-key-art-favela-court-rio.png' | relative_url }}" alt="Bild der Nike-NOCTA-Kampagne: Ein Model springt über eine auf einen Favela-Platz gemalte brasilianische Flagge und köpft einen Fußball">
   <figcaption>Nike × NOCTA, direkt aus der Favela gecastet, mit Releases für alle, die vor der Kamera stehen.</figcaption>
 </figure>
 

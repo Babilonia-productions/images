@@ -28,7 +28,7 @@ It's not complicated, and it works:
 - **There's a local point of contact**, and we keep an eye on what's going on before and during the shoot, including any concerns from residents or about public security.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/COOLWAY-76.jpg' | relative_url }}" alt="Three pairs of legs dangling from a laje rooftop in a Rio favela, with the neighborhood, palm trees, and the ocean stretching out below">
+  <img src="{{ '/assets/img/babilonia-productions-coolway-legs-dangling-favela-rooftop-ocean.jpg' | relative_url }}" alt="Three pairs of legs dangling from a laje rooftop in a Rio favela, with the neighborhood, palm trees, and the ocean stretching out below">
   <figcaption>Coolway, shot from a laje. Produced from inside the community, with people on the ground who know it.</figcaption>
 </figure>
 

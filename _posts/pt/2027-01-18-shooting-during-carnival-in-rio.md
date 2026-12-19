@@ -31,7 +31,7 @@ Você pode ir com os blocos oficiais e ver o que acontece, ou pode montar algo. 
 De um jeito ou de outro, planeje. Até o "vamos só num bloco filmar" precisa de um plano de onde, quando e como chegar e sair de lá.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Modelos dançando numa laje à noite durante a campanha da DSQUARED2 filmada na favela da Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-rooftop-night-babilonia-favela.jpg' | relative_url }}" alt="Modelos dançando numa laje à noite durante a campanha da DSQUARED2 filmada na favela da Babilônia">
   <figcaption>DSQUARED2 depois que escurece, na Babilônia. A energia do Rio à noite é o que o Carnaval leva ao máximo.</figcaption>
 </figure>
 
