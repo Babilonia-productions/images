@@ -1222,6 +1222,23 @@
 
   .cs-gallery-bottom { margin-top: 8px; }
 
+  /* CASE STUDY BEHIND THE SCENES */
+  .cs-bts { padding: 20px 48px 40px; }
+  .cs-bts-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 28px;
+  }
+  .cs-bts-item { aspect-ratio: 4/5; overflow: hidden; }
+  .cs-bts-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+  }
+  .cs-bts-item img:hover { transform: scale(1.02); }
+
   /* CASE STUDY FILMS (vertical / Shorts embeds) */
   .cs-films { padding: 20px 48px 40px; }
   .cs-films-grid {
@@ -1581,7 +1598,8 @@
     .page-hero { padding: 130px 24px 40px; }
     .cs-gallery { padding: 0 24px 24px; grid-template-columns: 1fr 1fr; }
     .cs-gallery-item.wide { grid-column: span 2; }
-    .cs-body, .cs-stats, .post-body, .cs-credits, .cs-films { padding-left: 24px; padding-right: 24px; }
+    .cs-body, .cs-stats, .post-body, .cs-credits, .cs-films, .cs-bts { padding-left: 24px; padding-right: 24px; }
+    .cs-bts-grid { grid-template-columns: 1fr 1fr; }
     .cs-film { flex: 1 1 100%; max-width: 100%; }
     .cs-credits-grid { grid-template-columns: 1fr; }
     .page-hero-meta { gap: 24px; }

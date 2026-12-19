@@ -53,6 +53,9 @@ credits:
     name: "Nike Sportswear / NOCTA"
   - role: "Avec"
     name: "AP Studio, Felipe Franco, Lucas Beau Bernard, Felipe Ventura, Helene Doetsch"
+bts:
+  - src: /assets/img/babilonia-productions-nike-nocta-bts-barbershop-cast-rio.jpg
+    alt: "Coulisses de la campagne Nike × NOCTA par Babilônia Productions : le casting attendant dans un salon de coiffure de la favela"
 ---
 
 ## Le contexte

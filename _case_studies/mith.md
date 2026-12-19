@@ -91,6 +91,11 @@ credits:
     name: "Babilônia Productions"
   - role: "Client"
     name: "MITH"
+bts:
+  - src: /assets/img/babilonia-productions-mith-bts-crew-van-favela-street-rio.jpg
+    alt: "Behind the scenes of the MITH campaign by Babilônia Productions: a crew member by the production van on a street in Rio"
+  - src: /assets/img/babilonia-productions-mith-bts-team-lunch-rio.jpg
+    alt: "Behind the scenes of the MITH campaign by Babilônia Productions: the team at lunch at a street-side restaurant"
 ---
 
 ## The Context

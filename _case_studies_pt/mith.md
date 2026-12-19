@@ -91,6 +91,11 @@ credits:
     name: "Babilônia Productions"
   - role: "Cliente"
     name: "MITH"
+bts:
+  - src: /assets/img/babilonia-productions-mith-bts-crew-van-favela-street-rio.jpg
+    alt: "Bastidores da campanha MITH pela Babilônia Productions: um membro da equipe ao lado da van da produção numa rua do Rio"
+  - src: /assets/img/babilonia-productions-mith-bts-team-lunch-rio.jpg
+    alt: "Bastidores da campanha MITH pela Babilônia Productions: a equipe almoçando num restaurante de calçada"
 ---
 
 ## O Contexto

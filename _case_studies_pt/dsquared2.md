@@ -50,6 +50,11 @@ credits:
     name: "Mawe Productions / Gustavo Migliora"
   - role: "Produção Local Babilônia"
     name: "Babilônia Productions"
+bts:
+  - src: /assets/img/babilonia-productions-dsquared2-bts-red-cap-favela-alley-rio.jpg
+    alt: "Bastidores da campanha DSQUARED2 pela Babilônia Productions: um boné vermelho da DSQUARED2 erguido num beco do Morro da Babilônia"
+  - src: /assets/img/babilonia-productions-dsquared2-bts-night-street-lighting-crew-rio.jpg
+    alt: "Bastidores da campanha DSQUARED2 pela Babilônia Productions: a equipe iluminando uma cena noturna numa rua do Morro da Babilônia"
 ---
 
 ## O Contexto

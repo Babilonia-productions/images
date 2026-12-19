@@ -50,6 +50,11 @@ credits:
     name: "Mawe Productions / Gustavo Migliora"
   - role: "Local Production Babilônia"
     name: "Babilônia Productions"
+bts:
+  - src: /assets/img/babilonia-productions-dsquared2-bts-red-cap-favela-alley-rio.jpg
+    alt: "Behind the scenes of the DSQUARED2 campaign by Babilônia Productions: a red DSQUARED2 cap held up in a Babilônia favela alley"
+  - src: /assets/img/babilonia-productions-dsquared2-bts-night-street-lighting-crew-rio.jpg
+    alt: "Behind the scenes of the DSQUARED2 campaign by Babilônia Productions: the crew lighting a night scene on a Babilônia favela street"
 ---
 
 ## The Context
