@@ -12,7 +12,7 @@ og_image_alt: "Campaña SS26 de Ernest Leoty sobre las rocas de una playa de Rí
 gallery:
   - type: video
     src: /assets/video/ernest-leoty.mp4
-    poster: /assets/img/babilonia-productions-ernest-leoty-film-forest-dusk-rio.jpg
+    poster: /assets/img/babilonia-productions-ernest-leoty-film-grumari-dusk-rio.jpg
     wide: true
   - type: video
     src: /assets/video/ernest-leoty-02.mp4
