@@ -32,7 +32,7 @@ Construimos Babilônia para cerrar esa brecha.
 Nuestro cofundador, Fabio Ventura, es de Babilônia, una favela de la Zona Sul de Río, y ante todo es un líder comunitario, lo que significa que cada producción empieza con él gestionando las expectativas de ambos lados: lo que una marca puede pedir de forma realista y lo que la comunidad está dispuesta a ofrecer. En nuestras campañas para [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) y [Nike](https://www.instagram.com/p/DYhkKU1Ef5j/), ese enfoque generó más de 50 empleos locales (modelos, equipo técnico, fixers, conductores y catering), como base de nuestra forma de trabajar. Que los chicos del barrio se vean acreditados, además de elegidos en el casting, es un verdadero motivo de orgullo, y debería ser lo normal.
 
 <figure class="post-figure">
-  <img src="/assets/img/babilonia-productions-nike-nocta-cardinal-summer-rio.png" alt="Imagen de la campaña Nike NOCTA de un modelo saltando sobre una bandera de Brasil pintada en una cancha de la favela, cabeceando un balón">
+  <img src="/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png" alt="Imagen de la campaña Nike NOCTA de un modelo saltando sobre una bandera de Brasil pintada en una cancha de la favela, cabeceando un balón">
   <figcaption>Nike × NOCTA, con casting directo de la favela y rodada en las canchas y en las casas de la gente.</figcaption>
 </figure>
 

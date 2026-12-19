@@ -32,7 +32,7 @@ Nous avons construit Babilônia pour combler ce fossé.
 Notre cofondateur, Fabio Ventura, vient de Babilônia, une favela de la Zona Sul de Rio, et il est avant tout un leader communautaire : chaque production commence donc par son travail de gestion des attentes des deux côtés — ce qu'une marque peut raisonnablement demander, et ce que la communauté est prête à donner. Sur nos campagnes [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) et [Nike](https://www.instagram.com/p/DYhkKU1Ef5j/), cette approche a créé plus de 50 emplois locaux (mannequins, équipe technique, fixeurs, chauffeurs, traiteurs), et c'est le socle de notre façon de travailler. Des jeunes du quartier qui se voient crédités autant que castés, c'est une vraie source de fierté, et ça devrait être la norme.
 
 <figure class="post-figure">
-  <img src="/assets/img/babilonia-productions-nike-nocta-cardinal-summer-rio.png" alt="Image de la campagne Nike NOCTA : un mannequin saute au-dessus d'un drapeau brésilien peint sur un terrain de la favela et fait une tête avec un ballon">
+  <img src="/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png" alt="Image de la campagne Nike NOCTA : un mannequin saute au-dessus d'un drapeau brésilien peint sur un terrain de la favela et fait une tête avec un ballon">
   <figcaption>Nike × NOCTA, casté directement dans la favela et tourné sur les terrains et chez les habitants.</figcaption>
 </figure>
 

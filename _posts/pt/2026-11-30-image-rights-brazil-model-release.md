@@ -38,7 +38,7 @@ Quando o prazo de uso termina, dá para renegociar. Uma renovação costuma sair
 Os termos de uso fazem parte do acordo com o talento, e a TV realmente faz diferença. Decida onde a campanha vai rodar antes do casting, não depois.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-cardinal-summer-rio.png' | relative_url }}" alt="Imagem da campanha Nike NOCTA de um modelo saltando sobre uma bandeira do Brasil pintada numa quadra de favela, cabeceando uma bola">
+  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png' | relative_url }}" alt="Imagem da campanha Nike NOCTA de um modelo saltando sobre uma bandeira do Brasil pintada numa quadra de favela, cabeceando uma bola">
   <figcaption>Nike × NOCTA, com casting direto da favela. Quem não é modelo também precisa de um termo bem feito.</figcaption>
 </figure>
 

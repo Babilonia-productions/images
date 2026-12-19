@@ -15,7 +15,7 @@ stats:
   - "689 compartilhamentos"
 gallery:
   - type: image
-    src: /assets/img/babilonia-productions-nike-nocta-cardinal-summer-rio.png
+    src: /assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png
     alt: "Arte principal da campanha Nike NOCTA, fotografada no Rio"
     wide: true
   - type: image
