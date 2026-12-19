@@ -27,7 +27,7 @@ faq:
   - q: "Como começamos?"
     a: "Envie um e-mail para contact@babiloniaproductions.com ou uma mensagem no WhatsApp com um briefing, um moodboard, ou só uma data e uma ideia. Voltamos com uma abordagem e um orçamento."
   - q: "Qual orçamento precisamos?"
-    a: "Não há mínimo formal. Um dia inteiro de filmagem com alguns modelos e foto e vídeo precisa de pelo menos US$ 2.000 a US$ 3.000. Uma produção menor costuma ficar entre US$ 10.000 e US$ 20.000, e produções maiores, de vários dias, ficam acima disso."
+    a: "Não há mínimo formal. Um dia inteiro de filmagem com alguns modelos e foto e vídeo precisa de pelo menos R$ 11.000 a R$ 16.500. Uma produção menor costuma ficar entre R$ 55.000 e R$ 110.000, e produções maiores, de vários dias, ficam acima disso."
   - q: "Produzir no Brasil é barato?"
     a: "Mais barato que na Europa ou nos EUA, sim, mas costuma custar mais do que se espera. É preciso cumprir as regras locais, bons equipamentos custam caro em todo lugar, e pagamos cachês justos e profissionais para equipe, modelos e talentos."
   - q: "E se o tempo estiver ruim no dia da filmagem?"

@@ -17,7 +17,7 @@ handles:
   - "Bastidores e fotos da mesma filmagem"
 faq:
   - q: "Quanto custa um videoclipe no Brasil?"
-    a: "O mínimo fica em torno de R$ 8.000, o que cobre um bom videomaker, uma locação e styling, mas é limitado. De R$ 10.000 a R$ 12.000 por dia é a faixa mais baixa em que gostaríamos de trabalhar. Com pessoas, vários dias, câmera de cinema, lentes, operadores, boa luz e locações internas e externas, planeje pelo menos US$ 10.000."
+    a: "O mínimo fica em torno de R$ 8.000, o que cobre um bom videomaker, uma locação e styling, mas é limitado. De R$ 10.000 a R$ 12.000 por dia é a faixa mais baixa em que gostaríamos de trabalhar. Com pessoas, vários dias, câmera de cinema, lentes, operadores, boa luz e locações internas e externas, planeje pelo menos R$ 55.000."
   - q: "Precisa de técnico de som num videoclipe?"
     a: "Normalmente não, o que facilita algumas coisas. Se o clipe tiver interlúdios com diálogo, isso muda."
   - q: "Vocês trabalham com gravadoras e diretores?"
