@@ -603,7 +603,7 @@
     font-size: clamp(44px, 5vw, 72px);
     line-height: 0.92;
     letter-spacing: 0.005em;
-    color: var(--white);
+    color: var(--cream);
     margin-bottom: 36px;
   }
 
