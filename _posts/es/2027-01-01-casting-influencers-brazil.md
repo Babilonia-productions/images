@@ -2,7 +2,7 @@
 title: "Casting de influencers en Brasil: por qué un creador no es solo un modelo con seguidores"
 lang: es
 permalink: /es/blog/casting-influencers-brazil/
-date: 2027-01-27 08:00:00 -0300
+date: 2027-01-01 08:00:00 -0300
 author: helene
 description: "Casting en Brasil de influencers en lugar de modelos: cómo los elegimos (engagement, afinidad con la marca, autenticidad) y el error que cometen las marcas en el set."
 excerpt: "A los brasileños les encanta internet y confían en las personas que siguen. Eso convierte a los creadores brasileños en algunas de las caras más potentes que puedes elegir, siempre que no los trates como modelos."

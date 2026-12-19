@@ -2,7 +2,7 @@
 title: "Influencer-Casting in Brasilien: Warum ein Creator kein Model mit Followern ist"
 lang: de
 permalink: /de/blog/casting-influencers-brazil/
-date: 2027-01-27 08:00:00 -0300
+date: 2027-01-01 08:00:00 -0300
 author: helene
 description: "Casting in Brasilien: Warum Marken Influencer statt Models casten, wie wir sie auswählen (Engagement, Markenfit, Authentizität) und der häufigste Fehler am Set."
 excerpt: "Brasilianer lieben das Internet und vertrauen den Menschen, denen sie folgen. Das macht brasilianische Creators zu einigen der stärksten Gesichter, die Sie casten können, solange Sie sie nicht wie Models behandeln."

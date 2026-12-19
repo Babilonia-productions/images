@@ -1,6 +1,6 @@
 ---
 title: "Casting Influencers in Brazil: Why a Creator Isn't Just a Model With Followers"
-date: 2027-01-27 08:00:00 -0300
+date: 2027-01-01 08:00:00 -0300
 author: helene
 description: "Why brands cast influencers instead of models for shoots in Brazil, how we choose them (engagement, brand fit, authenticity), and the mistake brands make when they put a creator on set."
 excerpt: "Brazilians love the internet and they trust the people they follow. That makes Brazilian creators some of the most powerful faces you can cast, as long as you don't treat them like models."

@@ -2,7 +2,7 @@
 title: "Casting de Influenciadores no Brasil: Por Que um Creator Não É Só um Modelo com Seguidores"
 lang: pt
 permalink: /pt/blog/casting-influencers-brazil/
-date: 2027-01-27 08:00:00 -0300
+date: 2027-01-01 08:00:00 -0300
 author: helene
 description: "Por que escalar influenciadores em vez de modelos no Brasil, como escolhemos (engajamento, fit com a marca, autenticidade) e o erro de tratar creator como modelo."
 excerpt: "Brasileiro ama internet e confia em quem segue. Isso faz dos creators brasileiros alguns dos rostos mais poderosos que você pode escalar, desde que não os trate como modelos."

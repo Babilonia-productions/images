@@ -2,7 +2,7 @@
 title: "Story Casting: So finden wir die echten Menschen hinter Branded Documentaries"
 lang: de
 permalink: /de/blog/story-casting-documentaries-brazil/
-date: 2027-01-25 08:00:00 -0300
+date: 2026-12-25 08:00:00 -0300
 author: helene
 description: "Story Casting für (Hybrid-)Dokus in Brasilien: worauf wir achten, wie wir Wahres ins Drehbuch schreiben, was hilft, wenn jemand erstarrt, und wie Vertrauen entsteht."
 excerpt: "In einer Dokumentation ist der Mensch kein Gesicht für das Produkt. Sein Leben ist der Film. So finden wir diese Menschen, und so kümmern wir uns um sie, sobald die Kamera läuft."

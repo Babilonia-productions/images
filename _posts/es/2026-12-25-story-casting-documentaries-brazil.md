@@ -2,7 +2,7 @@
 title: "Story casting: cómo encontramos a las personas reales detrás de los documentales de marca"
 lang: es
 permalink: /es/blog/story-casting-documentaries-brazil/
-date: 2027-01-25 08:00:00 -0300
+date: 2026-12-25 08:00:00 -0300
 author: helene
 description: "Story casting en Brasil para documentales y docs híbridos: qué buscamos, cómo guionizamos lo que es verdad, qué hacer si alguien se bloquea y cómo ganamos confianza."
 excerpt: "En un documental, la persona no es una cara para el producto. Su vida es la película. Así es como la encontramos, y cómo la cuidamos una vez que la cámara está encendida."

@@ -1,6 +1,6 @@
 ---
 title: "Casting de mannequins au Brésil : agences, tarifs journaliers et délais"
-date: 2027-02-01 08:00:00 -0300
+date: 2027-01-08 08:00:00 -0300
 author: helene
 description: "Casting de mannequins au Brésil : tarifs de 1 500 à 10 000 R$ par jour et plus, les agences et partenaires avec qui nous travaillons, délais et castings ouverts."
 excerpt: "Une cinquantaine de personnes sont venues jouer au foot sur le terrain de Babilônia, et c'était notre casting pour Nike × NOCTA. Voici comment fonctionne le casting de mannequins au Brésil quand on a vraiment besoin d'une agence, et ce que ça coûte."

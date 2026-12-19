@@ -1,6 +1,6 @@
 ---
 title: "Casting Models in Brazil: Agencies, Day Rates and Lead Times"
-date: 2027-02-01 08:00:00 -0300
+date: 2027-01-08 08:00:00 -0300
 author: helene
 description: "What it costs and how long it takes to cast models in Brazil: day rates from R$1,500 to R$10,000 and up, the agencies and partners we work with, lead times, and open castings."
 excerpt: "Fifty people turned up to play football on Babilônia's court, and that was our casting for Nike × NOCTA. Here's how model casting in Brazil works when you do need an agency, and what it costs."

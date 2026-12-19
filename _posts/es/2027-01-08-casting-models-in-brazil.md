@@ -2,7 +2,7 @@
 title: "Casting de modelos en Brasil: agencias, tarifas por día y plazos"
 lang: es
 permalink: /es/blog/casting-models-in-brazil/
-date: 2027-02-01 08:00:00 -0300
+date: 2027-01-08 08:00:00 -0300
 author: helene
 description: "Cuánto cuesta y cuánto tarda el casting de modelos en Brasil: de R$1.500 a R$10.000 o más por día, las agencias con las que trabajamos, plazos y castings abiertos."
 excerpt: "Unas cincuenta personas vinieron a jugar al fútbol en la cancha de Babilônia, y ese fue nuestro casting para Nike × NOCTA. Así funciona el casting de modelos en Brasil cuando sí necesitas una agencia, y lo que cuesta."

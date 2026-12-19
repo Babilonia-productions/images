@@ -1,6 +1,6 @@
 ---
 title: "Story casting : comment nous trouvons les vraies personnes derrière les documentaires de marque"
-date: 2027-01-25 08:00:00 -0300
+date: 2026-12-25 08:00:00 -0300
 author: helene
 description: "Story casting au Brésil pour documentaires et docs hybrides : ce que nous cherchons chez une personne, scénariser le vrai, le blocage face caméra, la confiance."
 excerpt: "Dans un documentaire, la personne n'est pas un visage au service du produit. Sa vie, c'est le film. Voici comment nous la trouvons, et comment nous prenons soin d'elle une fois la caméra allumée."

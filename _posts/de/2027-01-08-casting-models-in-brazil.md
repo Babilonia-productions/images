@@ -2,7 +2,7 @@
 title: "Models casten in Brasilien: Agenturen, Tagessätze und Vorlaufzeiten"
 lang: de
 permalink: /de/blog/casting-models-in-brazil/
-date: 2027-02-01 08:00:00 -0300
+date: 2027-01-08 08:00:00 -0300
 author: helene
 description: "Casting in Brasilien: Was Models kosten (R$1.500 bis R$10.000+ pro Tag), mit welchen Agenturen wir arbeiten, Vorlaufzeiten und Open Castings."
 excerpt: "Rund fünfzig Leute kamen zum Fußballspielen auf den Platz in Babilônia, und das war unser Casting für Nike × NOCTA. So funktioniert Model-Casting in Brasilien, wenn Sie doch eine Agentur brauchen, und das kostet es."

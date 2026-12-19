@@ -2,7 +2,7 @@
 title: "Casting de Modelos no Brasil: Agências, Diárias e Prazos"
 lang: pt
 permalink: /pt/blog/casting-models-in-brazil/
-date: 2027-02-01 08:00:00 -0300
+date: 2027-01-08 08:00:00 -0300
 author: helene
 description: "Quanto custa e quanto tempo leva escalar modelos no Brasil: diárias de R$ 1.500 a R$ 10.000 ou mais, agências e parceiros, prazos e castings abertos."
 excerpt: "Cinquenta pessoas apareceram para jogar bola na quadra da Babilônia, e esse foi o nosso casting para Nike × NOCTA. Veja como funciona o casting de modelos no Brasil quando você precisa mesmo de uma agência, e quanto custa."

@@ -2,7 +2,7 @@
 title: "Story Casting: Como Encontramos as Pessoas Reais por Trás dos Documentários de Marca"
 lang: pt
 permalink: /pt/blog/story-casting-documentaries-brazil/
-date: 2027-01-25 08:00:00 -0300
+date: 2026-12-25 08:00:00 -0300
 author: helene
 description: "Como fazemos story casting para documentários e docs híbridos no Brasil: o que buscamos numa pessoa, roteiro do que é verdade, quando alguém trava e confiança."
 excerpt: "Num documentário, a pessoa não é um rosto para o produto. A vida dela é o filme. Veja como a gente encontra essas pessoas, e como cuida delas quando a câmera liga."

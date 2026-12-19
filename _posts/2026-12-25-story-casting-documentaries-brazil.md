@@ -1,6 +1,6 @@
 ---
 title: "Story Casting: How We Find the Real People Behind Brand Documentaries"
-date: 2027-01-25 08:00:00 -0300
+date: 2026-12-25 08:00:00 -0300
 author: helene
 description: "How we story-cast documentaries and hybrid docs in Brazil: what we look for in a person, how we script what's true, what to do when someone freezes on camera, and how we earn trust."
 excerpt: "In a documentary, the person isn't a face for the product. Their life is the film. Here's how we find them, and how we look after them once the camera is on."

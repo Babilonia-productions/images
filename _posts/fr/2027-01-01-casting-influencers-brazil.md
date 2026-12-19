@@ -1,6 +1,6 @@
 ---
 title: "Casting d'influenceurs au Brésil : pourquoi un créateur n'est pas juste un mannequin avec des abonnés"
-date: 2027-01-27 08:00:00 -0300
+date: 2027-01-01 08:00:00 -0300
 author: helene
 description: "Casting au Brésil : pourquoi choisir des influenceurs plutôt que des mannequins, comment nous les sélectionnons, et l'erreur que font les marques sur le plateau."
 excerpt: "Les Brésiliens adorent Internet, et ils font confiance aux personnes qu'ils suivent. Ça fait des créateurs brésiliens certains des visages les plus puissants que vous puissiez caster, à condition de ne pas les traiter comme des mannequins."
