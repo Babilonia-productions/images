@@ -5,7 +5,7 @@
   Per-page overrides (all optional, set in front matter):
     seo_title   full <title>, bypassing the patterns below
     description meta description; falls back to summary, then excerpt
-    og_image    share card, e.g. /assets/img/og/coolway.jpg
+    og_image    share card, e.g. /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
     og_image_alt
 {%- endcomment -%}
 
@@ -35,8 +35,12 @@
 {%- assign seo_description = raw_description | strip_html | normalize_whitespace | strip | truncate: 300 -%}
 
 {%- comment -%} Share card. Every page gets one so links never preview bare. {%- endcomment -%}
-{%- assign og_image = page.og_image | default: "/assets/img/og/default.jpg" -%}
-{%- assign og_image_alt = page.og_image_alt | default: seo_description -%}
+{%- assign og_image = page.og_image | default: "/assets/img/og/babilonia-productions-default-magali-pascal-praia-vermelha-rio.jpg" -%}
+{%- if page.og_image -%}
+  {%- assign og_image_alt = page.og_image_alt | default: seo_description -%}
+{%- else -%}
+  {%- assign og_image_alt = page.og_image_alt | default: t.og_default_alt | default: seo_description -%}
+{%- endif -%}
 
 {%- if page.layout == "post" or page.layout == "case-study" -%}
   {%- assign og_type = "article" -%}

@@ -6,8 +6,8 @@ date: 2026-12-21 08:00:00 -0300
 author: helene
 description: "Zwölf Drehorte in Rio de Janeiro jenseits von Ipanema, von wilden Stränden der West Zone und dem Tijuca-Regenwald bis Centro, Lapa und den Favelas – und wofür sie sich eignen."
 excerpt: "Alle fragen zuerst nach Ipanema, verständlich. Aber Rio hat wilde Strände, Regenwald, alte Straßen in der Innenstadt und Favelas mit Aussichten, die die meisten Produktionen nie sehen. Hier sind zwölf, die wir lieben."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Kampagne ALEGRIA von Magali Pascal an der Praia Vermelha unter dem Pão de Açúcar"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Häkel-Look an der Praia Vermelha unterhalb des Pão de Açúcar"
 services: [fashion-production, photo-production, location-scouting]
 ---
 Alle fragen zuerst nach Ipanema, und das ist verständlich, es ist wunderschön. Aber Rio ist viel mehr als ein Strand, und die Drehs, an die man sich erinnert, finden meist an Orten statt, nach denen man gar nicht zu fragen wusste.
@@ -45,7 +45,7 @@ Lapa steht für Nachtleben, Musik und alte Fassaden mit viel Charakter, und lief
 Großstadtgefühl, mit Wasser, Bergen und Alltagsleben in einem Bild. Halten Sie Ausschau nach den kleinen Food-Märkten, perfekt für Lifestyle- und Streetstyle-Content. [Casa Rosa]({{ '/de/work/casa-rosa/' | relative_url }}) hat rund um Flamengo und die nahe Praia Vermelha eine sanftere Seite von Rio gefunden.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/soli-sun.jpg' | relative_url }}" alt="Soli&Sun-Kampagne, die Tasche auf einem Straßenmarkt in Rio">
+  <img src="{{ '/assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg' | relative_url }}" alt="Soli&amp;Sun-Kampagne von Babilônia Productions, Model auf einem Straßenmarkt in Rio">
   <figcaption>Soli&amp;Sun auf einem Straßenmarkt in Rio. Die alltägliche Stadt ist oft das beste Set.</figcaption>
 </figure>
 

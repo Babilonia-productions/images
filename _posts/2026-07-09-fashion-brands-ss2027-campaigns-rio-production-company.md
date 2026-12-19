@@ -1,8 +1,8 @@
 ---
 title: "Why Fashion Brands Are Shooting Their SS2027 Campaigns With a Production Company in Rio de Janeiro"
 excerpt: "If you're already scouting for SS2027, you know the brief: the campaign needs to look incredible, and it also has to make someone stop scrolling, feel something, and actually go buy the thing."
-og_image: /assets/img/og/post-ss2027.jpg
-og_image_alt: "A sportswear campaign shot on a neighbourhood football court in Rio"
+og_image: /assets/img/og/babilonia-productions-blog-ss2027-prostandard-court-rio.jpg
+og_image_alt: "ProStandard NFL × Flamengo campaign by Babilônia Productions, model with an American football on a neighborhood court, crew behind"
 services: [fashion-production]
 ---
 If you're already scouting for SS2027, you already know the brief: the campaign needs to look incredible, and it also has to make someone stop scrolling, feel something, and actually go buy the thing.
@@ -12,7 +12,7 @@ That's a strategy problem before it's a beauty problem – and it's exactly why 
 Here's the honest case for Brazil, from a team that produces there every week.
 
 <figure class="post-figure">
-  <img src="/assets/img/soli-sun-01.jpg" alt="Fashion model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
+  <img src="/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg" alt="Soli&amp;Sun campaign by Babilônia Productions, model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
   <figcaption>On location in Rio, where the city's texture is already part of the frame.</figcaption>
 </figure>
 

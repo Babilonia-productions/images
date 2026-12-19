@@ -1,8 +1,8 @@
 ---
 title: "Tourner dans la favela : oui ou non aux campagnes produites dans les communautés du Brésil ?"
 excerpt: "La Porta do Céu de Rocinha n'a longtemps été qu'une laje avec une belle vue. C'est aujourd'hui l'un des décors les plus partagés de Rio — et les marques ne cessent d'y venir. La question qui mérite d'être posée, c'est de savoir qui est embauché, crédité et payé."
-og_image: /assets/img/og/post-favela.jpg
-og_image_alt: "Une campagne de mode tournée de nuit dans une favela de Rio"
+og_image: /assets/img/og/babilonia-productions-blog-favela-dsquared2-babilonia-rio.jpg
+og_image_alt: "Campagne DSQUARED2 par Babilônia Productions, des mannequins dansant de nuit sur un toit de la favela Babilônia"
 lang: fr
 permalink: /fr/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/
 services: [casting, location-scouting, community-projects]
@@ -10,7 +10,7 @@ services: [casting, location-scouting, community-projects]
 La Porta do Céu de Rocinha n'a longtemps été qu'une laje avec une belle vue. C'est aujourd'hui l'un des décors les plus partagés de Rio : les images de drone de ce toit, de l'océan et des Dois Irmãos en arrière-plan ont tellement circulé sur Instagram et TikTok que [The Telegraph et The Guardian ont tous deux publié des articles](https://oglobo.globo.com/rio/noticia/2026/06/10/jornais-britanicos-repercutem-sucesso-turistico-da-rocinha-impulsionado-por-videos-de-drones-nas-redes-sociais.ghtml) sur le boom touristique qu'elles provoquent. Une vue que les gens de l'extérieur ont classée pendant des décennies dans la catégorie « zone à éviter » est désormais une carte postale. Voilà ce qui devient possible quand on pointe une caméra vers une favela plutôt qu'un panneau d'avertissement.
 
 <figure class="post-figure">
-  <img src="/assets/img/COOLWAY-76.jpg" alt="Trois paires de jambes pendant du bord d'une laje dans une favela de Rio, avec le quartier, des palmiers et l'océan qui s'étendent en contrebas">
+  <img src="/assets/img/babilonia-productions-coolway-favela-laje-rooftop-rio.jpg" alt="Campagne Coolway par Babilônia Productions, trois paires de jambes en baskets pendant du bord d&rsquo;un toit de favela au-dessus de Rio et de l&rsquo;océan">
   <figcaption>Une laje avec vue — sur notre production Coolway, produite depuis l'intérieur de la communauté.</figcaption>
 </figure>
 
@@ -23,7 +23,7 @@ Ce qui s'est passé ensuite avec cette campagne mérite d'être décrit avec pr�
 Lisez-y la liste de ce qui manquait : des gens du quartier des deux côtés de la caméra, un vrai crédit, et de l'argent qui atteint la communauté au lieu de s'arrêter à la facture de l'agence.
 
 <figure class="post-figure">
-  <img src="/assets/img/dsquared2-04.jpg" alt="Des mannequins dansant de nuit sur un toit pendant la campagne DSQUARED2 tournée dans la favela de Babilônia">
+  <img src="/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg" alt="Campagne DSQUARED2 par Babilônia Productions, des mannequins dansant de nuit sur un toit de la favela Babilônia">
   <figcaption>La campagne SS26 de DSQUARED2, tournée de nuit à travers Babilônia — des lieux que la plupart des productions ne trouvent jamais, ouverts grâce à la confiance.</figcaption>
 </figure>
 
@@ -32,7 +32,7 @@ Nous avons construit Babilônia pour combler ce fossé.
 Notre cofondateur, Fabio Ventura, vient de Babilônia, une favela de la Zona Sul de Rio, et il est avant tout un leader communautaire : chaque production commence donc par son travail de gestion des attentes des deux côtés — ce qu'une marque peut raisonnablement demander, et ce que la communauté est prête à donner. Sur nos campagnes [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) et [Nike](https://www.instagram.com/p/DYhkKU1Ef5j/), cette approche a créé plus de 50 emplois locaux (mannequins, équipe technique, fixeurs, chauffeurs, traiteurs), et c'est le socle de notre façon de travailler. Des jeunes du quartier qui se voient crédités autant que castés, c'est une vraie source de fierté, et ça devrait être la norme.
 
 <figure class="post-figure">
-  <img src="/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png" alt="Image de la campagne Nike NOCTA : un mannequin saute au-dessus d'un drapeau brésilien peint sur un terrain de la favela et fait une tête avec un ballon">
+  <img src="/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png" alt="Campagne Nike &times; NOCTA par Babilônia Productions : un mannequin saute au-dessus d&rsquo;un drapeau brésilien peint sur un terrain de la favela Babilônia et fait une tête avec un ballon">
   <figcaption>Nike × NOCTA, casté directement dans la favela et tourné sur les terrains et chez les habitants.</figcaption>
 </figure>
 

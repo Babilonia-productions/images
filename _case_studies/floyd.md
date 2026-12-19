@@ -7,20 +7,21 @@ client: "Floyd"
 year: "2026"
 case_tags: ["Accessories", "Branded Content", "Photography", "Fashion Film"]
 summary: "Floyd's campaigns are all about \"bringing the mojo back\". For this one, we set up a chessboard on Ipanema beach and shot the whole thing on 16mm film."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Floyd campaign, a chess game set up on Ipanema beach and shot on 16mm film"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Floyd SS26 campaign by Babilônia Productions, model in sunglasses and a burgundy track jacket holding up a chess piece on Ipanema beach, Rio de Janeiro"
 gallery:
   - type: video
     src: /assets/video/floyd.mp4
     poster: /assets/img/babilonia-productions-floyd-film-chess-ipanema-beach-rio.jpg
+    alt: "Floyd SS26 campaign film by Babilônia Productions, shot on 16mm around a chess game on Ipanema beach"
     wide: true
   - type: image
-    src: /assets/img/floyd-02.jpg
-    alt: "Floyd campaign, coconut vendor"
+    src: /assets/img/babilonia-productions-floyd-coconut-vendor-ipanema-rio.jpg
+    alt: "Floyd campaign by Babilônia Productions, coconut vendor"
 gallery_bottom:
   - type: image
     src: /assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg
-    alt: "Floyd campaign, chessboard on Ipanema beach"
+    alt: "Floyd SS26 campaign by Babilônia Productions, model in sunglasses and a burgundy track jacket holding up a chess piece on Ipanema beach, Rio de Janeiro"
 credits:
   - role: "Direction"
     name: "Maxime Meucci"

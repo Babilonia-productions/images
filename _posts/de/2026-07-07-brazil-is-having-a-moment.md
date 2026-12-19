@@ -1,8 +1,8 @@
 ---
 title: "Brasilien ist angesagt: So produzieren Sie Ihre nächste Kampagne hier"
 excerpt: "Zwischen Rabannes elektrisierender Sommerkampagne in Rio und Byredos „Alto Astral“ entdecken internationale Marken die farbenfrohe Energie, die üppigen Landschaften und die unerschütterliche Lebensfreude des Landes neu."
-og_image: /assets/img/og/post-brazil-moment.jpg
-og_image_alt: "Eine Modekampagne in Rio, fotografiert an der Praia Vermelha unterhalb des Pão de Açúcar"
+og_image: /assets/img/og/babilonia-productions-blog-brazil-moment-magali-pascal-rio.jpg
+og_image_alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Häkel-Look an der Praia Vermelha unterhalb des Pão de Açúcar"
 lang: de
 permalink: /de/blog/brazil-is-having-a-moment/
 services: [campaign-production, production-services-brazil]

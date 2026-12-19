@@ -7,8 +7,8 @@ client: "DSQUARED2"
 year: "2026"
 case_tags: ["Mode", "Brand content", "Photographie", "Film de campagne"]
 summary: "Une campagne nocturne maillots de bain et sous-vêtements SS26 shootée dans la favela Babilônia à Rio : chaleur, audace et un décor qu’aucun studio ne saurait reproduire."
-og_image: /assets/img/og/dsquared2.jpg
-og_image_alt: "Campagne Dsquared2 SS26 shootée de nuit dans la favela Babilônia à Rio"
+og_image: /assets/img/og/babilonia-productions-dsquared2-babilonia-favela-rio.jpg
+og_image_alt: "Campagne DSQUARED2 par Babilônia Productions, trois mannequins dansant serrés la nuit dans la favela Babilônia à Rio"
 stats:
   - "50+ photos"
   - "3 fashion films"
@@ -17,29 +17,30 @@ gallery:
   - type: video
     src: /assets/video/dsquared2.mp4
     poster: /assets/img/babilonia-productions-dsquared2-babilonia-favela-night-rio.jpg
+    alt: "Film de campagne DSQUARED2 SS26 par Babilônia Productions, tourné de nuit dans la favela Babilônia à Rio : portrait d’une mannequin avec un collier en chaîne dorée"
     wide: true
   - type: image
-    src: /assets/img/dsquared2-02.jpg
-    alt: "Campagne Dsquared2, portrait de groupe"
+    src: /assets/img/babilonia-productions-dsquared2-babilonia-favela-night-party-rio.jpg
+    alt: "Campagne DSQUARED2 par Babilônia Productions, trois mannequins dansant serrés la nuit dans la favela Babilônia à Rio"
 gallery_bottom:
   - type: image
-    src: /assets/img/dsquared2-03.jpg
-    alt: "Campagne Dsquared2, portrait près d’une fenêtre"
+    src: /assets/img/babilonia-productions-dsquared2-babilonia-favela-window-portrait-rio.jpg
+    alt: "Campagne Dsquared2 par Babilônia Productions, portrait près d’une fenêtre"
   - type: image
-    src: /assets/img/dsquared2-04.jpg
-    alt: "Campagne Dsquared2, sur un toit la nuit"
+    src: /assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg
+    alt: "Campagne DSQUARED2 par Babilônia Productions, des mannequins dansant de nuit sur un toit de la favela Babilônia"
   - type: image
-    src: /assets/img/dsquared2-05.jpg
-    alt: "Image de la campagne Dsquared2"
+    src: /assets/img/babilonia-productions-dsquared2-babilonia-favela-surfboard-room-rio.jpg
+    alt: "Campagne DSQUARED2 par Babilônia Productions, mannequin en sous-vêtements blancs dans une chambre avec une planche de surf, favela Babilônia à Rio"
   - type: image
-    src: /assets/img/dsquared2-06.jpg
-    alt: "Campagne Dsquared2, groupe près de la fenêtre"
+    src: /assets/img/babilonia-productions-dsquared2-babilonia-favela-group-window-rio.jpg
+    alt: "Campagne Dsquared2 par Babilônia Productions, groupe près de la fenêtre"
   - type: image
-    src: /assets/img/dsquared2-07.jpg
-    alt: "Image de la campagne Dsquared2"
+    src: /assets/img/babilonia-productions-dsquared2-babilonia-favela-black-white-trio-rio.jpg
+    alt: "Campagne DSQUARED2 par Babilônia Productions, trois mannequins en sous-vêtements dans des fauteuils d’un salon de la favela Babilônia, en noir et blanc"
   - type: image
-    src: /assets/img/dsquared2-08.jpg
-    alt: "Image de la campagne Dsquared2"
+    src: /assets/img/babilonia-productions-dsquared2-babilonia-favela-dancing-close-up-rio.jpg
+    alt: "Campagne DSQUARED2 par Babilônia Productions, mannequins dansant la nuit dans la favela Babilônia à Rio"
 credits:
   - role: "Réalisation & chef opérateur (film)"
     name: "Famke Van Hagen & Gabriel Novis"

@@ -4,8 +4,8 @@ date: 2026-12-28 08:00:00 -0300
 author: helene
 description: "What to put in a production brief so you get an accurate quote fast: models, days, locations, props, crew, deliverables and the budget you have in mind."
 excerpt: "To get a quote you need about six answers, and one of them is the number you'd rather not say out loud."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Soli&Sun campaign, the bag at a Rio street market"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Soli&Sun campaign by Babilônia Productions, model at a Rio street market"
 services: [campaign-production, photo-production, remote-production]
 ---
 A good quote takes a handful of answers, and one of them is the number most people would rather not say out loud.

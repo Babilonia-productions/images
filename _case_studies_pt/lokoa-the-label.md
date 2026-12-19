@@ -7,58 +7,58 @@ client: "Lokoa The Label"
 year: "2026"
 case_tags: ["Moda", "Moda Praia", "Conteúdo de Marca", "Fotografia", "Campanha"]
 summary: "Uma marca de Bali queria uma campanha que só poderia ter sido feita no Rio: cheia de vibe, colorida e centrada no caimento, fotografada no calçadão, nos quiosques, nas feiras e na areia de Copacabana."
-og_image: /assets/img/og/lokoa-the-label.jpg
-og_image_alt: "Campanha Lokoa The Label, modelo de camisa verde-água numa banca de frutas no Rio"
+og_image: /assets/img/og/babilonia-productions-lokoa-the-label-fruit-stand-copacabana-rio.jpg
+og_image_alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo de camisa verde-água numa banca de frutas"
 gallery:
   - type: image
-    src: /assets/img/lokoa-01.jpg
-    alt: "Campanha Lokoa The Label, modelo de camisa verde-água numa banca de frutas"
+    src: /assets/img/babilonia-productions-lokoa-the-label-fruit-stand-copacabana-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo de camisa verde-água numa banca de frutas"
     wide: true
   - type: image
-    src: /assets/img/lokoa-02.jpg
-    alt: "Campanha Lokoa The Label, modelo em um quiosque de Copacabana"
+    src: /assets/img/babilonia-productions-lokoa-the-label-kiosk-portrait-copacabana-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo em um quiosque de Copacabana"
   - type: image
-    src: /assets/img/lokoa-03.jpg
-    alt: "Campanha Lokoa The Label, o calçadão de ondas de Copacabana sob as palmeiras"
+    src: /assets/img/babilonia-productions-lokoa-the-label-copacabana-promenade-palms-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, o calçadão de ondas de Copacabana sob as palmeiras"
     wide: true
   - type: image
-    src: /assets/img/lokoa-04.jpg
-    alt: "Campanha Lokoa The Label, modelo diante de um quiosque pintado com as ondas de Copacabana"
+    src: /assets/img/babilonia-productions-lokoa-the-label-wave-pattern-kiosk-copacabana-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo diante de um quiosque pintado com as ondas de Copacabana"
 gallery_bottom:
   - type: image
-    src: /assets/img/lokoa-05.jpg
-    alt: "Campanha Lokoa The Label, modelo de amarelo numa porta cheia de engradados"
+    src: /assets/img/babilonia-productions-lokoa-the-label-yellow-look-doorway-copacabana-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo de amarelo numa porta cheia de engradados"
     wide: true
   - type: image
-    src: /assets/img/lokoa-06.jpg
-    alt: "Campanha Lokoa The Label, modelo junto a uma banca de jornal numa esquina de Copacabana"
+    src: /assets/img/babilonia-productions-lokoa-the-label-newsstand-copacabana-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo junto a uma banca de jornal numa esquina de Copacabana"
   - type: image
-    src: /assets/img/lokoa-07.jpg
-    alt: "Campanha Lokoa The Label, modelo de camisa estampada laranja na areia"
+    src: /assets/img/babilonia-productions-lokoa-the-label-orange-print-shirt-copacabana-beach-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo de camisa estampada laranja na areia"
   - type: image
-    src: /assets/img/lokoa-08.jpg
-    alt: "Campanha Lokoa The Label, modelo contra um muro azul ao lado de uma escada"
+    src: /assets/img/babilonia-productions-lokoa-the-label-blue-wall-stairway-copacabana-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo contra um muro azul ao lado de uma escada"
   - type: image
-    src: /assets/img/lokoa-09.jpg
-    alt: "Campanha Lokoa The Label, modelo sentada numa escadaria pintada de verde, amarelo e azul"
+    src: /assets/img/babilonia-productions-lokoa-the-label-painted-steps-copacabana-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo sentada numa escadaria pintada de verde, amarelo e azul"
   - type: image
-    src: /assets/img/lokoa-10.jpg
-    alt: "Campanha Lokoa The Label, modelo de vestido estampado laranja numa barraca de frutas"
+    src: /assets/img/babilonia-productions-lokoa-the-label-orange-dress-fruit-stall-copacabana-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo de vestido estampado laranja numa barraca de frutas"
   - type: image
-    src: /assets/img/lokoa-11.jpg
-    alt: "Campanha Lokoa The Label, conjunto listrado amarelo e verde-água na praia"
+    src: /assets/img/babilonia-productions-lokoa-the-label-striped-two-piece-copacabana-beach-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, conjunto listrado amarelo e verde-água na praia"
   - type: image
-    src: /assets/img/lokoa-12.jpg
-    alt: "Campanha Lokoa The Label, modelo de conjunto estampado creme na areia"
+    src: /assets/img/babilonia-productions-lokoa-the-label-cream-print-set-copacabana-beach-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo de conjunto estampado creme na areia"
   - type: image
-    src: /assets/img/lokoa-13.jpg
-    alt: "Campanha Lokoa The Label, modelo de vestido floral sob um guarda-sol"
+    src: /assets/img/babilonia-productions-lokoa-the-label-floral-dress-beach-umbrella-copacabana-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, modelo de vestido floral sob um guarda-sol"
   - type: image
-    src: /assets/img/lokoa-14.jpg
-    alt: "Campanha Lokoa The Label, vestido floral na praia com os prédios de Copacabana ao fundo"
+    src: /assets/img/babilonia-productions-lokoa-the-label-floral-dress-copacabana-skyline-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, vestido floral na praia com os prédios de Copacabana ao fundo"
   - type: image
-    src: /assets/img/lokoa-15.jpg
-    alt: "Campanha Lokoa The Label, look azul contra o muro de ondas"
+    src: /assets/img/babilonia-productions-lokoa-the-label-wave-pattern-wall-copacabana-rio.jpg
+    alt: "Campanha Lokoa The Label pela Babilônia Productions, look azul contra o muro de ondas"
 credits:
   - role: "Fotografia"
     name: "Ruben Beeris"

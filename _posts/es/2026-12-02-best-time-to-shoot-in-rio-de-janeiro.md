@@ -6,8 +6,8 @@ lang: es
 permalink: /es/blog/best-time-to-shoot-in-rio-de-janeiro/
 description: "Cuándo rodar en Río: la temporada cálida y de días largos de noviembre a junio, las fechas de Año Nuevo y del Carnaval 2027, los meses más tranquilos y cuándo la luz es mejor."
 excerpt: "Río no tiene realmente una mala temporada, pero sí tiene una mejor, y está empezando ahora mismo. Así se reparte el año para un rodaje, con las fechas del Carnaval 2027."
-og_image: /assets/img/og/casa-rosa.jpg
-og_image_alt: "Campaña de Casa Rosa rodada en el lado tranquilo de Río"
+og_image: /assets/img/og/babilonia-productions-casa-rosa-red-wall-rio.jpg
+og_image_alt: "Campaña de Casa Rosa producida por Babilônia Productions, modelo con vestido estampado naranja frente a un muro rojo con grafitis en Río"
 services: [campaign-production, photo-production, location-scouting]
 ---
 La gente nos pregunta cuándo venir como si hubiera una respuesta equivocada. En Río, casi nunca la hay. Pero sí hay una mejor época del año, y está empezando ahora mismo.
@@ -17,7 +17,7 @@ La gente nos pregunta cuándo venir como si hubiera una respuesta equivocada. En
 Más o menos de noviembre a mayo o junio, Río está cálido y soleado, y los días son largos. Es el Río que todo el mundo se imagina: playas llenas, gente en la calle hasta tarde, piel y color por todas partes. Si tu brief dice verano, esta es la época en que de verdad parece verano.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Modelo en traje de baño posando sobre un barco de pesca en una abarrotada playa de Copacabana en Río de Janeiro, con sombrillas y edificios detrás">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg' | relative_url }}" alt="Campaña de Soli&amp;Sun producida por Babilônia Productions, modelo en traje de baño posando sobre un barco de pesca en una abarrotada playa de Copacabana en Río de Janeiro, con sombrillas y edificios detrás">
   <figcaption>Soli&amp;Sun en una abarrotada playa de Copacabana. En temporada, la multitud forma parte de la imagen.</figcaption>
 </figure>
 

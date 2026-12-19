@@ -7,20 +7,21 @@ client: "Floyd"
 year: "2026"
 case_tags: ["Accessoires", "Branded Content", "Fotografie", "Fashion Film"]
 summary: "Bei Floyds Kampagnen dreht sich alles um „Bringing the Mojo Back“. Für diese haben wir ein Schachbrett am Strand von Ipanema aufgebaut und alles auf 16-mm-Film gedreht."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Floyd-Kampagne: ein Schachspiel am Strand von Ipanema, gedreht auf 16-mm-Film"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Floyd-SS26-Kampagne von Babilônia Productions, Model mit Sonnenbrille und weinroter Trainingsjacke hält eine Schachfigur hoch, Strand von Ipanema, Rio de Janeiro"
 gallery:
   - type: video
     src: /assets/video/floyd.mp4
     poster: /assets/img/babilonia-productions-floyd-film-chess-ipanema-beach-rio.jpg
+    alt: "Floyd SS26 Kampagnenfilm von Babilônia Productions, auf 16mm gedreht rund um eine Schachpartie am Strand von Ipanema"
     wide: true
   - type: image
-    src: /assets/img/floyd-02.jpg
-    alt: "Floyd-Kampagne, Kokosnussverkäufer"
+    src: /assets/img/babilonia-productions-floyd-coconut-vendor-ipanema-rio.jpg
+    alt: "Floyd-Kampagne von Babilônia Productions, Kokosnussverkäufer"
 gallery_bottom:
   - type: image
     src: /assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg
-    alt: "Floyd-Kampagne, Schachbrett am Strand von Ipanema"
+    alt: "Floyd-SS26-Kampagne von Babilônia Productions, Model mit Sonnenbrille und weinroter Trainingsjacke hält eine Schachfigur hoch, Strand von Ipanema, Rio de Janeiro"
 credits:
   - role: "Regie"
     name: "Maxime Meucci"

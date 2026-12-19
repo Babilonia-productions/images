@@ -6,8 +6,8 @@ date: 2026-12-23 08:00:00 -0300
 author: helene
 description: "Como fazemos casting de não modelos no Brasil: castings de rua abertos, perfis específicos em pouco tempo, uma família de dez num videoclipe, cachês e termos de imagem."
 excerpt: "Um ator que mora na França queria se reconectar com o Brasil no seu videoclipe, e precisava de uma família brasileira de verdade. Encontramos uma rapidinho. Veja como funciona o casting de pessoas reais aqui."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Key art da campanha Nike NOCTA fotografada no Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Campanha Nike × NOCTA pela Babilônia Productions, modelo de moletom branco NOCTA com tatuagem no pescoço entre amigos no Morro da Babilônia, em preto e branco"
 services: [fashion-production, music-video-production, casting]
 ---
 Há pouco tempo produzimos um videoclipe para um ator que mora na França, mas é brasileiro. O clipe falava sobre se reconectar com as suas origens, então ele precisava de uma família brasileira de verdade na tela. Dez pessoas, de todas as idades, o tipo de família que você encontra de fato por aqui.
@@ -21,7 +21,7 @@ Para uma pegada crua, documental, nada supera. Rostos que não foram treinados p
 Fazemos casting de não modelos o tempo todo: influenciadores, moradores, famílias, pessoas de todas as idades. Pedidos recentes incluem essa família de dez pessoas, uma mulher de 65 anos para outro ensaio, e gestantes e mães com bebês para o projeto social da Narah Baptista. Para [Nike × NOCTA]({{ '/pt/work/nike-nocta/' | relative_url }}), o elenco inteiro saiu direto da favela.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg' | relative_url }}" alt="Campanha ProStandard NFL × Flamengo, dois modelos com a camisa de beisebol preta do CRF e o moletom vermelho da NFL">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg' | relative_url }}" alt="Campanha ProStandard NFL × Flamengo pela Babilônia Productions, dois modelos com a camisa de beisebol preta do CRF e o moletom vermelho da NFL">
   <figcaption>O elenco NFL × Flamengo da ProStandard: rostos do Rio real, diante da câmera sete dias depois da primeira conversa.</figcaption>
 </figure>
 

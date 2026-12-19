@@ -4,8 +4,8 @@ date: 2026-12-23 08:00:00 -0300
 author: helene
 description: "Comment nous castons des non-mannequins au Brésil : castings sauvages, profils précis trouvés vite, une famille de dix pour un clip, rémunération et autorisations."
 excerpt: "Un acteur installé en France voulait renouer avec le Brésil dans son clip, et il lui fallait une vraie famille brésilienne. Nous en avons trouvé une très vite. Voici comment fonctionne le casting de vraies personnes ici."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Visuel principal de la campagne Nike NOCTA tournée à Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Campagne Nike × NOCTA par Babilônia Productions, mannequin en sweat blanc NOCTA avec un tatouage sur la nuque entouré d’amis dans la favela Babilônia, en noir et blanc"
 lang: fr
 permalink: /fr/blog/how-to-cast-real-people-in-brazil/
 services: [fashion-production, music-video-production, casting]
@@ -21,7 +21,7 @@ Pour un rendu brut, documentaire, rien ne vaut ça. Des visages qui n'ont pas ap
 Nous castons des non-mannequins en permanence : influenceurs, habitants, familles, personnes de tous âges. Parmi les demandes récentes : cette famille de dix, une femme de 65 ans pour un autre tournage, et des femmes enceintes et des mères avec leurs tout-petits pour le projet social de Narah Baptista. Pour [Nike × NOCTA]({{ '/fr/work/nike-nocta/' | relative_url }}), tout le casting venait directement de la favela.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo, deux mannequins en maillot de baseball CRF noir et sweat à capuche NFL rouge">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo par Babilônia Productions, deux mannequins en maillot de baseball CRF noir et sweat à capuche NFL rouge">
   <figcaption>Le casting NFL × Flamengo de ProStandard : des visages du vrai Rio, devant la caméra sept jours après la première conversation.</figcaption>
 </figure>
 

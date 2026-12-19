@@ -7,43 +7,46 @@ client: "New Yorker"
 year: "2026"
 case_tags: ["Mode", "Vidéo", "Production service", "Production sur site"]
 summary: "Pour la marque de mode allemande New Yorker, la société de production Mawe Productions nous a confié deux jours dans la favela : dix lieux, une piscine, des bars et des belvédères, un catering et une base centrale, le tout conclu autour de bières dans un bar du quartier."
-og_image: /assets/img/og/new-yorker.jpg
-og_image_alt: "Campagne New Yorker, mannequin en denim contre un mur patiné à Rio"
+og_image: /assets/img/og/babilonia-productions-new-yorker-favela-denim-rio.jpg
+og_image_alt: "Campagne New Yorker par Babilônia Productions, mannequin en denim contre un mur patiné"
 gallery:
   - type: video
     src: /assets/video/new-yorker.mp4
     poster: /assets/img/babilonia-productions-new-yorker-favela-rooftop-rio.jpg
+    alt: "Film de campagne New Yorker par Babilônia Productions : mannequin en maillot de basket rose jonglant avec un ballon sur un toit de favela au-dessus de la mer à Rio"
   - type: video
     src: /assets/video/new-yorker-02.mp4
-    poster: /assets/img/new-yorker-02-video-poster.jpg
+    poster: /assets/img/babilonia-productions-new-yorker-film-favela-photographer-rio.jpg
+    alt: "Film de campagne New Yorker par Babilônia Productions, un photographe accroupi avec son appareil dans une ruelle de favela à Rio"
   - type: video
     src: /assets/video/new-yorker-03.mp4
-    poster: /assets/img/new-yorker-03-video-poster.jpg
+    poster: /assets/img/babilonia-productions-new-yorker-film-favela-rooftop-ball-rio.jpg
+    alt: "Film de campagne New Yorker par Babilônia Productions, une mannequin en robe rose frappant un ballon sur un toit de favela à Rio"
   - type: image
-    src: /assets/img/newyorker-01.jpg
-    alt: "Campagne New Yorker, mannequin en denim contre un mur patiné"
+    src: /assets/img/babilonia-productions-new-yorker-favela-denim-weathered-wall-rio.jpg
+    alt: "Campagne New Yorker par Babilônia Productions, mannequin en denim contre un mur patiné"
 gallery_bottom:
   - type: image
-    src: /assets/img/newyorker-02.jpg
-    alt: "Campagne New Yorker, mannequin en robe à sequins vert menthe allongée sur une moto"
+    src: /assets/img/babilonia-productions-new-yorker-favela-sequin-dress-motorcycle-rio.jpg
+    alt: "Campagne New Yorker par Babilônia Productions, mannequin en robe à sequins vert menthe allongée sur une moto"
   - type: image
-    src: /assets/img/newyorker-03.jpg
-    alt: "Campagne New Yorker, mannequin avec un sac en crochet sur fond de ciel, l’océan en contrebas"
+    src: /assets/img/babilonia-productions-new-yorker-favela-crochet-bag-ocean-rio.jpg
+    alt: "Campagne New Yorker par Babilônia Productions, mannequin avec un sac en crochet sur fond de ciel, l’océan en contrebas"
   - type: image
-    src: /assets/img/newyorker-04.jpg
-    alt: "Campagne New Yorker, deux mannequins en maillots de foot du Brésil et de l’Allemagne sur un terrain de quartier"
+    src: /assets/img/babilonia-productions-new-yorker-favela-brazil-germany-shirts-court-rio.jpg
+    alt: "Campagne New Yorker par Babilônia Productions, deux mannequins en maillots de foot du Brésil et de l’Allemagne sur un terrain de quartier"
   - type: image
-    src: /assets/img/newyorker-05.jpg
-    alt: "Campagne New Yorker, mannequin en bob de l’Allemagne et maillot numéro 10, accroupi près d’un ballon"
+    src: /assets/img/babilonia-productions-new-yorker-favela-germany-bucket-hat-rio.jpg
+    alt: "Campagne New Yorker par Babilônia Productions, mannequin en bob de l’Allemagne et maillot numéro 10, accroupi près d’un ballon"
   - type: image
-    src: /assets/img/newyorker-06.jpg
-    alt: "Campagne New Yorker, mannequin en débardeur rose sur un toit surplombant l’océan et la ville"
+    src: /assets/img/babilonia-productions-new-yorker-favela-rooftop-pink-tank-top-rio.jpg
+    alt: "Campagne New Yorker par Babilônia Productions, mannequin en débardeur rose sur un toit surplombant l’océan et la ville"
   - type: image
-    src: /assets/img/newyorker-07.jpg
-    alt: "Campagne New Yorker, le maillot Not for Everyone vu de dos contre un grillage"
+    src: /assets/img/babilonia-productions-new-yorker-favela-not-for-everyone-shirt-rio.jpg
+    alt: "Campagne New Yorker par Babilônia Productions, le maillot Not for Everyone vu de dos contre un grillage"
   - type: image
-    src: /assets/img/newyorker-08.jpg
-    alt: "Campagne New Yorker, mannequin en ensemble à sequins jaunes avec la colline en arrière-plan à l’heure dorée"
+    src: /assets/img/babilonia-productions-new-yorker-favela-yellow-sequin-golden-hour-rio.jpg
+    alt: "Campagne New Yorker par Babilônia Productions, mannequin en ensemble à sequins jaunes avec la colline en arrière-plan à l’heure dorée"
 credits:
   - role: "Photographie"
     name: "Rafael Moura"

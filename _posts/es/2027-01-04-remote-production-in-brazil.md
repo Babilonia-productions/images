@@ -6,8 +6,8 @@ date: 2027-01-04 08:00:00 -0300
 author: helene
 description: "Cómo funciona la producción remota en Brasil: reuniones, presentaciones para aprobar, cronogramas y shot lists, actualizaciones en vivo desde el set y lecciones de aduana que salvan tus productos."
 excerpt: "Puedes producir una campaña en Río sin que nadie de la marca se suba a un avión. Funciona, siempre que resuelvas bien las aprobaciones y la aduana."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Campaña de Soli&Sun, el bolso en un mercado callejero de Río"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Campaña de Soli&Sun producida por Babilônia Productions, modelo en un mercado callejero de Río"
 services: [remote-production]
 ---
 Puedes producir una campaña en Río sin que nadie de tu equipo se suba a un avión. [Soli&Sun]({{ '/es/work/soli-sun/' | relative_url }}) lo hizo desde Europa. LOX, Hidratei y Cantao nos enviaron sus productos y nos dejaron fotografiarlos aquí. Funciona muy bien, siempre que dos cosas estén bien resueltas: cómo apruebas las cosas y cómo pasan tus productos por la aduana.
@@ -25,7 +25,7 @@ Hacemos los rodajes remotos igual que cualquier otro, solo que con más cosas po
 El día del rodaje, la mayoría de los clientes no lo siguen en vivo, pero se mantienen al tanto. Normalmente trabajamos por WhatsApp, enviamos actualizaciones sobre la marcha, y si quieres una transmisión de video en vivo desde el set, no hay problema. Tú decides cuánto quieres involucrarte.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Modelo de moda en traje de baño posando sobre un barco de pesca en una playa de Copacabana llena de gente en Río de Janeiro, con sombrillas y edificios detrás">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg' | relative_url }}" alt="Campaña de Soli&amp;Sun producida por Babilônia Productions, modelo en traje de baño posando sobre un barco de pesca en una playa de Copacabana llena de gente en Río de Janeiro, con sombrillas y edificios detrás">
   <figcaption>Soli&amp;Sun, dirigida desde Europa y filmada en Río sin que nadie de la marca tomara un vuelo.</figcaption>
 </figure>
 

@@ -7,85 +7,85 @@ client: "MITH"
 year: "2026"
 case_tags: ["Streetwear", "Photographie", "Campagne"]
 summary: "Quatre productions pour MITH, une marque de streetwear brésilienne du Sud, chacune avec son propre brief : une salle d’arcade Street Fighter, les spots locaux de Nation, la couleur de Global Rio avec Comam Frutas, et sa suite, Comam Frutas 2.0."
-og_image: /assets/img/og/mith.jpg
-og_image_alt: "Campagne MITH, le t-shirt AESTHETICS sur une borne d’arcade Street Fighter"
+og_image: /assets/img/og/babilonia-productions-mith-street-fighter-arcade-rio.jpg
+og_image_alt: "Campagne MITH par Babilônia Productions, le t-shirt AESTHETICS posé sur une borne d’arcade Street Fighter"
 gallery:
   - type: image
-    src: /assets/img/mith-01.jpg
-    alt: "Campagne MITH, le t-shirt AESTHETICS posé sur une borne d’arcade Street Fighter"
+    src: /assets/img/babilonia-productions-mith-aesthetics-tee-arcade-cabinet-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, le t-shirt AESTHETICS posé sur une borne d’arcade Street Fighter"
   - type: image
-    src: /assets/img/mith-02.jpg
-    alt: "Campagne MITH, un sweat à capuche graphique devant des écrans d’arcade lumineux"
+    src: /assets/img/babilonia-productions-mith-hoodie-arcade-screens-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, un sweat à capuche graphique devant des écrans d’arcade lumineux"
   - type: image
-    src: /assets/img/mith-03.jpg
-    alt: "Campagne MITH, le dos d’un t-shirt graphique dans une salle de boxe"
+    src: /assets/img/babilonia-productions-mith-boxing-gym-tee-back-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, le dos d’un t-shirt graphique dans une salle de boxe"
   - type: image
-    src: /assets/img/mith-04.jpg
-    alt: "Campagne MITH, un groupe en t-shirts graphiques dans une salle de boxe"
+    src: /assets/img/babilonia-productions-mith-boxing-gym-group-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, un groupe en t-shirts graphiques dans une salle de boxe"
   - type: image
-    src: /assets/img/mith-05.jpg
-    alt: "Campagne MITH, un t-shirt graphique vu de dos à côté du ring"
+    src: /assets/img/babilonia-productions-mith-boxing-ring-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, un t-shirt graphique vu de dos à côté du ring"
   - type: image
-    src: /assets/img/mith-06.jpg
-    alt: "Campagne MITH, un t-shirt graphique vu de dos à côté d’un sac de frappe"
+    src: /assets/img/babilonia-productions-mith-heavy-bag-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, un t-shirt graphique vu de dos à côté d’un sac de frappe"
   - type: image
-    src: /assets/img/mith-07.jpg
-    alt: "Campagne MITH, le t-shirt AESTHETICS devant une fresque murale"
+    src: /assets/img/babilonia-productions-mith-aesthetics-tee-mural-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, le t-shirt AESTHETICS devant une fresque murale"
   - type: image
-    src: /assets/img/mith-08.jpg
-    alt: "Campagne MITH, deux mannequins en t-shirts graphiques contre un mur"
+    src: /assets/img/babilonia-productions-mith-two-models-wall-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, deux mannequins en t-shirts graphiques contre un mur"
   - type: image
-    src: /assets/img/mith-09.jpg
-    alt: "Campagne MITH, le t-shirt MITH Training Club posé à plat"
+    src: /assets/img/babilonia-productions-mith-training-club-tee-flat-lay-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, le t-shirt MITH Training Club posé à plat"
 gallery_bottom:
   - type: image
-    src: /assets/img/mith-10.jpg
-    alt: "Campagne MITH, Nation, mannequin sur la plage sous les palmiers"
+    src: /assets/img/babilonia-productions-mith-nation-beach-palms-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Nation, mannequin sur la plage sous les palmiers"
   - type: image
-    src: /assets/img/mith-11.jpg
-    alt: "Campagne MITH, Nation, mannequin courant devant une vitrine au rideau baissé"
+    src: /assets/img/babilonia-productions-mith-nation-storefront-run-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Nation, mannequin courant devant une vitrine au rideau baissé"
   - type: image
-    src: /assets/img/mith-12.jpg
-    alt: "Campagne MITH, Nation, mannequin en t-shirt Training Club traversant la rue"
+    src: /assets/img/babilonia-productions-mith-nation-training-club-tee-street-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Nation, mannequin en t-shirt Training Club traversant la rue"
   - type: image
-    src: /assets/img/mith-13.jpg
-    alt: "Campagne MITH, Nation, un saut depuis les rochers dans la mer"
+    src: /assets/img/babilonia-productions-mith-nation-rock-jump-sea-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Nation, un saut depuis les rochers dans la mer"
   - type: image
-    src: /assets/img/mith-22.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, une mannequin en crop top bleu et pantalon de survêtement encadrée par une fenêtre sur le toit, au-dessus de la favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-favela-rooftop-window-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, une mannequin en crop top bleu et pantalon de survêtement encadrée par une fenêtre sur le toit, au-dessus de la favela"
   - type: image
-    src: /assets/img/mith-23.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, le maillot noir numéro 10 vu de dos, le Pão de Açúcar de l’autre côté de la baie"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-number-10-jersey-sugarloaf-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, le maillot noir numéro 10 vu de dos, le Pão de Açúcar de l’autre côté de la baie"
   - type: image
-    src: /assets/img/mith-24.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, une mannequin en crop top bleu sur un toit de la favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-favela-rooftop-crop-top-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, une mannequin en crop top bleu sur un toit de la favela"
   - type: image
-    src: /assets/img/mith-25.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, deux mannequins riant sur le rebord d’un toit, le Pão de Açúcar et Botafogo en arrière-plan"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-rooftop-ledge-botafogo-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, deux mannequins riant sur le rebord d’un toit, le Pão de Açúcar et Botafogo en arrière-plan"
   - type: image
-    src: /assets/img/mith-26.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, un groupe dans la nouvelle tenue sous un abri sur un toit, au-dessus de la ville"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-rooftop-group-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, un groupe dans la nouvelle tenue sous un abri sur un toit, au-dessus de la ville"
   - type: image
-    src: /assets/img/mith-27.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, un match de futsal en t-shirts fraise sur un terrain grillagé de la favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-futsal-favela-court-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, un match de futsal en t-shirts fraise sur un terrain grillagé de la favela"
   - type: image
-    src: /assets/img/mith-28.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, une remise en jeu sous la fresque du drapeau brésilien sur le terrain de la favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-brazil-flag-mural-court-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, une remise en jeu sous la fresque du drapeau brésilien sur le terrain de la favela"
   - type: image
-    src: /assets/img/mith-29.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, trois mannequins en tours de cou Comam Frutas contre le grillage du terrain"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-neck-gaiters-court-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, trois mannequins en tours de cou Comam Frutas contre le grillage du terrain"
   - type: image
-    src: /assets/img/mith-30.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, la veste de survêtement à l’écusson CF devant une fresque murale"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-track-jacket-mural-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, la veste de survêtement à l’écusson CF devant une fresque murale"
   - type: image
-    src: /assets/img/mith-31.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, deux mannequins en t-shirts de compression, en contre-plongée sur le terrain"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-compression-tees-court-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, deux mannequins en t-shirts de compression, en contre-plongée sur le terrain"
   - type: image
-    src: /assets/img/mith-32.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, sur la plage d’Ipanema avec le ballon Comam Frutas, les Dois Irmãos en arrière-plan"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-ipanema-dois-irmaos-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, sur la plage d’Ipanema avec le ballon Comam Frutas, les Dois Irmãos en arrière-plan"
   - type: image
-    src: /assets/img/mith-33.jpg
-    alt: "Campagne MITH, Comam Frutas 2.0, le crop top Brasileiras Do It Better sur la plage d’Ipanema"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-crop-top-ipanema-rio.jpg
+    alt: "Campagne MITH par Babilônia Productions, Comam Frutas 2.0, le crop top Brasileiras Do It Better sur la plage d’Ipanema"
 credits:
   - role: "Production"
     name: "Babilônia Productions"

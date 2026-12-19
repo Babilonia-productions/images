@@ -1,8 +1,8 @@
 ---
 title: "Le Brésil a le vent en poupe : comment y tourner votre prochaine campagne"
 excerpt: "Entre la campagne estivale électrique de Rabanne à Rio et « Alto Astral » de Byredo, les marques internationales redécouvrent l'énergie colorée du pays, ses paysages luxuriants et sa joie de vivre inébranlable."
-og_image: /assets/img/og/post-brazil-moment.jpg
-og_image_alt: "Une campagne de mode à Rio photographiée à Praia Vermelha, au pied du Pão de Açúcar"
+og_image: /assets/img/og/babilonia-productions-blog-brazil-moment-magali-pascal-rio.jpg
+og_image_alt: "Campagne ALEGRIA de Magali Pascal par Babilônia Productions, look en crochet à Praia Vermelha, au pied du Pão de Açúcar"
 lang: fr
 permalink: /fr/blog/brazil-is-having-a-moment/
 services: [campaign-production, production-services-brazil]

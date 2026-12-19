@@ -7,67 +7,67 @@ client: "ProStandard"
 year: "2026"
 case_tags: ["Ropa deportiva", "Fashion film", "Branded Content", "Campaña"]
 summary: "Un fashion film para ProStandard protagonizado por los motoboys de Río y sus acrobacias de grau: encontramos a los pilotos, exploramos los trucos y filmamos toda la pieza en un solo día después de cuatro días de preparación."
-og_image: /assets/img/og/prostandard-dar-grau.jpg
-og_image_alt: "ProStandard Dar Grau, cuatro modelos con chaquetas universitarias y camisetas deportivas mientras un piloto levanta la rueda delantera detrás de ellos"
+og_image: /assets/img/og/babilonia-productions-prostandard-dar-grau-wheelie-rio.jpg
+og_image_alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, cuatro modelos con prendas de Yankees, Lakers, Seahawks y Warriors mientras un piloto con chaqueta de los Eagles levanta la rueda delantera"
 stats:
   - "Motoboys dando grau"
   - "4 días de preparación"
   - "1 día de rodaje"
 gallery:
   - type: image
-    src: /assets/img/prostandard-grau-01.jpg
-    alt: "ProStandard Dar Grau, cuatro modelos con prendas de Yankees, Lakers, Seahawks y Warriors mientras un piloto con chaqueta de los Eagles levanta la rueda delantera"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-four-models-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, cuatro modelos con prendas de Yankees, Lakers, Seahawks y Warriors mientras un piloto con chaqueta de los Eagles levanta la rueda delantera"
     wide: true
   - type: image
     src: /assets/img/babilonia-productions-prostandard-dar-grau-motoboy-rio.jpg
-    alt: "ProStandard Dar Grau, un piloto con una chaqueta satinada verde de los Eagles sobre su moto, visto de espaldas"
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, un piloto con una chaqueta satinada verde de los Eagles sobre su moto, visto de espaldas"
   - type: image
-    src: /assets/img/prostandard-grau-03.jpg
-    alt: "ProStandard Dar Grau, dos modelos con camisetas de Boston y Warriors mientras un piloto hace un caballito detrás de ellos, en blanco y negro"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-black-white-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, dos modelos con camisetas de Boston y Warriors mientras un piloto hace un caballito detrás de ellos, en blanco y negro"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-04.jpg
-    alt: "ProStandard Dar Grau, un piloto con chaqueta de los Eagles sobre su moto mirando hacia atrás por encima del hombro, en blanco y negro"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-eagles-jacket-rider-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, un piloto con chaqueta de los Eagles sobre su moto mirando hacia atrás por encima del hombro, en blanco y negro"
 films:
   - youtube_id: xhbjAoaR2OU
     wide: true
     title: "ProStandard: Dar Grau, Stunt Riding in Rio de Janeiro, Brazil"
 gallery_bottom:
   - type: image
-    src: /assets/img/prostandard-grau-05.jpg
-    alt: "ProStandard Dar Grau, dos pilotos haciendo caballitos lado a lado frente a las casas"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-two-riders-wheelies-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, dos pilotos haciendo caballitos lado a lado frente a las casas"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-06.jpg
-    alt: "ProStandard Dar Grau, modelo con una chaqueta satinada negra de los Lakers frente a una moto amarilla"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-lakers-jacket-yellow-motorcycle-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, modelo con una chaqueta satinada negra de los Lakers frente a una moto amarilla"
   - type: image
-    src: /assets/img/prostandard-grau-07.jpg
-    alt: "ProStandard Dar Grau, la chaqueta de los Lakers y el crop top de los Lakers junto a un poste de luz, con una moto al lado"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-lakers-jacket-lamppost-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, la chaqueta de los Lakers y el crop top de los Lakers junto a un poste de luz, con una moto al lado"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-08.jpg
-    alt: "ProStandard Dar Grau, la espalda de la chaqueta de los Lakers, con la modelo a su lado apoyada en su hombro"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-lakers-jacket-back-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, la espalda de la chaqueta de los Lakers, con la modelo a su lado apoyada en su hombro"
   - type: image
-    src: /assets/img/prostandard-grau-09.jpg
-    alt: "ProStandard Dar Grau, un piloto sosteniendo un caballito mientras los vecinos miran desde la acera"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-neighbors-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, un piloto sosteniendo un caballito mientras los vecinos miran desde la acera"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-10.jpg
-    alt: "ProStandard Dar Grau, un piloto con una camiseta de los Bulls apoyado en su moto"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-bulls-tee-rider-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, un piloto con una camiseta de los Bulls apoyado en su moto"
   - type: image
-    src: /assets/img/prostandard-grau-11.jpg
-    alt: "ProStandard Dar Grau, un piloto en pleno caballito detrás de un modelo con una camiseta de los Seahawks, en blanco y negro"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-seahawks-jersey-wheelie-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, un piloto en pleno caballito detrás de un modelo con una camiseta de los Seahawks, en blanco y negro"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-12.jpg
-    alt: "ProStandard Dar Grau, modelo con una chaqueta azul de los 76ers junto a una puerta azul en una pared rosa"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-76ers-jacket-pink-wall-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, modelo con una chaqueta azul de los 76ers junto a una puerta azul en una pared rosa"
   - type: image
-    src: /assets/img/prostandard-grau-13.jpg
-    alt: "ProStandard Dar Grau, dos pilotos sentados para un retrato, en blanco y negro"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-two-riders-portrait-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, dos pilotos sentados para un retrato, en blanco y negro"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-14.jpg
-    alt: "ProStandard Dar Grau, modelo con la chaqueta satinada azul PHILA"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-phila-satin-jacket-rio.jpg
+    alt: "Campaña ProStandard Dar Grau producida por Babilônia Productions, modelo con la chaqueta satinada azul PHILA"
 credits:
   - role: "Producción"
     name: "Babilônia Productions"

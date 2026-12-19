@@ -7,12 +7,12 @@ client: "Corona"
 year: "2026"
 case_tags: ["Getränke", "Fotografie", "Event", "Location-Produktion"]
 summary: "Ein Corona-Shooting am Tag von Shakiras Konzert an der Copacabana, mit zwei Millionen Menschen am Strand: der perfekte Aussichtspunkt gesichert, Klippenspringer vor der Kamera, Drinks bereit und Security vor Ort."
-og_image: /assets/img/og/corona.jpg
-og_image_alt: "Corona-Kampagne, eine Flasche über der Menge am Strand der Copacabana am Konzerttag"
+og_image: /assets/img/og/babilonia-productions-corona-copacabana-rio.jpg
+og_image_alt: "Corona-Kampagne von Babilônia Productions, eine Flasche über der Menge am Strand der Copacabana am Konzerttag"
 gallery:
   - type: image
     src: /assets/img/babilonia-productions-corona-copacabana-rio.jpg
-    alt: "Corona-Kampagne, eine Flasche über der Menge am Strand der Copacabana am Konzerttag"
+    alt: "Corona-Kampagne von Babilônia Productions, eine Flasche über der Menge am Strand der Copacabana am Konzerttag"
 credits:
   - role: "Regie"
     name: "Gabriel Novis"

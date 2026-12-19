@@ -7,8 +7,8 @@ client: "Nike / NOCTA"
 year: "2026"
 case_tags: ["Talent Scouting", "Location-Produktion", "Fashion", "Kampagne"]
 summary: "Wir haben Nikes NOCTA-Cardinal-Summer-Kampagne in Rio mitproduziert, mit einem Cast, den wir direkt in der Favela gefunden haben."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Porträts der Nike-NOCTA-Kampagne, gecastet direkt aus der Favela in Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Nike × NOCTA Kampagne von Babilônia Productions, Model im weißen NOCTA-Hoodie mit Nackentattoo unter Freunden in der Favela Babilônia, in Schwarzweiß"
 stats:
   - "39,5K Likes"
   - "379 Kommentare"
@@ -16,30 +16,30 @@ stats:
 gallery:
   - type: image
     src: /assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png
-    alt: "Key Art der Nike-NOCTA-Kampagne, fotografiert in Rio"
+    alt: "Nike × NOCTA Kampagne von Babilônia Productions, Key Art, fotografiert in der Favela Babilônia in Rio"
     wide: true
   - type: image
-    src: /assets/img/nike-nocta-02.png
-    alt: "Nike-NOCTA-Kampagne, Backstage-Porträt"
+    src: /assets/img/babilonia-productions-nike-nocta-babilonia-favela-neck-tattoo-rio.png
+    alt: "Nike × NOCTA Kampagne von Babilônia Productions, Model im weißen NOCTA-Hoodie mit Nackentattoo unter Freunden in der Favela Babilônia, in Schwarzweiß"
   - type: image
-    src: /assets/img/nike-nocta-03.png
-    alt: "Nike-NOCTA-Kampagne, Lifestyle-Porträt"
+    src: /assets/img/babilonia-productions-nike-nocta-babilonia-favela-green-sofa-rio.png
+    alt: "Nike × NOCTA Kampagne von Babilônia Productions, Model im hellgelben Set auf einem grünen Sofa vor einer roten Wand in der Favela Babilônia"
 gallery_bottom:
   - type: image
-    src: /assets/img/nike-nocta-04.png
-    alt: "Nike-NOCTA-Kampagne, Schwarz-Weiß-Porträt in NOCTA-Kleidung"
+    src: /assets/img/babilonia-productions-nike-nocta-babilonia-favela-black-white-portrait-rio.png
+    alt: "Nike-NOCTA-Kampagne von Babilônia Productions, Schwarz-Weiß-Porträt in NOCTA-Kleidung"
   - type: image
-    src: /assets/img/nike-nocta-05.png
-    alt: "Nike-NOCTA-Kampagne, Nachtporträt mit NOCTA-Cap"
+    src: /assets/img/babilonia-productions-nike-nocta-babilonia-favela-nocta-cap-night-rio.png
+    alt: "Nike-NOCTA-Kampagne von Babilônia Productions, Nachtporträt mit NOCTA-Cap"
   - type: image
-    src: /assets/img/nike-nocta-06.png
-    alt: "Nike-NOCTA-Kampagne, Gruppe auf den Plätzen bei Nacht"
+    src: /assets/img/babilonia-productions-nike-nocta-babilonia-favela-group-night-rio.png
+    alt: "Nike-NOCTA-Kampagne von Babilônia Productions, Gruppe auf den Plätzen bei Nacht"
   - type: image
-    src: /assets/img/nike-nocta-07.png
-    alt: "Nike-NOCTA-Kampagne, Fußball im Regen"
+    src: /assets/img/babilonia-productions-nike-nocta-babilonia-favela-football-rain-rio.png
+    alt: "Nike-NOCTA-Kampagne von Babilônia Productions, Fußball im Regen"
   - type: image
-    src: /assets/img/nike-nocta-08.jpg
-    alt: "Nike-NOCTA-Kampagne, Model in blassgelbem Set auf einem Sofa vor einer roten Wand"
+    src: /assets/img/babilonia-productions-nike-nocta-babilonia-favela-red-wall-sofa-rio.jpg
+    alt: "Nike-NOCTA-Kampagne von Babilônia Productions, Model in blassgelbem Set auf einem Sofa vor einer roten Wand"
 credits:
   - role: "Talent-Scouting-Support & Location-Produktion in Babilônia"
     name: "Babilônia Productions"

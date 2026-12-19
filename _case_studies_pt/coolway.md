@@ -7,41 +7,42 @@ client: "Coolway"
 year: "2026"
 case_tags: ["Calçados", "Branded Content", "Fotografia", "Campanha"]
 summary: "Uma campanha de calçados para a Coolway rodada pelo Rio, do calçadão de Copacabana a uma quadra de futebol de bairro."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Campanha da Coolway: luz da manhã no calçadão de Copacabana"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Campanha Coolway pela Babilônia Productions, modelo de macacão verde e tênis amarelo diante de um muro de tijolos numa favela do Rio"
 gallery:
   - type: image
-    src: /assets/img/COOLWAY-124.jpg
-    alt: "Campanha Coolway, modelo no calçadão de Copacabana"
+    src: /assets/img/babilonia-productions-coolway-copacabana-seawall-rio.jpg
+    alt: "Campanha Coolway pela Babilônia Productions, modelo no calçadão de Copacabana"
     wide: true
   - type: video
     src: /assets/video/coolway-rio.mp4
-    poster: /assets/img/coolway-video-poster.jpg
+    poster: /assets/img/babilonia-productions-coolway-film-sneakers-rio.jpg
+    alt: "Filme da campanha Coolway pela Babilônia Productions, abrindo com o tênis amarelo da Coolway"
   - type: image
-    src: /assets/img/COOLWAY-100.jpg
-    alt: "Campanha Coolway, modelo em uma quadra de futebol do Rio"
+    src: /assets/img/babilonia-productions-coolway-football-court-rio.jpg
+    alt: "Campanha Coolway pela Babilônia Productions, modelo em uma quadra de futebol do Rio"
   - type: image
-    src: /assets/img/COOLWAY-49.jpg
-    alt: "Campanha Coolway, retrato editorial em uma escada"
+    src: /assets/img/babilonia-productions-coolway-black-white-steps-rio.jpg
+    alt: "Campanha Coolway pela Babilônia Productions, retrato editorial em uma escada"
 gallery_bottom:
   - type: image
-    src: /assets/img/COOLWAY-19.jpg
-    alt: "Campanha Coolway, luz da manhã no calçadão"
+    src: /assets/img/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+    alt: "Campanha Coolway pela Babilônia Productions, modelo de macacão verde e tênis amarelo diante de um muro de tijolos numa favela do Rio"
   - type: image
-    src: /assets/img/COOLWAY-32.jpg
-    alt: "Campanha Coolway, street style em Copacabana"
+    src: /assets/img/babilonia-productions-coolway-rooftop-sea-view-rio.jpg
+    alt: "Campanha Coolway pela Babilônia Productions, modelo de jaqueta esportiva listrada e tênis amarelo numa laje sobre o mar no Rio"
   - type: image
-    src: /assets/img/COOLWAY-55.jpg
-    alt: "Campanha Coolway, detalhe do calçado"
+    src: /assets/img/babilonia-productions-coolway-brick-stairway-rio.jpg
+    alt: "Campanha Coolway pela Babilônia Productions, modelo de tênis sentada numa escada de tijolos no Rio"
   - type: image
-    src: /assets/img/COOLWAY-62.jpg
-    alt: "Campanha Coolway, em movimento na quadra"
+    src: /assets/img/babilonia-productions-coolway-rooftop-sneaker-rio.jpg
+    alt: "Campanha Coolway pela Babilônia Productions, modelo segurando um tênis numa laje com o Rio e o mar ao fundo"
   - type: image
-    src: /assets/img/COOLWAY-76.jpg
-    alt: "Campanha Coolway, retrato nas ruas"
+    src: /assets/img/babilonia-productions-coolway-favela-laje-rooftop-rio.jpg
+    alt: "Campanha Coolway pela Babilônia Productions, três pares de pernas de tênis balançando na beira de uma laje de favela sobre o Rio e o mar"
   - type: image
-    src: /assets/img/COOLWAY-89.jpg
-    alt: "Campanha Coolway, look na golden hour"
+    src: /assets/img/babilonia-productions-coolway-court-fence-rio.jpg
+    alt: "Campanha Coolway pela Babilônia Productions, modelo sentado na mureta de uma quadra de futebol no Rio, junto ao alambrado"
 credits:
   - role: "Direção & Direção de Fotografia"
     name: "Maxime Meucci"

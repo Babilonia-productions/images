@@ -4,8 +4,8 @@ date: 2026-11-30 08:00:00 -0300
 author: helene
 description: "Au Brésil, l'image d'une personne est protégée par la Constitution. Ce que doit couvrir une autorisation de droit à l'image : durée, médias, republication et figurants."
 excerpt: "Au Brésil, l'image d'une personne est protégée par la Constitution. Cela change ce que doit dire une autorisation de mannequin, et qui doit la signer."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Visuel clé de la campagne Nike NOCTA tournée à Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Campagne Nike × NOCTA par Babilônia Productions, mannequin en sweat blanc NOCTA avec un tatouage sur la nuque entouré d’amis dans la favela Babilônia, en noir et blanc"
 lang: fr
 permalink: /fr/blog/image-rights-brazil-model-release/
 services: [casting, production-services-brazil]
@@ -38,7 +38,7 @@ Au Brésil, une bonne autorisation est précise. Une formule vague du type « to
 Les conditions d'utilisation font partie de l'accord avec le talent, et la télévision change vraiment la donne. Décidez où la campagne sera diffusée avant le casting, pas après.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png' | relative_url }}" alt="Image de la campagne Nike NOCTA : un mannequin saute au-dessus d'un drapeau brésilien peint sur un terrain de la favela et fait une tête avec un ballon">
+  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png' | relative_url }}" alt="Campagne Nike &times; NOCTA par Babilônia Productions : un mannequin saute au-dessus d&rsquo;un drapeau brésilien peint sur un terrain de la favela Babilônia et fait une tête avec un ballon">
   <figcaption>Nike × NOCTA, casté directement dans la favela, avec une autorisation de droit à l'image pour chaque personne à l'écran.</figcaption>
 </figure>
 

@@ -7,20 +7,21 @@ client: "Floyd"
 year: "2026"
 case_tags: ["Accessoires", "Brand content", "Photographie", "Fashion film"]
 summary: "Les campagnes Floyd n’ont qu’un mot d’ordre : « bringing the mojo back ». Pour celle-ci, nous avons installé un échiquier sur la plage d’Ipanema et tout tourné en pellicule 16 mm."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campagne Floyd, une partie d’échecs installée sur la plage d’Ipanema et tournée en pellicule 16 mm"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campagne Floyd SS26 par Babilônia Productions, mannequin en lunettes de soleil et veste de survêtement bordeaux levant une pièce d’échecs sur la plage d’Ipanema, Rio de Janeiro"
 gallery:
   - type: video
     src: /assets/video/floyd.mp4
     poster: /assets/img/babilonia-productions-floyd-film-chess-ipanema-beach-rio.jpg
+    alt: "Film de campagne Floyd SS26 par Babilônia Productions, tourné en 16 mm autour d’une partie d’échecs sur la plage d’Ipanema"
     wide: true
   - type: image
-    src: /assets/img/floyd-02.jpg
-    alt: "Campagne Floyd, vendeur de noix de coco"
+    src: /assets/img/babilonia-productions-floyd-coconut-vendor-ipanema-rio.jpg
+    alt: "Campagne Floyd par Babilônia Productions, vendeur de noix de coco"
 gallery_bottom:
   - type: image
     src: /assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg
-    alt: "Campagne Floyd, échiquier sur la plage d’Ipanema"
+    alt: "Campagne Floyd SS26 par Babilônia Productions, mannequin en lunettes de soleil et veste de survêtement bordeaux levant une pièce d’échecs sur la plage d’Ipanema, Rio de Janeiro"
 credits:
   - role: "Réalisation"
     name: "Maxime Meucci"

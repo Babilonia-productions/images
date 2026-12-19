@@ -6,8 +6,8 @@ date: 2027-01-04 08:00:00 -0300
 author: helene
 description: "Como funciona a produção remota no Brasil: reuniões, apresentações para aprovação, cronogramas e shot lists, atualizações ao vivo do set e as lições de alfândega."
 excerpt: "Dá para produzir uma campanha no Rio sem ninguém da marca pegar um avião. Funciona, desde que as aprovações e a alfândega estejam bem resolvidas."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Campanha da Soli&Sun, a bolsa numa feira de rua do Rio"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Campanha Soli&Sun pela Babilônia Productions, modelo em uma feira de rua do Rio"
 services: [remote-production]
 ---
 Dá para produzir uma campanha no Rio sem ninguém da sua equipe pegar um avião. A [Soli&Sun]({{ '/pt/work/soli-sun/' | relative_url }}) fez isso da Europa. A LOX, a Hidratei e a Cantao nos enviaram seus produtos e deixaram a gente fotografá-los aqui. Funciona muito bem, desde que duas coisas estejam certas: como você aprova as etapas e como os produtos passam pela alfândega.
@@ -25,7 +25,7 @@ Tocamos filmagens remotas do mesmo jeito que qualquer outra, só que com mais co
 No dia, a maioria dos clientes não assiste ao vivo, mas fica por dentro de tudo. O WhatsApp é o nosso canal de sempre, mandamos atualizações ao longo do dia e, se você quiser uma transmissão de vídeo ao vivo do set, sem problema. Você decide o quanto quer se envolver.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Modelo de moda praia posando num barco de pesca numa praia de Copacabana lotada, no Rio de Janeiro, com guarda-sóis e prédios ao fundo">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg' | relative_url }}" alt="Campanha Soli&amp;Sun pela Babilônia Productions, modelo de moda praia posando num barco de pesca numa praia de Copacabana lotada, no Rio de Janeiro, com guarda-sóis e prédios ao fundo">
   <figcaption>Soli&amp;Sun, dirigida da Europa e filmada no Rio sem ninguém da marca pegar um avião.</figcaption>
 </figure>
 

@@ -6,8 +6,8 @@ date: 2027-01-06 08:00:00 -0300
 author: helene
 description: "Rangos de presupuesto reales para un videoclip filmado en Brasil: el mínimo de R$8.000, de R$10.000 a R$12.000 para un buen día, y por qué uno de varios días con gente y equipo de cine parte de $10.000."
 excerpt: "Puedes hacer un videoclip en Brasil por R$8.000. ¿Deberías? Esto es lo que realmente compras con cada nivel de presupuesto, contado por una productora que los ha hecho por todo Río."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campaña de Floyd, una partida de ajedrez montada en la playa de Ipanema y filmada en 16mm"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campaña de Floyd SS26 producida por Babilônia Productions, modelo con gafas de sol y chaqueta deportiva granate alzando una pieza de ajedrez en la playa de Ipanema, Río de Janeiro"
 services: [video-production, music-video-production]
 ---
 Puedes hacer un videoclip en Brasil por unos R$8.000. La pregunta es qué obtendrás a cambio, y si ese es el video que tu canción merece.
@@ -27,7 +27,7 @@ Lo ideal sería tener más, y de R$10.000 a R$12.000 (unos $1.800 a $2.100) por 
 Aquí todo depende realmente de la visión creativa. Si quieres gente, varios días, una muy buena cámara de cine con lentes y operadores, una iluminación cuidada y locaciones tanto interiores como exteriores, planifica al menos $10.000.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/nike-nocta.jpg' | relative_url }}" alt="Key art de la campaña Nike NOCTA filmada en Río">
+  <img src="{{ '/assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg' | relative_url }}" alt="Campaña Nike &times; NOCTA producida por Babilônia Productions, modelo con sudadera blanca de NOCTA y un tatuaje en el cuello entre amigos en la favela Babilônia, en blanco y negro">
   <figcaption>En Río, la gente y los lugares de la ciudad sostienen buena parte del look, y ahí es donde el presupuesto rinde más.</figcaption>
 </figure>
 

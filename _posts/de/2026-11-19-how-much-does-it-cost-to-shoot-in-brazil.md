@@ -6,8 +6,8 @@ lang: de
 permalink: /de/blog/how-much-does-it-cost-to-shoot-in-brazil/
 description: "Echte Zahlen für einen Kampagnendreh in Brasilien: was ein Drehtag kostet, was eine typische Produktion kostet und warum Rio günstiger als Europa, aber teurer als gedacht ist."
 excerpt: "Brasilien ist günstiger als Europa oder die USA. Und fast immer teurer, als man erwartet. Hier sehen Sie, wohin das Geld fließt und wie Sie mehr daraus machen."
-og_image: /assets/img/og/prostandard-flamengo.jpg
-og_image_alt: "Der komplette Cast von ProStandard NFL × Flamengo an der Strandpromenade von Rio unter Palmen"
+og_image: /assets/img/og/babilonia-productions-prostandard-nfl-flamengo-beachfront-rio.jpg
+og_image_alt: "Kampagne ProStandard NFL × Flamengo von Babilônia Productions, der komplette sechsköpfige Cast an der Strandpromenade unter Palmen"
 services: [campaign-production, production-services-brazil]
 ---
 Die Frage, die wir am häufigsten hören, lautet „Wie viel?“ – und meist kommt sie schon mit einer Zahl im Gepäck, die feststand, bevor irgendjemand in Brasilien gefragt wurde.
@@ -21,7 +21,7 @@ Es gibt kein offizielles Minimum. Wenn Sie aber einen ganzen Tag mit ein paar Mo
 Verglichen mit demselben Dreh in Europa oder den USA ist das günstig, und zwar deutlich. Verglichen mit dem, was man sich unter „einem Dreh in Rio“ vorstellt, oft nicht – und genau in dieser Lücke entstehen die meisten Budgetprobleme.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-03.jpg' | relative_url }}" alt="Model mit einem American Football auf einem Platz in einem Viertel von Rio, hinter ihm arbeitet die ProStandard-Crew">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-american-football-court-rio.jpg' | relative_url }}" alt="Kampagne ProStandard NFL &times; Flamengo von Babilônia Productions, Model mit einem American Football auf einem Platz in einem Viertel von Rio, hinter ihm arbeitet die Crew">
   <figcaption>Am Set der NFL × Flamengo Capsule von ProStandard: sieben Tage vom ersten Gespräch bis zur laufenden Kamera.</figcaption>
 </figure>
 

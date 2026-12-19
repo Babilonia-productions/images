@@ -6,8 +6,8 @@ date: 2026-12-14 08:00:00 -0300
 author: helene
 description: "Qué llevar y qué alquilar para un rodaje en Brasil: empaca las cámaras que definen tu look, alquila luces y grip en Río, y por qué vale la pena traer tus cámaras de 16mm."
 excerpt: "Trae la cámara que te encanta. Alquila el trípode. Esa es casi toda la respuesta, pero los detalles importan, sobre todo si filmas en celuloide."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campaña de Floyd filmada en 16mm en la playa de Ipanema"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campaña de Floyd SS26 producida por Babilônia Productions, modelo con gafas de sol y chaqueta deportiva granate alzando una pieza de ajedrez en la playa de Ipanema, Río de Janeiro"
 services: [production-services-brazil, remote-production]
 ---
 Trae la cámara que te encanta. Alquila el trípode. Esa es casi toda la respuesta a "¿deberíamos llevar nuestro propio equipo a Brasil?", pero los detalles importan, sobre todo si filmas en celuloide.
@@ -27,7 +27,7 @@ Luces, soportes, trípodes, grip y todos los accesorios: aquí tenemos todo para
 Aquí también puedes alquilar muchas cámaras, si prefieres viajar ligero.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/blog.jpg' | relative_url }}" alt="Campaña de Floyd, una partida de ajedrez montada en la playa de Ipanema y filmada en 16mm">
+  <img src="{{ '/assets/img/og/babilonia-productions-blog-floyd-chess-ipanema-rio.jpg' | relative_url }}" alt="Campaña de Floyd SS26 producida por Babilônia Productions, modelo con gafas de sol y chaqueta deportiva granate alzando una pieza de ajedrez en la playa de Ipanema, Río de Janeiro">
   <figcaption>La campaña de Floyd en Ipanema, filmada íntegramente en 16mm.</figcaption>
 </figure>
 

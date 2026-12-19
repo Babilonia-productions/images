@@ -6,8 +6,8 @@ lang: es
 permalink: /es/blog/how-much-does-it-cost-to-shoot-in-brazil/
 description: "Cifras reales para rodar una campaña en Brasil: cuánto cuesta un día de rodaje o una producción típica y por qué Río es más barato que Europa, pero más caro de lo que crees."
 excerpt: "Brasil es más barato que Europa o Estados Unidos. Y también, casi siempre, más caro de lo que la gente espera. Aquí te contamos adónde va el dinero y cómo hacer que rinda más."
-og_image: /assets/img/og/prostandard-flamengo.jpg
-og_image_alt: "Todo el elenco de ProStandard NFL × Flamengo en la costanera de Río, bajo las palmeras"
+og_image: /assets/img/og/babilonia-productions-prostandard-nfl-flamengo-beachfront-rio.jpg
+og_image_alt: "Campaña ProStandard NFL × Flamengo producida por Babilônia Productions, el elenco completo de seis en el paseo marítimo bajo las palmeras"
 services: [campaign-production, production-services-brazil]
 ---
 La pregunta que más nos hacen es "¿cuánto?", y suele llegar con una cifra ya puesta, una que se decidió antes de preguntarle a nadie en Brasil.
@@ -21,7 +21,7 @@ No hay un mínimo formal. Pero si vas a rodar un día completo con algunos model
 Comparado con el mismo rodaje en Europa o Estados Unidos, es barato, y por mucho. Comparado con lo que la gente se imagina cuando piensa en "un rodaje en Río", muchas veces no lo es, y la mayoría de los problemas de presupuesto viven en esa diferencia.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-03.jpg' | relative_url }}" alt="Modelo sosteniendo un balón de fútbol americano en una cancha de barrio en Río, con el equipo de ProStandard trabajando detrás">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-american-football-court-rio.jpg' | relative_url }}" alt="Campaña ProStandard NFL &times; Flamengo producida por Babilônia Productions, modelo sosteniendo un balón de fútbol americano en una cancha de barrio en Río, con el equipo trabajando detrás">
   <figcaption>En el set de la cápsula NFL × Flamengo de ProStandard: siete días desde la primera conversación hasta que empezó a rodar la cámara.</figcaption>
 </figure>
 

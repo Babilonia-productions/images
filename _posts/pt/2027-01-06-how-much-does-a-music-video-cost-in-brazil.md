@@ -6,8 +6,8 @@ date: 2027-01-06 08:00:00 -0300
 author: helene
 description: "Orçamentos reais de videoclipe no Brasil: o mínimo de R$ 8.000, de R$ 10.000 a R$ 12.000 por uma boa diária, e por que vários dias com pessoas e câmera de cinema começam em US$ 10.000."
 excerpt: "Dá para fazer um videoclipe no Brasil com R$ 8.000. Mas vale a pena? Veja o que cada faixa de orçamento compra de verdade, contado por uma produtora que já fez clipes por todo o Rio."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campanha da Floyd, um jogo de xadrez montado na praia de Ipanema e filmado em 16mm"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campanha Floyd SS26 pela Babilônia Productions, modelo de óculos escuros e jaqueta esportiva bordô erguendo uma peça de xadrez na praia de Ipanema, Rio de Janeiro"
 services: [video-production, music-video-production]
 ---
 Dá para fazer um videoclipe no Brasil com cerca de R$ 8.000. A questão é o que você recebe por isso, e se esse é o clipe que a sua música merece.
@@ -27,7 +27,7 @@ O ideal é ter mais, e de R$ 10.000 a R$ 12.000 (cerca de US$ 1.800 a US$ 2.100)
 Aqui tudo depende muito da visão criativa. Se você quer pessoas no clipe, vários dias, uma câmera de cinema muito boa com lentes e operadores, uma luz bonita e locações internas e externas, planeje pelo menos US$ 10.000.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/nike-nocta.jpg' | relative_url }}" alt="Key art da campanha Nike NOCTA fotografada no Rio">
+  <img src="{{ '/assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg' | relative_url }}" alt="Campanha Nike &times; NOCTA pela Babilônia Productions, modelo de moletom branco NOCTA com tatuagem no pescoço entre amigos no Morro da Babilônia, em preto e branco">
   <figcaption>No Rio, as pessoas e os lugares da cidade carregam boa parte do visual, e é aí que o orçamento rende mais.</figcaption>
 </figure>
 

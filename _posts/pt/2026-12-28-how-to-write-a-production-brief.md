@@ -6,8 +6,8 @@ date: 2026-12-28 08:00:00 -0300
 author: helene
 description: "O que colocar num briefing de produção para receber um orçamento preciso e rápido: modelos, diárias, locações, objetos, equipe, entregáveis e o orçamento que você tem em mente."
 excerpt: "Para receber um orçamento, bastam umas seis respostas, e uma delas é o número que você preferia não dizer em voz alta."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Campanha da Soli&Sun, a bolsa numa feira de rua do Rio"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Campanha Soli&Sun pela Babilônia Productions, modelo em uma feira de rua do Rio"
 services: [campaign-production, photo-production, remote-production]
 ---
 Para receber um bom orçamento, basta um punhado de respostas, e uma delas é o número que a maioria das pessoas preferia não dizer em voz alta.

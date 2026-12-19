@@ -7,32 +7,32 @@ client: "Soli & Sun"
 year: "2025"
 case_tags: ["Accessories", "Remote Production", "Photography", "Branded Content"]
 summary: "A full production built around one accessory: the bag. We brought it to the most iconic places in Rio, as travelers would in the city."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Soli&Sun campaign, the bag at a Rio street market"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Soli&Sun campaign by Babilônia Productions, model at a Rio street market"
 gallery:
   - type: image
-    src: /assets/img/soli-sun-01.jpg
-    alt: "Soli&Sun campaign, model on a fishing boat in Copacabana"
+    src: /assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg
+    alt: "Soli&Sun campaign by Babilônia Productions, model on a fishing boat in Copacabana"
     wide: true
   - type: image
     src: /assets/img/babilonia-productions-soli-sun-street-market-rio.jpg
-    alt: "Soli&Sun campaign, model at a Rio street market"
+    alt: "Soli&Sun campaign by Babilônia Productions, model at a Rio street market"
   - type: image
-    src: /assets/img/soli-sun-03.jpg
-    alt: "Soli&Sun campaign, beach chair with the bag and a coconut"
+    src: /assets/img/babilonia-productions-soli-sun-striped-bag-beach-chair-rio.jpg
+    alt: "Soli&Sun campaign by Babilônia Productions, beach chair with the bag and a coconut"
 gallery_bottom:
   - type: image
-    src: /assets/img/soli-sun-04.jpg
-    alt: "Soli&Sun campaign, pink bag on a fishing boat"
+    src: /assets/img/babilonia-productions-soli-sun-pink-bag-fishing-boat-copacabana-rio.jpg
+    alt: "Soli&Sun campaign by Babilônia Productions, pink bag on a fishing boat"
   - type: image
-    src: /assets/img/soli-sun-05.jpg
-    alt: "Soli&Sun campaign, green pouch at the market truck"
+    src: /assets/img/babilonia-productions-soli-sun-green-pouch-market-truck-rio.jpg
+    alt: "Soli&Sun campaign by Babilônia Productions, green pouch at the market truck"
   - type: image
-    src: /assets/img/soli-sun-06.jpg
-    alt: "Soli&Sun campaign, striped tote on the beach"
+    src: /assets/img/babilonia-productions-soli-sun-striped-tote-beach-rio.jpg
+    alt: "Soli&Sun campaign by Babilônia Productions, striped tote on the beach"
   - type: image
-    src: /assets/img/soli-sun-07.jpg
-    alt: "Soli&Sun campaign, green clutch in the street"
+    src: /assets/img/babilonia-productions-soli-sun-green-clutch-street-rio.jpg
+    alt: "Soli&Sun campaign by Babilônia Productions, green clutch in the street"
 credits:
   - role: "Executive Production"
     name: "Seasky Productions"

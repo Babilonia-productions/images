@@ -6,8 +6,8 @@ date: 2026-12-09 08:00:00 -0300
 author: helene
 description: "So funktionieren Drehgenehmigungen in Rio de Janeiro: städtische Genehmigungen für öffentliche Orte, Strände und Parks, Anwohnervereinigungen in Favelas, 7 bis 15 Werktage und typische Kosten."
 excerpt: "Ja. In Rio braucht jeder Dreh an einem öffentlichen Ort eine Genehmigung. Die gute Nachricht: Schwierig ist das selten. Fast immer ist es nur eine Frage von Zeit und Geld."
-og_image: /assets/img/og/prostandard-flamengo.jpg
-og_image_alt: "Der komplette Cast von ProStandard NFL × Flamengo unter Palmen an der Strandpromenade von Rio"
+og_image: /assets/img/og/babilonia-productions-prostandard-nfl-flamengo-beachfront-rio.jpg
+og_image_alt: "Kampagne ProStandard NFL × Flamengo von Babilônia Productions, der komplette sechsköpfige Cast an der Strandpromenade unter Palmen"
 services: [production-services-brazil, location-scouting]
 ---
 Ja. Die Stadt Rio verlangt für jeden Dreh an einem öffentlichen Ort eine Genehmigung. Die bessere Nachricht: Genehmigungen sind hier selten schwer zu bekommen. Nach unserer Erfahrung sind Zeit und Geld die eigentlichen Faktoren.
@@ -19,7 +19,7 @@ Laut der Rio Film Commission, dem Filmbüro der Stadt, braucht ein Dreh an öffe
 Wenn Ihr Dreh also an einem öffentlichen Strand oder auf einer Straße stattfindet, wie die meisten unserer Drehs, planen Sie diesen Zeitraum fest ein.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-01.jpg' | relative_url }}" alt="Kampagne ProStandard NFL × Flamengo, der komplette sechsköpfige Cast unter Palmen an der Strandpromenade">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-full-cast-beachfront-rio.jpg' | relative_url }}" alt="Kampagne ProStandard NFL × Flamengo von Babilônia Productions, der komplette sechsköpfige Cast unter Palmen an der Strandpromenade">
   <figcaption>ProStandard an der Strandpromenade von Rio. Öffentliche Strände und Straßen sind die Orte, an denen die meisten unserer Drehs stattfinden.</figcaption>
 </figure>
 

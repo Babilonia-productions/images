@@ -6,8 +6,8 @@ date: 2027-01-18 08:00:00 -0300
 author: helene
 description: "Como produzir uma filmagem no Carnaval do Rio 2027: datas, escolas de samba e blocos, segurança, autorizações, transporte, preço de hotel e como fugir das multidões."
 excerpt: "O Carnaval é a melhor época do ano no Rio, e a mais movimentada. Veja como filmar sem ficar preso numa multidão, num engarrafamento ou numa conta de hotel que você não previu."
-og_image: /assets/img/og/dsquared2.jpg
-og_image_alt: "Campanha SS26 da Dsquared2 filmada à noite na favela da Babilônia, no Rio"
+og_image: /assets/img/og/babilonia-productions-dsquared2-babilonia-favela-rio.jpg
+og_image_alt: "Campanha DSQUARED2 pela Babilônia Productions, três modelos dançando juntos à noite no Morro da Babilônia, no Rio"
 services: [community-projects, production-services-brazil, location-scouting]
 ---
 O Carnaval é a melhor época do ano no Rio. É tão vibrante, e tem tanta coisa acontecendo, que dá para filmar uma semana inteira e só arranhar a superfície. É também quando a cidade está mais cheia, e é isso que pega as marcas desprevenidas.
@@ -31,7 +31,7 @@ Você pode ir com os blocos oficiais e ver o que acontece, ou pode montar algo. 
 De um jeito ou de outro, planeje. Até o "vamos só num bloco filmar" precisa de um plano de onde, quando e como chegar e sair de lá.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Modelos dançando numa laje à noite durante a campanha da DSQUARED2 filmada na favela da Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg' | relative_url }}" alt="Campanha DSQUARED2 pela Babilônia Productions, modelos dançando numa laje à noite no Morro da Babilônia">
   <figcaption>DSQUARED2 depois que escurece, na Babilônia. A energia do Rio à noite é o que o Carnaval leva ao máximo.</figcaption>
 </figure>
 

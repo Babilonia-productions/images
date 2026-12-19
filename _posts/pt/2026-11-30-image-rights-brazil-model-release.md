@@ -4,8 +4,8 @@ date: 2026-11-30 08:00:00 -0300
 author: helene
 description: "O Brasil protege a imagem das pessoas na Constituição. O que um termo de uso de imagem precisa cobrir numa filmagem: prazo, mídias, repost e quem aparece ao fundo."
 excerpt: "No Brasil, a imagem de uma pessoa é protegida pela Constituição. Isso muda o que um termo de uso de imagem precisa dizer, e quem precisa assiná-lo."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Key visual da campanha Nike NOCTA fotografada no Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Campanha Nike × NOCTA pela Babilônia Productions, modelo de moletom branco NOCTA com tatuagem no pescoço entre amigos no Morro da Babilônia, em preto e branco"
 lang: pt
 permalink: /pt/blog/image-rights-brazil-model-release/
 services: [casting, production-services-brazil]
@@ -38,7 +38,7 @@ Quando o prazo de uso termina, dá para renegociar. Uma renovação costuma sair
 Os termos de uso fazem parte do acordo com o talento, e a TV realmente faz diferença. Decida onde a campanha vai rodar antes do casting, não depois.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png' | relative_url }}" alt="Imagem da campanha Nike NOCTA de um modelo saltando sobre uma bandeira do Brasil pintada numa quadra de favela, cabeceando uma bola">
+  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png' | relative_url }}" alt="Campanha Nike &times; NOCTA pela Babilônia Productions, um modelo saltando sobre uma bandeira do Brasil pintada numa quadra do Morro da Babilônia, cabeceando uma bola">
   <figcaption>Nike × NOCTA, com casting direto da favela. Quem não é modelo também precisa de um termo bem feito.</figcaption>
 </figure>
 

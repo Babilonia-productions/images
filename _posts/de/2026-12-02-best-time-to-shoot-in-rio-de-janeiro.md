@@ -6,8 +6,8 @@ lang: de
 permalink: /de/blog/best-time-to-shoot-in-rio-de-janeiro/
 description: "Wann in Rio drehen: die warme Saison mit langen Tagen von November bis Juni, Silvester und Karneval 2027, die ruhigeren Monate und wann das Licht am besten ist."
 excerpt: "Rio hat eigentlich keine schlechte Saison, aber eine beste – und die beginnt genau jetzt. So teilt sich das Jahr für einen Dreh auf, inklusive der Termine für den Karneval 2027."
-og_image: /assets/img/og/casa-rosa.jpg
-og_image_alt: "Casa-Rosa-Kampagne, gedreht auf der ruhigen Seite Rios"
+og_image: /assets/img/og/babilonia-productions-casa-rosa-red-wall-rio.jpg
+og_image_alt: "Casa-Rosa-Kampagne von Babilônia Productions, Model im orange gemusterten Kleid vor einer roten Graffitiwand in Rio"
 services: [campaign-production, photo-production, location-scouting]
 ---
 Man fragt uns, wann man kommen soll, als gäbe es eine falsche Antwort. In Rio gibt es die meistens nicht. Aber es gibt eine beste Zeit im Jahr – und die beginnt genau jetzt.
@@ -17,7 +17,7 @@ Man fragt uns, wann man kommen soll, als gäbe es eine falsche Antwort. In Rio g
 Ungefähr von November bis Mai oder Juni ist Rio warm und sonnig, und die Tage sind lang. Es ist das Rio, das sich alle vorstellen: volle Strände, Menschen bis spät in die Nacht unterwegs, überall Haut und Farbe. Wenn in Ihrem Briefing Sommer steht, dann sieht es jetzt auch wirklich nach Sommer aus.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Model in Bademode posiert auf einem Fischerboot am vollen Strand der Copacabana in Rio de Janeiro, hinter ihr Sonnenschirme und Skyline">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg' | relative_url }}" alt="Soli&amp;Sun Kampagne von Babilônia Productions, Model in Bademode posiert auf einem Fischerboot am vollen Strand der Copacabana in Rio de Janeiro, hinter ihr Sonnenschirme und Skyline">
   <figcaption>Soli&amp;Sun am vollen Strand der Copacabana. In der Saison ist die Menge Teil des Bildes.</figcaption>
 </figure>
 

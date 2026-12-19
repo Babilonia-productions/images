@@ -6,8 +6,8 @@ lang: de
 permalink: /de/blog/fixer-production-service-or-production-company-brazil/
 description: "Drei Wege, mit einem lokalen Partner in Brasilien zu arbeiten, was jeder abdeckt und wann ein Fixer reicht. Plus die ANCINE-Regel für jeden ausländischen Filmdreh."
 excerpt: "Diese Woche helfen wir einem Fotografen für ein kleines Fixer-Honorar beim Shooting auf der Pferderennbahn. In anderen Wochen leiten wir eine komplette Kampagnencrew. Dieselbe Firma, ganz unterschiedliche Jobs. So finden Sie heraus, was Sie brauchen."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Soli&Sun-Kampagne, gedreht an den ikonischsten Orten Rios"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Soli&Sun-Kampagne von Babilônia Productions, Model auf einem Straßenmarkt in Rio"
 services: [production-services-brazil]
 ---
 Diese Woche helfen wir einem Fotografen beim Shooting auf der Pferderennbahn. Ein kleiner Fixer-Job: ein bisschen Zugang, ein bisschen lokales Wissen und jemand, der weiß, wo man sich hinstellen muss. In anderen Wochen leiten wir eine Kampagne mit mehr als 20 Leuten am Set, inklusive Casting, Locations, Genehmigungen und allem Drum und Dran.
@@ -37,7 +37,7 @@ Das ist für Agenturen und Marken, die mit eigenem Regisseur oder eigenem Kreati
 Die meisten unserer Production-Service-Kunden kommen aus Europa und den USA. Gemeinsam mit Mawe Productions haben wir das bei der [SS26-Kampagne von DSQUARED2]({{ '/de/work/dsquared2/' | relative_url }}) gemacht, nachts gedreht in der Favela Babilônia, und mit Executive Producer Eden.br bei [Nike × NOCTA]({{ '/de/work/nike-nocta/' | relative_url }}), wo wir Talent Scouting und Location-Produktion übernommen haben.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Models tanzen nachts auf einer Dachterrasse während der DSQUARED2-Kampagne, gedreht in der Favela Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg' | relative_url }}" alt="DSQUARED2-Kampagne von Babilônia Productions, Models tanzen nachts auf einer Dachterrasse in der Favela Babilônia">
   <figcaption>DSQUARED2 SS26: ihr Kreativteam, unser Terrain. Dachterrassen in Babilônia, die die meisten Produktionen nie finden würden.</figcaption>
 </figure>
 

@@ -7,27 +7,27 @@ client: "ProStandard"
 year: "2026"
 case_tags: ["Sportswear", "Conteúdo de Marca", "Fotografia", "Campanha"]
 summary: "Uma coleção NFL × Flamengo para a ProStandard, construída em torno da pergunta que todo carioca já estava fazendo — futebol americano ou futebol — e gravada no Rio de verdade sete dias depois da primeira conversa."
-og_image: /assets/img/og/prostandard-flamengo.jpg
-og_image_alt: "O elenco completo da campanha ProStandard NFL × Flamengo na orla do Rio, sob as palmeiras"
+og_image: /assets/img/og/babilonia-productions-prostandard-nfl-flamengo-beachfront-rio.jpg
+og_image_alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, o elenco completo de seis modelos na orla sob os coqueiros"
 stats:
   - "Qual Jogo? Os Dois"
   - "6 Rostos · Rio de Verdade"
   - "7 Dias, da Ideia à Produção"
 gallery:
   - type: image
-    src: /assets/img/prostandard-01.jpg
-    alt: "Campanha NFL × Flamengo da ProStandard, o elenco completo de seis modelos na orla sob os coqueiros"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-full-cast-beachfront-rio.jpg
+    alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, o elenco completo de seis modelos na orla sob os coqueiros"
     wide: true
   - type: image
     src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg
-    alt: "Campanha NFL × Flamengo da ProStandard, dois modelos com a camisa de baseball preta do CRF e o moletom vermelho da NFL"
+    alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, dois modelos com a camisa de baseball preta do CRF e o moletom vermelho da NFL"
   - type: image
-    src: /assets/img/prostandard-03.jpg
-    alt: "Campanha NFL × Flamengo da ProStandard, modelo com uma bola de futebol americano em uma quadra de comunidade, equipe ao fundo"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-american-football-court-rio.jpg
+    alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, modelo com uma bola de futebol americano em uma quadra de comunidade, equipe ao fundo"
     wide: true
   - type: image
-    src: /assets/img/prostandard-04.jpg
-    alt: "Campanha NFL × Flamengo da ProStandard, dois modelos no alambrado da quadra com as camisas vermelha do CRF e preta do time"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-court-fence-rio.jpg
+    alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, dois modelos no alambrado da quadra com as camisas vermelha do CRF e preta do time"
 films:
   - youtube_id: Pbv7KlYsyIA
     wide: true
@@ -38,21 +38,21 @@ films:
     title: "ProStandard NFL × Flamengo — filme da campanha"
 gallery_bottom:
   - type: image
-    src: /assets/img/prostandard-05.jpg
-    alt: "Campanha NFL × Flamengo da ProStandard, quatro modelos diante de um muro de tijolos com o morro ao fundo"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-brick-wall-hillside-rio.jpg
+    alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, quatro modelos diante de um muro de tijolos com o morro ao fundo"
     wide: true
   - type: image
-    src: /assets/img/prostandard-06.jpg
-    alt: "Campanha NFL × Flamengo da ProStandard, a camisa vermelha do CRF com o escudo da NFL em close"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-crf-jersey-detail-rio.jpg
+    alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, a camisa vermelha do CRF com o escudo da NFL em close"
   - type: image
-    src: /assets/img/prostandard-07.jpg
-    alt: "Campanha NFL × Flamengo da ProStandard, retrato de óculos escuros e moletom preto do Flamengo à beira-mar"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-black-hoodie-sea-rio.jpg
+    alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, retrato de óculos escuros e moletom preto do Flamengo à beira-mar"
   - type: image
-    src: /assets/img/prostandard-08.jpg
-    alt: "Campanha NFL × Flamengo da ProStandard, modelo com a camisa de baseball vermelha na balaustrada à beira-mar"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-red-jersey-balustrade-rio.jpg
+    alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, modelo com a camisa de baseball vermelha na balaustrada à beira-mar"
   - type: image
-    src: /assets/img/prostandard-09.jpg
-    alt: "Campanha NFL × Flamengo da ProStandard, a camisa NFL × Flamengo nas pedras na beira da água"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-match-jersey-rocks-rio.jpg
+    alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, a camisa NFL × Flamengo nas pedras na beira da água"
 credits:
   - role: "Produção"
     name: "Babilônia Productions"

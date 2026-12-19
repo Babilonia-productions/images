@@ -7,58 +7,58 @@ client: "Lokoa The Label"
 year: "2026"
 case_tags: ["Fashion", "Beachwear", "Branded Content", "Photography", "Campaign"]
 summary: "A Bali-based label wanted a campaign that could only have been made in Rio: vibey, colourful and built around the fit, shot across Copacabana's promenade, kiosks, street markets and sand."
-og_image: /assets/img/og/lokoa-the-label.jpg
-og_image_alt: "Lokoa The Label campaign, model in a teal shirt at a Rio fruit stand"
+og_image: /assets/img/og/babilonia-productions-lokoa-the-label-fruit-stand-copacabana-rio.jpg
+og_image_alt: "Lokoa The Label campaign by Babilônia Productions, model in a teal shirt at a street fruit stand"
 gallery:
   - type: image
-    src: /assets/img/lokoa-01.jpg
-    alt: "Lokoa The Label campaign, model in a teal shirt at a street fruit stand"
+    src: /assets/img/babilonia-productions-lokoa-the-label-fruit-stand-copacabana-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, model in a teal shirt at a street fruit stand"
     wide: true
   - type: image
-    src: /assets/img/lokoa-02.jpg
-    alt: "Lokoa The Label campaign, model at a Copacabana kiosk"
+    src: /assets/img/babilonia-productions-lokoa-the-label-kiosk-portrait-copacabana-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, model at a Copacabana kiosk"
   - type: image
-    src: /assets/img/lokoa-03.jpg
-    alt: "Lokoa The Label campaign, the wave-patterned Copacabana promenade under the palms"
+    src: /assets/img/babilonia-productions-lokoa-the-label-copacabana-promenade-palms-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, the wave-patterned Copacabana promenade under the palms"
     wide: true
   - type: image
-    src: /assets/img/lokoa-04.jpg
-    alt: "Lokoa The Label campaign, model in front of a kiosk painted in the Copacabana wave pattern"
+    src: /assets/img/babilonia-productions-lokoa-the-label-wave-pattern-kiosk-copacabana-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, model in front of a kiosk painted in the Copacabana wave pattern"
 gallery_bottom:
   - type: image
-    src: /assets/img/lokoa-05.jpg
-    alt: "Lokoa The Label campaign, model in a yellow look in a doorway stacked with crates"
+    src: /assets/img/babilonia-productions-lokoa-the-label-yellow-look-doorway-copacabana-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, model in a yellow look in a doorway stacked with crates"
     wide: true
   - type: image
-    src: /assets/img/lokoa-06.jpg
-    alt: "Lokoa The Label campaign, model by a newsstand on a Copacabana corner"
+    src: /assets/img/babilonia-productions-lokoa-the-label-newsstand-copacabana-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, model by a newsstand on a Copacabana corner"
   - type: image
-    src: /assets/img/lokoa-07.jpg
-    alt: "Lokoa The Label campaign, model in an orange print shirt on the sand"
+    src: /assets/img/babilonia-productions-lokoa-the-label-orange-print-shirt-copacabana-beach-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, model in an orange print shirt on the sand"
   - type: image
-    src: /assets/img/lokoa-08.jpg
-    alt: "Lokoa The Label campaign, model against a blue wall beside a stairway"
+    src: /assets/img/babilonia-productions-lokoa-the-label-blue-wall-stairway-copacabana-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, model against a blue wall beside a stairway"
   - type: image
-    src: /assets/img/lokoa-09.jpg
-    alt: "Lokoa The Label campaign, model sitting on steps painted green, yellow and blue"
+    src: /assets/img/babilonia-productions-lokoa-the-label-painted-steps-copacabana-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, model sitting on steps painted green, yellow and blue"
   - type: image
-    src: /assets/img/lokoa-10.jpg
-    alt: "Lokoa The Label campaign, model in an orange print dress at a fruit stall"
+    src: /assets/img/babilonia-productions-lokoa-the-label-orange-dress-fruit-stall-copacabana-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, model in an orange print dress at a fruit stall"
   - type: image
-    src: /assets/img/lokoa-11.jpg
-    alt: "Lokoa The Label campaign, yellow and teal striped two-piece on the beach"
+    src: /assets/img/babilonia-productions-lokoa-the-label-striped-two-piece-copacabana-beach-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, yellow and teal striped two-piece on the beach"
   - type: image
-    src: /assets/img/lokoa-12.jpg
-    alt: "Lokoa The Label campaign, model in a cream print set on the sand"
+    src: /assets/img/babilonia-productions-lokoa-the-label-cream-print-set-copacabana-beach-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, model in a cream print set on the sand"
   - type: image
-    src: /assets/img/lokoa-13.jpg
-    alt: "Lokoa The Label campaign, model in a floral dress under a beach umbrella"
+    src: /assets/img/babilonia-productions-lokoa-the-label-floral-dress-beach-umbrella-copacabana-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, model in a floral dress under a beach umbrella"
   - type: image
-    src: /assets/img/lokoa-14.jpg
-    alt: "Lokoa The Label campaign, floral dress on the beach with the Copacabana skyline behind"
+    src: /assets/img/babilonia-productions-lokoa-the-label-floral-dress-copacabana-skyline-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, floral dress on the beach with the Copacabana skyline behind"
   - type: image
-    src: /assets/img/lokoa-15.jpg
-    alt: "Lokoa The Label campaign, blue look against the wave-pattern wall"
+    src: /assets/img/babilonia-productions-lokoa-the-label-wave-pattern-wall-copacabana-rio.jpg
+    alt: "Lokoa The Label campaign by Babilônia Productions, blue look against the wave-pattern wall"
 credits:
   - role: "Photography"
     name: "Ruben Beeris"

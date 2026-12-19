@@ -4,8 +4,8 @@ date: 2027-01-11 08:00:00 -0300
 author: helene
 description: "En quoi produire un clip diffère d'une campagne de marque : tout tourne autour de l'artiste et de son message, il faut stylisme et direction artistique, et pas d'ingénieur du son."
 excerpt: "Une campagne parle de la marque. Un clip parle de l'artiste : qui il est et ce qu'il veut dire. Ça change la façon de le produire."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Visuel principal de la campagne Nike NOCTA tournée à Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Campagne Nike × NOCTA par Babilônia Productions, mannequin en sweat blanc NOCTA avec un tatouage sur la nuque entouré d’amis dans la favela Babilônia, en noir et blanc"
 lang: fr
 permalink: /fr/blog/making-a-music-video-vs-a-campaign/
 services: [music-video-production]

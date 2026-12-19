@@ -4,8 +4,8 @@ date: 2026-11-30 08:00:00 -0300
 author: helene
 description: "Brazil protects a person's image in its Constitution. What a talent release has to cover for a shoot in Brazil: usage period, media, reposting and the people in the background."
 excerpt: "In Brazil, a person's image is protected by the Constitution. That changes what a model release has to say, and who needs to sign one."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Nike NOCTA campaign key art shot in Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Nike × NOCTA campaign by Babilônia Productions, a model in a white NOCTA hoodie with a neck tattoo among friends in the Babilônia favela, in black and white"
 services: [casting, production-services-brazil]
 ---
 In plenty of countries, a model release is a one-page formality someone prints out on the morning of the shoot. In Brazil it's where a campaign can quietly go wrong, because here a person's image is protected by the Constitution itself.
@@ -36,7 +36,7 @@ When the usage period ends, you can renegotiate. A renewal usually runs at 20% t
 Usage terms are part of the deal with the talent, and TV really does make a difference. Decide where the campaign will run before casting, not after.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png' | relative_url }}" alt="Nike NOCTA campaign image of a model jumping over a Brazilian flag painted on a favela court, heading a football">
+  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png' | relative_url }}" alt="Nike &times; NOCTA campaign by Babilônia Productions, a model jumping over a Brazilian flag painted on a court in the Babilônia favela, heading a football">
   <figcaption>Nike × NOCTA, cast straight from the favela, with a release for everyone on camera.</figcaption>
 </figure>
 

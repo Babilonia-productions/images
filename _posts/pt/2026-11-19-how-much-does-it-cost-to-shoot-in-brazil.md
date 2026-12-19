@@ -4,8 +4,8 @@ date: 2026-11-19 07:00:00 -0300
 author: helene
 description: "Números reais para filmar uma campanha no Brasil: quanto custa uma diária, quanto sai uma produção típica e por que o Rio é mais barato que a Europa, mas mais caro do que você imagina."
 excerpt: "O Brasil é mais barato que a Europa ou os EUA. E também, quase sempre, mais caro do que as pessoas esperam. Veja para onde vai o dinheiro e como fazê-lo render mais."
-og_image: /assets/img/og/prostandard-flamengo.jpg
-og_image_alt: "O elenco completo da campanha ProStandard NFL × Flamengo na orla do Rio, sob as palmeiras"
+og_image: /assets/img/og/babilonia-productions-prostandard-nfl-flamengo-beachfront-rio.jpg
+og_image_alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, o elenco completo de seis modelos na orla sob os coqueiros"
 lang: pt
 permalink: /pt/blog/how-much-does-it-cost-to-shoot-in-brazil/
 services: [campaign-production, production-services-brazil]
@@ -21,7 +21,7 @@ Não há mínimo formal. Mas se você vai filmar um dia inteiro com alguns model
 Comparado à mesma filmagem na Europa ou nos EUA, é barato, e muito. Comparado ao que as pessoas imaginam quando pensam em "uma filmagem no Rio", muitas vezes não é, e a maior parte dos problemas de orçamento mora nessa diferença.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-03.jpg' | relative_url }}" alt="Modelo segurando uma bola de futebol americano numa quadra de bairro no Rio, com a equipe da ProStandard trabalhando atrás dele">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-american-football-court-rio.jpg' | relative_url }}" alt="Campanha ProStandard NFL &times; Flamengo pela Babilônia Productions, modelo segurando uma bola de futebol americano numa quadra de bairro no Rio, com a equipe trabalhando atrás dele">
   <figcaption>No set da cápsula NFL × Flamengo da ProStandard: sete dias da primeira conversa até a câmera rodar.</figcaption>
 </figure>
 

@@ -4,8 +4,8 @@ date: 2027-01-11 08:00:00 -0300
 author: helene
 description: "How producing a music video differs from a brand campaign: it's built around the artist and their message, needs styling and art direction, and skips the sound recordist."
 excerpt: "A campaign is about the brand. A music video is about the artist: who they are and what they want to say. That changes how you produce it."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Nike NOCTA campaign key art shot in Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Nike × NOCTA campaign by Babilônia Productions, a model in a white NOCTA hoodie with a neck tattoo among friends in the Babilônia favela, in black and white"
 services: [music-video-production]
 ---
 We produce campaigns and music videos in the same city, often with the same people and gear. They're still very different jobs, and it helps to know why before you start planning one.

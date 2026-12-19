@@ -7,32 +7,34 @@ client: "Ernest Leoty"
 year: "2026"
 case_tags: ["Fashion", "Full Production", "Photography", "Location Shoot"]
 summary: "A location-driven shoot built around Rio's own textures: sun-bleached rock, tree cover, and open sky standing in for a studio."
-og_image: /assets/img/og/ernest-leoty.jpg
-og_image_alt: "Ernest Leoty SS26 campaign on the rocks of a Rio beach"
+og_image: /assets/img/og/babilonia-productions-ernest-leoty-grumari-rio.jpg
+og_image_alt: "Ernest Leoty campaign by Babilônia Productions, model in a white tank dress holding a red Alto Risco flag on the rocks at Grumari beach, Rio"
 gallery:
   - type: video
     src: /assets/video/ernest-leoty.mp4
     poster: /assets/img/babilonia-productions-ernest-leoty-film-grumari-dusk-rio.jpg
+    alt: "Ernest Leoty campaign film by Babilônia Productions, opening on forest and water at dusk at Grumari, Rio de Janeiro"
     wide: true
   - type: video
     src: /assets/video/ernest-leoty-02.mp4
-    poster: /assets/img/ernest-leoty-02-poster.jpg
+    poster: /assets/img/babilonia-productions-ernest-leoty-film-grumari-blue-sky-rio.jpg
+    alt: "Ernest Leoty campaign film by Babilônia Productions, a model with braids raising her arms against the blue sky at Grumari, Rio"
   - type: image
-    src: /assets/img/ernest-leoty-still.jpg
-    alt: "Ernest Leoty campaign, model in silver pants on the beach"
+    src: /assets/img/babilonia-productions-ernest-leoty-grumari-silver-trousers-rocks-rio.jpg
+    alt: "Ernest Leoty campaign by Babilônia Productions, model in silver pants on the beach"
 gallery_bottom:
   - type: image
-    src: /assets/img/ERNEST%20LEOTY-12.jpg
-    alt: "Ernest Leoty campaign at Grumari beach"
+    src: /assets/img/babilonia-productions-ernest-leoty-grumari-silver-look-rio.jpg
+    alt: "Ernest Leoty campaign by Babilônia Productions, model in a silver top and trousers on the rocks at Grumari beach, Rio"
   - type: image
-    src: /assets/img/ERNEST%20LEOTY-45.jpg
-    alt: "Ernest Leoty campaign, portrait against the rocks"
+    src: /assets/img/babilonia-productions-ernest-leoty-grumari-burgundy-dress-rio.jpg
+    alt: "Ernest Leoty campaign by Babilônia Productions, a ruched burgundy dress against the sky at Grumari beach, Rio"
   - type: image
-    src: /assets/img/ERNEST%20LEOTY-65.jpg
-    alt: "Ernest Leoty campaign, movement on the coastline"
+    src: /assets/img/babilonia-productions-ernest-leoty-grumari-red-dress-forest-rio.jpg
+    alt: "Ernest Leoty campaign by Babilônia Productions, model in a red dress standing on a plastic chair in the forest at Grumari, Rio"
   - type: image
-    src: /assets/img/ERNEST%20LEOTY-98.jpg
-    alt: "Ernest Leoty campaign, golden-hour look at Grumari"
+    src: /assets/img/babilonia-productions-ernest-leoty-grumari-alto-risco-flag-rio.jpg
+    alt: "Ernest Leoty campaign by Babilônia Productions, model in a white tank dress holding a red Alto Risco flag on the rocks at Grumari beach, Rio"
 credits:
   - role: "Direction & Director of Photography"
     name: "Maxime Meucci"

@@ -4,8 +4,8 @@ date: 2027-01-18 08:00:00 -0300
 author: helene
 description: "Comment produire un tournage pendant le Carnaval de Rio 2027 : dates clés, écoles de samba et blocos, sécurité, autorisations, transports, prix des hôtels et gestion des foules."
 excerpt: "Le Carnaval, c'est le meilleur moment de l'année à Rio, et le plus chargé. Voici comment le filmer sans rester coincé dans une foule, un embouteillage ou une note d'hôtel que vous n'aviez pas prévue."
-og_image: /assets/img/og/dsquared2.jpg
-og_image_alt: "Campagne Dsquared2 SS26 tournée de nuit dans la favela de Babilônia à Rio"
+og_image: /assets/img/og/babilonia-productions-dsquared2-babilonia-favela-rio.jpg
+og_image_alt: "Campagne DSQUARED2 par Babilônia Productions, trois mannequins dansant serrés la nuit dans la favela Babilônia à Rio"
 lang: fr
 permalink: /fr/blog/shooting-during-carnival-in-rio/
 services: [community-projects, production-services-brazil, location-scouting]
@@ -31,7 +31,7 @@ Vous pouvez suivre les blocos officiels et voir ce qui se passe, ou vous pouvez 
 Dans les deux cas, planifiez. Même « on va juste filmer un bloco » demande de savoir où, quand, et comment y aller et en repartir.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Mannequins dansant de nuit sur un toit pendant la campagne DSQUARED2 tournée dans la favela de Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg' | relative_url }}" alt="Campagne DSQUARED2 par Babilônia Productions, des mannequins dansant de nuit sur un toit de la favela Babilônia">
   <figcaption>DSQUARED2 à la nuit tombée à Babilônia. L'énergie nocturne de Rio, c'est précisément ce que le Carnaval pousse à fond.</figcaption>
 </figure>
 

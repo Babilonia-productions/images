@@ -4,8 +4,8 @@ date: 2026-12-16 08:00:00 -0300
 author: helene
 description: "Les règles drone au Brésil après les changements de 2026 : RBAC 100 de l'ANAC, enregistrement SISANT, autorisation de vol DECEA, certification ANATEL, assurance et zones interdites."
 excerpt: "Le Brésil a changé ses règles sur les drones en 2026. Vous pouvez toujours apporter le vôtre, mais il faut l'accord de trois organismes et une autorisation pour chaque vol."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Campagne ALEGRIA de Magali Pascal tournée à Rio"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Campagne ALEGRIA de Magali Pascal par Babilônia Productions, look en crochet à Praia Vermelha, au pied du Pão de Açúcar"
 lang: fr
 permalink: /fr/blog/flying-a-drone-in-brazil/
 services: [video-production, location-scouting]

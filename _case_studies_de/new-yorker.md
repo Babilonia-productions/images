@@ -7,43 +7,46 @@ client: "New Yorker"
 year: "2026"
 case_tags: ["Fashion", "Video", "Production Service", "Location-Produktion"]
 summary: "Für die deutsche Modemarke New Yorker brachte uns die Produktionsfirma Mawe Productions zwei Tage in der Favela: zehn Locations, ein Pool, Bars und Aussichtspunkte, Catering und eine zentrale Basis, mit Bier in einer Bar vor Ort als Abschluss."
-og_image: /assets/img/og/new-yorker.jpg
-og_image_alt: "New-Yorker-Kampagne, Model in Denim vor einer verwitterten Wand in Rio"
+og_image: /assets/img/og/babilonia-productions-new-yorker-favela-denim-rio.jpg
+og_image_alt: "New-Yorker-Kampagne von Babilônia Productions, Model in Denim vor einer verwitterten Wand"
 gallery:
   - type: video
     src: /assets/video/new-yorker.mp4
     poster: /assets/img/babilonia-productions-new-yorker-favela-rooftop-rio.jpg
+    alt: "New Yorker Kampagnenfilm von Babilônia Productions: Model im rosa Basketballtrikot jongliert einen Ball auf einem Favela-Dach über dem Meer in Rio"
   - type: video
     src: /assets/video/new-yorker-02.mp4
-    poster: /assets/img/new-yorker-02-video-poster.jpg
+    poster: /assets/img/babilonia-productions-new-yorker-film-favela-photographer-rio.jpg
+    alt: "New Yorker Kampagnenfilm von Babilônia Productions, ein Fotograf hockt mit seiner Kamera in einer Favela-Gasse in Rio"
   - type: video
     src: /assets/video/new-yorker-03.mp4
-    poster: /assets/img/new-yorker-03-video-poster.jpg
+    poster: /assets/img/babilonia-productions-new-yorker-film-favela-rooftop-ball-rio.jpg
+    alt: "New Yorker Kampagnenfilm von Babilônia Productions, ein Model im rosa Kleid kickt einen Ball auf einem Favela-Dach in Rio"
   - type: image
-    src: /assets/img/newyorker-01.jpg
-    alt: "New-Yorker-Kampagne, Model in Denim vor einer verwitterten Wand"
+    src: /assets/img/babilonia-productions-new-yorker-favela-denim-weathered-wall-rio.jpg
+    alt: "New-Yorker-Kampagne von Babilônia Productions, Model in Denim vor einer verwitterten Wand"
 gallery_bottom:
   - type: image
-    src: /assets/img/newyorker-02.jpg
-    alt: "New-Yorker-Kampagne, Model in mintgrünem Paillettenkleid auf einem Motorrad liegend"
+    src: /assets/img/babilonia-productions-new-yorker-favela-sequin-dress-motorcycle-rio.jpg
+    alt: "New-Yorker-Kampagne von Babilônia Productions, Model in mintgrünem Paillettenkleid auf einem Motorrad liegend"
   - type: image
-    src: /assets/img/newyorker-03.jpg
-    alt: "New-Yorker-Kampagne, Model mit Häkeltasche vor dem Himmel, darunter das Meer"
+    src: /assets/img/babilonia-productions-new-yorker-favela-crochet-bag-ocean-rio.jpg
+    alt: "New-Yorker-Kampagne von Babilônia Productions, Model mit Häkeltasche vor dem Himmel, darunter das Meer"
   - type: image
-    src: /assets/img/newyorker-04.jpg
-    alt: "New-Yorker-Kampagne, zwei Models in Fußballtrikots von Brasilien und Deutschland auf einem Platz im Viertel"
+    src: /assets/img/babilonia-productions-new-yorker-favela-brazil-germany-shirts-court-rio.jpg
+    alt: "New-Yorker-Kampagne von Babilônia Productions, zwei Models in Fußballtrikots von Brasilien und Deutschland auf einem Platz im Viertel"
   - type: image
-    src: /assets/img/newyorker-05.jpg
-    alt: "New-Yorker-Kampagne, Model mit Deutschland-Bucket-Hat und Trikot mit der Nummer 10, neben einem Ball hockend"
+    src: /assets/img/babilonia-productions-new-yorker-favela-germany-bucket-hat-rio.jpg
+    alt: "New-Yorker-Kampagne von Babilônia Productions, Model mit Deutschland-Bucket-Hat und Trikot mit der Nummer 10, neben einem Ball hockend"
   - type: image
-    src: /assets/img/newyorker-06.jpg
-    alt: "New-Yorker-Kampagne, Model in rosa Tanktop auf einem Dach über Meer und Stadt"
+    src: /assets/img/babilonia-productions-new-yorker-favela-rooftop-pink-tank-top-rio.jpg
+    alt: "New-Yorker-Kampagne von Babilônia Productions, Model in rosa Tanktop auf einem Dach über Meer und Stadt"
   - type: image
-    src: /assets/img/newyorker-07.jpg
-    alt: "New-Yorker-Kampagne, das Not-for-Everyone-Shirt von hinten an einem Maschendrahtzaun"
+    src: /assets/img/babilonia-productions-new-yorker-favela-not-for-everyone-shirt-rio.jpg
+    alt: "New-Yorker-Kampagne von Babilônia Productions, das Not-for-Everyone-Shirt von hinten an einem Maschendrahtzaun"
   - type: image
-    src: /assets/img/newyorker-08.jpg
-    alt: "New-Yorker-Kampagne, Model in gelbem Paillettenset vor dem Hang zur Golden Hour"
+    src: /assets/img/babilonia-productions-new-yorker-favela-yellow-sequin-golden-hour-rio.jpg
+    alt: "New-Yorker-Kampagne von Babilônia Productions, Model in gelbem Paillettenset vor dem Hang zur Golden Hour"
 credits:
   - role: "Fotografie"
     name: "Rafael Moura"

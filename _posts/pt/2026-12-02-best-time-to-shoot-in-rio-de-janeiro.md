@@ -4,8 +4,8 @@ date: 2026-12-02 08:00:00 -0300
 author: helene
 description: "Quando filmar no Rio: a temporada quente e de dias longos de novembro a junho, as datas do Réveillon e do Carnaval 2027, os meses mais calmos e quando a luz é melhor."
 excerpt: "O Rio não tem exatamente uma época ruim, mas tem uma melhor, e ela está começando agora. Veja como o ano se divide para uma filmagem, com as datas do Carnaval 2027."
-og_image: /assets/img/og/casa-rosa.jpg
-og_image_alt: "Campanha da Casa Rosa fotografada no lado mais tranquilo do Rio"
+og_image: /assets/img/og/babilonia-productions-casa-rosa-red-wall-rio.jpg
+og_image_alt: "Campanha Casa Rosa pela Babilônia Productions, modelo de vestido estampado laranja diante de um muro vermelho grafitado no Rio"
 lang: pt
 permalink: /pt/blog/best-time-to-shoot-in-rio-de-janeiro/
 services: [campaign-production, photo-production, location-scouting]
@@ -17,7 +17,7 @@ As pessoas nos perguntam quando vir como se existisse uma resposta errada. No Ri
 Mais ou menos de novembro até maio ou junho, o Rio fica quente e ensolarado, e os dias são longos. É o Rio que todo mundo imagina: praias cheias, gente na rua até tarde, pele e cor por toda parte. Se o seu briefing diz verão, é nessa época que realmente parece verão.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Modelo de moda praia posando em um barco de pesca numa praia de Copacabana lotada, no Rio de Janeiro, com guarda-sóis e prédios ao fundo">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg' | relative_url }}" alt="Campanha Soli&amp;Sun pela Babilônia Productions, modelo de moda praia posando em um barco de pesca numa praia de Copacabana lotada, no Rio de Janeiro, com guarda-sóis e prédios ao fundo">
   <figcaption>Soli&amp;Sun numa praia de Copacabana lotada. Na alta temporada, a multidão faz parte da imagem.</figcaption>
 </figure>
 

@@ -7,32 +7,32 @@ client: "Casa Rosa"
 year: "2026"
 case_tags: ["Fashion", "Branded Content", "Fotografie", "Kampagne"]
 summary: "Eine verträumte, naturnahe Kampagne für Casa Rosa, gedreht auf der ruhigen Seite Rios: Vintage-Silhouetten zwischen Sand, Fels und dem Grün von Praia Vermelha und Flamengo."
-og_image: /assets/img/og/casa-rosa.jpg
-og_image_alt: "Casa-Rosa-Kampagne, Vintage-Silhouetten vor einer roten Wand in Rio"
+og_image: /assets/img/og/babilonia-productions-casa-rosa-red-wall-rio.jpg
+og_image_alt: "Casa-Rosa-Kampagne von Babilônia Productions, Model im orange gemusterten Kleid vor einer roten Graffitiwand in Rio"
 gallery:
   - type: image
     src: /assets/img/babilonia-productions-casa-rosa-graffiti-wall-rio.jpg
-    alt: "Casa-Rosa-Kampagne, Porträt vor einer Graffitiwand"
+    alt: "Casa-Rosa-Kampagne von Babilônia Productions, Porträt vor einer Graffitiwand"
     wide: true
   - type: image
-    src: /assets/img/CASA%20ROSA-11.jpg
-    alt: "Casa-Rosa-Kampagne, Model an einem Strand in Rio"
+    src: /assets/img/babilonia-productions-casa-rosa-bikini-beach-rio.jpg
+    alt: "Casa-Rosa-Kampagne von Babilônia Productions, Model an einem Strand in Rio"
   - type: image
-    src: /assets/img/CASA%20ROSA-22.jpg
-    alt: "Casa-Rosa-Kampagne, nahes Porträt auf den Felsen"
+    src: /assets/img/babilonia-productions-casa-rosa-portrait-rocks-rio.jpg
+    alt: "Casa-Rosa-Kampagne von Babilônia Productions, nahes Porträt auf den Felsen"
 gallery_bottom:
   - type: image
-    src: /assets/img/CASA%20ROSA-1.jpg
-    alt: "Casa-Rosa-Kampagne, Swimwear-Look an der Küste"
+    src: /assets/img/babilonia-productions-casa-rosa-orange-print-bikini-rio.jpg
+    alt: "Casa-Rosa-Kampagne von Babilônia Productions, Swimwear-Look an der Küste"
   - type: image
-    src: /assets/img/CASA%20ROSA-7.jpg
-    alt: "Casa-Rosa-Kampagne, kräftiger Print am Wasser"
+    src: /assets/img/babilonia-productions-casa-rosa-print-dress-red-wall-rio.jpg
+    alt: "Casa-Rosa-Kampagne von Babilônia Productions, Model im orange gemusterten Kleid vor einer roten Graffitiwand in Rio"
   - type: image
-    src: /assets/img/CASA%20ROSA-78.jpg
-    alt: "Casa-Rosa-Kampagne, sonnendurchflutetes Porträt"
+    src: /assets/img/babilonia-productions-casa-rosa-bikini-papaya-detail-rio.jpg
+    alt: "Casa-Rosa-Kampagne von Babilônia Productions, Nahaufnahme eines gemusterten Bandeau-Bikinioberteils mit Papaya und Bananen"
   - type: image
-    src: /assets/img/CASA%20ROSA-88.jpg
-    alt: "Casa-Rosa-Kampagne, Editorial-Look auf den Felsen"
+    src: /assets/img/babilonia-productions-casa-rosa-maxi-dress-fruit-table-rio.jpg
+    alt: "Casa-Rosa-Kampagne von Babilônia Productions, Model im gemusterten Maxikleid neben einem Obsttisch in einer alten Steingasse in Rio"
 credits:
   - role: "Regie & Bildgestaltung"
     name: "Maxime Meucci"
