@@ -19,7 +19,7 @@ gallery:
     alt: "ProStandard NFL × Flamengo campaign, the full cast of six on the beachfront under the palms"
     wide: true
   - type: image
-    src: /assets/img/prostandard-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg
     alt: "ProStandard NFL × Flamengo campaign, two models in the black CRF baseball jersey and the red NFL hoodie"
   - type: image
     src: /assets/img/prostandard-03.jpg

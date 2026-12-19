@@ -12,7 +12,7 @@ og_image_alt: "Ernest-Leoty-SS26-Kampagne auf den Felsen eines Strandes in Rio"
 gallery:
   - type: video
     src: /assets/video/ernest-leoty.mp4
-    poster: /assets/img/ernest-leoty-video-poster.jpg
+    poster: /assets/img/babilonia-productions-ernest-leoty-film-forest-dusk-rio.jpg
     wide: true
   - type: video
     src: /assets/video/ernest-leoty-02.mp4

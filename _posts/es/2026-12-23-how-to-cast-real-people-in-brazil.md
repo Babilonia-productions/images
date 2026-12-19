@@ -21,7 +21,7 @@ Para un look crudo, documental, no hay nada mejor. Las caras que no fueron entre
 Hacemos casting de no modelos todo el tiempo: influencers, gente local, familias, personas de todas las edades. Entre los pedidos recientes están esa familia de diez, una mujer de 65 años para otro rodaje, y mujeres embarazadas y madres con niños pequeños para el proyecto social de Narah Baptista. Para [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}), todo el elenco salió directamente de la favela.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-02.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo, dos modelos con la camiseta de béisbol negra del CRF y el hoodie rojo de la NFL">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo, dos modelos con la camiseta de béisbol negra del CRF y el hoodie rojo de la NFL">
   <figcaption>El elenco de ProStandard para NFL × Flamengo: caras del Río real, frente a la cámara siete días después de la primera conversación.</figcaption>
 </figure>
 

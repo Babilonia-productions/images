@@ -12,14 +12,14 @@ og_image_alt: "Campagne Floyd, une partie d’échecs installée sur la plage d�
 gallery:
   - type: video
     src: /assets/video/floyd.mp4
-    poster: /assets/img/floyd-video-poster.jpg
+    poster: /assets/img/babilonia-productions-floyd-film-chess-ipanema-beach-rio.jpg
     wide: true
   - type: image
     src: /assets/img/floyd-02.jpg
     alt: "Campagne Floyd, vendeur de noix de coco"
 gallery_bottom:
   - type: image
-    src: /assets/img/floyd-03.jpg
+    src: /assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg
     alt: "Campagne Floyd, échiquier sur la plage d’Ipanema"
 credits:
   - role: "Réalisation"

@@ -19,7 +19,7 @@ For a raw, documentary feel, nothing beats it. Faces that weren't trained for th
 We cast non-models all the time: influencers, locals, families, people of every age. Recent requests include that family of ten, a 65-year-old woman for another shoot, and pregnant women and mothers with toddlers for Narah Baptista's social project. For [Nike × NOCTA]({{ '/work/nike-nocta/' | relative_url }}), the whole cast came straight from the favela.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-02.jpg' | relative_url }}" alt="ProStandard NFL × Flamengo campaign, two models in the black CRF baseball jersey and the red NFL hoodie">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg' | relative_url }}" alt="ProStandard NFL × Flamengo campaign, two models in the black CRF baseball jersey and the red NFL hoodie">
   <figcaption>ProStandard's NFL × Flamengo cast: faces from the real Rio, on camera seven days after the first conversation.</figcaption>
 </figure>
 

@@ -11,7 +11,7 @@ og_image: /assets/img/og/casa-rosa.jpg
 og_image_alt: "Campanha da Casa Rosa: silhuetas vintage diante de uma parede vermelha no Rio"
 gallery:
   - type: image
-    src: /assets/img/work-graffiti.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-graffiti-wall-rio.jpg
     alt: "Campanha Casa Rosa, retrato diante de um muro grafitado"
     wide: true
   - type: image

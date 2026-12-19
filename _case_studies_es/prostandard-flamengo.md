@@ -19,7 +19,7 @@ gallery:
     alt: "Campaña ProStandard NFL × Flamengo, el elenco completo de seis en el paseo marítimo bajo las palmeras"
     wide: true
   - type: image
-    src: /assets/img/prostandard-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg
     alt: "Campaña ProStandard NFL × Flamengo, dos modelos con la camiseta de béisbol negra CRF y el hoodie rojo de la NFL"
   - type: image
     src: /assets/img/prostandard-03.jpg

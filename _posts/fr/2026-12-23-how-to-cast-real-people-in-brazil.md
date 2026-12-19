@@ -21,7 +21,7 @@ Pour un rendu brut, documentaire, rien ne vaut ça. Des visages qui n'ont pas ap
 Nous castons des non-mannequins en permanence : influenceurs, habitants, familles, personnes de tous âges. Parmi les demandes récentes : cette famille de dix, une femme de 65 ans pour un autre tournage, et des femmes enceintes et des mères avec leurs tout-petits pour le projet social de Narah Baptista. Pour [Nike × NOCTA]({{ '/fr/work/nike-nocta/' | relative_url }}), tout le casting venait directement de la favela.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-02.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo, deux mannequins en maillot de baseball CRF noir et sweat à capuche NFL rouge">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo, deux mannequins en maillot de baseball CRF noir et sweat à capuche NFL rouge">
   <figcaption>Le casting NFL × Flamengo de ProStandard : des visages du vrai Rio, devant la caméra sept jours après la première conversation.</figcaption>
 </figure>
 

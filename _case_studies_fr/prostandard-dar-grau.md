@@ -19,7 +19,7 @@ gallery:
     alt: "ProStandard Dar Grau, quatre mannequins en pièces Yankees, Lakers, Seahawks et Warriors pendant qu’un pilote en blouson Eagles lève sa roue avant"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-motoboy-rio.jpg
     alt: "ProStandard Dar Grau, un pilote en blouson satiné vert Eagles sur sa moto, vu de dos"
   - type: image
     src: /assets/img/prostandard-grau-03.jpg

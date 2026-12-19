@@ -38,7 +38,7 @@ Au Brésil, une bonne autorisation est précise. Une formule vague du type « to
 Les conditions d'utilisation font partie de l'accord avec le talent, et la télévision change vraiment la donne. Décidez où la campagne sera diffusée avant le casting, pas après.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Image de la campagne Nike NOCTA : un mannequin saute au-dessus d'un drapeau brésilien peint sur un terrain de la favela et fait une tête avec un ballon">
+  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-cardinal-summer-rio.png' | relative_url }}" alt="Image de la campagne Nike NOCTA : un mannequin saute au-dessus d'un drapeau brésilien peint sur un terrain de la favela et fait une tête avec un ballon">
   <figcaption>Nike × NOCTA, casté directement dans la favela, avec une autorisation de droit à l'image pour chaque personne à l'écran.</figcaption>
 </figure>
 

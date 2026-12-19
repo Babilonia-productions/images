@@ -15,7 +15,7 @@ stats:
   - "689 Shares"
 gallery:
   - type: image
-    src: /assets/img/nike-nocta-01.png
+    src: /assets/img/babilonia-productions-nike-nocta-cardinal-summer-rio.png
     alt: "Key Art der Nike-NOCTA-Kampagne, fotografiert in Rio"
     wide: true
   - type: image

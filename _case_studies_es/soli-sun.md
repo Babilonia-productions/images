@@ -15,7 +15,7 @@ gallery:
     alt: "Campaña de Soli&Sun, modelo en un barco pesquero en Copacabana"
     wide: true
   - type: image
-    src: /assets/img/soli-sun-02.jpg
+    src: /assets/img/babilonia-productions-soli-sun-street-market-rio.jpg
     alt: "Campaña de Soli&Sun, modelo en un mercado callejero de Río"
   - type: image
     src: /assets/img/soli-sun-03.jpg

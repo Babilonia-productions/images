@@ -12,14 +12,14 @@ og_image_alt: "Campanha da Floyd: um tabuleiro de xadrez montado na praia de Ipa
 gallery:
   - type: video
     src: /assets/video/floyd.mp4
-    poster: /assets/img/floyd-video-poster.jpg
+    poster: /assets/img/babilonia-productions-floyd-film-chess-ipanema-beach-rio.jpg
     wide: true
   - type: image
     src: /assets/img/floyd-02.jpg
     alt: "Campanha Floyd, vendedor de coco"
 gallery_bottom:
   - type: image
-    src: /assets/img/floyd-03.jpg
+    src: /assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg
     alt: "Campanha Floyd, tabuleiro de xadrez na praia de Ipanema"
 credits:
   - role: "Direção"

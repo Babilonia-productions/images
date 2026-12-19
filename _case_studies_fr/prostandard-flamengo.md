@@ -19,7 +19,7 @@ gallery:
     alt: "Campagne ProStandard NFL × Flamengo, les six membres du casting sur le front de mer sous les palmiers"
     wide: true
   - type: image
-    src: /assets/img/prostandard-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg
     alt: "Campagne ProStandard NFL × Flamengo, deux mannequins en maillot de baseball noir CRF et sweat à capuche rouge NFL"
   - type: image
     src: /assets/img/prostandard-03.jpg

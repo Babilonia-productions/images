@@ -19,7 +19,7 @@ gallery:
     alt: "ProStandard Dar Grau, four models in Yankees, Lakers, Seahawks and Warriors pieces while a rider in an Eagles jacket lifts his front wheel"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-motoboy-rio.jpg
     alt: "ProStandard Dar Grau, a rider in a green Eagles satin jacket on his bike, seen from behind"
   - type: image
     src: /assets/img/prostandard-grau-03.jpg

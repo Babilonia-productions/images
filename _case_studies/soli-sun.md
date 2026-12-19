@@ -15,7 +15,7 @@ gallery:
     alt: "Soli&Sun campaign, model on a fishing boat in Copacabana"
     wide: true
   - type: image
-    src: /assets/img/soli-sun-02.jpg
+    src: /assets/img/babilonia-productions-soli-sun-street-market-rio.jpg
     alt: "Soli&Sun campaign, model at a Rio street market"
   - type: image
     src: /assets/img/soli-sun-03.jpg

@@ -11,7 +11,7 @@ og_image: /assets/img/og/corona.jpg
 og_image_alt: "Campagne Corona, une bouteille levée au-dessus de la foule sur la plage de Copacabana le jour du concert"
 gallery:
   - type: image
-    src: /assets/img/corona-01.jpg
+    src: /assets/img/babilonia-productions-corona-copacabana-rio.jpg
     alt: "Campagne Corona, une bouteille levée au-dessus de la foule sur la plage de Copacabana le jour du concert"
 credits:
   - role: "Réalisation"

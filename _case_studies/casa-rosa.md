@@ -11,7 +11,7 @@ og_image: /assets/img/og/casa-rosa.jpg
 og_image_alt: "Casa Rosa campaign, vintage silhouettes against a red wall in Rio"
 gallery:
   - type: image
-    src: /assets/img/work-graffiti.jpg
+    src: /assets/img/babilonia-productions-casa-rosa-graffiti-wall-rio.jpg
     alt: "Casa Rosa campaign, portrait against a graffiti wall"
     wide: true
   - type: image

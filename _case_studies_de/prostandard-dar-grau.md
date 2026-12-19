@@ -19,7 +19,7 @@ gallery:
     alt: "ProStandard Dar Grau, vier Models in Teilen von Yankees, Lakers, Seahawks und Warriors, während ein Fahrer in Eagles-Jacke das Vorderrad hebt"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-motoboy-rio.jpg
     alt: "ProStandard Dar Grau, ein Fahrer in grüner Eagles-Satinjacke auf seinem Motorrad, von hinten"
   - type: image
     src: /assets/img/prostandard-grau-03.jpg

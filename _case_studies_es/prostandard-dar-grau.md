@@ -19,7 +19,7 @@ gallery:
     alt: "ProStandard Dar Grau, cuatro modelos con prendas de Yankees, Lakers, Seahawks y Warriors mientras un piloto con chaqueta de los Eagles levanta la rueda delantera"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-motoboy-rio.jpg
     alt: "ProStandard Dar Grau, un piloto con una chaqueta satinada verde de los Eagles sobre su moto, visto de espaldas"
   - type: image
     src: /assets/img/prostandard-grau-03.jpg

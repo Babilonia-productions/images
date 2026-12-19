@@ -15,7 +15,7 @@ gallery:
     alt: "Campagne Soli&Sun, mannequin sur un bateau de pêche à Copacabana"
     wide: true
   - type: image
-    src: /assets/img/soli-sun-02.jpg
+    src: /assets/img/babilonia-productions-soli-sun-street-market-rio.jpg
     alt: "Campagne Soli&Sun, mannequin sur un marché de rue à Rio"
   - type: image
     src: /assets/img/soli-sun-03.jpg

@@ -36,7 +36,7 @@ When the usage period ends, you can renegotiate. A renewal usually runs at 20% t
 Usage terms are part of the deal with the talent, and TV really does make a difference. Decide where the campaign will run before casting, not after.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Nike NOCTA campaign image of a model jumping over a Brazilian flag painted on a favela court, heading a football">
+  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-cardinal-summer-rio.png' | relative_url }}" alt="Nike NOCTA campaign image of a model jumping over a Brazilian flag painted on a favela court, heading a football">
   <figcaption>Nike × NOCTA, cast straight from the favela, with a release for everyone on camera.</figcaption>
 </figure>
 

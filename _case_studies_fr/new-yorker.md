@@ -12,7 +12,7 @@ og_image_alt: "Campagne New Yorker, mannequin en denim contre un mur patiné à 
 gallery:
   - type: video
     src: /assets/video/new-yorker.mp4
-    poster: /assets/img/new-yorker-video-poster.jpg
+    poster: /assets/img/babilonia-productions-new-yorker-favela-rooftop-rio.jpg
   - type: video
     src: /assets/video/new-yorker-02.mp4
     poster: /assets/img/new-yorker-02-video-poster.jpg

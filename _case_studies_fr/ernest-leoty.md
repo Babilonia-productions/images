@@ -12,7 +12,7 @@ og_image_alt: "Campagne Ernest Leoty SS26 sur les rochers d’une plage de Rio"
 gallery:
   - type: video
     src: /assets/video/ernest-leoty.mp4
-    poster: /assets/img/ernest-leoty-video-poster.jpg
+    poster: /assets/img/babilonia-productions-ernest-leoty-film-forest-dusk-rio.jpg
     wide: true
   - type: video
     src: /assets/video/ernest-leoty-02.mp4

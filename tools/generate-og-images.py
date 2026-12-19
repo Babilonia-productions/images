@@ -33,9 +33,9 @@ CARDS = {
     # Case studies
     "prostandard-flamengo": ("assets/img/prostandard-01.jpg", 0.45),
     "magali-pascal": ("assets/img/magali-pascal-05.jpg", 0.00),
-    "floyd": ("assets/img/floyd-03.jpg", 0.10),
+    "floyd": ("assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg", 0.10),
     "nike-nocta": ("assets/img/nike-nocta-02.png", 0.18),
-    "soli-sun": ("assets/img/soli-sun-02.jpg", 0.05),
+    "soli-sun": ("assets/img/babilonia-productions-soli-sun-street-market-rio.jpg", 0.05),
     "ernest-leoty": ("assets/img/ERNEST LEOTY-98.jpg", 0.20),
     "casa-rosa": ("assets/img/CASA ROSA-7.jpg", 0.42),
     "coolway": ("assets/img/COOLWAY-19.jpg", 0.38),
@@ -43,7 +43,7 @@ CARDS = {
     # Site-level cards
     "default": ("assets/img/magali-pascal-05.jpg", 0.00),
     "work": ("assets/img/prostandard-01.jpg", 0.45),
-    "blog": ("assets/img/floyd-03.jpg", 0.10),
+    "blog": ("assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg", 0.10),
     # Blog posts
     "post-brazil-moment": ("assets/img/magali-pascal-05.jpg", 0.00),
     "post-ss2027": ("assets/img/prostandard-03.jpg", 0.45),

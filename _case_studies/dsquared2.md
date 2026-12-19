@@ -16,7 +16,7 @@ stats:
 gallery:
   - type: video
     src: /assets/video/dsquared2.mp4
-    poster: /assets/img/dsquared2-video-poster.jpg
+    poster: /assets/img/babilonia-productions-dsquared2-babilonia-favela-night-rio.jpg
     wide: true
   - type: image
     src: /assets/img/dsquared2-02.jpg

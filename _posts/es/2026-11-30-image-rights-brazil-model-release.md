@@ -38,7 +38,7 @@ Cuando termina el plazo de uso, puedes renegociar. Una renovación suele costar 
 Las condiciones de uso forman parte del acuerdo con el talento, y la televisión realmente marca la diferencia. Decide dónde se va a publicar la campaña antes del casting, no después.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Imagen de la campaña Nike NOCTA de un modelo saltando sobre una bandera de Brasil pintada en una cancha de la favela, cabeceando un balón">
+  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-cardinal-summer-rio.png' | relative_url }}" alt="Imagen de la campaña Nike NOCTA de un modelo saltando sobre una bandera de Brasil pintada en una cancha de la favela, cabeceando un balón">
   <figcaption>Nike × NOCTA, con casting directo de la favela y una autorización de imagen para cada persona.</figcaption>
 </figure>
 

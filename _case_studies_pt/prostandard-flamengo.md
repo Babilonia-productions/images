@@ -19,7 +19,7 @@ gallery:
     alt: "Campanha NFL × Flamengo da ProStandard, o elenco completo de seis modelos na orla sob os coqueiros"
     wide: true
   - type: image
-    src: /assets/img/prostandard-02.jpg
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg
     alt: "Campanha NFL × Flamengo da ProStandard, dois modelos com a camisa de baseball preta do CRF e o moletom vermelho da NFL"
   - type: image
     src: /assets/img/prostandard-03.jpg
