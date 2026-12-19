@@ -96,6 +96,8 @@ bts:
     alt: "Coulisses de la campagne MITH par Babilônia Productions : un membre de l’équipe à côté du van de production dans une rue de Rio"
   - src: /assets/img/babilonia-productions-mith-bts-team-lunch-rio.jpg
     alt: "Coulisses de la campagne MITH par Babilônia Productions : l’équipe déjeunant à la terrasse d’un restaurant"
+  - src: /assets/img/babilonia-productions-mith-bts-boxers-graffiti-courtyard-rio.jpg
+    alt: "Coulisses de la campagne MITH par Babilônia Productions : deux boxeurs entre deux prises dans une cour couverte de graffitis"
 ---
 
 ## Le contexte

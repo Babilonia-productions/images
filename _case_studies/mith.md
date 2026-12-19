@@ -96,6 +96,8 @@ bts:
     alt: "Behind the scenes of the MITH campaign by Babilônia Productions: a crew member by the production van on a street in Rio"
   - src: /assets/img/babilonia-productions-mith-bts-team-lunch-rio.jpg
     alt: "Behind the scenes of the MITH campaign by Babilônia Productions: the team at lunch at a street-side restaurant"
+  - src: /assets/img/babilonia-productions-mith-bts-boxers-graffiti-courtyard-rio.jpg
+    alt: "Behind the scenes of the MITH campaign by Babilônia Productions: two boxers between takes in a courtyard with graffiti"
 ---
 
 ## The Context

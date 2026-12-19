@@ -96,6 +96,8 @@ bts:
     alt: "Detrás de cámaras de la campaña de MITH producida por Babilônia Productions: un miembro del equipo junto a la furgoneta de producción en una calle de Río"
   - src: /assets/img/babilonia-productions-mith-bts-team-lunch-rio.jpg
     alt: "Detrás de cámaras de la campaña de MITH producida por Babilônia Productions: el equipo almorzando en un restaurante a pie de calle"
+  - src: /assets/img/babilonia-productions-mith-bts-boxers-graffiti-courtyard-rio.jpg
+    alt: "Detrás de cámaras de la campaña de MITH producida por Babilônia Productions: dos boxeadores entre tomas en un patio con grafiti"
 ---
 
 ## El contexto

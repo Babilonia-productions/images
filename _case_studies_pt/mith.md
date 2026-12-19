@@ -96,6 +96,8 @@ bts:
     alt: "Bastidores da campanha MITH pela Babilônia Productions: um membro da equipe ao lado da van da produção numa rua do Rio"
   - src: /assets/img/babilonia-productions-mith-bts-team-lunch-rio.jpg
     alt: "Bastidores da campanha MITH pela Babilônia Productions: a equipe almoçando num restaurante de calçada"
+  - src: /assets/img/babilonia-productions-mith-bts-boxers-graffiti-courtyard-rio.jpg
+    alt: "Bastidores da campanha MITH pela Babilônia Productions: dois boxeadores entre as tomadas num pátio com grafite"
 ---
 
 ## O Contexto
