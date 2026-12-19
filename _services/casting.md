@@ -1,8 +1,8 @@
 ---
-title: "Casting in Rio de Janeiro & Brazil"
+title: "Casting in Brazil & Rio de Janeiro"
 short_title: "Casting"
-seo_title: "Casting in Rio de Janeiro & Brazil | Babilônia Productions"
-description: "Model and street casting in Rio de Janeiro and across Brazil: agency talent and real people found in the community, for campaigns, films and photo shoots."
+seo_title: "Brazilian Casting: Models, Influencers & Real People | Babilônia"
+description: "Casting in Brazil, based in Rio de Janeiro: agency models, influencers, street casting and real people, for campaigns, documentaries, films and photo shoots."
 tag: "SERVICE · CASTING"
 subtitle: "Real faces, found where the culture lives."
 card_text: "Agency models and street casting, in Rio and nationwide, including real people from Rio's communities."

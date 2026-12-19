@@ -1,8 +1,8 @@
 ---
-title: "Casting à Rio de Janeiro et au Brésil"
+title: "Casting au Brésil et à Rio de Janeiro"
 short_title: "Casting"
-seo_title: "Casting à Rio de Janeiro et au Brésil | Babilônia Productions"
-description: "Casting de mannequins et casting sauvage à Rio de Janeiro et au Brésil : talents d'agence et vraies personnes des communautés, pour campagnes, films et shootings."
+seo_title: "Casting au Brésil : mannequins, influenceurs et vraies personnes | Babilônia"
+description: "Casting au Brésil, depuis Rio de Janeiro : mannequins d'agence, influenceurs, casting sauvage et vraies personnes, pour campagnes, documentaires, films et shootings."
 tag: "SERVICE · CASTING"
 subtitle: "De vrais visages, trouvés là où vit la culture."
 card_text: "Mannequins d'agence et casting sauvage, à Rio et dans tout le pays, y compris de vraies personnes issues des communautés de Rio."
