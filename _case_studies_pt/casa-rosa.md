@@ -7,32 +7,32 @@ client: "Casa Rosa"
 year: "2026"
 case_tags: ["Moda", "Branded Content", "Fotografia", "Campanha"]
 summary: "Uma campanha onírica e guiada pela natureza para a Casa Rosa, fotografada no lado silencioso do Rio: silhuetas vintage na areia, na pedra e no verde da Praia Vermelha e do Flamengo."
-og_image: /assets/img/og/casa-rosa.jpg
-og_image_alt: "Campanha da Casa Rosa: silhuetas vintage diante de uma parede vermelha no Rio"
+og_image: /assets/img/og/babilonia-productions-casa-rosa-red-wall-rio.jpg
+og_image_alt: "Campanha Casa Rosa pela Babilônia Productions, modelo de vestido estampado laranja diante de um muro vermelho grafitado no Rio"
 gallery:
   - type: image
-    src: /assets/img/work-graffiti.jpg
-    alt: "Campanha Casa Rosa, retrato diante de um muro grafitado"
+    src: /assets/img/babilonia-productions-casa-rosa-graffiti-wall-rio.jpg
+    alt: "Campanha Casa Rosa pela Babilônia Productions, retrato diante de um muro grafitado"
     wide: true
   - type: image
-    src: /assets/img/CASA%20ROSA-11.jpg
-    alt: "Campanha Casa Rosa, modelo em uma praia do Rio"
+    src: /assets/img/babilonia-productions-casa-rosa-bikini-beach-rio.jpg
+    alt: "Campanha Casa Rosa pela Babilônia Productions, modelo em uma praia do Rio"
   - type: image
-    src: /assets/img/CASA%20ROSA-22.jpg
-    alt: "Campanha Casa Rosa, retrato próximo nas pedras"
+    src: /assets/img/babilonia-productions-casa-rosa-portrait-rocks-rio.jpg
+    alt: "Campanha Casa Rosa pela Babilônia Productions, retrato próximo nas pedras"
 gallery_bottom:
   - type: image
-    src: /assets/img/CASA%20ROSA-1.jpg
-    alt: "Campanha Casa Rosa, moda praia no litoral"
+    src: /assets/img/babilonia-productions-casa-rosa-orange-print-bikini-rio.jpg
+    alt: "Campanha Casa Rosa pela Babilônia Productions, moda praia no litoral"
   - type: image
-    src: /assets/img/CASA%20ROSA-7.jpg
-    alt: "Campanha Casa Rosa, estampa marcante à beira-mar"
+    src: /assets/img/babilonia-productions-casa-rosa-print-dress-red-wall-rio.jpg
+    alt: "Campanha Casa Rosa pela Babilônia Productions, modelo de vestido estampado laranja diante de um muro vermelho grafitado no Rio"
   - type: image
-    src: /assets/img/CASA%20ROSA-78.jpg
-    alt: "Campanha Casa Rosa, retrato ensolarado"
+    src: /assets/img/babilonia-productions-casa-rosa-bikini-papaya-detail-rio.jpg
+    alt: "Campanha Casa Rosa pela Babilônia Productions, detalhe de um top de biquíni tomara que caia estampado com mamão e bananas"
   - type: image
-    src: /assets/img/CASA%20ROSA-88.jpg
-    alt: "Campanha Casa Rosa, look editorial nas pedras"
+    src: /assets/img/babilonia-productions-casa-rosa-maxi-dress-fruit-table-rio.jpg
+    alt: "Campanha Casa Rosa pela Babilônia Productions, modelo de vestido longo estampado ao lado de uma mesa de frutas numa rua antiga de pedra no Rio"
 credits:
   - role: "Direção & Direção de Fotografia"
     name: "Maxime Meucci"

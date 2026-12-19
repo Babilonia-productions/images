@@ -4,8 +4,8 @@ date: 2026-12-07 08:00:00 -0300
 author: helene
 description: "Comment protéger une équipe et son matériel sur un tournage à Rio de Janeiro : notre routine sur le plateau, pourquoi économiser 50 $ sur le transport peut tout coûter, et la règle des favelas."
 excerpt: "Un ami à nous a réservé une moto via une appli pour transporter du matériel à travers Rio. Tout le kit a disparu. Voici comment nous organisons nos tournages pour que cela n'arrive pas."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "La campagne de chaussures Coolway tournée à travers Rio"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Campagne Coolway par Babilônia Productions, mannequin en salopette verte et baskets jaunes devant un mur de briques dans une favela de Rio"
 lang: fr
 permalink: /fr/blog/is-it-safe-to-shoot-in-rio/
 services: [production-services-brazil, community-projects]
@@ -30,7 +30,7 @@ Ce n'est pas compliqué, et ça marche :
 - **Il y a un contact local**, et nous suivons ce qui se passe avant et pendant le tournage, y compris les inquiétudes des habitants ou les questions de sécurité publique.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/COOLWAY-76.jpg' | relative_url }}" alt="Trois paires de jambes pendant du bord d'une laje dans une favela de Rio, avec le quartier, des palmiers et l'océan qui s'étendent en contrebas">
+  <img src="{{ '/assets/img/babilonia-productions-coolway-favela-laje-rooftop-rio.jpg' | relative_url }}" alt="Campagne Coolway par Babilônia Productions, trois paires de jambes en baskets pendant du bord d&rsquo;un toit de favela au-dessus de Rio et de l&rsquo;océan">
   <figcaption>Coolway, tourné depuis une laje. Produit depuis l'intérieur de la communauté, avec sur place des gens qui la connaissent.</figcaption>
 </figure>
 

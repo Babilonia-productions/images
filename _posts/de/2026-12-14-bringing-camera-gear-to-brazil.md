@@ -6,8 +6,8 @@ date: 2026-12-14 08:00:00 -0300
 author: helene
 description: "Was Sie für einen Dreh in Brasilien mitbringen und was Sie mieten sollten: Kameras für Ihren Look einpacken, Licht und Grip in Rio mieten – und warum sich 16-mm-Kameras lohnen."
 excerpt: "Bringen Sie die Kamera mit, die Sie lieben. Mieten Sie das Stativ. Das ist schon fast die ganze Antwort, aber die Details zählen, vor allem, wenn Sie auf Film drehen."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Floyd-Kampagne, gedreht auf 16-mm-Film am Strand von Ipanema"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Floyd-SS26-Kampagne von Babilônia Productions, Model mit Sonnenbrille und weinroter Trainingsjacke hält eine Schachfigur hoch, Strand von Ipanema, Rio de Janeiro"
 services: [production-services-brazil, remote-production]
 ---
 Bringen Sie die Kamera mit, die Sie lieben. Mieten Sie das Stativ. Das ist schon fast die ganze Antwort auf die Frage „Sollen wir unser eigenes Equipment nach Brasilien mitbringen?“. Aber die Details zählen, vor allem, wenn Sie auf Film drehen.
@@ -27,7 +27,7 @@ Licht, Stative, Ständer, Grip und all die Kleinteile: Wir haben hier alles zum 
 Auch Kameras können Sie hier reichlich mieten, wenn Sie lieber mit leichtem Gepäck reisen.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/blog.jpg' | relative_url }}" alt="Floyd-Kampagne, eine Schachpartie am Strand von Ipanema, gedreht auf 16-mm-Film">
+  <img src="{{ '/assets/img/og/babilonia-productions-blog-floyd-chess-ipanema-rio.jpg' | relative_url }}" alt="Floyd-SS26-Kampagne von Babilônia Productions, Model mit Sonnenbrille und weinroter Trainingsjacke hält eine Schachfigur hoch, Strand von Ipanema, Rio de Janeiro">
   <figcaption>Floyds Kampagne in Ipanema, komplett auf 16 mm gedreht.</figcaption>
 </figure>
 

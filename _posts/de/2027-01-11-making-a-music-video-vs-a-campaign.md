@@ -6,8 +6,8 @@ date: 2027-01-11 08:00:00 -0300
 author: helene
 description: "Wie sich ein Musikvideo von einer Markenkampagne unterscheidet: Es dreht sich um die Künstler und ihre Botschaft, braucht Styling und Art Direction und kommt ohne Tonmeister aus."
 excerpt: "Bei einer Kampagne geht es um die Marke. Bei einem Musikvideo geht es um die Künstler: wer sie sind und was sie sagen wollen. Das verändert, wie man es produziert."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Key Art der Nike-NOCTA-Kampagne, aufgenommen in Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Nike × NOCTA Kampagne von Babilônia Productions, Model im weißen NOCTA-Hoodie mit Nackentattoo unter Freunden in der Favela Babilônia, in Schwarzweiß"
 services: [music-video-production]
 ---
 Wir produzieren Kampagnen und Musikvideos in derselben Stadt, oft mit demselben Team und Equipment. Trotzdem sind es sehr unterschiedliche Jobs, und es hilft, den Grund zu kennen, bevor Sie mit der Planung beginnen.

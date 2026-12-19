@@ -4,8 +4,8 @@ date: 2026-11-25 08:00:00 -0300
 author: helene
 description: "Three ways to work with a local partner in Brazil, what each one covers, and when a fixer is enough. Plus the ANCINE rule every foreign film shoot has to follow."
 excerpt: "This week we're helping a photographer shoot at the horse races for a small fixer fee. Other weeks we run a full campaign crew. Same company, very different jobs. Here's how to tell which one you need."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Soli&Sun campaign shot across Rio's most iconic places"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Soli&Sun campaign by Babilônia Productions, model at a Rio street market"
 services: [production-services-brazil]
 ---
 This week we're helping a photographer shoot at the horse races. It's a small fixer job: a bit of access, a bit of local knowledge, and someone who knows where to stand. Other weeks we're running a campaign with 20-plus people on set, casting, locations, permits and all.
@@ -35,7 +35,7 @@ This is for agencies and brands arriving with their own director or creative tea
 Most of our production-service clients come from Europe and the US. We've done this alongside Mawe Productions on [DSQUARED2's SS26 campaign]({{ '/work/dsquared2/' | relative_url }}), shot at night in the Babilônia favela, and with executive producer Eden.br on [Nike × NOCTA]({{ '/work/nike-nocta/' | relative_url }}), where we handled talent scouting and location production.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Models dancing on a rooftop at night during the DSQUARED2 campaign shot in the Babilônia favela">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg' | relative_url }}" alt="DSQUARED2 campaign by Babilônia Productions, models dancing on a rooftop at night in the Babilônia favela">
   <figcaption>DSQUARED2 SS26: their creative team, our ground. Rooftops in Babilônia that most productions would never find.</figcaption>
 </figure>
 

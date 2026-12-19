@@ -4,8 +4,8 @@ date: 2027-01-13 08:00:00 -0300
 author: helene
 description: "Cinq formats de clips à tourner à Rio de Janeiro : un seul lieu avec quelques accessoires, des danseurs, plusieurs lieux sur plusieurs jours, style vlog ou voyage à travers le Brésil."
 excerpt: "Un clip à Rio, ça peut être une pièce et quelques accessoires, ou trois jours entre un théâtre, une plage et une favela. Voici cinq formats et ce que chacun demande."
-og_image: /assets/img/og/casa-rosa.jpg
-og_image_alt: "Campagne Casa Rosa, silhouettes vintage devant un mur rouge à Rio"
+og_image: /assets/img/og/babilonia-productions-casa-rosa-red-wall-rio.jpg
+og_image_alt: "Campagne Casa Rosa par Babilônia Productions, mannequin en robe à imprimé orange devant un mur rouge couvert de graffitis à Rio"
 lang: fr
 permalink: /fr/blog/music-video-formats-rio/
 services: [music-video-production, location-scouting]

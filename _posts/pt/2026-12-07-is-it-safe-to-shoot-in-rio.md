@@ -4,8 +4,8 @@ date: 2026-12-07 08:00:00 -0300
 author: helene
 description: "Como manter equipe e equipamento seguros numa filmagem no Rio de Janeiro: nossa rotina no set, por que economizar US$ 50 no transporte pode custar tudo e a regra da favela."
 excerpt: "Um amigo nosso chamou uma moto por aplicativo para levar equipamento pelo Rio. O kit inteiro sumiu. Veja como tocamos as filmagens para que isso não aconteça."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Campanha de calçados da Coolway filmada pelo Rio"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Campanha Coolway pela Babilônia Productions, modelo de macacão verde e tênis amarelo diante de um muro de tijolos numa favela do Rio"
 lang: pt
 permalink: /pt/blog/is-it-safe-to-shoot-in-rio/
 services: [production-services-brazil, community-projects]
@@ -30,7 +30,7 @@ Não é complicado, e funciona:
 - **Há um ponto de contato local**, e acompanhamos a situação antes e durante a filmagem, incluindo qualquer preocupação dos moradores ou de segurança pública.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/COOLWAY-76.jpg' | relative_url }}" alt="Três pares de pernas balançando na beira de uma laje numa favela do Rio, com o bairro, palmeiras e o mar se estendendo lá embaixo">
+  <img src="{{ '/assets/img/babilonia-productions-coolway-favela-laje-rooftop-rio.jpg' | relative_url }}" alt="Campanha Coolway pela Babilônia Productions, três pares de pernas de tênis balançando na beira de uma laje de favela sobre o Rio e o mar">
   <figcaption>Coolway, filmada de uma laje. Produzida de dentro da comunidade, com gente em campo que a conhece.</figcaption>
 </figure>
 

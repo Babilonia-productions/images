@@ -4,8 +4,8 @@ date: 2026-11-19 07:00:00 -0300
 author: helene
 description: "Real numbers for shooting a campaign in Brazil: what a shoot day costs, what a typical production runs, and why Rio is cheaper than Europe but pricier than you think."
 excerpt: "Brazil is cheaper than Europe or the US. It's also, almost always, more expensive than people expect. Here's where the money goes, and how to make it go further."
-og_image: /assets/img/og/prostandard-flamengo.jpg
-og_image_alt: "The full ProStandard NFL × Flamengo cast on the Rio beachfront under the palms"
+og_image: /assets/img/og/babilonia-productions-prostandard-nfl-flamengo-beachfront-rio.jpg
+og_image_alt: "ProStandard NFL × Flamengo campaign by Babilônia Productions, the full cast of six on the beachfront under the palms"
 services: [campaign-production, production-services-brazil]
 ---
 The question we get most is "how much?", and it usually arrives with a number already attached, one that was decided before anyone in Brazil was asked.
@@ -19,7 +19,7 @@ There's no formal minimum. But if you're shooting a full day with a few models a
 Next to the same shoot in Europe or the US, that's cheap, by a lot. Next to what people picture when they think "a shoot in Rio", it often isn't, and most budget trouble lives in that gap.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-03.jpg' | relative_url }}" alt="Model holding an American football on a neighborhood court in Rio, with the ProStandard crew working behind him">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-american-football-court-rio.jpg' | relative_url }}" alt="ProStandard NFL &times; Flamengo campaign by Babilônia Productions, model holding an American football on a neighborhood court in Rio, the crew working behind him">
   <figcaption>On set for ProStandard's NFL × Flamengo capsule: seven days from the first conversation to the camera rolling.</figcaption>
 </figure>
 

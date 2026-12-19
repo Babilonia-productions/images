@@ -1,8 +1,8 @@
 ---
 title: "Brasil está de moda: cómo rodar tu próxima campaña aquí"
 excerpt: "Entre la eléctrica campaña de verano de Rabanne en Río y «Alto Astral» de Byredo, las marcas internacionales están redescubriendo la energía colorida del país, sus paisajes exuberantes y su inquebrantable alegría."
-og_image: /assets/img/og/post-brazil-moment.jpg
-og_image_alt: "Una campaña de moda en Río fotografiada en Praia Vermelha, bajo el Pão de Açúcar"
+og_image: /assets/img/og/babilonia-productions-blog-brazil-moment-magali-pascal-rio.jpg
+og_image_alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, look de crochet en Praia Vermelha bajo el Pão de Açúcar"
 lang: es
 permalink: /es/blog/brazil-is-having-a-moment/
 services: [campaign-production, production-services-brazil]

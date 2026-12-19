@@ -4,8 +4,8 @@ date: 2026-12-19 00:00:00 -0300
 author: helene
 description: "Twelve Rio de Janeiro shoot locations beyond Ipanema, from wild West Zone beaches and the Tijuca rainforest to Centro, Lapa and the city's favelas, and what each one suits."
 excerpt: "Everyone asks for Ipanema first, and fair enough. But Rio has wild beaches, rainforest, old downtown streets and favelas with views most productions never see. Here are twelve we love."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Magali Pascal ALEGRIA campaign at Praia Vermelha beneath Pão de Açúcar"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Magali Pascal ALEGRIA campaign by Babilônia Productions, crochet look at Praia Vermelha beneath Pão de Açúcar"
 services: [fashion-production, photo-production, location-scouting]
 ---
 Everyone asks for Ipanema first, and fair enough, it's beautiful. But Rio is a lot more than one beach, and the shoots people remember usually happen somewhere they didn't know to ask for.
@@ -43,7 +43,7 @@ Lapa is nightlife, music and old facades with a lot of character, and it gives y
 City vibes, with water, mountains and everyday life all in one frame. Look out for the little food fairs, which are perfect for lifestyle and street-style content. [Casa Rosa]({{ '/work/casa-rosa/' | relative_url }}) found a softer side of Rio around Flamengo and nearby Praia Vermelha.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/soli-sun.jpg' | relative_url }}" alt="Soli&Sun campaign, the bag at a Rio street market">
+  <img src="{{ '/assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg' | relative_url }}" alt="Soli&amp;Sun campaign by Babilônia Productions, model at a Rio street market">
   <figcaption>Soli&amp;Sun at a Rio street market. The everyday city is often the best set.</figcaption>
 </figure>
 

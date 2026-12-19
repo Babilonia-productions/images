@@ -6,8 +6,8 @@ date: 2026-12-19 00:00:00 -0300
 author: helene
 description: "Doze locações no Rio de Janeiro além de Ipanema, das praias selvagens da Zona Oeste e da Floresta da Tijuca ao Centro, à Lapa e às favelas, e para o que cada uma serve."
 excerpt: "Todo mundo pede Ipanema primeiro, e com razão. Mas o Rio tem praias selvagens, floresta, ruas antigas no Centro e favelas com vistas que a maioria das produções nunca vê. Aqui vão doze que a gente adora."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Campanha ALEGRIA da Magali Pascal na Praia Vermelha, sob o Pão de Açúcar"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Campanha ALEGRIA da Magali Pascal pela Babilônia Productions, look de crochê na Praia Vermelha aos pés do Pão de Açúcar"
 services: [fashion-production, photo-production, location-scouting]
 ---
 Todo mundo pede Ipanema primeiro, e com razão, é linda. Mas o Rio é muito mais do que uma praia, e as filmagens de que as pessoas se lembram costumam acontecer em lugares que elas nem sabiam que podiam pedir.
@@ -45,7 +45,7 @@ A Lapa é vida noturna, música e fachadas antigas cheias de personalidade, e en
 Clima de cidade, com água, montanhas e o dia a dia no mesmo quadro. Fique de olho nas feirinhas de comida, perfeitas para conteúdo de lifestyle e street style. A [Casa Rosa]({{ '/pt/work/casa-rosa/' | relative_url }}) encontrou um lado mais suave do Rio no Flamengo e na vizinha Praia Vermelha.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/soli-sun.jpg' | relative_url }}" alt="Campanha da Soli&Sun, a bolsa numa feira de rua do Rio">
+  <img src="{{ '/assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg' | relative_url }}" alt="Campanha Soli&amp;Sun pela Babilônia Productions, modelo em uma feira de rua do Rio">
   <figcaption>Soli&amp;Sun numa feira de rua do Rio. A cidade do dia a dia muitas vezes é o melhor cenário.</figcaption>
 </figure>
 

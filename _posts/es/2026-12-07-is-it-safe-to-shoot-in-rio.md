@@ -6,8 +6,8 @@ lang: es
 permalink: /es/blog/is-it-safe-to-shoot-in-rio/
 description: "Cómo proteger al equipo y su material en un rodaje en Río de Janeiro: nuestra rutina en el set, por qué ahorrar $50 en transporte puede costarte todo y la regla de la favela."
 excerpt: "Un amigo nuestro reservó una moto por una app para mover equipo por Río. Todo el kit desapareció. Así organizamos los rodajes para que eso no pase."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Campaña de calzado Coolway rodada por todo Río"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Campaña de Coolway producida por Babilônia Productions, modelo con peto verde y zapatillas amarillas frente a un muro de ladrillo en una favela de Río"
 services: [production-services-brazil, community-projects]
 ---
 Un amigo nuestro necesitaba mover equipo por Río para un rodaje, así que reservó una moto por una app porque era barata y rápida. El equipo nunca llegó. Le robaron el kit entero.
@@ -30,7 +30,7 @@ No es complicada, y funciona:
 - **Hay un punto de contacto local**, y estamos atentos a lo que pasa antes y durante el rodaje, incluidas las inquietudes de los vecinos o las relacionadas con la seguridad pública.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/COOLWAY-76.jpg' | relative_url }}" alt="Tres pares de piernas colgando desde una azotea en una favela de Río, con el barrio, las palmeras y el océano extendiéndose abajo">
+  <img src="{{ '/assets/img/babilonia-productions-coolway-favela-laje-rooftop-rio.jpg' | relative_url }}" alt="Campaña de Coolway producida por Babilônia Productions, tres pares de piernas con zapatillas colgando desde una azotea de la favela sobre Río y el océano">
   <figcaption>Coolway, rodado desde una laje. Producido desde dentro de la comunidad, con gente en el terreno que la conoce.</figcaption>
 </figure>
 

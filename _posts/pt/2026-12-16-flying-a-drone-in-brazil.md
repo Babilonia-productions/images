@@ -6,8 +6,8 @@ date: 2026-12-16 08:00:00 -0300
 author: helene
 description: "Regras para drones no Brasil após as mudanças de 2026: RBAC 100 da ANAC, cadastro no SISANT, autorização do DECEA, homologação da ANATEL, seguro e zonas proibidas."
 excerpt: "O Brasil mudou as regras para drones em 2026. Você ainda pode trazer o seu, mas ele precisa do aval de três órgãos e de uma autorização para cada voo."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Campanha ALEGRIA da Magali Pascal fotografada no Rio"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Campanha ALEGRIA da Magali Pascal pela Babilônia Productions, look de crochê na Praia Vermelha aos pés do Pão de Açúcar"
 services: [video-production, location-scouting]
 ---
 Sim, você pode trazer o seu próprio drone para o Brasil. A gente também pode trazer um operador de drone local de confiança. De um jeito ou de outro, uma tomada de drone aqui envolve três órgãos do governo e uma autorização para cada voo, e as regras mudaram em 2026, então muita coisa que está na internet está desatualizada.

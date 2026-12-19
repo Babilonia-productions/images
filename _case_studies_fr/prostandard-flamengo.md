@@ -7,27 +7,27 @@ client: "ProStandard"
 year: "2026"
 case_tags: ["Sportswear", "Brand content", "Photographie", "Campagne"]
 summary: "Une collection NFL × Flamengo pour ProStandard, construite autour de la question que tout carioca se posait déjà — football américain ou futebol — et shootée dans le vrai Rio sept jours après la première conversation."
-og_image: /assets/img/og/prostandard-flamengo.jpg
-og_image_alt: "Le casting complet de la campagne ProStandard NFL × Flamengo sur le front de mer de Rio, sous les palmiers"
+og_image: /assets/img/og/babilonia-productions-prostandard-nfl-flamengo-beachfront-rio.jpg
+og_image_alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, les six membres du casting sur le front de mer sous les palmiers"
 stats:
   - "Qual Jogo? Os Dois"
   - "6 visages · Le vrai Rio"
   - "7 jours, de l’idée à la production"
 gallery:
   - type: image
-    src: /assets/img/prostandard-01.jpg
-    alt: "Campagne ProStandard NFL × Flamengo, les six membres du casting sur le front de mer sous les palmiers"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-full-cast-beachfront-rio.jpg
+    alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, les six membres du casting sur le front de mer sous les palmiers"
     wide: true
   - type: image
-    src: /assets/img/prostandard-02.jpg
-    alt: "Campagne ProStandard NFL × Flamengo, deux mannequins en maillot de baseball noir CRF et sweat à capuche rouge NFL"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg
+    alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, deux mannequins en maillot de baseball noir CRF et sweat à capuche rouge NFL"
   - type: image
-    src: /assets/img/prostandard-03.jpg
-    alt: "Campagne ProStandard NFL × Flamengo, mannequin avec un ballon de football américain sur un terrain de quartier, l’équipe derrière"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-american-football-court-rio.jpg
+    alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, mannequin avec un ballon de football américain sur un terrain de quartier, l’équipe derrière"
     wide: true
   - type: image
-    src: /assets/img/prostandard-04.jpg
-    alt: "Campagne ProStandard NFL × Flamengo, deux mannequins contre le grillage du terrain en maillots rouge CRF et noir de l’équipe"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-court-fence-rio.jpg
+    alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, deux mannequins contre le grillage du terrain en maillots rouge CRF et noir de l’équipe"
 films:
   - youtube_id: Pbv7KlYsyIA
     wide: true
@@ -38,21 +38,21 @@ films:
     title: "ProStandard NFL × Flamengo — campaign film"
 gallery_bottom:
   - type: image
-    src: /assets/img/prostandard-05.jpg
-    alt: "Campagne ProStandard NFL × Flamengo, quatre mannequins contre un mur de briques avec la colline en arrière-plan"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-brick-wall-hillside-rio.jpg
+    alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, quatre mannequins contre un mur de briques avec la colline en arrière-plan"
     wide: true
   - type: image
-    src: /assets/img/prostandard-06.jpg
-    alt: "Campagne ProStandard NFL × Flamengo, gros plan sur le maillot rouge CRF frappé du blason NFL"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-crf-jersey-detail-rio.jpg
+    alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, gros plan sur le maillot rouge CRF frappé du blason NFL"
   - type: image
-    src: /assets/img/prostandard-07.jpg
-    alt: "Campagne ProStandard NFL × Flamengo, portrait en lunettes de soleil et sweat à capuche noir Flamengo au bord de la mer"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-black-hoodie-sea-rio.jpg
+    alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, portrait en lunettes de soleil et sweat à capuche noir Flamengo au bord de la mer"
   - type: image
-    src: /assets/img/prostandard-08.jpg
-    alt: "Campagne ProStandard NFL × Flamengo, mannequin en maillot de baseball rouge sur une balustrade du front de mer"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-red-jersey-balustrade-rio.jpg
+    alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, mannequin en maillot de baseball rouge sur une balustrade du front de mer"
   - type: image
-    src: /assets/img/prostandard-09.jpg
-    alt: "Campagne ProStandard NFL × Flamengo, le maillot de match NFL × Flamengo sur les rochers au bord de l’eau"
+    src: /assets/img/babilonia-productions-prostandard-nfl-flamengo-match-jersey-rocks-rio.jpg
+    alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, le maillot de match NFL × Flamengo sur les rochers au bord de l’eau"
 credits:
   - role: "Production"
     name: "Babilônia Productions"

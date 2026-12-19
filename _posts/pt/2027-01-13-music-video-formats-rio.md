@@ -6,8 +6,8 @@ date: 2027-01-13 08:00:00 -0300
 author: helene
 description: "Cinco formatos de videoclipe para filmar no Rio de Janeiro, de um clipe numa só locação com objetos de cena a dançarinos, várias locações, estilo vlog e viagens pelo Brasil."
 excerpt: "Um videoclipe no Rio pode ser um cômodo e alguns objetos de cena, ou três dias entre um teatro, uma praia e uma favela. Aqui estão cinco formatos e o que cada um pede."
-og_image: /assets/img/og/casa-rosa.jpg
-og_image_alt: "Campanha da Casa Rosa, silhuetas vintage contra uma parede vermelha no Rio"
+og_image: /assets/img/og/babilonia-productions-casa-rosa-red-wall-rio.jpg
+og_image_alt: "Campanha Casa Rosa pela Babilônia Productions, modelo de vestido estampado laranja diante de um muro vermelho grafitado no Rio"
 services: [music-video-production, location-scouting]
 ---
 "Videoclipe" abrange muita coisa. Pode ser um cômodo e alguns objetos de cena, ou três dias pela cidade com diretor de arte e equipe. Escolher o formato primeiro facilita todo o resto, inclusive o orçamento.

@@ -6,8 +6,8 @@ lang: de
 permalink: /de/blog/image-rights-brazil-model-release/
 description: "Brasilien schützt das Bild einer Person in der Verfassung. Was ein Talent Release für einen Dreh in Brasilien abdecken muss: Nutzungsdauer, Medien, Reposting, Passanten."
 excerpt: "In Brasilien ist das Bild einer Person durch die Verfassung geschützt. Das verändert, was in einem Model Release stehen muss – und wer eines unterschreiben muss."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Key Art der Nike-NOCTA-Kampagne, gedreht in Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Nike × NOCTA Kampagne von Babilônia Productions, Model im weißen NOCTA-Hoodie mit Nackentattoo unter Freunden in der Favela Babilônia, in Schwarzweiß"
 services: [casting, production-services-brazil]
 ---
 In vielen Ländern ist ein Model Release eine einseitige Formalie, die jemand am Morgen des Shootings ausdruckt. In Brasilien ist es die Stelle, an der eine Kampagne still und leise schiefgehen kann – denn hier ist das Bild einer Person durch die Verfassung selbst geschützt.
@@ -38,7 +38,7 @@ Wenn die Nutzungsdauer endet, können Sie neu verhandeln. Eine Verlängerung kos
 Die Nutzungsbedingungen sind Teil der Vereinbarung mit dem Talent, und TV macht wirklich einen Unterschied. Entscheiden Sie vor dem Casting, wo die Kampagne laufen soll – nicht danach.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Bild der Nike-NOCTA-Kampagne: Ein Model springt über eine auf einen Favela-Platz gemalte brasilianische Flagge und köpft einen Fußball">
+  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png' | relative_url }}" alt="Nike &times; NOCTA Kampagne von Babilônia Productions: Ein Model springt über eine auf einen Platz in der Favela Babilônia gemalte brasilianische Flagge und köpft einen Fußball">
   <figcaption>Nike × NOCTA, direkt aus der Favela gecastet, mit Releases für alle, die vor der Kamera stehen.</figcaption>
 </figure>
 

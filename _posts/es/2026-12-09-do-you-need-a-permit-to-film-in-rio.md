@@ -6,8 +6,8 @@ date: 2026-12-09 08:00:00 -0300
 author: helene
 description: "Cómo funcionan los permisos de filmación en Río de Janeiro: permisos municipales para espacios públicos, playas y parques, asociaciones de vecinos en las favelas, plazos de 7 a 15 días hábiles y costos habituales."
 excerpt: "Sí. En Río, filmar en cualquier espacio público requiere un permiso. La buena noticia es que rara vez es complicado. Casi siempre es solo cuestión de tiempo y de costo."
-og_image: /assets/img/og/prostandard-flamengo.jpg
-og_image_alt: "Todo el elenco de ProStandard NFL × Flamengo en la orilla de Río, bajo las palmeras"
+og_image: /assets/img/og/babilonia-productions-prostandard-nfl-flamengo-beachfront-rio.jpg
+og_image_alt: "Campaña ProStandard NFL × Flamengo producida por Babilônia Productions, el elenco completo de seis en el paseo marítimo bajo las palmeras"
 services: [production-services-brazil, location-scouting]
 ---
 Sí. La ciudad de Río exige un permiso para filmar en cualquier espacio público. La mejor noticia es que aquí los permisos rara vez son difíciles de conseguir. Según nuestra experiencia, lo que de verdad cuenta es el tiempo y el costo.
@@ -19,7 +19,7 @@ Según la Rio Film Commission, la oficina de cine de la ciudad, filmar en espaci
 Así que, si tu rodaje incluye una playa pública o una calle, como la mayoría de los nuestros, incluye ese plazo en tu planificación.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-01.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo, el elenco completo de seis personas en la orilla, bajo las palmeras">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-full-cast-beachfront-rio.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo producida por Babilônia Productions, el elenco completo de seis personas en la orilla, bajo las palmeras">
   <figcaption>ProStandard en la orilla de Río. Las playas y calles públicas son donde ocurren la mayoría de nuestros rodajes.</figcaption>
 </figure>
 

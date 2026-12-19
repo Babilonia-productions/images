@@ -4,8 +4,8 @@ date: 2026-12-19 00:00:00 -0300
 author: helene
 description: "Douze lieux de tournage à Rio de Janeiro au-delà d'Ipanema : plages sauvages de la Zone Ouest, forêt de Tijuca, Centro, Lapa, favelas, et ce que chacun apporte."
 excerpt: "Tout le monde demande d'abord Ipanema, et c'est normal. Mais Rio a des plages sauvages, une forêt tropicale, de vieilles rues du centre et des favelas avec des vues que la plupart des productions ne voient jamais. Voici douze lieux que nous adorons."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Campagne ALEGRIA de Magali Pascal à Praia Vermelha, au pied du Pão de Açúcar"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Campagne ALEGRIA de Magali Pascal par Babilônia Productions, look en crochet à Praia Vermelha, au pied du Pão de Açúcar"
 lang: fr
 permalink: /fr/blog/rio-locations-beyond-ipanema/
 services: [fashion-production, photo-production, location-scouting]
@@ -45,7 +45,7 @@ Lapa, c'est la vie nocturne, la musique et de vieilles façades pleines de carac
 Une ambiance urbaine, avec l'eau, les montagnes et la vie quotidienne dans un même cadre. Repérez les petites foires gastronomiques, parfaites pour du contenu lifestyle et street style. [Casa Rosa]({{ '/fr/work/casa-rosa/' | relative_url }}) a trouvé un visage plus doux de Rio autour de Flamengo et de la Praia Vermelha voisine.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/soli-sun.jpg' | relative_url }}" alt="Campagne Soli&Sun, le sac sur un marché de rue à Rio">
+  <img src="{{ '/assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg' | relative_url }}" alt="Campagne Soli&amp;Sun par Babilônia Productions, mannequin sur un marché de rue à Rio">
   <figcaption>Soli&amp;Sun sur un marché de rue à Rio. La ville du quotidien est souvent le meilleur décor.</figcaption>
 </figure>
 

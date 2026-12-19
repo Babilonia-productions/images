@@ -7,41 +7,42 @@ client: "Coolway"
 year: "2026"
 case_tags: ["Chaussures", "Brand content", "Photographie", "Campagne"]
 summary: "Une campagne chaussures pour Coolway shootée aux quatre coins de Rio, de la promenade de Copacabana à un terrain de foot de quartier."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Campagne Coolway, lumière du matin sur la promenade de Copacabana"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Campagne Coolway par Babilônia Productions, mannequin en salopette verte et baskets jaunes devant un mur de briques dans une favela de Rio"
 gallery:
   - type: image
-    src: /assets/img/COOLWAY-124.jpg
-    alt: "Campagne Coolway, mannequin sur la promenade de Copacabana"
+    src: /assets/img/babilonia-productions-coolway-copacabana-seawall-rio.jpg
+    alt: "Campagne Coolway par Babilônia Productions, mannequin sur la promenade de Copacabana"
     wide: true
   - type: video
     src: /assets/video/coolway-rio.mp4
-    poster: /assets/img/coolway-video-poster.jpg
+    poster: /assets/img/babilonia-productions-coolway-film-sneakers-rio.jpg
+    alt: "Film de campagne Coolway par Babilônia Productions, qui s’ouvre sur les baskets jaunes Coolway"
   - type: image
-    src: /assets/img/COOLWAY-100.jpg
-    alt: "Campagne Coolway, mannequin sur un terrain de foot à Rio"
+    src: /assets/img/babilonia-productions-coolway-football-court-rio.jpg
+    alt: "Campagne Coolway par Babilônia Productions, mannequin sur un terrain de foot à Rio"
   - type: image
-    src: /assets/img/COOLWAY-49.jpg
-    alt: "Campagne Coolway, portrait éditorial sur un perron"
+    src: /assets/img/babilonia-productions-coolway-black-white-steps-rio.jpg
+    alt: "Campagne Coolway par Babilônia Productions, portrait éditorial sur un perron"
 gallery_bottom:
   - type: image
-    src: /assets/img/COOLWAY-19.jpg
-    alt: "Campagne Coolway, lumière du matin sur la promenade"
+    src: /assets/img/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+    alt: "Campagne Coolway par Babilônia Productions, mannequin en salopette verte et baskets jaunes devant un mur de briques dans une favela de Rio"
   - type: image
-    src: /assets/img/COOLWAY-32.jpg
-    alt: "Campagne Coolway, street style à Copacabana"
+    src: /assets/img/babilonia-productions-coolway-rooftop-sea-view-rio.jpg
+    alt: "Campagne Coolway par Babilônia Productions, mannequin en veste de survêtement rayée et baskets jaunes sur un toit au-dessus de la mer à Rio"
   - type: image
-    src: /assets/img/COOLWAY-55.jpg
-    alt: "Campagne Coolway, détail des chaussures"
+    src: /assets/img/babilonia-productions-coolway-brick-stairway-rio.jpg
+    alt: "Campagne Coolway par Babilônia Productions, mannequin en baskets assise sur un escalier en briques à Rio"
   - type: image
-    src: /assets/img/COOLWAY-62.jpg
-    alt: "Campagne Coolway, en mouvement sur le terrain"
+    src: /assets/img/babilonia-productions-coolway-rooftop-sneaker-rio.jpg
+    alt: "Campagne Coolway par Babilônia Productions, mannequin tenant une basket sur un toit au-dessus de Rio et de l’océan"
   - type: image
-    src: /assets/img/COOLWAY-76.jpg
-    alt: "Campagne Coolway, portrait dans les ruelles"
+    src: /assets/img/babilonia-productions-coolway-favela-laje-rooftop-rio.jpg
+    alt: "Campagne Coolway par Babilônia Productions, trois paires de jambes en baskets pendant du bord d’un toit de favela au-dessus de Rio et de l’océan"
   - type: image
-    src: /assets/img/COOLWAY-89.jpg
-    alt: "Campagne Coolway, look à l’heure dorée"
+    src: /assets/img/babilonia-productions-coolway-court-fence-rio.jpg
+    alt: "Campagne Coolway par Babilônia Productions, mannequin assis sur le muret d’un terrain de football à Rio, contre le grillage"
 credits:
   - role: "Réalisation & direction de la photographie"
     name: "Maxime Meucci"

@@ -4,8 +4,8 @@ date: 2026-12-07 00:30:00 -0300
 author: helene
 description: "Notre documentaire My Name Is Nativo, l'histoire de Fábio Ventura, a remporté le prix du meilleur documentaire au Festival du film de São Paulo. Comment le film est né, du creator fund de Beautiful Destinations à quatre jours de tournage à Rio."
 excerpt: "Hier soir, notre film My Name Is Nativo a remporté le prix du meilleur documentaire au Festival du film de São Paulo. Voici l'histoire derrière le film, et l'équipe qui l'a fait."
-og_image: /assets/img/og/default.jpg
-og_image_alt: "Babilônia Productions"
+og_image: /assets/img/og/babilonia-productions-default-magali-pascal-praia-vermelha-rio.jpg
+og_image_alt: "Campagne ALEGRIA de Magali Pascal par Babilônia Productions, look en crochet à Praia Vermelha, au pied du Pão de Açúcar"
 lang: fr
 permalink: /fr/blog/my-name-is-nativo-best-documentary/
 services: [video-production, travel-hospitality, community-projects]

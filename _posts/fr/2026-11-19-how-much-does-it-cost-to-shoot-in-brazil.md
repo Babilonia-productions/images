@@ -4,8 +4,8 @@ date: 2026-11-19 07:00:00 -0300
 author: helene
 description: "Des chiffres réels pour tourner une campagne au Brésil : coût d'une journée, budget d'une production type, et pourquoi Rio coûte moins cher que l'Europe mais plus que prévu."
 excerpt: "Le Brésil coûte moins cher que l'Europe ou les États-Unis. Mais il est aussi, presque toujours, plus cher qu'on ne l'imagine. Voici où va l'argent, et comment le faire fructifier."
-og_image: /assets/img/og/prostandard-flamengo.jpg
-og_image_alt: "L'ensemble du casting ProStandard NFL × Flamengo sur le front de mer de Rio, sous les palmiers"
+og_image: /assets/img/og/babilonia-productions-prostandard-nfl-flamengo-beachfront-rio.jpg
+og_image_alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, les six membres du casting sur le front de mer sous les palmiers"
 lang: fr
 permalink: /fr/blog/how-much-does-it-cost-to-shoot-in-brazil/
 services: [campaign-production, production-services-brazil]
@@ -21,7 +21,7 @@ Il n'y a pas de minimum officiel. Mais si vous tournez une journée complète av
 Comparé au même tournage en Europe ou aux États-Unis, c'est bon marché, et de loin. Comparé à ce que les gens imaginent quand ils pensent « un tournage à Rio », ça ne l'est souvent pas, et c'est dans cet écart que se nichent la plupart des problèmes de budget.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-03.jpg' | relative_url }}" alt="Un mannequin tenant un ballon de football américain sur un terrain de quartier à Rio, avec l'équipe ProStandard au travail derrière lui">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-american-football-court-rio.jpg' | relative_url }}" alt="Campagne ProStandard NFL &times; Flamengo par Babilônia Productions, un mannequin tenant un ballon de football américain sur un terrain de quartier à Rio, l&rsquo;équipe au travail derrière lui">
   <figcaption>Sur le plateau de la capsule NFL × Flamengo de ProStandard : sept jours entre la première conversation et le premier tour de caméra.</figcaption>
 </figure>
 

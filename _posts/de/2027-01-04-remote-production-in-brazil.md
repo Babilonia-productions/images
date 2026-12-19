@@ -6,8 +6,8 @@ date: 2027-01-04 08:00:00 -0300
 author: helene
 description: "So funktioniert Remote Production in Brasilien: Meetings, Freigabe-Decks, Zeitpläne und Shotlists, Live-Updates vom Set und Zoll-Lektionen, die verschickte Produkte retten."
 excerpt: "Sie können eine Kampagne in Rio produzieren, ohne dass jemand von der Marke in ein Flugzeug steigt. Das funktioniert, solange Freigaben und Zoll stimmen."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Soli&Sun-Kampagne, die Tasche auf einem Straßenmarkt in Rio"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Soli&Sun-Kampagne von Babilônia Productions, Model auf einem Straßenmarkt in Rio"
 services: [remote-production]
 ---
 Sie können eine Kampagne in Rio produzieren, ohne dass jemand aus Ihrem Team in ein Flugzeug steigt. [Soli&Sun]({{ '/de/work/soli-sun/' | relative_url }}) hat es von Europa aus gemacht. LOX, Hidratei und Cantao haben uns ihre Produkte geschickt und sie hier von uns fotografieren lassen. Das funktioniert richtig gut, solange zwei Dinge stimmen: wie Sie Freigaben erteilen und wie Ihre Produkte durch den Zoll kommen.
@@ -25,7 +25,7 @@ Remote-Drehs organisieren wir genauso wie alle anderen, nur mit mehr auf Papier.
 Am Drehtag schauen die meisten Kunden nicht live zu, bleiben aber auf dem Laufenden. Wir arbeiten normalerweise über WhatsApp und schicken laufend Updates, und wenn Sie einen Live-Videostream vom Set möchten, ist das kein Problem. Sie entscheiden, wie sehr Sie eingebunden sein möchten.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Fashion-Model in Bademode posiert auf einem Fischerboot am vollen Strand der Copacabana in Rio de Janeiro, dahinter Sonnenschirme und Skyline">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg' | relative_url }}" alt="Soli&amp;Sun Kampagne von Babilônia Productions, Model in Bademode posiert auf einem Fischerboot am vollen Strand der Copacabana in Rio de Janeiro, dahinter Sonnenschirme und Skyline">
   <figcaption>Soli&amp;Sun, von Europa aus geleitet und in Rio gedreht. Ohne Flüge.</figcaption>
 </figure>
 

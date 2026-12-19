@@ -2,8 +2,8 @@
 layout: default
 title: "Nosso Trabalho | Babilônia Productions"
 description: "Estudos de caso da Babilônia Productions: Nike × NOCTA, Floyd em 16mm em Ipanema, Ernest Leoty em Grumari, Soli & Sun dirigida da Europa, e mais."
-og_image: /assets/img/og/work.jpg
-og_image_alt: "O elenco completo da campanha ProStandard NFL × Flamengo na orla do Rio, sob as palmeiras"
+og_image: /assets/img/og/babilonia-productions-work-prostandard-nfl-flamengo-rio.jpg
+og_image_alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, o elenco completo de seis modelos na orla sob os coqueiros"
 permalink: /pt/work/
 ---
 <section class="work" id="work-index" style="padding-top:160px;">
@@ -19,9 +19,9 @@ permalink: /pt/work/
       <div class="index-card-media">
         {% assign thumb = cs.gallery[0] %}
         {% if thumb.type == "video" %}
-        <video src="{{ thumb.src | relative_url }}" poster="{{ thumb.poster | relative_url }}" autoplay muted loop playsinline></video>
+        <video src="{{ thumb.src | relative_url }}" poster="{{ thumb.poster | relative_url }}"{% if thumb.alt %} aria-label="{{ thumb.alt | escape }}"{% endif %} autoplay muted loop playsinline></video>
         {% else %}
-        <img src="{{ thumb.src | relative_url }}" alt="{{ cs.title }}">
+        <img src="{{ thumb.src | relative_url }}" alt="{{ thumb.alt | default: cs.title }}">
         {% endif %}
       </div>
       <div class="index-card-tag">{{ cs.tag }}</div>

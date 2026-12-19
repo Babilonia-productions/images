@@ -4,8 +4,8 @@ date: 2026-11-25 08:00:00 -0300
 author: helene
 description: "Três formas de trabalhar com um parceiro local no Brasil, o que cada uma cobre e quando um fixer basta. Mais a regra da ANCINE que toda filmagem estrangeira precisa seguir."
 excerpt: "Esta semana estamos ajudando um fotógrafo a fotografar no Jockey por um pequeno cachê de fixer. Em outras semanas, tocamos uma equipe completa de campanha. A mesma empresa, trabalhos muito diferentes. Veja como saber de qual você precisa."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Campanha da Soli&Sun filmada nos lugares mais icônicos do Rio"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Campanha Soli&Sun pela Babilônia Productions, modelo em uma feira de rua do Rio"
 lang: pt
 permalink: /pt/blog/fixer-production-service-or-production-company-brazil/
 services: [production-services-brazil]
@@ -37,7 +37,7 @@ Isso é para agências e marcas que chegam com seu próprio diretor ou equipe cr
 A maioria dos nossos clientes de production service vem da Europa e dos EUA. Fizemos isso ao lado da Mawe Productions na [campanha SS26 da DSQUARED2]({{ '/pt/work/dsquared2/' | relative_url }}), filmada à noite na favela da Babilônia, e com a Eden.br na produção executiva de [Nike × NOCTA]({{ '/pt/work/nike-nocta/' | relative_url }}), onde cuidamos do scouting de talentos e da produção de locações.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Modelos dançando numa laje à noite durante a campanha da DSQUARED2 filmada na favela da Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg' | relative_url }}" alt="Campanha DSQUARED2 pela Babilônia Productions, modelos dançando numa laje à noite no Morro da Babilônia">
   <figcaption>DSQUARED2 SS26: a criação deles, o nosso campo. Lajes na Babilônia que a maioria das produções nunca encontraria.</figcaption>
 </figure>
 

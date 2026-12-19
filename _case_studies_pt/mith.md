@@ -7,85 +7,85 @@ client: "MITH"
 year: "2026"
 case_tags: ["Streetwear", "Fotografia", "Campanha"]
 summary: "Quatro produções para a MITH, marca brasileira de streetwear do Sul, cada uma com seu briefing: um fliperama de Street Fighter, os lugares locais de Nation a cor de Global Rio com Comam Frutas e a sequência, Comam Frutas 2.0."
-og_image: /assets/img/og/mith.jpg
-og_image_alt: "Campanha MITH, a camiseta AESTHETICS sobre um fliperama de Street Fighter"
+og_image: /assets/img/og/babilonia-productions-mith-street-fighter-arcade-rio.jpg
+og_image_alt: "Campanha MITH pela Babilônia Productions, a camiseta AESTHETICS sobre um fliperama de Street Fighter"
 gallery:
   - type: image
-    src: /assets/img/mith-01.jpg
-    alt: "Campanha MITH, a camiseta AESTHETICS sobre um fliperama de Street Fighter"
+    src: /assets/img/babilonia-productions-mith-aesthetics-tee-arcade-cabinet-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, a camiseta AESTHETICS sobre um fliperama de Street Fighter"
   - type: image
-    src: /assets/img/mith-02.jpg
-    alt: "Campanha MITH, um moletom gráfico diante das telas do fliperama"
+    src: /assets/img/babilonia-productions-mith-hoodie-arcade-screens-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, um moletom gráfico diante das telas do fliperama"
   - type: image
-    src: /assets/img/mith-03.jpg
-    alt: "Campanha MITH, as costas de uma camiseta gráfica numa academia de boxe"
+    src: /assets/img/babilonia-productions-mith-boxing-gym-tee-back-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, as costas de uma camiseta gráfica numa academia de boxe"
   - type: image
-    src: /assets/img/mith-04.jpg
-    alt: "Campanha MITH, um grupo de camisetas gráficas dentro da academia de boxe"
+    src: /assets/img/babilonia-productions-mith-boxing-gym-group-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, um grupo de camisetas gráficas dentro da academia de boxe"
   - type: image
-    src: /assets/img/mith-05.jpg
-    alt: "Campanha MITH, uma camiseta gráfica de costas ao lado do ringue"
+    src: /assets/img/babilonia-productions-mith-boxing-ring-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, uma camiseta gráfica de costas ao lado do ringue"
   - type: image
-    src: /assets/img/mith-06.jpg
-    alt: "Campanha MITH, uma camiseta gráfica de costas ao lado do saco de pancada"
+    src: /assets/img/babilonia-productions-mith-heavy-bag-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, uma camiseta gráfica de costas ao lado do saco de pancada"
   - type: image
-    src: /assets/img/mith-07.jpg
-    alt: "Campanha MITH, a camiseta AESTHETICS diante de um mural pintado"
+    src: /assets/img/babilonia-productions-mith-aesthetics-tee-mural-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, a camiseta AESTHETICS diante de um mural pintado"
   - type: image
-    src: /assets/img/mith-08.jpg
-    alt: "Campanha MITH, dois modelos de camisetas gráficas contra um muro"
+    src: /assets/img/babilonia-productions-mith-two-models-wall-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, dois modelos de camisetas gráficas contra um muro"
   - type: image
-    src: /assets/img/mith-09.jpg
-    alt: "Campanha MITH, a camiseta MITH Training Club estendida"
+    src: /assets/img/babilonia-productions-mith-training-club-tee-flat-lay-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, a camiseta MITH Training Club estendida"
 gallery_bottom:
   - type: image
-    src: /assets/img/mith-10.jpg
-    alt: "Campanha MITH, Nation, modelo na praia sob as palmeiras"
+    src: /assets/img/babilonia-productions-mith-nation-beach-palms-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Nation, modelo na praia sob as palmeiras"
   - type: image
-    src: /assets/img/mith-11.jpg
-    alt: "Campanha MITH, Nation, modelo correndo diante de uma porta de aço"
+    src: /assets/img/babilonia-productions-mith-nation-storefront-run-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Nation, modelo correndo diante de uma porta de aço"
   - type: image
-    src: /assets/img/mith-12.jpg
-    alt: "Campanha MITH, Nation, modelo de camiseta Training Club atravessando a rua"
+    src: /assets/img/babilonia-productions-mith-nation-training-club-tee-street-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Nation, modelo de camiseta Training Club atravessando a rua"
   - type: image
-    src: /assets/img/mith-13.jpg
-    alt: "Campanha MITH, Nation, um salto das pedras para o mar"
+    src: /assets/img/babilonia-productions-mith-nation-rock-jump-sea-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Nation, um salto das pedras para o mar"
   - type: image
-    src: /assets/img/mith-22.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, modelo de cropped azul e calça de treino emoldurada por uma janela no alto da favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-favela-rooftop-window-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, modelo de cropped azul e calça de treino emoldurada por uma janela no alto da favela"
   - type: image
-    src: /assets/img/mith-23.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, a camisa preta número 10 de costas, o Pão de Açúcar do outro lado da baía"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-number-10-jersey-sugarloaf-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, a camisa preta número 10 de costas, o Pão de Açúcar do outro lado da baía"
   - type: image
-    src: /assets/img/mith-24.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, modelo de cropped azul numa laje da favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-favela-rooftop-crop-top-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, modelo de cropped azul numa laje da favela"
   - type: image
-    src: /assets/img/mith-25.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, dois modelos rindo no parapeito de uma laje, Pão de Açúcar e Botafogo ao fundo"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-rooftop-ledge-botafogo-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, dois modelos rindo no parapeito de uma laje, Pão de Açúcar e Botafogo ao fundo"
   - type: image
-    src: /assets/img/mith-26.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, um grupo com o novo uniforme sob a cobertura de uma laje acima da cidade"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-rooftop-group-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, um grupo com o novo uniforme sob a cobertura de uma laje acima da cidade"
   - type: image
-    src: /assets/img/mith-27.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, uma partida de futsal com as camisetas de morango numa quadra cercada por rede na favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-futsal-favela-court-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, uma partida de futsal com as camisetas de morango numa quadra cercada por rede na favela"
   - type: image
-    src: /assets/img/mith-28.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, um arremesso lateral sob o mural com a bandeira do Brasil na quadra da favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-brazil-flag-mural-court-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, um arremesso lateral sob o mural com a bandeira do Brasil na quadra da favela"
   - type: image
-    src: /assets/img/mith-29.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, três modelos com bandanas Comam Frutas no rosto junto ao alambrado da quadra"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-neck-gaiters-court-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, três modelos com bandanas Comam Frutas no rosto junto ao alambrado da quadra"
   - type: image
-    src: /assets/img/mith-30.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, a jaqueta com o escudo CF diante de um mural pintado"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-track-jacket-mural-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, a jaqueta com o escudo CF diante de um mural pintado"
   - type: image
-    src: /assets/img/mith-31.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, dois modelos com as camisetas de compressão, fotografados de baixo na quadra"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-compression-tees-court-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, dois modelos com as camisetas de compressão, fotografados de baixo na quadra"
   - type: image
-    src: /assets/img/mith-32.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, na praia de Ipanema com a bola Comam Frutas, o Dois Irmãos ao fundo"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-ipanema-dois-irmaos-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, na praia de Ipanema com a bola Comam Frutas, o Dois Irmãos ao fundo"
   - type: image
-    src: /assets/img/mith-33.jpg
-    alt: "Campanha MITH, Comam Frutas 2.0, o cropped Brasileiras Do It Better na praia de Ipanema"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-crop-top-ipanema-rio.jpg
+    alt: "Campanha MITH pela Babilônia Productions, Comam Frutas 2.0, o cropped Brasileiras Do It Better na praia de Ipanema"
 credits:
   - role: "Produção"
     name: "Babilônia Productions"

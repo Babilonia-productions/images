@@ -6,8 +6,8 @@ date: 2026-12-16 08:00:00 -0300
 author: helene
 description: "Drohnenregeln in Brasilien nach den Änderungen 2026: RBAC 100 der ANAC, SISANT-Registrierung, DECEA-Fluggenehmigung, ANATEL-Zertifizierung, Versicherung und Flugverbotszonen."
 excerpt: "Brasilien hat 2026 seine Drohnenregeln geändert. Sie können Ihre eigene Drohne weiterhin mitbringen, aber dafür braucht es drei Behörden und eine Freigabe für jeden einzelnen Flug."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Kampagne ALEGRIA von Magali Pascal, gedreht in Rio"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Häkel-Look an der Praia Vermelha unterhalb des Pão de Açúcar"
 services: [video-production, location-scouting]
 ---
 Ja, Sie können Ihre eigene Drohne nach Brasilien mitbringen. Wir können auch einen lokalen Drohnenpiloten einbinden, dem wir vertrauen. So oder so: Für eine Drohnenaufnahme sind hier drei Behörden beteiligt, und jeder einzelne Flug braucht eine Genehmigung. Außerdem haben sich die Regeln 2026 geändert, vieles, was online steht, ist also veraltet.

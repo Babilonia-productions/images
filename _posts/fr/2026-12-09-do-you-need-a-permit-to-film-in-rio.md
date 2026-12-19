@@ -4,8 +4,8 @@ date: 2026-12-09 08:00:00 -0300
 author: helene
 description: "Comment fonctionnent les autorisations de tournage à Rio de Janeiro : lieux publics, plages et parcs, associations d'habitants des favelas, délais de 7 à 15 jours ouvrés et coûts."
 excerpt: "Oui. À Rio, tourner dans n'importe quel lieu public demande une autorisation. La bonne nouvelle, c'est que c'est rarement compliqué. C'est presque toujours une simple question de temps et de budget."
-og_image: /assets/img/og/prostandard-flamengo.jpg
-og_image_alt: "Tout le casting de ProStandard NFL × Flamengo sur le front de mer de Rio, sous les palmiers"
+og_image: /assets/img/og/babilonia-productions-prostandard-nfl-flamengo-beachfront-rio.jpg
+og_image_alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, les six membres du casting sur le front de mer sous les palmiers"
 lang: fr
 permalink: /fr/blog/do-you-need-a-permit-to-film-in-rio/
 services: [production-services-brazil, location-scouting]
@@ -19,7 +19,7 @@ Selon la Rio Film Commission, le bureau des tournages de la ville, filmer dans u
 Donc si votre tournage passe par une plage publique ou une rue, ce qui est le cas de la plupart des nôtres, intégrez ce délai à votre planning.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-01.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo, les six membres du casting sur le front de mer sous les palmiers">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-full-cast-beachfront-rio.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo par Babilônia Productions, les six membres du casting sur le front de mer sous les palmiers">
   <figcaption>ProStandard sur le front de mer de Rio. Les plages et les rues publiques, c'est là que se déroulent la plupart de nos tournages.</figcaption>
 </figure>
 

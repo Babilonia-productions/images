@@ -6,8 +6,8 @@ date: 2026-12-30 08:00:00 -0300
 author: helene
 description: "Quanto custa filmar em Super 8 ou 35mm no Brasil, onde revelar, quanto material você realmente tem e quando a película vale a pena numa campanha."
 excerpt: "Película é cara, dois minutos passam rápido, e ela pode ser a coisa mais bonita da sua campanha. Veja quanto custa no Brasil e como decidir."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campanha da Floyd, um jogo de xadrez montado na praia de Ipanema e filmado em 16mm"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campanha Floyd SS26 pela Babilônia Productions, modelo de óculos escuros e jaqueta esportiva bordô erguendo uma peça de xadrez na praia de Ipanema, Rio de Janeiro"
 services: [photo-production, video-production]
 ---
 Sou fotógrafa analógica, então não sou imparcial. A película é linda, e não existe nada igual. Também é cara, e dois minutos passam muito rápido. Então aqui vai o quadro honesto antes de você se apaixonar pela ideia.
@@ -25,7 +25,7 @@ Depois pense no que dois minutos realmente rendem. Depois de editado, não é ta
 Mas vale a pena. Fica lindo de verdade.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/blog.jpg' | relative_url }}" alt="Campanha da Floyd, um jogo de xadrez montado na praia de Ipanema e filmado em 16mm">
+  <img src="{{ '/assets/img/og/babilonia-productions-blog-floyd-chess-ipanema-rio.jpg' | relative_url }}" alt="Campanha Floyd SS26 pela Babilônia Productions, modelo de óculos escuros e jaqueta esportiva bordô erguendo uma peça de xadrez na praia de Ipanema, Rio de Janeiro">
   <figcaption>A campanha da Floyd em Ipanema, filmada inteiramente em 16mm.</figcaption>
 </figure>
 

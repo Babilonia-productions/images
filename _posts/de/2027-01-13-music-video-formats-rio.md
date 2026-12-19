@@ -6,8 +6,8 @@ date: 2027-01-13 08:00:00 -0300
 author: helene
 description: "Fünf Musikvideo-Formate für Rio de Janeiro: eine Location mit Props, Tänzer, mehrere Locations an mehreren Tagen, Vlog-Stil und eine Reise quer durch Brasilien."
 excerpt: "Ein Musikvideo in Rio kann ein Raum mit ein paar Props sein oder drei Tage zwischen Theater, Strand und Favela. Hier sind fünf Formate und was jedes davon braucht."
-og_image: /assets/img/og/casa-rosa.jpg
-og_image_alt: "Casa-Rosa-Kampagne, Vintage-Silhouetten vor einer roten Wand in Rio"
+og_image: /assets/img/og/babilonia-productions-casa-rosa-red-wall-rio.jpg
+og_image_alt: "Casa-Rosa-Kampagne von Babilônia Productions, Model im orange gemusterten Kleid vor einer roten Graffitiwand in Rio"
 services: [music-video-production, location-scouting]
 ---
 „Musikvideo“ kann vieles bedeuten. Es kann ein Raum mit ein paar Props sein oder drei Tage quer durch die Stadt mit Art Director und Crew. Wenn Sie zuerst das Format festlegen, wird alles andere einfacher, auch das Budget.

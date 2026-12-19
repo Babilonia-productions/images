@@ -7,85 +7,85 @@ client: "MITH"
 year: "2026"
 case_tags: ["Streetwear", "Fotografie", "Kampagne"]
 summary: "Vier Produktionen für MITH, eine brasilianische Streetwear-Marke aus dem Süden, jede mit eigenem Briefing: eine Street-Fighter-Spielhalle, die Insider-Spots von Nation, die Farben von Global Rio mit Comam Frutas und die Fortsetzung Comam Frutas 2.0."
-og_image: /assets/img/og/mith.jpg
-og_image_alt: "MITH-Kampagne, das AESTHETICS-Shirt auf einem Street-Fighter-Arcade-Automaten"
+og_image: /assets/img/og/babilonia-productions-mith-street-fighter-arcade-rio.jpg
+og_image_alt: "MITH-Kampagne von Babilônia Productions, das AESTHETICS-Shirt auf einem Street-Fighter-Arcade-Automaten"
 gallery:
   - type: image
-    src: /assets/img/mith-01.jpg
-    alt: "MITH-Kampagne, das AESTHETICS-Shirt auf einem Street-Fighter-Arcade-Automaten"
+    src: /assets/img/babilonia-productions-mith-aesthetics-tee-arcade-cabinet-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, das AESTHETICS-Shirt auf einem Street-Fighter-Arcade-Automaten"
   - type: image
-    src: /assets/img/mith-02.jpg
-    alt: "MITH-Kampagne, ein Hoodie mit Grafikprint vor leuchtenden Arcade-Bildschirmen"
+    src: /assets/img/babilonia-productions-mith-hoodie-arcade-screens-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, ein Hoodie mit Grafikprint vor leuchtenden Arcade-Bildschirmen"
   - type: image
-    src: /assets/img/mith-03.jpg
-    alt: "MITH-Kampagne, die Rückseite eines Grafik-Shirts in einem Boxgym"
+    src: /assets/img/babilonia-productions-mith-boxing-gym-tee-back-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, die Rückseite eines Grafik-Shirts in einem Boxgym"
   - type: image
-    src: /assets/img/mith-04.jpg
-    alt: "MITH-Kampagne, eine Gruppe in Grafik-Shirts in einem Boxgym"
+    src: /assets/img/babilonia-productions-mith-boxing-gym-group-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, eine Gruppe in Grafik-Shirts in einem Boxgym"
   - type: image
-    src: /assets/img/mith-05.jpg
-    alt: "MITH-Kampagne, ein Grafik-Shirt von hinten neben dem Ring"
+    src: /assets/img/babilonia-productions-mith-boxing-ring-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, ein Grafik-Shirt von hinten neben dem Ring"
   - type: image
-    src: /assets/img/mith-06.jpg
-    alt: "MITH-Kampagne, ein Grafik-Shirt von hinten neben einem Sandsack"
+    src: /assets/img/babilonia-productions-mith-heavy-bag-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, ein Grafik-Shirt von hinten neben einem Sandsack"
   - type: image
-    src: /assets/img/mith-07.jpg
-    alt: "MITH-Kampagne, das AESTHETICS-Shirt vor einem Wandgemälde"
+    src: /assets/img/babilonia-productions-mith-aesthetics-tee-mural-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, das AESTHETICS-Shirt vor einem Wandgemälde"
   - type: image
-    src: /assets/img/mith-08.jpg
-    alt: "MITH-Kampagne, zwei Models in Grafik-Shirts vor einer Wand"
+    src: /assets/img/babilonia-productions-mith-two-models-wall-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, zwei Models in Grafik-Shirts vor einer Wand"
   - type: image
-    src: /assets/img/mith-09.jpg
-    alt: "MITH-Kampagne, das MITH-Training-Club-Shirt flach ausgelegt"
+    src: /assets/img/babilonia-productions-mith-training-club-tee-flat-lay-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, das MITH-Training-Club-Shirt flach ausgelegt"
 gallery_bottom:
   - type: image
-    src: /assets/img/mith-10.jpg
-    alt: "MITH-Kampagne, Nation, Model am Strand unter Palmen"
+    src: /assets/img/babilonia-productions-mith-nation-beach-palms-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Nation, Model am Strand unter Palmen"
   - type: image
-    src: /assets/img/mith-11.jpg
-    alt: "MITH-Kampagne, Nation, Model läuft an einem geschlossenen Ladenlokal vorbei"
+    src: /assets/img/babilonia-productions-mith-nation-storefront-run-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Nation, Model läuft an einem geschlossenen Ladenlokal vorbei"
   - type: image
-    src: /assets/img/mith-12.jpg
-    alt: "MITH-Kampagne, Nation, Model im Training-Club-Shirt überquert die Straße"
+    src: /assets/img/babilonia-productions-mith-nation-training-club-tee-street-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Nation, Model im Training-Club-Shirt überquert die Straße"
   - type: image
-    src: /assets/img/mith-13.jpg
-    alt: "MITH-Kampagne, Nation, ein Sprung von den Felsen ins Meer"
+    src: /assets/img/babilonia-productions-mith-nation-rock-jump-sea-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Nation, ein Sprung von den Felsen ins Meer"
   - type: image
-    src: /assets/img/mith-22.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, ein Model in blauem Crop-Top und Trackpants, gerahmt von einem Dachfenster über der Favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-favela-rooftop-window-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, ein Model in blauem Crop-Top und Trackpants, gerahmt von einem Dachfenster über der Favela"
   - type: image
-    src: /assets/img/mith-23.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, das schwarze Trikot mit der Nummer 10 von hinten, gegenüber der Bucht der Zuckerhut"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-number-10-jersey-sugarloaf-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, das schwarze Trikot mit der Nummer 10 von hinten, gegenüber der Bucht der Zuckerhut"
   - type: image
-    src: /assets/img/mith-24.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, ein Model im blauen Crop-Top auf einem Dach in der Favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-favela-rooftop-crop-top-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, ein Model im blauen Crop-Top auf einem Dach in der Favela"
   - type: image
-    src: /assets/img/mith-25.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, zwei lachende Models auf einer Dachkante, dahinter Zuckerhut und Botafogo"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-rooftop-ledge-botafogo-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, zwei lachende Models auf einer Dachkante, dahinter Zuckerhut und Botafogo"
   - type: image
-    src: /assets/img/mith-26.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, eine Gruppe im neuen Kit unter einem Dachunterstand über der Stadt"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-rooftop-group-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, eine Gruppe im neuen Kit unter einem Dachunterstand über der Stadt"
   - type: image
-    src: /assets/img/mith-27.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, ein Futsal-Spiel in den Erdbeer-Shirts auf einem eingenetzten Platz in der Favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-futsal-favela-court-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, ein Futsal-Spiel in den Erdbeer-Shirts auf einem eingenetzten Platz in der Favela"
   - type: image
-    src: /assets/img/mith-28.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, ein Einwurf unter dem Wandbild mit der brasilianischen Flagge auf dem Platz in der Favela"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-brazil-flag-mural-court-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, ein Einwurf unter dem Wandbild mit der brasilianischen Flagge auf dem Platz in der Favela"
   - type: image
-    src: /assets/img/mith-29.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, drei Models mit Comam-Frutas-Halstüchern vor dem Zaun des Platzes"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-neck-gaiters-court-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, drei Models mit Comam-Frutas-Halstüchern vor dem Zaun des Platzes"
   - type: image
-    src: /assets/img/mith-30.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, die Trainingsjacke mit CF-Wappen vor einem Wandgemälde"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-track-jacket-mural-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, die Trainingsjacke mit CF-Wappen vor einem Wandgemälde"
   - type: image
-    src: /assets/img/mith-31.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, zwei Models in Kompressionsshirts, von unten auf dem Platz fotografiert"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-compression-tees-court-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, zwei Models in Kompressionsshirts, von unten auf dem Platz fotografiert"
   - type: image
-    src: /assets/img/mith-32.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, am Strand von Ipanema mit dem Comam-Frutas-Ball, dahinter der Dois Irmãos"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-ipanema-dois-irmaos-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, am Strand von Ipanema mit dem Comam-Frutas-Ball, dahinter der Dois Irmãos"
   - type: image
-    src: /assets/img/mith-33.jpg
-    alt: "MITH-Kampagne, Comam Frutas 2.0, das Crop-Top „Brasileiras Do It Better“ am Strand von Ipanema"
+    src: /assets/img/babilonia-productions-mith-comam-frutas-crop-top-ipanema-rio.jpg
+    alt: "MITH-Kampagne von Babilônia Productions, Comam Frutas 2.0, das Crop-Top „Brasileiras Do It Better“ am Strand von Ipanema"
 credits:
   - role: "Produktion"
     name: "Babilônia Productions"

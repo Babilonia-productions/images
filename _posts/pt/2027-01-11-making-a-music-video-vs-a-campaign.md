@@ -6,8 +6,8 @@ date: 2027-01-11 08:00:00 -0300
 author: helene
 description: "Como produzir um videoclipe difere de uma campanha de marca: é construído em volta do artista e da mensagem dele, pede styling e direção de arte e dispensa o técnico de som."
 excerpt: "Uma campanha é sobre a marca. Um videoclipe é sobre o artista: quem ele é e o que quer dizer. Isso muda a forma de produzir."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Key art da campanha Nike NOCTA fotografada no Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Campanha Nike × NOCTA pela Babilônia Productions, modelo de moletom branco NOCTA com tatuagem no pescoço entre amigos no Morro da Babilônia, em preto e branco"
 services: [music-video-production]
 ---
 Produzimos campanhas e videoclipes na mesma cidade, muitas vezes com as mesmas pessoas e equipamentos. Ainda assim, são trabalhos bem diferentes, e ajuda entender por quê antes de começar a planejar um.

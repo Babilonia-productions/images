@@ -6,8 +6,8 @@ lang: es
 permalink: /es/blog/fixer-production-service-or-production-company-brazil/
 description: "Tres formas de trabajar con un socio local en Brasil, qué cubre cada una y cuándo basta con un fixer. Además, la regla de la ANCINE que todo rodaje extranjero debe cumplir."
 excerpt: "Esta semana estamos ayudando a un fotógrafo a hacer fotos en las carreras de caballos por una pequeña tarifa de fixer. Otras semanas llevamos el equipo completo de una campaña. La misma empresa, trabajos muy distintos. Así sabrás cuál necesitas."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Campaña de Soli&Sun rodada en los lugares más icónicos de Río"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Campaña de Soli&Sun producida por Babilônia Productions, modelo en un mercado callejero de Río"
 services: [production-services-brazil]
 ---
 Esta semana estamos ayudando a un fotógrafo a hacer fotos en las carreras de caballos. Es un pequeño trabajo de fixer: un poco de acceso, un poco de conocimiento local y alguien que sepa dónde ponerse. Otras semanas llevamos una campaña con más de 20 personas en el set, con casting, locaciones, permisos y todo lo demás.
@@ -37,7 +37,7 @@ Esto es para agencias y marcas que llegan con su propio director o equipo creati
 La mayoría de nuestros clientes de production service vienen de Europa y Estados Unidos. Lo hemos hecho junto a Mawe Productions en la [campaña SS26 de DSQUARED2]({{ '/es/work/dsquared2/' | relative_url }}), rodada de noche en la favela de Babilônia, y con el productor ejecutivo Eden.br en [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}), donde nos encargamos de la búsqueda de talento y la producción de locaciones.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Modelos bailando de noche en una azotea durante la campaña de DSQUARED2 rodada en la favela de Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg' | relative_url }}" alt="Campaña de DSQUARED2 producida por Babilônia Productions, modelos bailando de noche en una azotea de la favela Babilônia">
   <figcaption>DSQUARED2 SS26: su equipo creativo, nuestro terreno. Azoteas en Babilônia que la mayoría de las producciones nunca encontrarían.</figcaption>
 </figure>
 

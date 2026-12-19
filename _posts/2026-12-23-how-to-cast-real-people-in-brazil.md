@@ -4,8 +4,8 @@ date: 2026-12-23 08:00:00 -0300
 author: helene
 description: "How we cast non-models in Brazil: open street castings, finding a specific profile fast, a family of ten for a music video, how real people get paid, and why releases matter."
 excerpt: "An actor based in France wanted to reconnect with Brazil in his music video, and he needed a real Brazilian family. We found one fast. Here's how casting real people works here."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Nike NOCTA campaign key art shot in Rio"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Nike × NOCTA campaign by Babilônia Productions, a model in a white NOCTA hoodie with a neck tattoo among friends in the Babilônia favela, in black and white"
 services: [fashion-production, music-video-production, casting]
 ---
 Not long ago we were producing a music video for an actor who lives in France but comes from Brazil. The video was about reconnecting with where he's from, so he needed an actual Brazilian family on screen. Ten people, all ages, the kind of family you'd actually meet here.
@@ -19,7 +19,7 @@ For a raw, documentary feel, nothing beats it. Faces that weren't trained for th
 We cast non-models all the time: influencers, locals, families, people of every age. Recent requests include that family of ten, a 65-year-old woman for another shoot, and pregnant women and mothers with toddlers for Narah Baptista's social project. For [Nike × NOCTA]({{ '/work/nike-nocta/' | relative_url }}), the whole cast came straight from the favela.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-02.jpg' | relative_url }}" alt="ProStandard NFL × Flamengo campaign, two models in the black CRF baseball jersey and the red NFL hoodie">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg' | relative_url }}" alt="ProStandard NFL × Flamengo campaign by Babilônia Productions, two models in the black CRF baseball jersey and the red NFL hoodie">
   <figcaption>ProStandard's NFL × Flamengo cast: faces from the real Rio, on camera seven days after the first conversation.</figcaption>
 </figure>
 

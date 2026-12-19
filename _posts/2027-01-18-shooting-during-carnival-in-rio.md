@@ -4,8 +4,8 @@ date: 2027-01-18 08:00:00 -0300
 author: helene
 description: "How to produce a shoot during Rio Carnival 2027: key dates, samba schools and blocos, security, permits, transport, hotel prices, and how to plan around the crowds."
 excerpt: "Carnival is the best time of the year in Rio, and the busiest. Here's how to shoot it without getting stuck in a crowd, a traffic jam or a hotel bill you didn't plan for."
-og_image: /assets/img/og/dsquared2.jpg
-og_image_alt: "Dsquared2 SS26 campaign shot at night in Rio's Babilônia favela"
+og_image: /assets/img/og/babilonia-productions-dsquared2-babilonia-favela-rio.jpg
+og_image_alt: "DSQUARED2 campaign by Babilônia Productions, three models dancing close at night in Rio’s Babilônia favela"
 services: [community-projects, production-services-brazil, location-scouting]
 ---
 Carnival is the best time of the year in Rio. It's so vibrant, and there's so much going on that you could shoot for a week and only scratch the surface. It's also when the city is at its busiest, and that's what catches brands out.
@@ -29,7 +29,7 @@ You can go with the official blocos and see what happens, or you can set somethi
 Either way, plan it. Even "let's just go to a bloco and film" needs a plan for where, when and how to get there and out again.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Models dancing on a rooftop at night during the DSQUARED2 campaign shot in the Babilônia favela">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg' | relative_url }}" alt="DSQUARED2 campaign by Babilônia Productions, models dancing on a rooftop at night in the Babilônia favela">
   <figcaption>DSQUARED2 after dark in Babilônia. Rio's energy at night is what Carnival turns all the way up.</figcaption>
 </figure>
 

@@ -7,67 +7,67 @@ client: "ProStandard"
 year: "2026"
 case_tags: ["Sportswear", "Fashion film", "Brand content", "Campagne"]
 summary: "Un fashion film pour ProStandard avec les motoboys de Rio et leurs cascades de grau : les pilotes trouvés, les figures explorées et le tout tourné en une seule journée après quatre jours de préparation."
-og_image: /assets/img/og/prostandard-dar-grau.jpg
-og_image_alt: "ProStandard Dar Grau, quatre mannequins en blousons et maillots de ligues sportives pendant qu’un pilote lève sa roue avant derrière eux"
+og_image: /assets/img/og/babilonia-productions-prostandard-dar-grau-wheelie-rio.jpg
+og_image_alt: "Campagne ProStandard Dar Grau par Babilônia Productions, quatre mannequins en pièces Yankees, Lakers, Seahawks et Warriors pendant qu’un pilote en blouson Eagles lève sa roue avant"
 stats:
   - "Des motoboys qui font du grau"
   - "4 jours de préparation"
   - "1 jour de tournage"
 gallery:
   - type: image
-    src: /assets/img/prostandard-grau-01.jpg
-    alt: "ProStandard Dar Grau, quatre mannequins en pièces Yankees, Lakers, Seahawks et Warriors pendant qu’un pilote en blouson Eagles lève sa roue avant"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-four-models-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, quatre mannequins en pièces Yankees, Lakers, Seahawks et Warriors pendant qu’un pilote en blouson Eagles lève sa roue avant"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-02.jpg
-    alt: "ProStandard Dar Grau, un pilote en blouson satiné vert Eagles sur sa moto, vu de dos"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-motoboy-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, un pilote en blouson satiné vert Eagles sur sa moto, vu de dos"
   - type: image
-    src: /assets/img/prostandard-grau-03.jpg
-    alt: "ProStandard Dar Grau, deux mannequins en t-shirts Boston et Warriors pendant qu’un pilote fait un wheeling derrière eux, en noir et blanc"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-black-white-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, deux mannequins en t-shirts Boston et Warriors pendant qu’un pilote fait un wheeling derrière eux, en noir et blanc"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-04.jpg
-    alt: "ProStandard Dar Grau, un pilote en blouson Eagles sur sa moto regardant par-dessus son épaule, en noir et blanc"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-eagles-jacket-rider-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, un pilote en blouson Eagles sur sa moto regardant par-dessus son épaule, en noir et blanc"
 films:
   - youtube_id: xhbjAoaR2OU
     wide: true
     title: "ProStandard: Dar Grau, Stunt Riding in Rio de Janeiro, Brazil"
 gallery_bottom:
   - type: image
-    src: /assets/img/prostandard-grau-05.jpg
-    alt: "ProStandard Dar Grau, deux pilotes en wheeling côte à côte devant les maisons"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-two-riders-wheelies-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, deux pilotes en wheeling côte à côte devant les maisons"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-06.jpg
-    alt: "ProStandard Dar Grau, mannequin en blouson satiné noir Lakers devant une moto jaune"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-lakers-jacket-yellow-motorcycle-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, mannequin en blouson satiné noir Lakers devant une moto jaune"
   - type: image
-    src: /assets/img/prostandard-grau-07.jpg
-    alt: "ProStandard Dar Grau, le blouson Lakers et le crop top Lakers près d’un lampadaire, une moto à côté"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-lakers-jacket-lamppost-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, le blouson Lakers et le crop top Lakers près d’un lampadaire, une moto à côté"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-08.jpg
-    alt: "ProStandard Dar Grau, le dos du blouson Lakers, la mannequin à côté de lui appuyée sur son épaule"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-lakers-jacket-back-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, le dos du blouson Lakers, la mannequin à côté de lui appuyée sur son épaule"
   - type: image
-    src: /assets/img/prostandard-grau-09.jpg
-    alt: "ProStandard Dar Grau, un pilote tenant un wheeling sous le regard des voisins sur le trottoir"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-wheelie-neighbors-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, un pilote tenant un wheeling sous le regard des voisins sur le trottoir"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-10.jpg
-    alt: "ProStandard Dar Grau, un pilote en t-shirt Bulls appuyé sur sa moto"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-bulls-tee-rider-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, un pilote en t-shirt Bulls appuyé sur sa moto"
   - type: image
-    src: /assets/img/prostandard-grau-11.jpg
-    alt: "ProStandard Dar Grau, un pilote en plein wheeling derrière un mannequin en maillot Seahawks, en noir et blanc"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-seahawks-jersey-wheelie-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, un pilote en plein wheeling derrière un mannequin en maillot Seahawks, en noir et blanc"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-12.jpg
-    alt: "ProStandard Dar Grau, mannequin en blouson bleu 76ers près d’une porte bleue sur un mur rose"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-76ers-jacket-pink-wall-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, mannequin en blouson bleu 76ers près d’une porte bleue sur un mur rose"
   - type: image
-    src: /assets/img/prostandard-grau-13.jpg
-    alt: "ProStandard Dar Grau, deux pilotes assis pour un portrait, en noir et blanc"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-two-riders-portrait-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, deux pilotes assis pour un portrait, en noir et blanc"
     wide: true
   - type: image
-    src: /assets/img/prostandard-grau-14.jpg
-    alt: "ProStandard Dar Grau, mannequin en blouson satiné bleu PHILA"
+    src: /assets/img/babilonia-productions-prostandard-dar-grau-phila-satin-jacket-rio.jpg
+    alt: "Campagne ProStandard Dar Grau par Babilônia Productions, mannequin en blouson satiné bleu PHILA"
 credits:
   - role: "Production"
     name: "Babilônia Productions"

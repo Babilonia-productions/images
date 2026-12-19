@@ -4,8 +4,8 @@ date: 2027-01-04 08:00:00 -0300
 author: helene
 description: "How remote production in Brazil works: meetings, approval decks, schedules and shot lists, live updates from set, and the customs lessons that save shipped products."
 excerpt: "You can produce a campaign in Rio without anyone from the brand getting on a plane. It works, as long as you get the approvals and the customs right."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Soli&Sun campaign, the bag at a Rio street market"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Soli&Sun campaign by Babilônia Productions, model at a Rio street market"
 services: [remote-production]
 ---
 You can produce a campaign in Rio without anyone from your team getting on a plane. [Soli&Sun]({{ '/work/soli-sun/' | relative_url }}) did it from Europe. LOX, Hidratei and Cantao shipped us their products and let us shoot them here. It works really well, as long as two things are right: how you approve things, and how you get products through customs.
@@ -23,7 +23,7 @@ We run remote shoots the same way we run any other, just with more on paper. You
 On the day, most clients don't watch live, but they stay in the loop. WhatsApp is how we normally work, we send updates as we go, and if you want a live video stream from set, that's no problem. You decide how involved you want to be.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Fashion model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg' | relative_url }}" alt="Soli&amp;Sun campaign by Babilônia Productions, model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
   <figcaption>Soli&amp;Sun, directed from Europe and shot in Rio. No flights.</figcaption>
 </figure>
 

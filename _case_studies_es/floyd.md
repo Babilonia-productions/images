@@ -7,20 +7,21 @@ client: "Floyd"
 year: "2026"
 case_tags: ["Accesorios", "Branded Content", "Fotografía", "Fashion film"]
 summary: "Las campañas de Floyd giran en torno a «bringing the mojo back», recuperar el mojo. Para esta, montamos un tablero de ajedrez en la playa de Ipanema y filmamos todo en película de 16 mm."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campaña de Floyd, una partida de ajedrez montada en la playa de Ipanema y filmada en 16 mm"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campaña de Floyd SS26 producida por Babilônia Productions, modelo con gafas de sol y chaqueta deportiva granate alzando una pieza de ajedrez en la playa de Ipanema, Río de Janeiro"
 gallery:
   - type: video
     src: /assets/video/floyd.mp4
-    poster: /assets/img/floyd-video-poster.jpg
+    poster: /assets/img/babilonia-productions-floyd-film-chess-ipanema-beach-rio.jpg
+    alt: "Película de la campaña Floyd SS26 producida por Babilônia Productions, rodada en 16mm en torno a una partida de ajedrez en la playa de Ipanema"
     wide: true
   - type: image
-    src: /assets/img/floyd-02.jpg
-    alt: "Campaña de Floyd, vendedor de cocos"
+    src: /assets/img/babilonia-productions-floyd-coconut-vendor-ipanema-rio.jpg
+    alt: "Campaña de Floyd producida por Babilônia Productions, vendedor de cocos"
 gallery_bottom:
   - type: image
-    src: /assets/img/floyd-03.jpg
-    alt: "Campaña de Floyd, tablero de ajedrez en la playa de Ipanema"
+    src: /assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg
+    alt: "Campaña de Floyd SS26 producida por Babilônia Productions, modelo con gafas de sol y chaqueta deportiva granate alzando una pieza de ajedrez en la playa de Ipanema, Río de Janeiro"
 credits:
   - role: "Dirección"
     name: "Maxime Meucci"

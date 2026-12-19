@@ -4,8 +4,8 @@ date: 2027-01-06 08:00:00 -0300
 author: helene
 description: "De vraies fourchettes de budget pour un clip tourné au Brésil : R$8 000 minimum, R$10 000 à R$12 000 pour une vraie journée, et 10 000 $ minimum pour un clip de plusieurs jours avec figurants et matériel cinéma."
 excerpt: "On peut faire un clip au Brésil pour R$8 000. Faut-il le faire ? Voici ce que chaque niveau de budget vous offre réellement, par une productrice qui en a tourné partout à Rio."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campagne Floyd, une partie d'échecs installée sur la plage d'Ipanema et tournée en 16mm"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campagne Floyd SS26 par Babilônia Productions, mannequin en lunettes de soleil et veste de survêtement bordeaux levant une pièce d’échecs sur la plage d’Ipanema, Rio de Janeiro"
 lang: fr
 permalink: /fr/blog/how-much-does-a-music-video-cost-in-brazil/
 services: [video-production, music-video-production]
@@ -27,7 +27,7 @@ Idéalement, vous auriez plus, et R$10 000 à R$12 000 (environ 1 800 à 2 100 $
 C'est là que tout dépend vraiment de la vision créative. Si vous voulez des figurants, plusieurs jours, une vraie bonne caméra cinéma avec objectifs et opérateurs, un bel éclairage, et des lieux en intérieur comme en extérieur, prévoyez au moins 10 000 $.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/nike-nocta.jpg' | relative_url }}" alt="Visuel principal de la campagne Nike NOCTA tournée à Rio">
+  <img src="{{ '/assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg' | relative_url }}" alt="Campagne Nike &times; NOCTA par Babilônia Productions, mannequin en sweat blanc NOCTA avec un tatouage sur la nuque entouré d&rsquo;amis dans la favela Babilônia, en noir et blanc">
   <figcaption>À Rio, les gens et les lieux de la ville font une grande partie de l'image, et c'est là qu'un budget va plus loin.</figcaption>
 </figure>
 

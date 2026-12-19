@@ -6,8 +6,8 @@ date: 2026-12-19 00:00:00 -0300
 author: helene
 description: "Doce locaciones de rodaje en Río de Janeiro más allá de Ipanema, desde playas salvajes de la Zona Oeste y la selva de Tijuca hasta el Centro, Lapa y las favelas, y para qué sirve cada una."
 excerpt: "Todo el mundo pide Ipanema primero, y con razón. Pero Río tiene playas salvajes, selva, calles del viejo centro y favelas con vistas que la mayoría de las producciones nunca ve. Aquí van doce que nos encantan."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Campaña ALEGRIA de Magali Pascal en Praia Vermelha, bajo el Pão de Açúcar"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, look de crochet en Praia Vermelha bajo el Pão de Açúcar"
 services: [fashion-production, photo-production, location-scouting]
 ---
 Todo el mundo pide Ipanema primero, y con razón: es preciosa. Pero Río es mucho más que una playa, y los rodajes que la gente recuerda suelen ocurrir en lugares que ni sabían que podían pedir.
@@ -45,7 +45,7 @@ Lapa es vida nocturna, música y fachadas antiguas con mucho carácter, y te da 
 Ambiente urbano, con agua, montañas y vida cotidiana en un mismo encuadre. Busca las pequeñas ferias de comida, perfectas para contenido lifestyle y street style. [Casa Rosa]({{ '/es/work/casa-rosa/' | relative_url }}) encontró un lado más suave de Río en Flamengo y en la cercana Praia Vermelha.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/soli-sun.jpg' | relative_url }}" alt="Campaña de Soli&Sun, el bolso en un mercado callejero de Río">
+  <img src="{{ '/assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg' | relative_url }}" alt="Campaña de Soli&amp;Sun producida por Babilônia Productions, modelo en un mercado callejero de Río">
   <figcaption>Soli&amp;Sun en un mercado callejero de Río. La ciudad cotidiana suele ser el mejor set.</figcaption>
 </figure>
 

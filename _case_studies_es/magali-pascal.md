@@ -7,67 +7,67 @@ client: "Magali Pascal"
 year: "2026"
 case_tags: ["Moda", "Branded Content", "Fotografía", "Fashion film"]
 summary: "Una boutique de lujo con sede en Bali lanza ALEGRIA en Río: imágenes elegantes y sexis fotografiadas en Ipanema, el Centro Histórico y Urca, y una colección que se agotó rápido."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Campaña ALEGRIA de Magali Pascal en Praia Vermelha, bajo el Pão de Açúcar"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, look de crochet en Praia Vermelha bajo el Pão de Açúcar"
 gallery:
   - type: image
-    src: /assets/img/magali-pascal-03.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, modelo riendo en la playa de Ipanema con el Dois Irmãos detrás"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-dois-irmaos-ipanema-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, modelo riendo en la playa de Ipanema con el Dois Irmãos detrás"
   - type: image
-    src: /assets/img/magali-pascal-05.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, look de crochet en Praia Vermelha bajo el Pão de Açúcar"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-crochet-look-praia-vermelha-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, look de crochet en Praia Vermelha bajo el Pão de Açúcar"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-13.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, bailando en una calle del Centro Histórico de Río"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-dancing-centro-historico-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, bailando en una calle del Centro Histórico de Río"
   - type: image
-    src: /assets/img/magali-pascal-14.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, vestido lencero rosa contra una pared roja en el Centro Histórico"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-pink-slip-dress-centro-historico-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, vestido lencero rosa contra una pared roja en el Centro Histórico"
   - type: image
-    src: /assets/img/magali-pascal-17.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, camisa ombré en la hora dorada sobre las rocas de Arpoador"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-arpoador-golden-hour-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, camisa ombré en la hora dorada sobre las rocas de Arpoador"
 gallery_bottom:
   - type: image
-    src: /assets/img/magali-pascal-01.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, sombrilla y sillas en la playa de Ipanema"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-beach-umbrella-ipanema-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, sombrilla y sillas en la playa de Ipanema"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-02.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, retrato frente al mar en Ipanema"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-portrait-sea-ipanema-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, retrato frente al mar en Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-04.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, vestido de crochet en la playa de Ipanema"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-crochet-dress-ipanema-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, vestido de crochet en la playa de Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-06.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, conjunto de crochet con bolso de coco en Praia Vermelha"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-coconut-bag-praia-vermelha-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, conjunto de crochet con bolso de coco en Praia Vermelha"
   - type: image
-    src: /assets/img/magali-pascal-08.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, bikini con ribete de crochet y el Pão de Açúcar detrás"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-bikini-sugarloaf-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, bikini con ribete de crochet y el Pão de Açúcar detrás"
   - type: image
-    src: /assets/img/magali-pascal-07.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, detalle de bikini de crochet"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-crochet-bikini-detail-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, detalle de bikini de crochet"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-09.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, look de bikini en una balaustrada bajo las palmeras en Urca"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-balustrade-palms-urca-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, look de bikini en una balaustrada bajo las palmeras en Urca"
   - type: image
-    src: /assets/img/magali-pascal-10.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, look de bikini sobre un muro blanco en Urca"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-white-wall-urca-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, look de bikini sobre un muro blanco en Urca"
   - type: image
-    src: /assets/img/magali-pascal-11.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, vestido de macramé junto a una balaustrada en Urca"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-macrame-dress-urca-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, vestido de macramé junto a una balaustrada en Urca"
   - type: image
-    src: /assets/img/magali-pascal-12.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, retrato con vestido de macramé en Praia Vermelha"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-macrame-dress-praia-vermelha-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, retrato con vestido de macramé en Praia Vermelha"
   - type: image
-    src: /assets/img/magali-pascal-15.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, look floral amarillo en el paseo de Ipanema al atardecer"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-ipanema-boardwalk-sunset-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, look floral amarillo en el paseo de Ipanema al atardecer"
   - type: image
-    src: /assets/img/magali-pascal-16.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, bikini en una ducha de playa en Ipanema"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-beach-shower-ipanema-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, bikini en una ducha de playa en Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-18.jpg
-    alt: "Campaña ALEGRIA de Magali Pascal, camisa ombré contra una palmera en el paseo marítimo"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-palm-tree-beachfront-rio.jpg
+    alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, camisa ombré contra una palmera en el paseo marítimo"
 credits:
   - role: "Fotografía & dirección creativa"
     name: "Ruben Beeris"

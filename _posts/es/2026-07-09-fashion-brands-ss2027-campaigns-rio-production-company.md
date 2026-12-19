@@ -1,8 +1,8 @@
 ---
 title: "Por qué las marcas de moda ruedan sus campañas SS2027 con una productora en Río de Janeiro"
 excerpt: "Si ya estás buscando locaciones para SS2027, conoces el brief: la campaña tiene que verse increíble y, además, tiene que hacer que alguien deje de hacer scroll, sienta algo y vaya de verdad a comprar el producto."
-og_image: /assets/img/og/post-ss2027.jpg
-og_image_alt: "Una campaña de ropa deportiva rodada en una cancha de fútbol de barrio en Río"
+og_image: /assets/img/og/babilonia-productions-blog-ss2027-prostandard-court-rio.jpg
+og_image_alt: "Campaña ProStandard NFL × Flamengo producida por Babilônia Productions, modelo con un balón de fútbol americano en una cancha de barrio, con el equipo detrás"
 lang: es
 permalink: /es/blog/fashion-brands-ss2027-campaigns-rio-production-company/
 services: [fashion-production]
@@ -14,7 +14,7 @@ Eso es un problema de estrategia antes que de estética, y es exactamente por es
 Estos son los argumentos honestos a favor de Brasil, de la mano de un equipo que produce allí cada semana.
 
 <figure class="post-figure">
-  <img src="/assets/img/soli-sun-01.jpg" alt="Modelo en traje de baño posando sobre un barco de pesca en una abarrotada playa de Copacabana en Río de Janeiro, con sombrillas y edificios detrás">
+  <img src="/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg" alt="Campaña de Soli&amp;Sun producida por Babilônia Productions, modelo en traje de baño posando sobre un barco de pesca en una abarrotada playa de Copacabana en Río de Janeiro, con sombrillas y edificios detrás">
   <figcaption>En locación en Río, donde la textura de la ciudad ya forma parte del encuadre.</figcaption>
 </figure>
 

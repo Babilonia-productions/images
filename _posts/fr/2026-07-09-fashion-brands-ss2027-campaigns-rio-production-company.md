@@ -1,8 +1,8 @@
 ---
 title: "Pourquoi les marques de mode tournent leurs campagnes SS2027 avec une société de production à Rio de Janeiro"
 excerpt: "Si vous préparez déjà le SS2027, vous connaissez le brief : la campagne doit être superbe, et elle doit aussi stopper le scroll, faire ressentir quelque chose et donner vraiment envie d'acheter."
-og_image: /assets/img/og/post-ss2027.jpg
-og_image_alt: "Une campagne sportswear tournée sur un terrain de foot de quartier à Rio"
+og_image: /assets/img/og/babilonia-productions-blog-ss2027-prostandard-court-rio.jpg
+og_image_alt: "Campagne ProStandard NFL × Flamengo par Babilônia Productions, mannequin avec un ballon de football américain sur un terrain de quartier, l’équipe derrière"
 lang: fr
 permalink: /fr/blog/fashion-brands-ss2027-campaigns-rio-production-company/
 services: [fashion-production]
@@ -14,7 +14,7 @@ C'est une question de stratégie avant d'être une question d'esthétique – et
 Voici les vrais arguments en faveur du Brésil, par une équipe qui y produit chaque semaine.
 
 <figure class="post-figure">
-  <img src="/assets/img/soli-sun-01.jpg" alt="Mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et skyline derrière elle">
+  <img src="/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg" alt="Campagne Soli&amp;Sun par Babilônia Productions, mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et skyline derrière elle">
   <figcaption>En tournage à Rio, où la texture de la ville fait déjà partie du cadre.</figcaption>
 </figure>
 

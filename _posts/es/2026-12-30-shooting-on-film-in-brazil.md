@@ -6,8 +6,8 @@ date: 2026-12-30 08:00:00 -0300
 author: helene
 description: "Cuánto cuesta filmar en Super 8 o 35mm en Brasil, dónde revelar, cuánto material obtienes realmente y cuándo vale la pena el celuloide para una campaña."
 excerpt: "El celuloide es caro, dos minutos se van volando y puede ser lo más bonito de tu campaña. Esto es lo que cuesta en Brasil y cómo decidir."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campaña de Floyd, una partida de ajedrez montada en la playa de Ipanema y filmada en 16mm"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campaña de Floyd SS26 producida por Babilônia Productions, modelo con gafas de sol y chaqueta deportiva granate alzando una pieza de ajedrez en la playa de Ipanema, Río de Janeiro"
 services: [photo-production, video-production]
 ---
 Soy fotógrafa analógica, así que no soy imparcial. El celuloide es precioso, y no hay nada igual. También es caro, y dos minutos pasan muy rápido. Así que aquí va el panorama honesto antes de que te enamores de la idea.
@@ -25,7 +25,7 @@ Luego piensa en lo que realmente te dan dos minutos. Una vez editado, no es tant
 Pero vale la pena. Es realmente bonito.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/blog.jpg' | relative_url }}" alt="Campaña de Floyd, una partida de ajedrez montada en la playa de Ipanema y filmada en 16mm">
+  <img src="{{ '/assets/img/og/babilonia-productions-blog-floyd-chess-ipanema-rio.jpg' | relative_url }}" alt="Campaña de Floyd SS26 producida por Babilônia Productions, modelo con gafas de sol y chaqueta deportiva granate alzando una pieza de ajedrez en la playa de Ipanema, Río de Janeiro">
   <figcaption>La campaña de Floyd en Ipanema, filmada íntegramente en 16mm.</figcaption>
 </figure>
 

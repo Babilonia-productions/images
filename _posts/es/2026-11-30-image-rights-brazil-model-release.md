@@ -6,8 +6,8 @@ lang: es
 permalink: /es/blog/image-rights-brazil-model-release/
 description: "Brasil protege la imagen de las personas en su Constitución. Qué debe cubrir una autorización de talento en Brasil: plazo de uso, medios, reposteo y quién sale al fondo."
 excerpt: "En Brasil, la imagen de una persona está protegida por la Constitución. Eso cambia lo que debe decir una autorización de modelo, y quién tiene que firmarla."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Imagen principal de la campaña Nike NOCTA rodada en Río"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Campaña Nike × NOCTA producida por Babilônia Productions, modelo con sudadera blanca de NOCTA y un tatuaje en el cuello entre amigos en la favela Babilônia, en blanco y negro"
 services: [casting, production-services-brazil]
 ---
 En muchos países, una autorización de modelo es un trámite de una página que alguien imprime la mañana del rodaje. En Brasil es donde una campaña puede torcerse sin hacer ruido, porque aquí la imagen de una persona está protegida por la propia Constitución.
@@ -38,7 +38,7 @@ Cuando termina el plazo de uso, puedes renegociar. Una renovación suele costar 
 Las condiciones de uso forman parte del acuerdo con el talento, y la televisión realmente marca la diferencia. Decide dónde se va a publicar la campaña antes del casting, no después.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/nike-nocta-01.png' | relative_url }}" alt="Imagen de la campaña Nike NOCTA de un modelo saltando sobre una bandera de Brasil pintada en una cancha de la favela, cabeceando un balón">
+  <img src="{{ '/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png' | relative_url }}" alt="Campaña Nike &times; NOCTA producida por Babilônia Productions, un modelo saltando sobre una bandera de Brasil pintada en una cancha de la favela Babilônia, cabeceando un balón">
   <figcaption>Nike × NOCTA, con casting directo de la favela y una autorización de imagen para cada persona.</figcaption>
 </figure>
 
