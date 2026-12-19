@@ -31,24 +31,24 @@ MAX_KB = 300
 # name -> (source image, focal_y)
 CARDS = {
     # Case studies
-    "prostandard-flamengo": ("assets/img/prostandard-01.jpg", 0.45),
-    "magali-pascal": ("assets/img/magali-pascal-05.jpg", 0.00),
-    "floyd": ("assets/img/floyd-03.jpg", 0.10),
-    "nike-nocta": ("assets/img/nike-nocta-02.png", 0.18),
-    "soli-sun": ("assets/img/soli-sun-02.jpg", 0.05),
-    "ernest-leoty": ("assets/img/ERNEST LEOTY-98.jpg", 0.20),
-    "casa-rosa": ("assets/img/CASA ROSA-7.jpg", 0.42),
-    "coolway": ("assets/img/COOLWAY-19.jpg", 0.38),
-    "dsquared2": ("assets/img/dsquared2-02.jpg", 0.00),
+    "babilonia-productions-prostandard-nfl-flamengo-beachfront-rio": ("assets/img/babilonia-productions-prostandard-nfl-flamengo-full-cast-beachfront-rio.jpg", 0.45),
+    "babilonia-productions-magali-pascal-alegria-praia-vermelha-rio": ("assets/img/babilonia-productions-magali-pascal-alegria-crochet-look-praia-vermelha-rio.jpg", 0.00),
+    "babilonia-productions-floyd-chess-ipanema-rio": ("assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg", 0.10),
+    "babilonia-productions-nike-nocta-babilonia-favela-rio": ("assets/img/babilonia-productions-nike-nocta-babilonia-favela-neck-tattoo-rio.png", 0.18),
+    "babilonia-productions-soli-sun-street-market-rio": ("assets/img/babilonia-productions-soli-sun-street-market-rio.jpg", 0.05),
+    "babilonia-productions-ernest-leoty-grumari-rio": ("assets/img/babilonia-productions-ernest-leoty-grumari-alto-risco-flag-rio.jpg", 0.20),
+    "babilonia-productions-casa-rosa-red-wall-rio": ("assets/img/babilonia-productions-casa-rosa-print-dress-red-wall-rio.jpg", 0.42),
+    "babilonia-productions-coolway-favela-brick-wall-rio": ("assets/img/babilonia-productions-coolway-favela-brick-wall-rio.jpg", 0.38),
+    "babilonia-productions-dsquared2-babilonia-favela-rio": ("assets/img/babilonia-productions-dsquared2-babilonia-favela-night-party-rio.jpg", 0.00),
     # Site-level cards
-    "default": ("assets/img/magali-pascal-05.jpg", 0.00),
-    "work": ("assets/img/prostandard-01.jpg", 0.45),
-    "blog": ("assets/img/floyd-03.jpg", 0.10),
+    "babilonia-productions-default-magali-pascal-praia-vermelha-rio": ("assets/img/babilonia-productions-magali-pascal-alegria-crochet-look-praia-vermelha-rio.jpg", 0.00),
+    "babilonia-productions-work-prostandard-nfl-flamengo-rio": ("assets/img/babilonia-productions-prostandard-nfl-flamengo-full-cast-beachfront-rio.jpg", 0.45),
+    "babilonia-productions-blog-floyd-chess-ipanema-rio": ("assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg", 0.10),
     # Blog posts
-    "post-brazil-moment": ("assets/img/magali-pascal-05.jpg", 0.00),
-    "post-ss2027": ("assets/img/prostandard-03.jpg", 0.45),
-    "post-favela": ("assets/img/dsquared2-04.jpg", 0.00),
-    "post-storytelling": ("assets/img/ERNEST LEOTY-98.jpg", 0.20),
+    "babilonia-productions-blog-brazil-moment-magali-pascal-rio": ("assets/img/babilonia-productions-magali-pascal-alegria-crochet-look-praia-vermelha-rio.jpg", 0.00),
+    "babilonia-productions-blog-ss2027-prostandard-court-rio": ("assets/img/babilonia-productions-prostandard-nfl-flamengo-american-football-court-rio.jpg", 0.45),
+    "babilonia-productions-blog-favela-dsquared2-babilonia-rio": ("assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg", 0.00),
+    "babilonia-productions-blog-storytelling-ernest-leoty-grumari-rio": ("assets/img/babilonia-productions-ernest-leoty-grumari-alto-risco-flag-rio.jpg", 0.20),
 }
 
 

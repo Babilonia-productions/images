@@ -1,8 +1,8 @@
 ---
 title: "The Power of Authentic Storytelling: Why Invest in Branded Documentaries in 2025"
 excerpt: "Social media, television, and the digital world are brimming with ads, all vying for your attention. But let's be honest: how many of them do you actually remember?"
-og_image: /assets/img/og/post-storytelling.jpg
-og_image_alt: "A campaign portrait shot on the rocks of a Rio beach"
+og_image: /assets/img/og/babilonia-productions-blog-storytelling-ernest-leoty-grumari-rio.jpg
+og_image_alt: "Ernest Leoty campaign by Babilônia Productions, model in a white tank dress holding a red Alto Risco flag on the rocks at Grumari beach, Rio"
 services: [video-production, campaign-production]
 ---
 Social media, television, and the digital world are brimming with ads, all vying for your attention. But let's be honest: how many of them do you actually remember?

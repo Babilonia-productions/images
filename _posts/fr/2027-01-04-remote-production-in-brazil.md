@@ -4,8 +4,8 @@ date: 2027-01-04 08:00:00 -0300
 author: helene
 description: "Comment fonctionne la production à distance au Brésil : réunions, présentations de validation, plannings et listes de plans, suivi en direct du plateau, et leçons de douane."
 excerpt: "Vous pouvez produire une campagne à Rio sans que personne de la marque ne prenne l'avion. Ça marche, à condition de bien gérer les validations et la douane."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Campagne Soli&Sun, le sac sur un marché de rue à Rio"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Campagne Soli&Sun par Babilônia Productions, mannequin sur un marché de rue à Rio"
 lang: fr
 permalink: /fr/blog/remote-production-in-brazil/
 services: [remote-production]
@@ -25,7 +25,7 @@ Nous menons les tournages à distance comme n'importe quel autre, simplement ave
 Le jour J, la plupart des clients ne suivent pas en direct, mais ils restent informés. Nous travaillons normalement sur WhatsApp, nous envoyons des nouvelles au fil de la journée, et si vous voulez un flux vidéo en direct depuis le plateau, aucun problème. C'est vous qui décidez à quel point vous voulez être impliqué.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et immeubles en arrière-plan">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg' | relative_url }}" alt="Campagne Soli&amp;Sun par Babilônia Productions, mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et immeubles en arrière-plan">
   <figcaption>Soli&amp;Sun, dirigé depuis l'Europe et tourné à Rio. Sans un seul vol.</figcaption>
 </figure>
 

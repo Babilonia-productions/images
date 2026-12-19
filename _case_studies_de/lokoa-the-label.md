@@ -7,58 +7,58 @@ client: "Lokoa The Label"
 year: "2026"
 case_tags: ["Fashion", "Beachwear", "Branded Content", "Fotografie", "Kampagne"]
 summary: "Ein Label aus Bali wollte eine Kampagne, die nur in Rio entstehen konnte: voller Vibe, farbenfroh und ganz auf die Passform ausgerichtet, gedreht an der Promenade, den Kiosken, Straßenmärkten und im Sand der Copacabana."
-og_image: /assets/img/og/lokoa-the-label.jpg
-og_image_alt: "Kampagne für Lokoa The Label, Model in petrolfarbenem Hemd an einem Obststand in Rio"
+og_image: /assets/img/og/babilonia-productions-lokoa-the-label-fruit-stand-copacabana-rio.jpg
+og_image_alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model in petrolfarbenem Hemd an einem Obststand auf der Straße"
 gallery:
   - type: image
-    src: /assets/img/lokoa-01.jpg
-    alt: "Kampagne für Lokoa The Label, Model in petrolfarbenem Hemd an einem Obststand auf der Straße"
+    src: /assets/img/babilonia-productions-lokoa-the-label-fruit-stand-copacabana-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model in petrolfarbenem Hemd an einem Obststand auf der Straße"
     wide: true
   - type: image
-    src: /assets/img/lokoa-02.jpg
-    alt: "Kampagne für Lokoa The Label, Model an einem Kiosk in Copacabana"
+    src: /assets/img/babilonia-productions-lokoa-the-label-kiosk-portrait-copacabana-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model an einem Kiosk in Copacabana"
   - type: image
-    src: /assets/img/lokoa-03.jpg
-    alt: "Kampagne für Lokoa The Label, die Promenade der Copacabana mit Wellenmuster unter Palmen"
+    src: /assets/img/babilonia-productions-lokoa-the-label-copacabana-promenade-palms-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, die Promenade der Copacabana mit Wellenmuster unter Palmen"
     wide: true
   - type: image
-    src: /assets/img/lokoa-04.jpg
-    alt: "Kampagne für Lokoa The Label, Model vor einem Kiosk im Wellenmuster der Copacabana"
+    src: /assets/img/babilonia-productions-lokoa-the-label-wave-pattern-kiosk-copacabana-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model vor einem Kiosk im Wellenmuster der Copacabana"
 gallery_bottom:
   - type: image
-    src: /assets/img/lokoa-05.jpg
-    alt: "Kampagne für Lokoa The Label, Model in gelbem Look in einem Hauseingang voller gestapelter Kisten"
+    src: /assets/img/babilonia-productions-lokoa-the-label-yellow-look-doorway-copacabana-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model in gelbem Look in einem Hauseingang voller gestapelter Kisten"
     wide: true
   - type: image
-    src: /assets/img/lokoa-06.jpg
-    alt: "Kampagne für Lokoa The Label, Model an einem Zeitungskiosk an einer Straßenecke in Copacabana"
+    src: /assets/img/babilonia-productions-lokoa-the-label-newsstand-copacabana-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model an einem Zeitungskiosk an einer Straßenecke in Copacabana"
   - type: image
-    src: /assets/img/lokoa-07.jpg
-    alt: "Kampagne für Lokoa The Label, Model in orange gemustertem Hemd im Sand"
+    src: /assets/img/babilonia-productions-lokoa-the-label-orange-print-shirt-copacabana-beach-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model in orange gemustertem Hemd im Sand"
   - type: image
-    src: /assets/img/lokoa-08.jpg
-    alt: "Kampagne für Lokoa The Label, Model vor einer blauen Wand neben einer Treppe"
+    src: /assets/img/babilonia-productions-lokoa-the-label-blue-wall-stairway-copacabana-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model vor einer blauen Wand neben einer Treppe"
   - type: image
-    src: /assets/img/lokoa-09.jpg
-    alt: "Kampagne für Lokoa The Label, Model auf grün, gelb und blau bemalten Stufen"
+    src: /assets/img/babilonia-productions-lokoa-the-label-painted-steps-copacabana-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model auf grün, gelb und blau bemalten Stufen"
   - type: image
-    src: /assets/img/lokoa-10.jpg
-    alt: "Kampagne für Lokoa The Label, Model in orange gemustertem Kleid an einem Obststand"
+    src: /assets/img/babilonia-productions-lokoa-the-label-orange-dress-fruit-stall-copacabana-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model in orange gemustertem Kleid an einem Obststand"
   - type: image
-    src: /assets/img/lokoa-11.jpg
-    alt: "Kampagne für Lokoa The Label, gelb-petrol gestreifter Zweiteiler am Strand"
+    src: /assets/img/babilonia-productions-lokoa-the-label-striped-two-piece-copacabana-beach-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, gelb-petrol gestreifter Zweiteiler am Strand"
   - type: image
-    src: /assets/img/lokoa-12.jpg
-    alt: "Kampagne für Lokoa The Label, Model in cremefarbenem gemustertem Set im Sand"
+    src: /assets/img/babilonia-productions-lokoa-the-label-cream-print-set-copacabana-beach-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model in cremefarbenem gemustertem Set im Sand"
   - type: image
-    src: /assets/img/lokoa-13.jpg
-    alt: "Kampagne für Lokoa The Label, Model in geblümtem Kleid unter einem Sonnenschirm"
+    src: /assets/img/babilonia-productions-lokoa-the-label-floral-dress-beach-umbrella-copacabana-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, Model in geblümtem Kleid unter einem Sonnenschirm"
   - type: image
-    src: /assets/img/lokoa-14.jpg
-    alt: "Kampagne für Lokoa The Label, geblümtes Kleid am Strand vor der Skyline der Copacabana"
+    src: /assets/img/babilonia-productions-lokoa-the-label-floral-dress-copacabana-skyline-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, geblümtes Kleid am Strand vor der Skyline der Copacabana"
   - type: image
-    src: /assets/img/lokoa-15.jpg
-    alt: "Kampagne für Lokoa The Label, blauer Look vor der Wand mit Wellenmuster"
+    src: /assets/img/babilonia-productions-lokoa-the-label-wave-pattern-wall-copacabana-rio.jpg
+    alt: "Kampagne für Lokoa The Label von Babilônia Productions, blauer Look vor der Wand mit Wellenmuster"
 credits:
   - role: "Fotografie"
     name: "Ruben Beeris"

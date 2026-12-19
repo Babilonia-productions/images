@@ -4,8 +4,8 @@ date: 2026-12-14 08:00:00 -0300
 author: helene
 description: "What to bring and what to rent for a shoot in Brazil: pack the cameras that define your look, rent lights and grip in Rio, and why 16mm cameras are worth bringing."
 excerpt: "Bring the camera you love. Rent the tripod. That's most of the answer, but the details matter, especially if you shoot on film."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Floyd campaign shot on 16mm film on Ipanema beach"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Floyd SS26 campaign by Babilônia Productions, model in sunglasses and a burgundy track jacket holding up a chess piece on Ipanema beach, Rio de Janeiro"
 services: [production-services-brazil, remote-production]
 ---
 Bring the camera you love. Rent the tripod. That's most of the answer to "should we bring our own gear to Brazil?", but the details matter, especially if you shoot on film.
@@ -25,7 +25,7 @@ Lights, stands, tripods, grip and all the extra bits, we have everything here to
 You can rent plenty of cameras here too, if you'd rather travel light.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/blog.jpg' | relative_url }}" alt="Floyd campaign, a chess game set up on Ipanema beach and shot on 16mm film">
+  <img src="{{ '/assets/img/og/babilonia-productions-blog-floyd-chess-ipanema-rio.jpg' | relative_url }}" alt="Floyd SS26 campaign by Babilônia Productions, model in sunglasses and a burgundy track jacket holding up a chess piece on Ipanema beach, Rio de Janeiro">
   <figcaption>Floyd's campaign on Ipanema, shot entirely on 16mm.</figcaption>
 </figure>
 

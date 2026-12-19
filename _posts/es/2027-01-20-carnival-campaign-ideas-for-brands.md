@@ -6,8 +6,8 @@ date: 2027-01-20 08:00:00 -0300
 author: helene
 description: "Ideas para campañas de marca en torno al Carnaval de Río: trabajar de forma orgánica, contar la historia del samba y de Brasil, colaborar con diseñadores y estilistas brasileños, y filmar antes del bloco."
 excerpt: "Muchas marcas aparecen en el Carnaval. Muy pocas se adentran en sus orígenes. Ahí está la oportunidad, y así es como la aprovecharíamos."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Campaña de Coolway, luz de la mañana sobre el muro de Copacabana"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Campaña de Coolway producida por Babilônia Productions, modelo con peto verde y zapatillas amarillas frente a un muro de ladrillo en una favela de Río"
 services: [fashion-production, campaign-production]
 ---
 Cada año, muchas marcas aparecen en el Carnaval. Las que lo hacen bien lo hacen de forma orgánica. Marcas como Matte Leão, Baer-Mate y Heineken aportan cada una su propio toque local. A nivel internacional, Jaded London es una que, a nuestro juicio, lo hizo muy bien.
@@ -27,7 +27,7 @@ Una de las mejores formas de entrar es una colaboración. Asóciate con una marc
 Eso convierte una campaña de "vinimos a Río" en algo hecho con Río.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-04.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo, dos modelos junto a la reja de la cancha con las camisetas roja del CRF y negra del equipo">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-court-fence-rio.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo producida por Babilônia Productions, dos modelos junto a la reja de la cancha con las camisetas roja del CRF y negra del equipo">
   <figcaption>La cápsula NFL × Flamengo de ProStandard, construida en torno a algo que a todo carioca ya le importa.</figcaption>
 </figure>
 

@@ -6,8 +6,8 @@ date: 2026-12-23 08:00:00 -0300
 author: helene
 description: "Cómo hacemos casting de no modelos en Brasil: castings abiertos en la calle, encontrar rápido un perfil concreto, una familia de diez para un videoclip, cómo se les paga y por qué importan las autorizaciones."
 excerpt: "Un actor que vive en Francia quería reconectar con Brasil en su videoclip, y necesitaba una familia brasileña real. La encontramos rápido. Así funciona el casting de personas reales aquí."
-og_image: /assets/img/og/nike-nocta.jpg
-og_image_alt: "Key art de la campaña Nike NOCTA filmada en Río"
+og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
+og_image_alt: "Campaña Nike × NOCTA producida por Babilônia Productions, modelo con sudadera blanca de NOCTA y un tatuaje en el cuello entre amigos en la favela Babilônia, en blanco y negro"
 services: [fashion-production, music-video-production, casting]
 ---
 Hace poco produjimos un videoclip para un actor que vive en Francia pero es de Brasil. El video trataba de reconectar con sus raíces, así que necesitaba en pantalla una familia brasileña de verdad. Diez personas, de todas las edades, el tipo de familia que realmente te encontrarías aquí.
@@ -21,7 +21,7 @@ Para un look crudo, documental, no hay nada mejor. Las caras que no fueron entre
 Hacemos casting de no modelos todo el tiempo: influencers, gente local, familias, personas de todas las edades. Entre los pedidos recientes están esa familia de diez, una mujer de 65 años para otro rodaje, y mujeres embarazadas y madres con niños pequeños para el proyecto social de Narah Baptista. Para [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}), todo el elenco salió directamente de la favela.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-02.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo, dos modelos con la camiseta de béisbol negra del CRF y el hoodie rojo de la NFL">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg' | relative_url }}" alt="Campaña ProStandard NFL × Flamengo producida por Babilônia Productions, dos modelos con la camiseta de béisbol negra del CRF y el hoodie rojo de la NFL">
   <figcaption>El elenco de ProStandard para NFL × Flamengo: caras del Río real, frente a la cámara siete días después de la primera conversación.</figcaption>
 </figure>
 

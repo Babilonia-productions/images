@@ -4,8 +4,8 @@ date: 2026-12-30 08:00:00 -0300
 author: helene
 description: "What it costs to shoot on Super 8 or 35mm film in Brazil, where to develop it, how much footage you really get, and when film is worth it for a campaign."
 excerpt: "Film is expensive, two minutes go fast, and it can be the most beautiful thing in your campaign. Here's what it costs in Brazil and how to decide."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Floyd campaign, a chess game set up on Ipanema beach and shot on 16mm film"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Floyd SS26 campaign by Babilônia Productions, model in sunglasses and a burgundy track jacket holding up a chess piece on Ipanema beach, Rio de Janeiro"
 services: [photo-production, video-production]
 ---
 I'm an analog photographer, so I'm biased. Film is beautiful, and there's nothing quite like it. It's also expensive, and two minutes go by very fast. So here's the honest picture before you fall in love with the idea.
@@ -23,7 +23,7 @@ Then think about what two minutes really gives you. Once you cut it, it's not th
 It's worth it, though. It's really pretty.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/blog.jpg' | relative_url }}" alt="Floyd campaign, a chess game set up on Ipanema beach and shot on 16mm film">
+  <img src="{{ '/assets/img/og/babilonia-productions-blog-floyd-chess-ipanema-rio.jpg' | relative_url }}" alt="Floyd SS26 campaign by Babilônia Productions, model in sunglasses and a burgundy track jacket holding up a chess piece on Ipanema beach, Rio de Janeiro">
   <figcaption>Floyd's campaign on Ipanema, shot entirely on 16mm.</figcaption>
 </figure>
 

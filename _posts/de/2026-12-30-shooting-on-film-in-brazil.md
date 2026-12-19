@@ -6,8 +6,8 @@ date: 2026-12-30 08:00:00 -0300
 author: helene
 description: "Was ein Dreh auf Super-8- oder 35-mm-Film in Brasilien kostet, wo Sie entwickeln lassen, wie viel Material Sie wirklich bekommen und wann Film sich für eine Kampagne lohnt."
 excerpt: "Film ist teuer, zwei Minuten sind schnell vorbei, und er kann das Schönste an Ihrer Kampagne sein. Hier ist, was er in Brasilien kostet und wie Sie entscheiden."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Floyd-Kampagne, eine Schachpartie am Strand von Ipanema, gedreht auf 16-mm-Film"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Floyd-SS26-Kampagne von Babilônia Productions, Model mit Sonnenbrille und weinroter Trainingsjacke hält eine Schachfigur hoch, Strand von Ipanema, Rio de Janeiro"
 services: [photo-production, video-production]
 ---
 Ich bin analoge Fotografin, also bin ich voreingenommen. Film ist wunderschön, und es gibt nichts Vergleichbares. Er ist aber auch teuer, und zwei Minuten sind sehr schnell vorbei. Deshalb hier das ehrliche Bild, bevor Sie sich in die Idee verlieben.
@@ -25,7 +25,7 @@ Und dann überlegen Sie, was zwei Minuten wirklich hergeben. Nach dem Schnitt is
 Es lohnt sich trotzdem. Es ist einfach wirklich schön.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/blog.jpg' | relative_url }}" alt="Floyd-Kampagne, eine Schachpartie am Strand von Ipanema, gedreht auf 16-mm-Film">
+  <img src="{{ '/assets/img/og/babilonia-productions-blog-floyd-chess-ipanema-rio.jpg' | relative_url }}" alt="Floyd-SS26-Kampagne von Babilônia Productions, Model mit Sonnenbrille und weinroter Trainingsjacke hält eine Schachfigur hoch, Strand von Ipanema, Rio de Janeiro">
   <figcaption>Floyds Kampagne in Ipanema, komplett auf 16 mm gedreht.</figcaption>
 </figure>
 

@@ -4,8 +4,8 @@ date: 2027-01-06 08:00:00 -0300
 author: helene
 description: "Real budget ranges for a music video shot in Brazil: the R$8,000 minimum, R$10,000 to R$12,000 for a solid day, and why a multi-day video with people and cinema gear starts at $10,000."
 excerpt: "You can make a music video in Brazil for R$8,000. Should you? Here's what each budget level actually buys you, from a producer who's made them across Rio."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Floyd campaign, a chess game set up on Ipanema beach and shot on 16mm film"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Floyd SS26 campaign by Babilônia Productions, model in sunglasses and a burgundy track jacket holding up a chess piece on Ipanema beach, Rio de Janeiro"
 services: [video-production, music-video-production]
 ---
 You can make a music video in Brazil for around R$8,000. The question is what you'll get for it, and whether that's the video your song deserves.
@@ -25,7 +25,7 @@ Ideally you'd have more, and R$10,000 to R$12,000 (about $1,800 to $2,100) for a
 This is where it really depends on the creative vision. If you want people in it, several days, a really good cinema camera with lenses and operators, nice lighting, and both indoor and outdoor locations, plan for at least $10,000.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/nike-nocta.jpg' | relative_url }}" alt="Nike NOCTA campaign key art shot in Rio">
+  <img src="{{ '/assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg' | relative_url }}" alt="Nike &times; NOCTA campaign by Babilônia Productions, a model in a white NOCTA hoodie with a neck tattoo among friends in the Babilônia favela, in black and white">
   <figcaption>The people and places of the city carry a lot of the look in Rio, which is where a budget goes further.</figcaption>
 </figure>
 

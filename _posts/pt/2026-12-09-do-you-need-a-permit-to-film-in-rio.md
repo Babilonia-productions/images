@@ -4,8 +4,8 @@ date: 2026-12-09 08:00:00 -0300
 author: helene
 description: "Como funcionam as autorizações de filmagem no Rio: licenças da prefeitura para espaços públicos, praias e parques, associações de moradores, prazos de 7 a 15 dias úteis e custos."
 excerpt: "Sim. No Rio, filmar em qualquer espaço público exige autorização. A boa notícia é que raramente é difícil. Quase sempre é só uma questão de tempo e custo."
-og_image: /assets/img/og/prostandard-flamengo.jpg
-og_image_alt: "O elenco completo da campanha ProStandard NFL × Flamengo na orla do Rio, sob as palmeiras"
+og_image: /assets/img/og/babilonia-productions-prostandard-nfl-flamengo-beachfront-rio.jpg
+og_image_alt: "Campanha NFL × Flamengo da ProStandard pela Babilônia Productions, o elenco completo de seis modelos na orla sob os coqueiros"
 lang: pt
 permalink: /pt/blog/do-you-need-a-permit-to-film-in-rio/
 services: [production-services-brazil, location-scouting]
@@ -19,7 +19,7 @@ Segundo a Rio Film Commission, filmar em espaços públicos exige autorização 
 Então, se a sua filmagem envolve uma praia pública ou uma rua, como a maioria das nossas, coloque esse prazo no seu planejamento.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-01.jpg' | relative_url }}" alt="Campanha ProStandard NFL × Flamengo, o elenco completo de seis pessoas na orla, sob as palmeiras">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-full-cast-beachfront-rio.jpg' | relative_url }}" alt="Campanha ProStandard NFL × Flamengo pela Babilônia Productions, o elenco completo de seis pessoas na orla, sob as palmeiras">
   <figcaption>ProStandard na orla do Rio. Praias e ruas públicas são onde acontece a maioria das nossas filmagens.</figcaption>
 </figure>
 

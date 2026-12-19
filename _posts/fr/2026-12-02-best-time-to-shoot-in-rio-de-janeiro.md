@@ -4,8 +4,8 @@ date: 2026-12-02 08:00:00 -0300
 author: helene
 description: "Quand tourner à Rio : la saison chaude aux longues journées de novembre à juin, les dates du Nouvel An et du Carnaval 2027, les mois calmes et la meilleure lumière."
 excerpt: "Rio n'a pas vraiment de mauvaise saison, mais elle en a une meilleure, et elle commence maintenant. Voici comment se découpe l'année pour un tournage, avec les dates du Carnaval 2027."
-og_image: /assets/img/og/casa-rosa.jpg
-og_image_alt: "La campagne Casa Rosa tournée du côté calme de Rio"
+og_image: /assets/img/og/babilonia-productions-casa-rosa-red-wall-rio.jpg
+og_image_alt: "Campagne Casa Rosa par Babilônia Productions, mannequin en robe à imprimé orange devant un mur rouge couvert de graffitis à Rio"
 lang: fr
 permalink: /fr/blog/best-time-to-shoot-in-rio-de-janeiro/
 services: [campaign-production, photo-production, location-scouting]
@@ -17,7 +17,7 @@ On nous demande quand venir comme s'il existait une mauvaise réponse. À Rio, i
 En gros, de novembre jusqu'à mai ou juin, Rio est chaude et ensoleillée, et les journées sont longues. C'est le Rio que tout le monde imagine : des plages animées, des gens dehors jusque tard, de la peau et de la couleur partout. Si votre brief parle d'été, c'est le moment où ça ressemble vraiment à l'été.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et skyline derrière elle">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg' | relative_url }}" alt="Campagne Soli&amp;Sun par Babilônia Productions, mannequin en maillot de bain posant sur un bateau de pêche sur une plage de Copacabana bondée à Rio de Janeiro, parasols et skyline derrière elle">
   <figcaption>Soli&amp;Sun sur une plage de Copacabana bondée. En saison, la foule fait partie de l'image.</figcaption>
 </figure>
 

@@ -1,14 +1,14 @@
 ---
 title: "Shooting in the Favela: Yes or No to Producing Campaigns in Brazil's Communities?"
 excerpt: "Rocinha's Porta do Céu was, for years, just a laje with a good view. Now it's one of the most shared backdrops in Rio — and brands keep showing up. The question worth asking is who gets hired, credited and paid."
-og_image: /assets/img/og/post-favela.jpg
-og_image_alt: "A fashion campaign shot at night in a Rio favela"
+og_image: /assets/img/og/babilonia-productions-blog-favela-dsquared2-babilonia-rio.jpg
+og_image_alt: "DSQUARED2 campaign by Babilônia Productions, models dancing on a rooftop at night in the Babilônia favela"
 services: [casting, location-scouting, community-projects]
 ---
 Rocinha's Porta do Céu was, for years, just a laje with a good view. Now it's one of the most shared backdrops in Rio: drone footage of that rooftop, the ocean, and Dois Irmãos behind it has been circulating so widely on Instagram and TikTok that [The Telegraph and The Guardian both ran features](https://oglobo.globo.com/rio/noticia/2026/06/10/jornais-britanicos-repercutem-sucesso-turistico-da-rocinha-impulsionado-por-videos-de-drones-nas-redes-sociais.ghtml) on the tourism boom it's driving. A view that outsiders spent decades filing under "no-go zone" is now a postcard. That's what's possible when a favela gets pointed at with a camera instead of a warning label.
 
 <figure class="post-figure">
-  <img src="/assets/img/COOLWAY-76.jpg" alt="Three pairs of legs dangling from a laje rooftop in a Rio favela, with the neighborhood, palm trees, and the ocean stretching out below">
+  <img src="/assets/img/babilonia-productions-coolway-favela-laje-rooftop-rio.jpg" alt="Coolway campaign by Babilônia Productions, three pairs of legs in sneakers dangling from a favela rooftop above Rio and the ocean">
   <figcaption>A laje with a view — shot on our Coolway production, produced from inside the community.</figcaption>
 </figure>
 
@@ -21,7 +21,7 @@ What happened next with that campaign is worth being precise about, because the 
 Read it as a checklist of what was missing: local people on both sides of the camera, real credit, and money that reaches the community instead of stopping at the agency invoice.
 
 <figure class="post-figure">
-  <img src="/assets/img/dsquared2-04.jpg" alt="Models dancing on a rooftop at night during the DSQUARED2 campaign shot in the Babilônia favela">
+  <img src="/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg" alt="DSQUARED2 campaign by Babilônia Productions, models dancing on a rooftop at night in the Babilônia favela">
   <figcaption>DSQUARED2's SS26 campaign, shot at night across Babilônia — locations most productions never find, opened through trust.</figcaption>
 </figure>
 
@@ -30,7 +30,7 @@ We built Babilônia around closing that gap.
 Our co-founder, Fabio Ventura, is from Babilônia, a favela in Rio's Zona Sul, and he's a community leader first, which means every production starts with him managing expectations on both sides: what a brand can realistically ask for, and what the community is comfortable giving. On our [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) and [Nike campaigns](https://www.instagram.com/p/DYhkKU1Ef5j/), that approach generated more than 50 local jobs, models, crew, fixers, drivers and caterers, as the baseline for how we work. Local kids seeing themselves credited as well as cast is a real source of pride, and it should be normal.
 
 <figure class="post-figure">
-  <img src="/assets/img/nike-nocta-01.png" alt="Nike NOCTA campaign image of a model jumping over a Brazilian flag painted on a favela court, heading a football">
+  <img src="/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png" alt="Nike &times; NOCTA campaign by Babilônia Productions, a model jumping over a Brazilian flag painted on a court in the Babilônia favela, heading a football">
   <figcaption>Nike × NOCTA, cast straight from the favela and shot on the courts and in people's homes.</figcaption>
 </figure>
 

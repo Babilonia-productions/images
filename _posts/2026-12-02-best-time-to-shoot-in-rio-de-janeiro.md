@@ -4,8 +4,8 @@ date: 2026-12-02 08:00:00 -0300
 author: helene
 description: "When to shoot in Rio: the warm, long-day season from November to June, New Year's and Carnival 2027 dates, the quieter months, and when the light is best."
 excerpt: "Rio doesn't really have a bad season, but it does have a best one, and it's starting right now. Here's how the year breaks down for a shoot, with Carnival 2027 dates."
-og_image: /assets/img/og/casa-rosa.jpg
-og_image_alt: "Casa Rosa campaign shot on the quiet side of Rio"
+og_image: /assets/img/og/babilonia-productions-casa-rosa-red-wall-rio.jpg
+og_image_alt: "Casa Rosa campaign by Babilônia Productions, model in an orange print dress against a red graffiti wall in Rio"
 services: [campaign-production, photo-production, location-scouting]
 ---
 People ask us when to come as if there's a wrong answer. In Rio there mostly isn't. But there is a best stretch of the year, and it's starting right now.
@@ -15,7 +15,7 @@ People ask us when to come as if there's a wrong answer. In Rio there mostly isn
 Roughly from November through May or June, Rio is warm and sunny and the days are long. It's the Rio everyone pictures: busy beaches, people out until late, skin and color everywhere. If your brief says summer, this is when it actually looks like summer.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/soli-sun-01.jpg' | relative_url }}" alt="Fashion model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
+  <img src="{{ '/assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg' | relative_url }}" alt="Soli&amp;Sun campaign by Babilônia Productions, model in swimwear posed on a fishing boat on a packed Copacabana beach in Rio de Janeiro, umbrellas and skyline behind her">
   <figcaption>Soli&amp;Sun on a packed Copacabana beach. In season, the crowd is part of the picture.</figcaption>
 </figure>
 

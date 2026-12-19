@@ -4,8 +4,8 @@ date: 2027-01-20 08:00:00 -0300
 author: helene
 description: "Ideas for brand campaigns around Rio Carnival: working organically, telling the story of samba and Brazil's history, collaborating with Brazilian designers and stylists, and shooting before the bloco."
 excerpt: "Lots of brands show up for Carnival. Very few go into where it comes from. That's the opportunity, and here's how we'd use it."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Coolway campaign, morning light on the Copacabana seawall"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Coolway campaign by Babilônia Productions, model in green overalls and yellow sneakers against a brick wall in a Rio favela"
 services: [fashion-production, campaign-production]
 ---
 Every year, a lot of brands show up for Carnival. The ones that do it well do it organically. Brands like Matte Leão, Baer-Mate and Heineken each bring their own local spin. Internationally, Jaded London is one we think did it really well.
@@ -25,7 +25,7 @@ One of the strongest ways in is a collaboration. Partner with a Brazilian brand,
 That turns a campaign from "we came to Rio" into something made with Rio.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-04.jpg' | relative_url }}" alt="ProStandard NFL × Flamengo campaign, two models at the court fence in the red CRF and black team jerseys">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-court-fence-rio.jpg' | relative_url }}" alt="ProStandard NFL × Flamengo campaign by Babilônia Productions, two models at the court fence in the red CRF and black team jerseys">
   <figcaption>ProStandard's NFL × Flamengo capsule, built around something every carioca already cares about.</figcaption>
 </figure>
 

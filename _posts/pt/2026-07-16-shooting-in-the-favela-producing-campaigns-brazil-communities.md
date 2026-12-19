@@ -1,8 +1,8 @@
 ---
 title: "Filmar na Favela: Sim ou Não para Produzir Campanhas nas Comunidades do Brasil?"
 excerpt: "A Porta do Céu, na Rocinha, foi durante anos só uma laje com uma boa vista. Hoje é um dos cenários mais compartilhados do Rio — e as marcas não param de chegar. A pergunta que vale fazer é quem é contratado, creditado e pago."
-og_image: /assets/img/og/post-favela.jpg
-og_image_alt: "Campanha de moda filmada à noite numa favela do Rio"
+og_image: /assets/img/og/babilonia-productions-blog-favela-dsquared2-babilonia-rio.jpg
+og_image_alt: "Campanha DSQUARED2 pela Babilônia Productions, modelos dançando numa laje à noite no Morro da Babilônia"
 lang: pt
 permalink: /pt/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/
 services: [casting, location-scouting, community-projects]
@@ -10,7 +10,7 @@ services: [casting, location-scouting, community-projects]
 A Porta do Céu, na Rocinha, foi durante anos só uma laje com uma boa vista. Hoje é um dos cenários mais compartilhados do Rio: imagens de drone daquela laje, com o mar e o Dois Irmãos ao fundo, circularam tanto no Instagram e no TikTok que [o The Telegraph e o The Guardian publicaram reportagens](https://oglobo.globo.com/rio/noticia/2026/06/10/jornais-britanicos-repercutem-sucesso-turistico-da-rocinha-impulsionado-por-videos-de-drones-nas-redes-sociais.ghtml) sobre o boom turístico que ela está gerando. Uma vista que, por décadas, quem era de fora classificava como "área proibida" hoje é cartão-postal. É isso que acontece quando se aponta para a favela uma câmera em vez de um aviso de perigo.
 
 <figure class="post-figure">
-  <img src="/assets/img/COOLWAY-76.jpg" alt="Três pares de pernas balançando na beira de uma laje numa favela do Rio, com o bairro, palmeiras e o mar se estendendo lá embaixo">
+  <img src="/assets/img/babilonia-productions-coolway-favela-laje-rooftop-rio.jpg" alt="Campanha Coolway pela Babilônia Productions, três pares de pernas de tênis balançando na beira de uma laje de favela sobre o Rio e o mar">
   <figcaption>Uma laje com vista — da nossa produção para a Coolway, feita de dentro da comunidade.</figcaption>
 </figure>
 
@@ -23,7 +23,7 @@ Vale ser preciso sobre o que aconteceu depois com essa campanha, porque a polêm
 Leia isso como uma lista do que faltou: gente local dos dois lados da câmera, crédito de verdade e dinheiro que chegue à comunidade em vez de parar na nota da agência.
 
 <figure class="post-figure">
-  <img src="/assets/img/dsquared2-04.jpg" alt="Modelos dançando numa laje à noite durante a campanha da DSQUARED2 filmada na favela da Babilônia">
+  <img src="/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg" alt="Campanha DSQUARED2 pela Babilônia Productions, modelos dançando numa laje à noite no Morro da Babilônia">
   <figcaption>A campanha SS26 da DSQUARED2, filmada à noite pela Babilônia — locações que a maioria das produções nunca encontra, abertas pela confiança.</figcaption>
 </figure>
 
@@ -32,7 +32,7 @@ Construímos a Babilônia para fechar essa lacuna.
 Nosso cofundador, Fabio Ventura, é da Babilônia, uma favela na Zona Sul do Rio, e é antes de tudo uma liderança comunitária, o que significa que toda produção começa com ele alinhando as expectativas dos dois lados: o que uma marca pode pedir de forma realista e o que a comunidade se sente confortável em oferecer. Nas nossas campanhas para a [Azzaro](https://www.instagram.com/reels/DVwEAwjgCeM/) e a [Nike](https://www.instagram.com/p/DYhkKU1Ef5j/), essa abordagem gerou mais de 50 empregos locais, entre modelos, equipe, fixers, motoristas e catering, como ponto de partida do nosso jeito de trabalhar. Jovens da comunidade se vendo creditados, além de escalados, são motivo real de orgulho, e isso deveria ser normal.
 
 <figure class="post-figure">
-  <img src="/assets/img/nike-nocta-01.png" alt="Imagem da campanha Nike NOCTA de um modelo saltando sobre uma bandeira do Brasil pintada numa quadra de favela, cabeceando uma bola">
+  <img src="/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png" alt="Campanha Nike &times; NOCTA pela Babilônia Productions, um modelo saltando sobre uma bandeira do Brasil pintada numa quadra do Morro da Babilônia, cabeceando uma bola">
   <figcaption>Nike × NOCTA, com casting direto da favela, filmado nas quadras e dentro da casa das pessoas.</figcaption>
 </figure>
 

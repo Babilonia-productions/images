@@ -7,20 +7,21 @@ client: "Floyd"
 year: "2026"
 case_tags: ["Acessórios", "Conteúdo de Marca", "Fotografia", "Fashion Film"]
 summary: "As campanhas da Floyd são sobre \"trazer o mojo de volta\". Nesta, montamos um tabuleiro de xadrez na praia de Ipanema e filmamos tudo em película 16mm."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campanha da Floyd: um tabuleiro de xadrez montado na praia de Ipanema, filmado em 16mm"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campanha Floyd SS26 pela Babilônia Productions, modelo de óculos escuros e jaqueta esportiva bordô erguendo uma peça de xadrez na praia de Ipanema, Rio de Janeiro"
 gallery:
   - type: video
     src: /assets/video/floyd.mp4
-    poster: /assets/img/floyd-video-poster.jpg
+    poster: /assets/img/babilonia-productions-floyd-film-chess-ipanema-beach-rio.jpg
+    alt: "Filme da campanha Floyd SS26 pela Babilônia Productions, rodado em 16mm em torno de uma partida de xadrez na praia de Ipanema"
     wide: true
   - type: image
-    src: /assets/img/floyd-02.jpg
-    alt: "Campanha Floyd, vendedor de coco"
+    src: /assets/img/babilonia-productions-floyd-coconut-vendor-ipanema-rio.jpg
+    alt: "Campanha Floyd pela Babilônia Productions, vendedor de coco"
 gallery_bottom:
   - type: image
-    src: /assets/img/floyd-03.jpg
-    alt: "Campanha Floyd, tabuleiro de xadrez na praia de Ipanema"
+    src: /assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg
+    alt: "Campanha Floyd SS26 pela Babilônia Productions, modelo de óculos escuros e jaqueta esportiva bordô erguendo uma peça de xadrez na praia de Ipanema, Rio de Janeiro"
 credits:
   - role: "Direção"
     name: "Maxime Meucci"

@@ -7,12 +7,12 @@ client: "Corona"
 year: "2026"
 case_tags: ["Boissons", "Photographie", "Événement", "Production sur site"]
 summary: "Un shooting Corona le jour du concert de Shakira à Copacabana, avec deux millions de personnes sur la plage : le point de vue parfait sécurisé, des plongeurs de falaise à l’image, les boissons prêtes et la sécurité en place."
-og_image: /assets/img/og/corona.jpg
-og_image_alt: "Campagne Corona, une bouteille levée au-dessus de la foule sur la plage de Copacabana le jour du concert"
+og_image: /assets/img/og/babilonia-productions-corona-copacabana-rio.jpg
+og_image_alt: "Campagne Corona par Babilônia Productions, une bouteille levée au-dessus de la foule sur la plage de Copacabana le jour du concert"
 gallery:
   - type: image
-    src: /assets/img/corona-01.jpg
-    alt: "Campagne Corona, une bouteille levée au-dessus de la foule sur la plage de Copacabana le jour du concert"
+    src: /assets/img/babilonia-productions-corona-copacabana-rio.jpg
+    alt: "Campagne Corona par Babilônia Productions, une bouteille levée au-dessus de la foule sur la plage de Copacabana le jour du concert"
 credits:
   - role: "Réalisation"
     name: "Gabriel Novis"

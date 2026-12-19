@@ -7,67 +7,67 @@ client: "Magali Pascal"
 year: "2026"
 case_tags: ["Fashion", "Branded Content", "Fotografie", "Fashion Film"]
 summary: "Eine Luxusboutique aus Bali lanciert ALEGRIA in Rio: elegante, sexy Bilder aus Ipanema, dem Centro Histórico und Urca – und eine Kollektion, die schnell ausverkauft war."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Magali-Pascal-Kampagne ALEGRIA an der Praia Vermelha unterhalb des Pão de Açúcar"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Häkel-Look an der Praia Vermelha unterhalb des Pão de Açúcar"
 gallery:
   - type: image
-    src: /assets/img/magali-pascal-03.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, lachendes Model am Strand von Ipanema mit dem Dois Irmãos im Hintergrund"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-dois-irmaos-ipanema-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, lachendes Model am Strand von Ipanema mit dem Dois Irmãos im Hintergrund"
   - type: image
-    src: /assets/img/magali-pascal-05.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Häkel-Look an der Praia Vermelha unterhalb des Pão de Açúcar"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-crochet-look-praia-vermelha-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Häkel-Look an der Praia Vermelha unterhalb des Pão de Açúcar"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-13.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Tanz in einer Straße im Centro Histórico von Rio"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-dancing-centro-historico-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Tanz in einer Straße im Centro Histórico von Rio"
   - type: image
-    src: /assets/img/magali-pascal-14.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, rosa Slipdress vor einer roten Wand im Centro Histórico"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-pink-slip-dress-centro-historico-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, rosa Slipdress vor einer roten Wand im Centro Histórico"
   - type: image
-    src: /assets/img/magali-pascal-17.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Hemd mit Farbverlauf zur Golden Hour auf den Felsen von Arpoador"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-arpoador-golden-hour-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Hemd mit Farbverlauf zur Golden Hour auf den Felsen von Arpoador"
 gallery_bottom:
   - type: image
-    src: /assets/img/magali-pascal-01.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Sonnenschirm und Stühle am Strand von Ipanema"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-beach-umbrella-ipanema-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Sonnenschirm und Stühle am Strand von Ipanema"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-02.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Porträt mit Blick aufs Meer in Ipanema"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-portrait-sea-ipanema-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Porträt mit Blick aufs Meer in Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-04.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Häkelkleid am Strand von Ipanema"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-crochet-dress-ipanema-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Häkelkleid am Strand von Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-06.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Häkel-Set mit Kokostasche an der Praia Vermelha"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-coconut-bag-praia-vermelha-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Häkel-Set mit Kokostasche an der Praia Vermelha"
   - type: image
-    src: /assets/img/magali-pascal-08.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Bikini mit Häkelbesatz vor dem Pão de Açúcar"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-bikini-sugarloaf-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Bikini mit Häkelbesatz vor dem Pão de Açúcar"
   - type: image
-    src: /assets/img/magali-pascal-07.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Detail eines Häkelbikinis"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-crochet-bikini-detail-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Detail eines Häkelbikinis"
     wide: true
   - type: image
-    src: /assets/img/magali-pascal-09.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Bikini-Look auf einer Balustrade unter Palmen in Urca"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-balustrade-palms-urca-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Bikini-Look auf einer Balustrade unter Palmen in Urca"
   - type: image
-    src: /assets/img/magali-pascal-10.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Bikini-Look an einer weißen Mauer in Urca"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-white-wall-urca-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Bikini-Look an einer weißen Mauer in Urca"
   - type: image
-    src: /assets/img/magali-pascal-11.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Makramee-Kleid an einer Balustrade in Urca"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-macrame-dress-urca-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Makramee-Kleid an einer Balustrade in Urca"
   - type: image
-    src: /assets/img/magali-pascal-12.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Porträt im Makramee-Kleid an der Praia Vermelha"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-macrame-dress-praia-vermelha-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Porträt im Makramee-Kleid an der Praia Vermelha"
   - type: image
-    src: /assets/img/magali-pascal-15.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, gelber Blumen-Look auf der Strandpromenade von Ipanema bei Sonnenuntergang"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-ipanema-boardwalk-sunset-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, gelber Blumen-Look auf der Strandpromenade von Ipanema bei Sonnenuntergang"
   - type: image
-    src: /assets/img/magali-pascal-16.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Bikini an einer Stranddusche in Ipanema"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-beach-shower-ipanema-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Bikini an einer Stranddusche in Ipanema"
   - type: image
-    src: /assets/img/magali-pascal-18.jpg
-    alt: "Magali-Pascal-Kampagne ALEGRIA, Hemd mit Farbverlauf vor einer Palme an der Strandpromenade"
+    src: /assets/img/babilonia-productions-magali-pascal-alegria-palm-tree-beachfront-rio.jpg
+    alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Hemd mit Farbverlauf vor einer Palme an der Strandpromenade"
 credits:
   - role: "Fotografie & Creative Direction"
     name: "Ruben Beeris"

@@ -6,8 +6,8 @@ date: 2026-12-28 08:00:00 -0300
 author: helene
 description: "Was in ein Produktionsbriefing gehört, damit Sie schnell ein genaues Angebot bekommen: Models, Drehtage, Locations, Props, Crew, Deliverables und Ihr Budget."
 excerpt: "Für ein Angebot brauchen Sie etwa sechs Antworten, und eine davon ist die Zahl, die Sie lieber nicht laut aussprechen."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Soli&Sun-Kampagne, die Tasche auf einem Straßenmarkt in Rio"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Soli&Sun-Kampagne von Babilônia Productions, Model auf einem Straßenmarkt in Rio"
 services: [campaign-production, photo-production, remote-production]
 ---
 Für ein gutes Angebot reicht eine Handvoll Antworten, und eine davon ist die Zahl, die die meisten lieber nicht laut aussprechen.

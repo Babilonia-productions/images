@@ -4,8 +4,8 @@ date: 2026-12-16 08:00:00 -0300
 author: helene
 description: "Drone rules in Brazil after the 2026 changes: ANAC's RBAC 100, SISANT registration, DECEA flight authorization, ANATEL certification, insurance and no-fly zones near airports."
 excerpt: "Brazil changed its drone rules in 2026. You can still bring your own drone, but it needs three agencies on board and a clearance for every flight."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Magali Pascal ALEGRIA campaign shot in Rio"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Magali Pascal ALEGRIA campaign by Babilônia Productions, crochet look at Praia Vermelha beneath Pão de Açúcar"
 services: [video-production, location-scouting]
 ---
 Yes, you can bring your own drone to Brazil. We can also bring in a local drone operator we trust. Either way, a drone shot here involves three government agencies and an authorization for every single flight, and the rules changed in 2026, so a lot of what's online is out of date.

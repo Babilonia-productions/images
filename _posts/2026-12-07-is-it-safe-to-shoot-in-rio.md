@@ -4,8 +4,8 @@ date: 2026-12-07 08:00:00 -0300
 author: helene
 description: "How to keep a crew and its gear safe on a shoot in Rio de Janeiro: our on-set routine, why saving $50 on transport can cost you everything, and the favela rule."
 excerpt: "A friend of ours booked a motorbike through an app to move gear across Rio. The whole kit was gone. Here's how we run shoots so that doesn't happen."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Coolway footwear campaign shot across Rio"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Coolway campaign by Babilônia Productions, model in green overalls and yellow sneakers against a brick wall in a Rio favela"
 services: [production-services-brazil, community-projects]
 ---
 A friend of ours needed to move gear across Rio for a shoot, so they booked a motorbike through an app because it was cheap and fast. The gear never arrived. The entire kit was stolen.
@@ -28,7 +28,7 @@ It's not complicated, and it works:
 - **There's a local point of contact**, and we keep an eye on what's going on before and during the shoot, including any concerns from residents or about public security.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/COOLWAY-76.jpg' | relative_url }}" alt="Three pairs of legs dangling from a laje rooftop in a Rio favela, with the neighborhood, palm trees, and the ocean stretching out below">
+  <img src="{{ '/assets/img/babilonia-productions-coolway-favela-laje-rooftop-rio.jpg' | relative_url }}" alt="Coolway campaign by Babilônia Productions, three pairs of legs in sneakers dangling from a favela rooftop above Rio and the ocean">
   <figcaption>Coolway, shot from a laje. Produced from inside the community, with people on the ground who know it.</figcaption>
 </figure>
 

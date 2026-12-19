@@ -6,8 +6,8 @@ date: 2027-01-18 08:00:00 -0300
 author: helene
 description: "So produzieren Sie einen Dreh beim Karneval in Rio 2027: wichtige Termine, Sambaschulen und Blocos, Sicherheit, Genehmigungen, Transport, Hotelpreise und Planung rund um die Massen."
 excerpt: "Der Karneval ist die schönste Zeit des Jahres in Rio, und die vollste. So drehen Sie ihn, ohne in einer Menschenmenge, einem Stau oder einer ungeplanten Hotelrechnung festzustecken."
-og_image: /assets/img/og/dsquared2.jpg
-og_image_alt: "SS26-Kampagne von Dsquared2, nachts in der Favela Babilônia in Rio gedreht"
+og_image: /assets/img/og/babilonia-productions-dsquared2-babilonia-favela-rio.jpg
+og_image_alt: "DSQUARED2-Kampagne von Babilônia Productions, drei Models tanzen nachts eng zusammen in der Favela Babilônia in Rio"
 services: [community-projects, production-services-brazil, location-scouting]
 ---
 Der Karneval ist die schönste Zeit des Jahres in Rio. Alles ist so lebendig, und es passiert so viel, dass Sie eine Woche lang drehen könnten und trotzdem nur an der Oberfläche kratzen würden. Es ist aber auch die Zeit, in der in der Stadt am meisten los ist, und genau das erwischt viele Marken kalt.
@@ -31,7 +31,7 @@ Sie können mit den offiziellen Blocos mitgehen und schauen, was passiert, oder 
 So oder so: Planen Sie es. Selbst „Wir gehen einfach zu einem Bloco und filmen“ braucht einen Plan für das Wo, das Wann und dafür, wie Sie hin- und wieder wegkommen.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Models tanzen nachts auf einer Dachterrasse beim DSQUARED2-Kampagnendreh in der Favela Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg' | relative_url }}" alt="DSQUARED2-Kampagne von Babilônia Productions, Models tanzen nachts auf einer Dachterrasse in der Favela Babilônia">
   <figcaption>DSQUARED2 nach Einbruch der Dunkelheit in Babilônia. Rios Energie bei Nacht ist genau das, was der Karneval voll aufdreht.</figcaption>
 </figure>
 

@@ -4,8 +4,8 @@ date: 2026-11-25 08:00:00 -0300
 author: helene
 description: "Trois façons de travailler avec un partenaire local au Brésil, ce que couvre chacune, et quand un fixeur suffit. Plus la règle ANCINE que tout tournage étranger doit respecter."
 excerpt: "Cette semaine, nous aidons un photographe à shooter aux courses hippiques pour un petit forfait de fixeur. D'autres semaines, nous gérons toute l'équipe d'une campagne. Même société, missions très différentes. Voici comment savoir ce qu'il vous faut."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "La campagne Soli&Sun tournée dans les lieux les plus emblématiques de Rio"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Campagne Soli&Sun par Babilônia Productions, mannequin sur un marché de rue à Rio"
 lang: fr
 permalink: /fr/blog/fixer-production-service-or-production-company-brazil/
 services: [production-services-brazil]
@@ -37,7 +37,7 @@ C'est pour les agences et les marques qui arrivent avec leur propre réalisateur
 La plupart de nos clients en production service viennent d'Europe et des États-Unis. Nous l'avons fait aux côtés de Mawe Productions sur [la campagne SS26 de DSQUARED2]({{ '/fr/work/dsquared2/' | relative_url }}), tournée de nuit dans la favela de Babilônia, et avec le producteur exécutif Eden.br sur [Nike × NOCTA]({{ '/fr/work/nike-nocta/' | relative_url }}), où nous avons pris en charge la recherche de talents et la production sur les lieux de tournage.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Des mannequins dansant de nuit sur un toit pendant la campagne DSQUARED2 tournée dans la favela de Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg' | relative_url }}" alt="Campagne DSQUARED2 par Babilônia Productions, des mannequins dansant de nuit sur un toit de la favela Babilônia">
   <figcaption>DSQUARED2 SS26 : leur équipe créative, notre terrain. Des toits de Babilônia que la plupart des productions ne trouveraient jamais.</figcaption>
 </figure>
 

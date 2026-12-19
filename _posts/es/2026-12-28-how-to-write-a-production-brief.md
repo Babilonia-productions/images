@@ -6,8 +6,8 @@ date: 2026-12-28 08:00:00 -0300
 author: helene
 description: "Qué incluir en un brief de producción para recibir rápido una cotización precisa: modelos, días, locaciones, objetos, equipo, entregables y el presupuesto que tienes en mente."
 excerpt: "Para conseguir una cotización necesitas unas seis respuestas, y una de ellas es la cifra que preferirías no decir en voz alta."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Campaña de Soli&Sun, el bolso en un mercado callejero de Río"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Campaña de Soli&Sun producida por Babilônia Productions, modelo en un mercado callejero de Río"
 services: [campaign-production, photo-production, remote-production]
 ---
 Una buena cotización requiere un puñado de respuestas, y una de ellas es la cifra que la mayoría preferiría no decir en voz alta.

@@ -4,8 +4,8 @@ date: 2026-12-14 08:00:00 -0300
 author: helene
 description: "Quoi apporter et quoi louer pour un tournage au Brésil : emportez les caméras qui font votre image, louez lumière et machinerie à Rio, et pourquoi apporter vos caméras 16mm."
 excerpt: "Apportez la caméra que vous aimez. Louez le trépied. C'est l'essentiel de la réponse, mais les détails comptent, surtout si vous tournez en pellicule."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campagne Floyd tournée en 16mm sur la plage d'Ipanema"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campagne Floyd SS26 par Babilônia Productions, mannequin en lunettes de soleil et veste de survêtement bordeaux levant une pièce d’échecs sur la plage d’Ipanema, Rio de Janeiro"
 lang: fr
 permalink: /fr/blog/bringing-camera-gear-to-brazil/
 services: [production-services-brazil, remote-production]
@@ -27,7 +27,7 @@ Lumières, pieds, trépieds, machinerie et tous les petits accessoires : nous av
 Vous pouvez aussi louer bon nombre de caméras ici, si vous préférez voyager léger.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/blog.jpg' | relative_url }}" alt="Campagne Floyd, une partie d'échecs installée sur la plage d'Ipanema et tournée en 16mm">
+  <img src="{{ '/assets/img/og/babilonia-productions-blog-floyd-chess-ipanema-rio.jpg' | relative_url }}" alt="Campagne Floyd SS26 par Babilônia Productions, mannequin en lunettes de soleil et veste de survêtement bordeaux levant une pièce d&rsquo;échecs sur la plage d&rsquo;Ipanema, Rio de Janeiro">
   <figcaption>La campagne Floyd à Ipanema, tournée entièrement en 16mm.</figcaption>
 </figure>
 

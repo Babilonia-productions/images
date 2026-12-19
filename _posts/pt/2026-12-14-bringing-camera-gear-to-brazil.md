@@ -4,8 +4,8 @@ date: 2026-12-14 08:00:00 -0300
 author: helene
 description: "O que trazer e o que alugar para filmar no Brasil: traga as câmeras que definem o seu visual, alugue luz e maquinária no Rio, e por que vale trazer câmeras 16mm."
 excerpt: "Traga a câmera que você ama. Alugue o tripé. Essa é quase toda a resposta, mas os detalhes importam, principalmente se você filma em película."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campanha da Floyd filmada em película 16mm na praia de Ipanema"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campanha Floyd SS26 pela Babilônia Productions, modelo de óculos escuros e jaqueta esportiva bordô erguendo uma peça de xadrez na praia de Ipanema, Rio de Janeiro"
 lang: pt
 permalink: /pt/blog/bringing-camera-gear-to-brazil/
 services: [production-services-brazil, remote-production]
@@ -27,7 +27,7 @@ Luz, tripés, suportes, maquinária e todos os acessórios extras, temos tudo is
 Também dá para alugar muitas câmeras aqui, se você preferir viajar leve.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/blog.jpg' | relative_url }}" alt="Campanha da Floyd, um jogo de xadrez montado na praia de Ipanema e filmado em película 16mm">
+  <img src="{{ '/assets/img/og/babilonia-productions-blog-floyd-chess-ipanema-rio.jpg' | relative_url }}" alt="Campanha Floyd SS26 pela Babilônia Productions, modelo de óculos escuros e jaqueta esportiva bordô erguendo uma peça de xadrez na praia de Ipanema, Rio de Janeiro">
   <figcaption>A campanha da Floyd em Ipanema, filmada inteiramente em 16mm.</figcaption>
 </figure>
 

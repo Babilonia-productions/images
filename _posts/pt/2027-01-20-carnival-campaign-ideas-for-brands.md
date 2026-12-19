@@ -6,8 +6,8 @@ date: 2027-01-20 08:00:00 -0300
 author: helene
 description: "Ideias de campanha para marcas no Carnaval do Rio: atuar de forma orgânica, contar a história do samba e do Brasil, colaborar com designers e stylists brasileiros e filmar antes do bloco."
 excerpt: "Muitas marcas aparecem no Carnaval. Pouquíssimas vão até as origens dele. Essa é a oportunidade, e aqui está como a gente a usaria."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Campanha da Coolway, luz da manhã no calçadão de Copacabana"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Campanha Coolway pela Babilônia Productions, modelo de macacão verde e tênis amarelo diante de um muro de tijolos numa favela do Rio"
 services: [fashion-production, campaign-production]
 ---
 Todo ano, muitas marcas aparecem no Carnaval. As que fazem isso bem fazem de forma orgânica. Marcas como Matte Leão, Baer-Mate e Heineken trazem, cada uma, o seu toque local. No cenário internacional, a Jaded London é uma que, para a gente, fez isso muito bem.
@@ -27,7 +27,7 @@ Uma das formas mais fortes de entrar é uma colaboração. Faça uma parceria co
 Isso transforma uma campanha de "viemos ao Rio" em algo feito com o Rio.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-04.jpg' | relative_url }}" alt="Campanha ProStandard NFL × Flamengo, dois modelos no alambrado da quadra com as camisas vermelha do CRF e preta do time">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-court-fence-rio.jpg' | relative_url }}" alt="Campanha ProStandard NFL × Flamengo pela Babilônia Productions, dois modelos no alambrado da quadra com as camisas vermelha do CRF e preta do time">
   <figcaption>A cápsula NFL × Flamengo da ProStandard, construída em volta de algo que todo carioca já ama.</figcaption>
 </figure>
 

@@ -6,8 +6,8 @@ date: 2027-01-18 08:00:00 -0300
 author: helene
 description: "Cómo producir un rodaje durante el Carnaval de Río 2027: fechas clave, escuelas de samba y blocos, seguridad, permisos, transporte, precios de hoteles y cómo planificar en torno a las multitudes."
 excerpt: "El Carnaval es la mejor época del año en Río, y la más agitada. Así puedes filmarlo sin quedar atrapado en una multitud, un atasco o una cuenta de hotel que no tenías prevista."
-og_image: /assets/img/og/dsquared2.jpg
-og_image_alt: "Campaña SS26 de Dsquared2 filmada de noche en la favela Babilônia de Río"
+og_image: /assets/img/og/babilonia-productions-dsquared2-babilonia-favela-rio.jpg
+og_image_alt: "Campaña de DSQUARED2 producida por Babilônia Productions, tres modelos bailando juntos de noche en la favela Babilônia de Río"
 services: [community-projects, production-services-brazil, location-scouting]
 ---
 El Carnaval es la mejor época del año en Río. Es tan vibrante, y pasan tantas cosas, que podrías filmar durante una semana y apenas rascar la superficie. También es cuando la ciudad está más agitada, y eso es lo que toma desprevenidas a las marcas.
@@ -31,7 +31,7 @@ Puedes ir con los blocos oficiales y ver qué pasa, o puedes montar algo. Podemo
 En cualquier caso, planifícalo. Incluso "vamos a un bloco a filmar" necesita un plan de dónde, cuándo y cómo llegar y volver a salir.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/dsquared2-04.jpg' | relative_url }}" alt="Modelos bailando de noche en una azotea durante la campaña de DSQUARED2 filmada en la favela Babilônia">
+  <img src="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-rooftop-dancing-rio.jpg' | relative_url }}" alt="Campaña de DSQUARED2 producida por Babilônia Productions, modelos bailando de noche en una azotea de la favela Babilônia">
   <figcaption>DSQUARED2 de noche en Babilônia. El Carnaval sube al máximo la energía nocturna de Río.</figcaption>
 </figure>
 

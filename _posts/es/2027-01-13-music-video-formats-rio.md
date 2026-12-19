@@ -6,8 +6,8 @@ date: 2027-01-13 08:00:00 -0300
 author: helene
 description: "Cinco formatos de videoclip que puedes filmar en Río de Janeiro, desde un video en una sola locación con utilería hasta bailarines, días con varias locaciones, estilo vlog y viajes por Brasil."
 excerpt: "Un videoclip en Río puede ser una habitación y un poco de utilería, o tres días entre un teatro, una playa y una favela. Aquí van cinco formatos y lo que necesita cada uno."
-og_image: /assets/img/og/casa-rosa.jpg
-og_image_alt: "Campaña de Casa Rosa, siluetas vintage contra una pared roja en Río"
+og_image: /assets/img/og/babilonia-productions-casa-rosa-red-wall-rio.jpg
+og_image_alt: "Campaña de Casa Rosa producida por Babilônia Productions, modelo con vestido estampado naranja frente a un muro rojo con grafitis en Río"
 services: [music-video-production, location-scouting]
 ---
 "Videoclip" abarca mucho. Puede ser una habitación y un poco de utilería, o tres días recorriendo la ciudad con un director de arte y un equipo. Elegir primero el formato hace que todo lo demás sea más fácil, incluido el presupuesto.

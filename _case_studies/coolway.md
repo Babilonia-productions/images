@@ -7,41 +7,42 @@ client: "Coolway"
 year: "2026"
 case_tags: ["Footwear", "Branded Content", "Photography", "Campaign"]
 summary: "A footwear campaign for Coolway shot across Rio, from the Copacabana seawall to a neighborhood soccer court."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Coolway campaign, morning light on the Copacabana seawall"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Coolway campaign by Babilônia Productions, model in green overalls and yellow sneakers against a brick wall in a Rio favela"
 gallery:
   - type: image
-    src: /assets/img/COOLWAY-124.jpg
-    alt: "Coolway campaign, model on the Copacabana seawall"
+    src: /assets/img/babilonia-productions-coolway-copacabana-seawall-rio.jpg
+    alt: "Coolway campaign by Babilônia Productions, model on the Copacabana seawall"
     wide: true
   - type: video
     src: /assets/video/coolway-rio.mp4
-    poster: /assets/img/coolway-video-poster.jpg
+    poster: /assets/img/babilonia-productions-coolway-film-sneakers-rio.jpg
+    alt: "Coolway campaign film by Babilônia Productions, opening on the yellow Coolway sneakers"
   - type: image
-    src: /assets/img/COOLWAY-100.jpg
-    alt: "Coolway campaign, model on a Rio soccer court"
+    src: /assets/img/babilonia-productions-coolway-football-court-rio.jpg
+    alt: "Coolway campaign by Babilônia Productions, model on a Rio soccer court"
   - type: image
-    src: /assets/img/COOLWAY-49.jpg
-    alt: "Coolway campaign, editorial portrait on a stoop"
+    src: /assets/img/babilonia-productions-coolway-black-white-steps-rio.jpg
+    alt: "Coolway campaign by Babilônia Productions, editorial portrait on a stoop"
 gallery_bottom:
   - type: image
-    src: /assets/img/COOLWAY-19.jpg
-    alt: "Coolway campaign, morning light on the seawall"
+    src: /assets/img/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+    alt: "Coolway campaign by Babilônia Productions, model in green overalls and yellow sneakers against a brick wall in a Rio favela"
   - type: image
-    src: /assets/img/COOLWAY-32.jpg
-    alt: "Coolway campaign, street style in Copacabana"
+    src: /assets/img/babilonia-productions-coolway-rooftop-sea-view-rio.jpg
+    alt: "Coolway campaign by Babilônia Productions, model in a striped track top and yellow sneakers on a rooftop above the sea in Rio"
   - type: image
-    src: /assets/img/COOLWAY-55.jpg
-    alt: "Coolway campaign, footwear detail"
+    src: /assets/img/babilonia-productions-coolway-brick-stairway-rio.jpg
+    alt: "Coolway campaign by Babilônia Productions, model in sneakers sitting on a brick stairway in Rio"
   - type: image
-    src: /assets/img/COOLWAY-62.jpg
-    alt: "Coolway campaign, in motion on the court"
+    src: /assets/img/babilonia-productions-coolway-rooftop-sneaker-rio.jpg
+    alt: "Coolway campaign by Babilônia Productions, model holding a sneaker on a rooftop above Rio and the ocean"
   - type: image
-    src: /assets/img/COOLWAY-76.jpg
-    alt: "Coolway campaign, backstreets portrait"
+    src: /assets/img/babilonia-productions-coolway-favela-laje-rooftop-rio.jpg
+    alt: "Coolway campaign by Babilônia Productions, three pairs of legs in sneakers dangling from a favela rooftop above Rio and the ocean"
   - type: image
-    src: /assets/img/COOLWAY-89.jpg
-    alt: "Coolway campaign, golden-hour look"
+    src: /assets/img/babilonia-productions-coolway-court-fence-rio.jpg
+    alt: "Coolway campaign by Babilônia Productions, model sitting on the ledge of a Rio football court by the fence"
 credits:
   - role: "Direction & Director of Photography"
     name: "Maxime Meucci"

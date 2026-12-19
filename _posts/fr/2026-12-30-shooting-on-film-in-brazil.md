@@ -4,8 +4,8 @@ date: 2026-12-30 08:00:00 -0300
 author: helene
 description: "Combien coûte un tournage en Super 8 ou en 35mm au Brésil, où développer la pellicule, combien d'images vous obtenez vraiment, et quand la pellicule vaut le coup."
 excerpt: "La pellicule coûte cher, deux minutes passent vite, et elle peut être ce qu'il y a de plus beau dans votre campagne. Voici ce que ça coûte au Brésil et comment décider."
-og_image: /assets/img/og/floyd.jpg
-og_image_alt: "Campagne Floyd, une partie d'échecs installée sur la plage d'Ipanema et tournée en 16mm"
+og_image: /assets/img/og/babilonia-productions-floyd-chess-ipanema-rio.jpg
+og_image_alt: "Campagne Floyd SS26 par Babilônia Productions, mannequin en lunettes de soleil et veste de survêtement bordeaux levant une pièce d’échecs sur la plage d’Ipanema, Rio de Janeiro"
 lang: fr
 permalink: /fr/blog/shooting-on-film-in-brazil/
 services: [photo-production, video-production]
@@ -25,7 +25,7 @@ Ensuite, pensez à ce que deux minutes vous donnent réellement. Une fois monté
 Mais ça en vaut la peine. C'est vraiment magnifique.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/og/blog.jpg' | relative_url }}" alt="Campagne Floyd, une partie d'échecs installée sur la plage d'Ipanema et tournée en 16mm">
+  <img src="{{ '/assets/img/og/babilonia-productions-blog-floyd-chess-ipanema-rio.jpg' | relative_url }}" alt="Campagne Floyd SS26 par Babilônia Productions, mannequin en lunettes de soleil et veste de survêtement bordeaux levant une pièce d&rsquo;échecs sur la plage d&rsquo;Ipanema, Rio de Janeiro">
   <figcaption>La campagne Floyd à Ipanema, tournée entièrement en 16mm.</figcaption>
 </figure>
 

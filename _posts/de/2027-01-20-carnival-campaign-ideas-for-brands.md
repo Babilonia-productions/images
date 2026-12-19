@@ -6,8 +6,8 @@ date: 2027-01-20 08:00:00 -0300
 author: helene
 description: "Ideen für Markenkampagnen rund um den Karneval in Rio: organisch arbeiten, die Geschichte des Samba und Brasiliens erzählen, mit brasilianischen Designern kooperieren und vor dem Bloco drehen."
 excerpt: "Viele Marken sind beim Karneval dabei. Nur sehr wenige gehen zu seinen Wurzeln. Genau das ist die Chance, und so würden wir sie nutzen."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Coolway-Kampagne, Morgenlicht auf der Strandmauer der Copacabana"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Coolway-Kampagne von Babilônia Productions, Model in grüner Latzhose und gelben Sneakers vor einer Backsteinmauer in einer Favela in Rio"
 services: [fashion-production, campaign-production]
 ---
 Jedes Jahr sind viele Marken beim Karneval dabei. Die, die es gut machen, machen es organisch. Marken wie Matte Leão, Baer-Mate und Heineken bringen jeweils ihren eigenen lokalen Dreh mit. International hat es aus unserer Sicht Jaded London richtig gut gemacht.
@@ -27,7 +27,7 @@ Einer der stärksten Zugänge ist eine Kollaboration. Tun Sie sich mit einer bra
 So wird aus einer Kampagne nach dem Motto „Wir waren in Rio“ etwas, das gemeinsam mit Rio entstanden ist.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-04.jpg' | relative_url }}" alt="Kampagne ProStandard NFL × Flamengo, zwei Models am Zaun eines Sportplatzes im roten CRF- und im schwarzen Teamtrikot">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-court-fence-rio.jpg' | relative_url }}" alt="Kampagne ProStandard NFL × Flamengo von Babilônia Productions, zwei Models am Zaun eines Sportplatzes im roten CRF- und im schwarzen Teamtrikot">
   <figcaption>Die NFL-×-Flamengo-Capsule von ProStandard, aufgebaut auf etwas, das jedem carioca ohnehin am Herzen liegt.</figcaption>
 </figure>
 

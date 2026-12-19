@@ -6,8 +6,8 @@ date: 2026-12-16 08:00:00 -0300
 author: helene
 description: "Las reglas para drones en Brasil tras los cambios de 2026: RBAC 100 de ANAC, registro en SISANT, autorización de vuelo de DECEA, certificación de ANATEL, seguro y zonas prohibidas cerca de aeropuertos."
 excerpt: "Brasil cambió sus reglas para drones en 2026. Todavía puedes traer tu propio dron, pero necesitas el visto bueno de tres organismos y una autorización para cada vuelo."
-og_image: /assets/img/og/magali-pascal.jpg
-og_image_alt: "Campaña ALEGRIA de Magali Pascal filmada en Río"
+og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
+og_image_alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, look de crochet en Praia Vermelha bajo el Pão de Açúcar"
 services: [video-production, location-scouting]
 ---
 Sí, puedes traer tu propio dron a Brasil. También podemos sumar a un operador de dron local de confianza. En cualquier caso, una toma con dron aquí involucra a tres organismos públicos y una autorización para cada vuelo, y las reglas cambiaron en 2026, así que mucho de lo que encuentras en internet está desactualizado.

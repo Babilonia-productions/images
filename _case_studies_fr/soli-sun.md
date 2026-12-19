@@ -7,32 +7,32 @@ client: "Soli & Sun"
 year: "2025"
 case_tags: ["Accessoires", "Production à distance", "Photographie", "Brand content"]
 summary: "Une production complète construite autour d’un seul accessoire : le sac. Nous l’avons emmené dans les lieux les plus emblématiques de Rio, comme le feraient des voyageurs dans la ville."
-og_image: /assets/img/og/soli-sun.jpg
-og_image_alt: "Campagne Soli&Sun, le sac sur un marché de rue à Rio"
+og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
+og_image_alt: "Campagne Soli&Sun par Babilônia Productions, mannequin sur un marché de rue à Rio"
 gallery:
   - type: image
-    src: /assets/img/soli-sun-01.jpg
-    alt: "Campagne Soli&Sun, mannequin sur un bateau de pêche à Copacabana"
+    src: /assets/img/babilonia-productions-soli-sun-fishing-boat-copacabana-rio.jpg
+    alt: "Campagne Soli&Sun par Babilônia Productions, mannequin sur un bateau de pêche à Copacabana"
     wide: true
   - type: image
-    src: /assets/img/soli-sun-02.jpg
-    alt: "Campagne Soli&Sun, mannequin sur un marché de rue à Rio"
+    src: /assets/img/babilonia-productions-soli-sun-street-market-rio.jpg
+    alt: "Campagne Soli&Sun par Babilônia Productions, mannequin sur un marché de rue à Rio"
   - type: image
-    src: /assets/img/soli-sun-03.jpg
-    alt: "Campagne Soli&Sun, chaise de plage avec le sac et une noix de coco"
+    src: /assets/img/babilonia-productions-soli-sun-striped-bag-beach-chair-rio.jpg
+    alt: "Campagne Soli&Sun par Babilônia Productions, chaise de plage avec le sac et une noix de coco"
 gallery_bottom:
   - type: image
-    src: /assets/img/soli-sun-04.jpg
-    alt: "Campagne Soli&Sun, sac rose sur un bateau de pêche"
+    src: /assets/img/babilonia-productions-soli-sun-pink-bag-fishing-boat-copacabana-rio.jpg
+    alt: "Campagne Soli&Sun par Babilônia Productions, sac rose sur un bateau de pêche"
   - type: image
-    src: /assets/img/soli-sun-05.jpg
-    alt: "Campagne Soli&Sun, pochette verte près du camion du marché"
+    src: /assets/img/babilonia-productions-soli-sun-green-pouch-market-truck-rio.jpg
+    alt: "Campagne Soli&Sun par Babilônia Productions, pochette verte près du camion du marché"
   - type: image
-    src: /assets/img/soli-sun-06.jpg
-    alt: "Campagne Soli&Sun, cabas rayé sur la plage"
+    src: /assets/img/babilonia-productions-soli-sun-striped-tote-beach-rio.jpg
+    alt: "Campagne Soli&Sun par Babilônia Productions, cabas rayé sur la plage"
   - type: image
-    src: /assets/img/soli-sun-07.jpg
-    alt: "Campagne Soli&Sun, pochette verte dans la rue"
+    src: /assets/img/babilonia-productions-soli-sun-green-clutch-street-rio.jpg
+    alt: "Campagne Soli&Sun par Babilônia Productions, pochette verte dans la rue"
 credits:
   - role: "Production exécutive"
     name: "Seasky Productions"

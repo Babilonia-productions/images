@@ -1,8 +1,8 @@
 ---
 title: "Die Kraft authentischen Storytellings: Warum sich Branded Documentaries 2025 lohnen"
 excerpt: "Social Media, Fernsehen und die digitale Welt sind voller Werbung, die um Ihre Aufmerksamkeit buhlt. Aber Hand aufs Herz: An wie viele davon erinnern Sie sich wirklich?"
-og_image: /assets/img/og/post-storytelling.jpg
-og_image_alt: "Kampagnenporträt, fotografiert auf den Felsen eines Strands in Rio"
+og_image: /assets/img/og/babilonia-productions-blog-storytelling-ernest-leoty-grumari-rio.jpg
+og_image_alt: "Ernest-Leoty-Kampagne von Babilônia Productions, Model im weißen Trägerkleid mit einer roten Alto-Risco-Flagge auf den Felsen am Strand von Grumari, Rio"
 lang: de
 permalink: /de/blog/the-power-of-authentic-storytelling/
 services: [video-production, campaign-production]

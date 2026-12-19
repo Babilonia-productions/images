@@ -4,8 +4,8 @@ date: 2027-01-20 08:00:00 -0300
 author: helene
 description: "Idées de campagnes de marque autour du Carnaval de Rio : agir de façon organique, raconter la samba et l'histoire du Brésil, collaborer avec des créateurs et stylistes brésiliens, tourner avant le bloco."
 excerpt: "Beaucoup de marques viennent au Carnaval. Très peu explorent ses origines. C'est là que se trouve l'opportunité, et voici comment nous la saisirions."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Campagne Coolway, lumière du matin sur le mur du front de mer de Copacabana"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Campagne Coolway par Babilônia Productions, mannequin en salopette verte et baskets jaunes devant un mur de briques dans une favela de Rio"
 lang: fr
 permalink: /fr/blog/carnival-campaign-ideas-for-brands/
 services: [fashion-production, campaign-production]
@@ -27,7 +27,7 @@ L'une des meilleures portes d'entrée, c'est la collaboration. Associez-vous à 
 Une campagne qui disait « nous sommes venus à Rio » devient alors une campagne faite avec Rio.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/prostandard-04.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo, deux mannequins contre le grillage du terrain en maillots CRF rouge et noir">
+  <img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-court-fence-rio.jpg' | relative_url }}" alt="Campagne ProStandard NFL × Flamengo par Babilônia Productions, deux mannequins contre le grillage du terrain en maillots CRF rouge et noir">
   <figcaption>La capsule NFL × Flamengo de ProStandard, construite autour d'une passion que tout carioca partage déjà.</figcaption>
 </figure>
 

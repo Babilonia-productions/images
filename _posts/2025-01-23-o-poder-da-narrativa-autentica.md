@@ -1,8 +1,8 @@
 ---
 title: "O Poder da Narrativa Autêntica: Por Que Investir em Documentários de Marca em 2025"
 excerpt: "As redes sociais, a televisão e o mundo digital estão transbordando de anúncios, todos disputando a sua atenção. Mas sejamos honestos: de quantos deles você realmente se lembra?"
-og_image: /assets/img/og/post-storytelling.jpg
-og_image_alt: "Retrato de campanha fotografado nas pedras de uma praia do Rio"
+og_image: /assets/img/og/babilonia-productions-blog-storytelling-ernest-leoty-grumari-rio.jpg
+og_image_alt: "Campanha Ernest Leoty pela Babilônia Productions, modelo de vestido regata branco segurando uma bandeira vermelha de Alto Risco nas pedras da praia de Grumari, Rio"
 lang: pt
 permalink: /pt/blog/the-power-of-authentic-storytelling/
 services: [video-production, campaign-production]

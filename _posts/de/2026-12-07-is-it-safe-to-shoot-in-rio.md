@@ -6,8 +6,8 @@ lang: de
 permalink: /de/blog/is-it-safe-to-shoot-in-rio/
 description: "So bleiben Crew und Equipment bei einem Dreh in Rio de Janeiro sicher: unsere Routine am Set, warum 50 $ Ersparnis beim Transport alles kosten können, und die Favela-Regel."
 excerpt: "Ein Freund von uns hat per App ein Motorradtaxi gebucht, um Equipment quer durch Rio zu bringen. Das komplette Kit war weg. So organisieren wir Drehs, damit das nicht passiert."
-og_image: /assets/img/og/coolway.jpg
-og_image_alt: "Kampagne für Coolway-Schuhe, gedreht quer durch Rio"
+og_image: /assets/img/og/babilonia-productions-coolway-favela-brick-wall-rio.jpg
+og_image_alt: "Coolway-Kampagne von Babilônia Productions, Model in grüner Latzhose und gelben Sneakers vor einer Backsteinmauer in einer Favela in Rio"
 services: [production-services-brazil, community-projects]
 ---
 Ein Freund von uns musste für einen Dreh Equipment quer durch Rio transportieren und buchte deshalb per App ein Motorradtaxi, weil es günstig und schnell war. Das Equipment kam nie an. Das komplette Kit wurde gestohlen.
@@ -30,7 +30,7 @@ Sie ist nicht kompliziert, und sie funktioniert:
 - **Es gibt eine lokale Ansprechperson**, und wir behalten vor und während des Drehs im Auge, was vor sich geht – einschließlich etwaiger Anliegen von Anwohnern oder Fragen der öffentlichen Sicherheit.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/img/COOLWAY-76.jpg' | relative_url }}" alt="Drei Beinpaare baumeln von einer Laje-Dachterrasse in einer Favela in Rio, darunter erstrecken sich das Viertel, Palmen und das Meer">
+  <img src="{{ '/assets/img/babilonia-productions-coolway-favela-laje-rooftop-rio.jpg' | relative_url }}" alt="Coolway-Kampagne von Babilônia Productions, drei Beinpaare in Sneakers baumeln von einem Favela-Dach über Rio und dem Meer">
   <figcaption>Coolway, gedreht von einer Laje. Produziert aus der Community heraus, mit Leuten vor Ort, die sie kennen.</figcaption>
 </figure>
 
