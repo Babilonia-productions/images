@@ -30,7 +30,7 @@ faq:
     a: "Tenemos colaboradores habituales de confianza, pero elegimos a los creativos de cada proyecto según tu estilo, lo que necesitas y tu presupuesto."
   - q: "¿Pueden reservar un estudio?"
     a: "Sí. Trabajamos con estudios con regularidad, también en nuestro trabajo para los Latin Grammys. Tiene sentido cuando necesitas un lookbook y una campaña lifestyle al mismo tiempo."
-related_posts: [fashion-brands-ss2027-campaigns-rio-production-company, rio-locations-beyond-ipanema, carnival-campaign-ideas-for-brands, how-to-cast-real-people-in-brazil]
+related_posts: [how-a-fashion-campaign-is-produced, how-much-does-a-fashion-shoot-cost-in-rio, fashion-brands-ss2027-campaigns-rio-production-company, rio-locations-beyond-ipanema, carnival-campaign-ideas-for-brands, how-to-cast-real-people-in-brazil]
 ---
 ## El servicio
 ### Campañas de moda con pulso.

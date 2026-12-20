@@ -4,7 +4,7 @@ lang: pt
 permalink: /pt/blog/rio-locations-beyond-ipanema/
 date: 2026-12-19 00:00:00 -0300
 author: helene
-description: "Doze locações no Rio de Janeiro além de Ipanema, das praias selvagens da Zona Oeste e da Floresta da Tijuca ao Centro, à Lapa e às favelas, e para o que cada uma serve."
+description: "Doze locações no Rio de Janeiro além de Ipanema, das praias selvagens da Zona Oeste e da Floresta da Tijuca ao Centro, à Lapa e às favelas, e onde encontrar locações exclusivas, de casas e mansões particulares a espaços fechados só para a sua filmagem."
 excerpt: "Todo mundo pede Ipanema primeiro, e com razão. Mas o Rio tem praias selvagens, floresta, ruas antigas no Centro e favelas com vistas que a maioria das produções nunca vê. Aqui vão doze que a gente adora."
 og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
 og_image_alt: "Campanha ALEGRIA da Magali Pascal pela Babilônia Productions, look de crochê na Praia Vermelha aos pés do Pão de Açúcar"
@@ -72,6 +72,17 @@ Lá na Zona Oeste, com uma atmosfera completamente diferente das favelas nos mor
 ### 12. Tijuquinha
 
 Uma comunidade menor onde já filmamos, e um bom exemplo de quanto o Rio tem além dos nomes que todo mundo já conhece.
+
+## Locações exclusivas: casas, mansões e lugares só seus
+
+Tudo acima é público, o que quer dizer que outras produções também podem chegar lá. Quando o briefing pede um lugar que ninguém mais tem, a busca muda.
+
+- **Casas e mansões particulares.** Temos boas conexões com mansões, residências e casas na serra, com ou sem piscina, mais antigas ou mais novas. Muitas não aparecem em nenhum catálogo de locação: o acesso vem pelo contato direto com os proprietários. Elas pedem um pouco mais de antecedência do que um espaço público.
+- **Hotéis e cafés.** Para fotos de produto e still, gostamos de espaços reais do Rio. Uma série recente de still foi fotografada no Santa Teresa Hotel e no Chez Gregorio.
+- **Espaços públicos, só para você.** Às vezes o lugar exclusivo é um lugar conhecido, fechado para a sua produção. Fechamos a praia do Leme para um show da Azzaro com a Anitta. Para o filme de grau da [ProStandard]({{ '/pt/work/prostandard-dar-grau/' | relative_url }}), encontramos uma rua onde os motoboys podiam andar livremente.
+- **Comunidades.** As lajes e escadarias da favela da Babilônia que a DSQUARED2 usou só se abrem com relações reais com quem mora lá.
+
+Mandamos as opções em fotos, vídeo, uma apresentação compartilhada ou ao vivo numa videochamada direto da locação. Veja como funciona o nosso [scouting de locações]({{ '/pt/services/location-scouting/' | relative_url }}).
 
 ## Como escolher
 

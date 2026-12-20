@@ -4,7 +4,7 @@ lang: es
 permalink: /es/blog/rio-locations-beyond-ipanema/
 date: 2026-12-19 00:00:00 -0300
 author: helene
-description: "Doce locaciones de rodaje en Río de Janeiro más allá de Ipanema, desde playas salvajes de la Zona Oeste y la selva de Tijuca hasta el Centro, Lapa y las favelas, y para qué sirve cada una."
+description: "Doce locaciones de rodaje en Río de Janeiro más allá de Ipanema, desde playas salvajes de la Zona Oeste y la selva de Tijuca hasta el Centro, Lapa y las favelas, y para qué sirve cada una. Además, dónde encontrar locaciones exclusivas, desde casas y villas privadas hasta espacios cerrados solo para tu rodaje."
 excerpt: "Todo el mundo pide Ipanema primero, y con razón. Pero Río tiene playas salvajes, selva, calles del viejo centro y favelas con vistas que la mayoría de las producciones nunca ve. Aquí van doce que nos encantan."
 og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
 og_image_alt: "Campaña ALEGRIA de Magali Pascal producida por Babilônia Productions, look de crochet en Praia Vermelha bajo el Pão de Açúcar"
@@ -72,6 +72,17 @@ En la Zona Oeste, con una atmósfera completamente distinta a la de las favelas 
 ### 12. Tijuquinha
 
 Una comunidad más pequeña donde hemos filmado, y un buen ejemplo de todo lo que Río tiene más allá de los nombres que todos ya conocen.
+
+## Locaciones exclusivas: casas, villas y lugares solo para ti
+
+Todo lo anterior es público, lo que significa que otras producciones también pueden llegar ahí. Cuando el brief pide un lugar que nadie más tiene, la búsqueda cambia.
+
+- **Casas y villas privadas.** Tenemos buenos contactos con villas, residencias y casas en la montaña, con o sin piscina, más antiguas o más nuevas. Muchas no aparecen en ningún catálogo de locaciones: el acceso llega por contacto directo con los dueños. Necesitan un poco más de antelación que un espacio público.
+- **Hoteles y cafés.** Para fotos de producto y bodegón, nos gustan los espacios reales de Río. Una serie reciente de bodegón se fotografió en el Santa Teresa Hotel y en Chez Gregorio.
+- **Espacios públicos, solo para ti.** A veces la locación exclusiva es una famosa, cerrada para tu producción. Cerramos la playa de Leme para un show de Azzaro con Anitta. Para la película de acrobacias en moto de [ProStandard]({{ '/es/work/prostandard-dar-grau/' | relative_url }}), encontramos una calle donde los pilotos podían moverse con libertad.
+- **Comunidades.** Las azoteas y escaleras de la favela de Babilônia que usó DSQUARED2 solo se abren a través de relaciones reales con la gente que vive ahí.
+
+Enviamos opciones en fotos, en video, en una presentación compartida o en vivo en una videollamada desde el lugar. Así funciona nuestra [búsqueda de locaciones]({{ '/es/services/location-scouting/' | relative_url }}).
 
 ## Cómo elegir
 

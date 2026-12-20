@@ -77,6 +77,8 @@ Drehen Sie Foto und Bewegtbild mit einer Crew, statt zwei separate Produktionen 
 
 Wenn Sie bereits eine Zahl im Kopf haben, schreiben Sie sie ins Briefing. Es ist viel einfacher, den richtigen Dreh um ein echtes Budget herum zu planen, als eines zu raten – und es ist ohnehin das Erste, wonach wir fragen.
 
+Wenn Sie ein Fashion-Shooting kalkulieren: Wir haben aufgeschlüsselt, [was ein Fashion-Shooting in Rio kostet]({{ '/de/blog/how-much-does-a-fashion-shoot-cost-in-rio/' | relative_url }}), vom schlanken Shooting bis zur Kampagne über mehrere Tage.
+
 Mehr zu Genehmigungen, ANCINE und Bildrechten finden Sie in unseren [FAQ zum Drehen in Brasilien]({{ '/de/filming-in-brazil/' | relative_url }}). Wenn Sie ein Angebot für Ihren Dreh möchten, erfahren Sie hier, wie [Kampagnenproduktion]({{ '/de/services/campaign-production/' | relative_url }}) bei uns funktioniert.
 
 ---

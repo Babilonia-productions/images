@@ -2,7 +2,7 @@
 title: "Fixeur, production service ou société de production : de qui avez-vous besoin pour tourner au Brésil ?"
 date: 2026-11-25 08:00:00 -0300
 author: helene
-description: "Trois façons de travailler avec un partenaire local au Brésil, ce que couvre chacune, et quand un fixeur suffit. Plus la règle ANCINE que tout tournage étranger doit respecter."
+description: "Trois façons de travailler avec un partenaire local au Brésil, ce que couvre chacune, quand un fixeur suffit, et comment engager un fixeur au Brésil étape par étape. Plus la règle ANCINE que tout tournage étranger doit respecter."
 excerpt: "Cette semaine, nous aidons un photographe à shooter aux courses hippiques pour un petit forfait de fixeur. D'autres semaines, nous gérons toute l'équipe d'une campagne. Même société, missions très différentes. Voici comment savoir ce qu'il vous faut."
 og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
 og_image_alt: "Campagne Soli&Sun par Babilônia Productions, mannequin sur un marché de rue à Rio"
@@ -50,6 +50,19 @@ C'est pour les marques qui veulent l'idée et l'exécution. Nous commençons par
 ## Alors, lequel vous faut-il ?
 
 Pensez à ce que vous apportez. S'il n'y a que vous et une caméra, un fixeur fera l'affaire. Si vous avez l'équipe créative et qu'il vous faut tout ce qui l'entoure, c'est du production service. Et s'il vous faut aussi l'idée, c'est une société de production qu'il vous faut. Dans le doute, dites-nous ce que vous prévoyez et nous vous dirons honnêtement quelle option convient, même quand c'est la plus petite.
+
+## Comment engager un fixeur au Brésil, étape par étape
+
+Si c'est un fixeur qu'il vous faut, voici comment nous vous conseillons de l'engager, que ce soit nous ou quelqu'un d'autre :
+
+1. **Notez ce que vous apportez.** Qui vient, combien de caméras, combien de jours et quels lieux. Si la liste comprend déjà un casting, une équipe et plusieurs autorisations, c'est une production que vous cherchez, pas un fixeur.
+2. **Vérifiez si la règle de l'ANCINE s'applique à vous.** Si vous êtes une production étrangère qui tourne du film ou de la vidéo, une société de production brésilienne enregistrée doit être responsable du tournage. Un fixeur indépendant ne peut pas couvrir cela seul. Demandez dès le départ s'il travaille avec une société enregistrée, ou s'il en est une.
+3. **Mettez-vous d'accord sur le tarif journalier et ce qu'il comprend.** À Rio, les fixeurs demandent entre 800 et 2 000 R$ par jour (environ 140 à 360 $), selon la complexité de la mission. Demandez si le transport, les autorisations et les cachets des mannequins sont inclus ou en supplément.
+4. **Prévoyez du temps pour les autorisations.** Tourner dans un lieu public à Rio demande une autorisation municipale, et elle prend 7 à 15 jours ouvrés. Un bon fixeur vous le dira dès le premier appel.
+5. **Réglez le droit à l'image en premier.** Chaque personne reconnaissable doit signer une autorisation. Nous expliquons ce qu'elle doit contenir dans [Droit à l'image au Brésil]({{ '/fr/blog/image-rights-brazil-model-release/' | relative_url }}).
+6. **Parlez-vous avant de réserver.** Un court appel montre s'il connaît vraiment les lieux que vous voulez, s'il parle votre langue et s'il a des projets récents à montrer.
+
+Pour un fixeur à Rio, écrivez à contact@babiloniaproductions.com ou sur WhatsApp au +55 21 97743-3092. Nous sommes enregistrés auprès de l'ANCINE, notre équipe est multilingue, et si votre projet a dépassé le stade du fixeur, nous vous le dirons.
 
 ## Les trois erreurs que nous voyons le plus
 

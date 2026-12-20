@@ -31,7 +31,7 @@ faq:
     a: "Sí. Trabajamos con estudios con regularidad, también en nuestro trabajo para los Latin Grammys, y a menudo combinamos un lookbook en estudio con una sesión lifestyle en locación."
   - q: "¿Fotografían en analógico?"
     a: "Sí. Nuestra cofundadora Helene es fotógrafa analógica, y trabajamos en 16 mm, 8 mm y gran formato."
-related_posts: [shooting-on-film-in-brazil, rio-locations-beyond-ipanema, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro]
+related_posts: [how-much-does-a-fashion-shoot-cost-in-rio, shooting-on-film-in-brazil, rio-locations-beyond-ipanema, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro]
 ---
 ## El servicio
 ### Fotos que se sienten vividas.

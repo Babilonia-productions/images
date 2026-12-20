@@ -2,7 +2,7 @@
 title: "Lieux de tournage à Rio au-delà d'Ipanema : 12 endroits que nous adorons"
 date: 2026-12-19 00:00:00 -0300
 author: helene
-description: "Douze lieux de tournage à Rio de Janeiro au-delà d'Ipanema : plages sauvages de la Zone Ouest, forêt de Tijuca, Centro, Lapa, favelas, et ce que chacun apporte."
+description: "Douze lieux de tournage à Rio de Janeiro au-delà d'Ipanema : plages sauvages de la Zone Ouest, forêt de Tijuca, Centro, Lapa, favelas, et ce que chacun apporte, plus où trouver des lieux exclusifs, des maisons et villas privées aux espaces fermés rien que pour votre tournage."
 excerpt: "Tout le monde demande d'abord Ipanema, et c'est normal. Mais Rio a des plages sauvages, une forêt tropicale, de vieilles rues du centre et des favelas avec des vues que la plupart des productions ne voient jamais. Voici douze lieux que nous adorons."
 og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
 og_image_alt: "Campagne ALEGRIA de Magali Pascal par Babilônia Productions, look en crochet à Praia Vermelha, au pied du Pão de Açúcar"
@@ -72,6 +72,17 @@ Dans la Zone Ouest, avec une ambiance complètement différente des favelas à f
 ### 12. Tijuquinha
 
 Une communauté plus petite où nous avons tourné, et un bon exemple de tout ce que Rio offre au-delà des noms que tout le monde connaît déjà.
+
+## Lieux exclusifs : maisons, villas et endroits rien qu'à vous
+
+Tout ce qui précède est public, ce qui veut dire que d'autres productions peuvent aussi y accéder. Quand le brief demande un endroit que personne d'autre n'a, la recherche change.
+
+- **Maisons et villas privées.** Nous avons de bons contacts avec des villas, des résidences et des maisons de montagne, avec ou sans piscine, anciennes ou plus récentes. Beaucoup n'apparaissent dans aucun catalogue de lieux : l'accès passe par un contact direct avec les propriétaires. Elles demandent un peu plus de délai qu'un lieu public.
+- **Hôtels et cafés.** Pour les photos produit et la nature morte, nous aimons les vrais lieux de Rio. Une série de natures mortes récente a été photographiée au Santa Teresa Hotel et au Chez Gregorio.
+- **Des lieux publics, rien que pour vous.** Parfois, le lieu exclusif est un endroit célèbre, fermé pour votre production. Nous avons fermé la plage de Leme pour un show Azzaro avec Anitta. Pour le film de wheeling de [ProStandard]({{ '/fr/work/prostandard-dar-grau/' | relative_url }}), nous avons trouvé une rue où les pilotes pouvaient rouler librement.
+- **Communautés.** Les toits et les escaliers de la favela de Babilônia utilisés par DSQUARED2 ne s'ouvrent que grâce à de vraies relations avec les gens qui y vivent.
+
+Nous envoyons des options en photos, en vidéo, sous forme de présentation partagée, ou en direct lors d'un appel vidéo depuis le lieu. Voici comment fonctionne notre [repérage de lieux]({{ '/fr/services/location-scouting/' | relative_url }}).
 
 ## Comment choisir
 

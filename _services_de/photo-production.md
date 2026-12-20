@@ -31,7 +31,7 @@ faq:
     a: "Ja. Wir arbeiten regelmäßig mit Studios, auch bei unserer Arbeit für die Latin Grammys, und kombinieren oft ein Studio-Lookbook mit einem Lifestyle-Shooting on Location."
   - q: "Fotografieren Sie analog?"
     a: "Ja. Unsere Mitgründerin Helene ist Analogfotografin, und wir drehen und fotografieren auf 16 mm, 8 mm und Großformat."
-related_posts: [shooting-on-film-in-brazil, rio-locations-beyond-ipanema, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro]
+related_posts: [how-much-does-a-fashion-shoot-cost-in-rio, shooting-on-film-in-brazil, rio-locations-beyond-ipanema, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro]
 ---
 ## Die Leistung
 ### Fotos, die sich gelebt anfühlen.

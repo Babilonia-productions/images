@@ -77,6 +77,8 @@ Tournez photo et vidéo avec une seule équipe au lieu de réserver deux product
 
 Si vous avez déjà un chiffre en tête, mettez-le dans le brief. Il est beaucoup plus simple de construire le bon tournage autour d'un vrai budget que de le deviner, et c'est de toute façon la première question que nous vous poserons.
 
+Si c'est un shooting de mode que vous budgétez, nous avons détaillé [ce que coûte un shooting de mode à Rio]({{ '/fr/blog/how-much-does-a-fashion-shoot-cost-in-rio/' | relative_url }}), du shooting léger à la campagne sur plusieurs jours.
+
 Vous trouverez plus d'informations sur les autorisations, l'ANCINE et le droit à l'image dans notre [FAQ Tourner au Brésil]({{ '/fr/filming-in-brazil/' | relative_url }}). Si vous voulez que nous chiffrions votre tournage, voici comment fonctionne la [production de campagnes]({{ '/fr/services/campaign-production/' | relative_url }}) avec nous.
 
 ---

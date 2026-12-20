@@ -2,7 +2,7 @@
 title: "Rio Locations Beyond Ipanema: 12 Places We Love to Shoot"
 date: 2026-12-19 00:00:00 -0300
 author: helene
-description: "Twelve Rio de Janeiro shoot locations beyond Ipanema, from wild West Zone beaches and the Tijuca rainforest to Centro, Lapa and the city's favelas, and what each one suits."
+description: "Twelve Rio de Janeiro shoot locations beyond Ipanema, from wild West Zone beaches and the Tijuca rainforest to Centro, Lapa and the city's favelas, and where to find exclusive locations, from private houses and villas to spaces closed off just for your shoot."
 excerpt: "Everyone asks for Ipanema first, and fair enough. But Rio has wild beaches, rainforest, old downtown streets and favelas with views most productions never see. Here are twelve we love."
 og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
 og_image_alt: "Magali Pascal ALEGRIA campaign by Babilônia Productions, crochet look at Praia Vermelha beneath Pão de Açúcar"
@@ -70,6 +70,17 @@ Out in the West Zone, with a completely different feel from the South Zone hills
 ### 12. Tijuquinha
 
 A smaller community we've shot in, and a good example of how much Rio has beyond the names everyone already knows.
+
+## Exclusive locations: houses, villas and places that are yours alone
+
+Everything above is public, which means other productions can get there too. When the brief asks for somewhere nobody else has, the search changes.
+
+- **Private houses and villas.** We have good connections to villas, residences and mountain houses, with or without a pool, older or newer. Many don't appear in any location catalog: access comes through direct contact with the owners. They need a little more lead time than a public space.
+- **Hotels and cafés.** For product and still-life shots, we like real Rio spaces. A recent still-life series was shot at the Santa Teresa Hotel and Chez Gregorio.
+- **Public spaces, just for you.** Sometimes the exclusive location is a famous one, closed off for your production. We closed Leme beach for an Azzaro show with Anitta. For the [ProStandard]({{ '/work/prostandard-dar-grau/' | relative_url }}) wheelie film, we found a street where the riders could move freely.
+- **Communities.** The Babilônia favela rooftops and stairways that DSQUARED2 used only open up through real relationships with the people who live there.
+
+We send options as photos, video, a shared deck, or live on a video call from the location. Here's how our [location scouting]({{ '/services/location-scouting/' | relative_url }}) works.
 
 ## How to choose
 

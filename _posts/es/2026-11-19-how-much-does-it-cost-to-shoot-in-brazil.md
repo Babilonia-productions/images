@@ -77,6 +77,8 @@ Rueda foto y video con un solo equipo en lugar de contratar dos producciones dis
 
 Si ya tienes una cifra en mente, ponla en el brief. Es mucho más fácil armar el rodaje adecuado alrededor de un presupuesto real que adivinar uno, y de todos modos es lo primero que te vamos a preguntar.
 
+Si lo que estás presupuestando es una sesión de moda, desglosamos [cuánto cuesta una sesión de moda en Río]({{ '/es/blog/how-much-does-a-fashion-shoot-cost-in-rio/' | relative_url }}), desde una sesión mínima hasta una campaña de varios días.
+
 Encontrarás más sobre permisos, la ANCINE y los derechos de imagen en nuestras [preguntas frecuentes sobre rodar en Brasil]({{ '/es/filming-in-brazil/' | relative_url }}). Si quieres que coticemos tu rodaje, así funciona la [producción de campañas]({{ '/es/services/campaign-production/' | relative_url }}) con nosotros.
 
 ---

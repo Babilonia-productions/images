@@ -30,7 +30,7 @@ faq:
     a: "Nous avons des collaborateurs réguliers en qui nous avons confiance, mais nous choisissons les créatifs pour chaque projet en fonction de votre style, de vos besoins et de votre budget."
   - q: "Pouvez-vous réserver un studio ?"
     a: "Oui. Nous travaillons régulièrement en studio, notamment pour nos projets liés aux Latin Grammys. C'est pertinent quand vous avez besoin d'un lookbook et d'une campagne lifestyle en même temps."
-related_posts: [fashion-brands-ss2027-campaigns-rio-production-company, rio-locations-beyond-ipanema, carnival-campaign-ideas-for-brands, how-to-cast-real-people-in-brazil]
+related_posts: [how-a-fashion-campaign-is-produced, how-much-does-a-fashion-shoot-cost-in-rio, fashion-brands-ss2027-campaigns-rio-production-company, rio-locations-beyond-ipanema, carnival-campaign-ideas-for-brands, how-to-cast-real-people-in-brazil]
 ---
 ## Le service
 ### Des campagnes mode qui ont du pouls.
