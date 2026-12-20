@@ -20,6 +20,8 @@ Hier sind die echten Zahlen, mit denen wir in Rio kalkulieren, und was dahinters
 - **Ein voller Drehtag** mit ein paar Models, Fotos und Video beginnt im Bereich von R$11.000 bis R$16.500 (ca. 2.000 bis 3.000 US-Dollar).
 - **Eine richtige kleine Kampagne**, wie sie die meisten unserer Kunden buchen, beginnt ab R$55.000 (ca. 10.000 US-Dollar) und reicht meist bis R$110.000 (ca. 20.000 US-Dollar). Größere Produktionen über mehrere Tage liegen entsprechend darüber.
 
+Das sind Basiswerte, keine Festpreise. Die endgültige Zahl hängt davon ab, was Ihr Shooting braucht: wie viele Looks, welche Talente, welche Locations, wie viele Drehtage und was Sie am Ende geliefert bekommen möchten. Jedes Angebot wird um Ihr Projekt herum erstellt.
+
 Es gibt kein offizielles Minimum. Aber unterhalb dieser Zahlen wird jemand nicht bezahlt, oder etwas Vorgeschriebenes wurde weggelassen.
 
 ## Drei Größen von Shootings

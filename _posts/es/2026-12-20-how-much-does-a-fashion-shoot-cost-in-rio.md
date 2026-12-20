@@ -20,6 +20,8 @@ Estas son las cifras reales con las que presupuestamos en Río, y lo que hay det
 - **Un día completo de rodaje**, con algunos modelos, foto y video, empieza en la franja de R$11.000 a R$16.500 (unos $2.000 a $3.000).
 - **Una campaña pequeña como debe ser**, la que contratan la mayoría de nuestros clientes, empieza desde R$55.000 (unos $10.000) y suele llegar hasta R$110.000 (unos $20.000). Las producciones más grandes, con varios días de rodaje, suben a partir de ahí.
 
+Estas son cifras base, no precios cerrados. El número final cambia según lo que necesite tu sesión: cuántos looks, qué talento, qué locaciones, cuántos días y qué quieres recibir al final. Cada presupuesto se arma en torno a tu proyecto.
+
 No hay un mínimo formal. Pero por debajo de estas cifras, alguien no está cobrando o se ha dejado fuera algo obligatorio.
 
 ## Tres tamaños de sesión

@@ -18,6 +18,8 @@ Here are the real numbers we budget with in Rio, and what's behind them. Prices 
 - **A full shoot day**, with a few models, stills and video, starts in the R$11,000 to R$16,500 range (about $2,000 to $3,000).
 - **A proper small campaign**, the kind most of our clients book, starts at R$55,000 (about $10,000) and usually runs up to R$110,000 (about $20,000). Bigger, multi-day productions go up from there.
 
+These are base figures, not fixed prices. The final number changes with what your shoot needs: how many looks, which talent, which locations, how many days and what you want delivered. Every quote is built around your project.
+
 There's no formal minimum. But below these numbers, someone isn't getting paid, or something required has been left out.
 
 ## Three sizes of shoot

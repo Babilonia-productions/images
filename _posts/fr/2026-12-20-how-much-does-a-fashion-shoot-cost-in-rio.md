@@ -20,6 +20,8 @@ Voici les vrais chiffres avec lesquels nous établissons nos budgets à Rio, et 
 - **Une journée de shooting complète**, avec quelques mannequins, de la photo et de la vidéo, démarre dans une fourchette de 11 000 à 16 500 R$ (environ 2 000 à 3 000 $).
 - **Une vraie petite campagne**, celle que réservent la plupart de nos clients, démarre à partir de 55 000 R$ (environ 10 000 $) et va généralement jusqu'à 110 000 R$ (environ 20 000 $). Les productions plus importantes, sur plusieurs jours, montent à partir de là.
 
+Ce sont des montants de base, pas des prix fixes. Le chiffre final dépend de ce dont votre shooting a besoin : combien de looks, quels talents, quels lieux, combien de jours et ce que vous voulez recevoir à la fin. Chaque devis est construit autour de votre projet.
+
 Il n'y a pas de minimum officiel. Mais en dessous de ces chiffres, soit quelqu'un n'est pas payé, soit quelque chose d'obligatoire a été oublié.
 
 ## Trois tailles de shooting

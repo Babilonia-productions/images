@@ -20,6 +20,8 @@ Aqui vão os números reais que usamos para orçar no Rio, e o que está por tr�
 - **Uma diária completa**, com alguns modelos, foto e vídeo, começa na faixa de R$ 11.000 a R$ 16.500.
 - **Uma campanha menor de verdade**, o tipo que a maioria dos nossos clientes contrata, começa a partir de R$ 55.000 e costuma ir até R$ 110.000. Produções maiores, com mais diárias, sobem a partir daí.
 
+Esses são valores de base, não preços fechados. O número final muda conforme o que o seu ensaio precisa: quantos looks, quais talentos, quais locações, quantas diárias e o que você quer receber no final. Cada orçamento é montado em torno do seu projeto.
+
 Não há mínimo formal. Mas abaixo desses números alguém está deixando de ser pago, ou alguma coisa obrigatória ficou de fora.
 
 ## Três tamanhos de ensaio
