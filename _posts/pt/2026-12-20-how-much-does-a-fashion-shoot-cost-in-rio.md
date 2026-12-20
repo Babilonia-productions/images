@@ -16,9 +16,9 @@ Aqui vão os números reais que usamos para orçar no Rio, e o que está por tr�
 
 ## A resposta curta
 
-- **Um ensaio enxuto**, com fotógrafo, um modelo e maquiagem, começa em torno de R$ 7.000 só em cachês, antes de produção, transporte, locação e impostos.
-- **Uma diária completa**, com alguns modelos, foto e vídeo, precisa de pelo menos R$ 11.000 a R$ 16.500.
-- **Uma campanha menor de verdade**, o tipo que a maioria dos nossos clientes contrata, fica entre R$ 55.000 e R$ 110.000. Produções maiores, com mais diárias, sobem a partir daí.
+- **Um ensaio enxuto**, com fotógrafo, um modelo e maquiagem, começa a partir de R$ 7.000 só em cachês, antes de produção, transporte, locação e impostos.
+- **Uma diária completa**, com alguns modelos, foto e vídeo, começa na faixa de R$ 11.000 a R$ 16.500.
+- **Uma campanha menor de verdade**, o tipo que a maioria dos nossos clientes contrata, começa a partir de R$ 55.000 e costuma ir até R$ 110.000. Produções maiores, com mais diárias, sobem a partir daí.
 
 Não há mínimo formal. Mas abaixo desses números alguém está deixando de ser pago, ou alguma coisa obrigatória ficou de fora.
 
@@ -28,7 +28,7 @@ Não há mínimo formal. Mas abaixo desses números alguém está deixando de se
 
 Um fotógrafo, um modelo, um maquiador e uma ou duas locações. É o formato de um lookbook pequeno, de uma marca que está começando ou de um fotógrafo que vem de fora e precisa de alguém local que resolva o resto.
 
-Só os cachês de base já somam cerca de R$ 7.000: um modelo a partir de R$ 1.500, um bom fotógrafo a partir de R$ 4.000 e maquiagem a partir de R$ 1.500. Em cima disso entram a produção, o transporte e, se for num espaço público, a autorização da prefeitura.
+Só os cachês de base começam a partir de R$ 7.000: um modelo a partir de R$ 1.500, um bom fotógrafo a partir de R$ 4.000 e maquiagem a partir de R$ 1.500. Em cima disso entram a produção, o transporte e, se for num espaço público, a autorização da prefeitura.
 
 ### 2. A diária completa
 
@@ -38,7 +38,7 @@ Uma diária bem planejada rende muito. Para a [Soli&Sun]({{ '/pt/work/soli-sun/'
 
 ### 3. A campanha de várias diárias
 
-Duas a três diárias, 20 a 25 pessoas no set, várias locações e um pacote de entrega completo: um filme principal, shorts e reels para redes sociais, e fotografia. É o nosso formato mais comum, e fica entre R$ 55.000 e R$ 110.000.
+Duas a três diárias, 20 a 25 pessoas no set, várias locações e um pacote de entrega completo: um filme principal, shorts e reels para redes sociais, e fotografia. É o nosso formato mais comum, e começa a partir de R$ 55.000, costumando ir até R$ 110.000.
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/babilonia-productions-ernest-leoty-grumari-red-dress-chair-forest-rio.jpg' | relative_url }}" alt="Campanha SS26 da Ernest Leoty pela Babilônia Productions, modelo de vestido vermelho sentada numa cadeira na mata de Grumari, no Rio de Janeiro">

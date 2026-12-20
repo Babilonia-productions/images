@@ -16,9 +16,9 @@ Hier sind die echten Zahlen, mit denen wir in Rio kalkulieren, und was dahinters
 
 ## Die kurze Antwort
 
-- **Ein schlankes Shooting** mit Fotograf, einem Model und Make-up beginnt bei etwa R$7.000 (ca. 1.250 US-Dollar), und das nur für die Honorare, ohne Produktion, Transport, Location und Steuern.
-- **Ein voller Drehtag** mit ein paar Models, Fotos und Video braucht mindestens R$11.000 bis R$16.500 (ca. 2.000 bis 3.000 US-Dollar).
-- **Eine richtige kleine Kampagne**, wie sie die meisten unserer Kunden buchen, liegt bei R$55.000 bis R$110.000 (ca. 10.000 bis 20.000 US-Dollar). Größere Produktionen über mehrere Tage liegen entsprechend darüber.
+- **Ein schlankes Shooting** mit Fotograf, einem Model und Make-up beginnt ab R$7.000 (ca. 1.250 US-Dollar), und das nur für die Honorare, ohne Produktion, Transport, Location und Steuern.
+- **Ein voller Drehtag** mit ein paar Models, Fotos und Video beginnt im Bereich von R$11.000 bis R$16.500 (ca. 2.000 bis 3.000 US-Dollar).
+- **Eine richtige kleine Kampagne**, wie sie die meisten unserer Kunden buchen, beginnt ab R$55.000 (ca. 10.000 US-Dollar) und reicht meist bis R$110.000 (ca. 20.000 US-Dollar). Größere Produktionen über mehrere Tage liegen entsprechend darüber.
 
 Es gibt kein offizielles Minimum. Aber unterhalb dieser Zahlen wird jemand nicht bezahlt, oder etwas Vorgeschriebenes wurde weggelassen.
 
@@ -28,7 +28,7 @@ Es gibt kein offizielles Minimum. Aber unterhalb dieser Zahlen wird jemand nicht
 
 Ein Fotograf, ein Model, ein Make-up-Artist und ein oder zwei Locations. Das ist die Form eines kleinen Lookbooks, einer Marke, die gerade erst anfängt, oder eines Fotografen, der einfliegt und jemanden vor Ort braucht, der sich um den Rest kümmert.
 
-Allein die Grundhonorare kommen auf etwa R$7.000: ein Model ab R$1.500, ein guter Fotograf ab R$4.000 und Make-up ab R$1.500. Dazu kommen Produktion, Transport und, bei einer öffentlichen Location, die städtische Genehmigung.
+Allein die Grundhonorare beginnen ab R$7.000: ein Model ab R$1.500, ein guter Fotograf ab R$4.000 und Make-up ab R$1.500. Dazu kommen Produktion, Transport und, bei einer öffentlichen Location, die städtische Genehmigung.
 
 ### 2. Der volle Drehtag
 
@@ -38,7 +38,7 @@ Ein gut geplanter Tag bringt viel. Für [Soli&Sun]({{ '/de/work/soli-sun/' | rel
 
 ### 3. Die Kampagne über mehrere Tage
 
-Zwei bis drei Drehtage, 20 bis 25 Leute am Set, mehrere Locations und ein komplettes Lieferpaket: ein Hero-Film, Shorts und Reels für Social Media sowie Fotografie. Das ist unser häufigstes Format, und es liegt bei R$55.000 bis R$110.000.
+Zwei bis drei Drehtage, 20 bis 25 Leute am Set, mehrere Locations und ein komplettes Lieferpaket: ein Hero-Film, Shorts und Reels für Social Media sowie Fotografie. Das ist unser häufigstes Format, und es beginnt ab R$55.000, meist bis R$110.000.
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/babilonia-productions-ernest-leoty-grumari-red-dress-chair-forest-rio.jpg' | relative_url }}" alt="SS26-Kampagne von Ernest Leoty von Babilônia Productions, Model im roten Kleid auf einem Stuhl im Wald von Grumari, Rio de Janeiro">

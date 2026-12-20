@@ -14,9 +14,9 @@ Here are the real numbers we budget with in Rio, and what's behind them. Prices 
 
 ## The short answer
 
-- **A lean shoot**, with a photographer, one model and makeup, starts at around R$7,000 (about $1,250) in fees alone, before production, transport, location and taxes.
-- **A full shoot day**, with a few models, stills and video, needs at least R$11,000 to R$16,500 (about $2,000 to $3,000).
-- **A proper small campaign**, the kind most of our clients book, runs R$55,000 to R$110,000 (about $10,000 to $20,000). Bigger, multi-day productions go up from there.
+- **A lean shoot**, with a photographer, one model and makeup, starts at R$7,000 (about $1,250) in fees alone, before production, transport, location and taxes.
+- **A full shoot day**, with a few models, stills and video, starts in the R$11,000 to R$16,500 range (about $2,000 to $3,000).
+- **A proper small campaign**, the kind most of our clients book, starts at R$55,000 (about $10,000) and usually runs up to R$110,000 (about $20,000). Bigger, multi-day productions go up from there.
 
 There's no formal minimum. But below these numbers, someone isn't getting paid, or something required has been left out.
 
@@ -26,7 +26,7 @@ There's no formal minimum. But below these numbers, someone isn't getting paid, 
 
 A photographer, one model, a makeup artist and one or two locations. It's the shape of a small lookbook, a brand that's just starting out, or a photographer flying in who needs someone local to handle the rest.
 
-The base fees alone come to around R$7,000: a model from R$1,500, a good photographer from R$4,000 and makeup from R$1,500. On top of that come production, transport and, for a public location, the city permit.
+The base fees alone start at R$7,000: a model from R$1,500, a good photographer from R$4,000 and makeup from R$1,500. On top of that come production, transport and, for a public location, the city permit.
 
 ### 2. The full shoot day
 
@@ -36,7 +36,7 @@ A well-planned day goes a long way. For [Soli&Sun]({{ '/work/soli-sun/' | relati
 
 ### 3. The multi-day campaign
 
-Two to three shoot days, 20 to 25 people on set, several locations and a full delivery package: a hero film, shorts and reels for social, and photography. It's our most common format, and it runs R$55,000 to R$110,000.
+Two to three shoot days, 20 to 25 people on set, several locations and a full delivery package: a hero film, shorts and reels for social, and photography. It's our most common format, and it starts at R$55,000, usually running up to R$110,000.
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/babilonia-productions-ernest-leoty-grumari-red-dress-chair-forest-rio.jpg' | relative_url }}" alt="Ernest Leoty SS26 campaign by Babilônia Productions, model in a red dress seated on a chair in the Grumari forest, Rio de Janeiro">

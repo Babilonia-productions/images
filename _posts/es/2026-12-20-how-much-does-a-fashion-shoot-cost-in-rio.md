@@ -16,9 +16,9 @@ Estas son las cifras reales con las que presupuestamos en Río, y lo que hay det
 
 ## La respuesta corta
 
-- **Una sesión mínima**, con fotógrafo, un modelo y maquillaje, empieza en unos R$7.000 (unos $1.250) solo en tarifas, sin contar producción, transporte, locación ni impuestos.
-- **Un día completo de rodaje**, con algunos modelos, foto y video, necesita al menos entre R$11.000 y R$16.500 (unos $2.000 a $3.000).
-- **Una campaña pequeña como debe ser**, la que contratan la mayoría de nuestros clientes, cuesta entre R$55.000 y R$110.000 (unos $10.000 a $20.000). Las producciones más grandes, con varios días de rodaje, suben a partir de ahí.
+- **Una sesión mínima**, con fotógrafo, un modelo y maquillaje, empieza desde R$7.000 (unos $1.250) solo en tarifas, sin contar producción, transporte, locación ni impuestos.
+- **Un día completo de rodaje**, con algunos modelos, foto y video, empieza en la franja de R$11.000 a R$16.500 (unos $2.000 a $3.000).
+- **Una campaña pequeña como debe ser**, la que contratan la mayoría de nuestros clientes, empieza desde R$55.000 (unos $10.000) y suele llegar hasta R$110.000 (unos $20.000). Las producciones más grandes, con varios días de rodaje, suben a partir de ahí.
 
 No hay un mínimo formal. Pero por debajo de estas cifras, alguien no está cobrando o se ha dejado fuera algo obligatorio.
 
@@ -28,7 +28,7 @@ No hay un mínimo formal. Pero por debajo de estas cifras, alguien no está cobr
 
 Un fotógrafo, un modelo, un maquillador y una o dos locaciones. Es el formato de un lookbook pequeño, de una marca que está empezando o de un fotógrafo que llega en avión y necesita a alguien local que se encargue del resto.
 
-Solo las tarifas básicas suman unos R$7.000: un modelo desde R$1.500, un buen fotógrafo desde R$4.000 y maquillaje desde R$1.500. A eso se suman la producción, el transporte y, si la locación es pública, el permiso municipal.
+Solo las tarifas básicas empiezan desde R$7.000: un modelo desde R$1.500, un buen fotógrafo desde R$4.000 y maquillaje desde R$1.500. A eso se suman la producción, el transporte y, si la locación es pública, el permiso municipal.
 
 ### 2. El día completo de rodaje
 
@@ -38,7 +38,7 @@ Un día bien planificado rinde mucho. Para [Soli&Sun]({{ '/es/work/soli-sun/' | 
 
 ### 3. La campaña de varios días
 
-De dos a tres días de rodaje, entre 20 y 25 personas en el set, varias locaciones y un paquete de entrega completo: una pieza principal (hero film), shorts y reels para redes sociales, y fotografía. Es nuestro formato más habitual, y cuesta entre R$55.000 y R$110.000.
+De dos a tres días de rodaje, entre 20 y 25 personas en el set, varias locaciones y un paquete de entrega completo: una pieza principal (hero film), shorts y reels para redes sociales, y fotografía. Es nuestro formato más habitual, y empieza desde R$55.000, y suele llegar hasta R$110.000.
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/babilonia-productions-ernest-leoty-grumari-red-dress-chair-forest-rio.jpg' | relative_url }}" alt="Campaña SS26 de Ernest Leoty producida por Babilônia Productions, modelo con vestido rojo sentada en una silla en el bosque de Grumari, Río de Janeiro">

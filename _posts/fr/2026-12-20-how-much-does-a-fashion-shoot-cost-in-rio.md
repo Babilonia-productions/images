@@ -16,9 +16,9 @@ Voici les vrais chiffres avec lesquels nous établissons nos budgets à Rio, et 
 
 ## La réponse courte
 
-- **Un shooting léger**, avec un photographe, un mannequin et un maquilleur, démarre autour de 7 000 R$ (environ 1 250 $) rien qu'en cachets, avant la production, le transport, le lieu et les taxes.
-- **Une journée de shooting complète**, avec quelques mannequins, de la photo et de la vidéo, demande au moins 11 000 à 16 500 R$ (environ 2 000 à 3 000 $).
-- **Une vraie petite campagne**, celle que réservent la plupart de nos clients, coûte entre 55 000 et 110 000 R$ (environ 10 000 à 20 000 $). Les productions plus importantes, sur plusieurs jours, montent à partir de là.
+- **Un shooting léger**, avec un photographe, un mannequin et un maquilleur, démarre à partir de 7 000 R$ (environ 1 250 $) rien qu'en cachets, avant la production, le transport, le lieu et les taxes.
+- **Une journée de shooting complète**, avec quelques mannequins, de la photo et de la vidéo, démarre dans une fourchette de 11 000 à 16 500 R$ (environ 2 000 à 3 000 $).
+- **Une vraie petite campagne**, celle que réservent la plupart de nos clients, démarre à partir de 55 000 R$ (environ 10 000 $) et va généralement jusqu'à 110 000 R$ (environ 20 000 $). Les productions plus importantes, sur plusieurs jours, montent à partir de là.
 
 Il n'y a pas de minimum officiel. Mais en dessous de ces chiffres, soit quelqu'un n'est pas payé, soit quelque chose d'obligatoire a été oublié.
 
@@ -28,7 +28,7 @@ Il n'y a pas de minimum officiel. Mais en dessous de ces chiffres, soit quelqu'u
 
 Un photographe, un mannequin, un maquilleur et un ou deux lieux. C'est le format d'un petit lookbook, d'une marque qui démarre, ou d'un photographe qui arrive de l'étranger et a besoin de quelqu'un sur place pour gérer le reste.
 
-Les cachets de base représentent à eux seuls environ 7 000 R$ : un mannequin à partir de 1 500 R$, un bon photographe à partir de 4 000 R$ et le maquillage à partir de 1 500 R$. S'y ajoutent la production, le transport et, pour un lieu public, l'autorisation municipale.
+Les cachets de base démarrent à eux seuls à partir de 7 000 R$ : un mannequin à partir de 1 500 R$, un bon photographe à partir de 4 000 R$ et le maquillage à partir de 1 500 R$. S'y ajoutent la production, le transport et, pour un lieu public, l'autorisation municipale.
 
 ### 2. La journée de shooting complète
 
@@ -38,7 +38,7 @@ Une journée bien préparée va loin. Pour [Soli&Sun]({{ '/fr/work/soli-sun/' | 
 
 ### 3. La campagne sur plusieurs jours
 
-Deux à trois jours de tournage, 20 à 25 personnes sur le plateau, plusieurs lieux et un package de livrables complet : un film principal, des shorts et des reels pour les réseaux sociaux, et de la photo. C'est notre format le plus courant, et il coûte entre 55 000 et 110 000 R$.
+Deux à trois jours de tournage, 20 à 25 personnes sur le plateau, plusieurs lieux et un package de livrables complet : un film principal, des shorts et des reels pour les réseaux sociaux, et de la photo. C'est notre format le plus courant, et il démarre à partir de 55 000 R$, pour aller généralement jusqu'à 110 000 R$.
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/babilonia-productions-ernest-leoty-grumari-red-dress-chair-forest-rio.jpg' | relative_url }}" alt="Campagne SS26 d'Ernest Leoty par Babilônia Productions, mannequin en robe rouge assise sur une chaise dans la forêt de Grumari, Rio de Janeiro">
