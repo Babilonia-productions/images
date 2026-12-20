@@ -24,7 +24,7 @@ faq:
     a: "Whoever the story needs: models and influencers, or people who have never been on camera. We scout them in Rio and across Brazil."
   - q: "Have your documentaries won awards?"
     a: "Yes. My Name Is Nativo, the story of Fábio Ventura, won Best Documentary at the São Paulo Film Festival 2026."
-related_posts: [my-name-is-nativo-best-documentary, how-to-cast-real-people-in-brazil, shooting-in-the-favela-producing-campaigns-brazil-communities]
+related_posts: [my-name-is-nativo-best-documentary, why-craft-makes-great-brand-stories, how-to-cast-real-people-in-brazil, shooting-in-the-favela-producing-campaigns-brazil-communities]
 ---
 ## The Service
 ### Unfiltered Stories, Told Like Cinema.

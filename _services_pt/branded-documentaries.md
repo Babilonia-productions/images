@@ -24,7 +24,7 @@ faq:
     a: "Quem a história pedir: modelos e influenciadores, ou pessoas que nunca estiveram diante de uma câmera. Encontramos todos no Rio e em todo o Brasil."
   - q: "Seus documentários já ganharam prêmios?"
     a: "Sim. My Name Is Nativo, a história de Fábio Ventura, ganhou Melhor Documentário no São Paulo Film Festival 2026."
-related_posts: [my-name-is-nativo-best-documentary, how-to-cast-real-people-in-brazil, shooting-in-the-favela-producing-campaigns-brazil-communities]
+related_posts: [my-name-is-nativo-best-documentary, why-craft-makes-great-brand-stories, how-to-cast-real-people-in-brazil, shooting-in-the-favela-producing-campaigns-brazil-communities]
 ---
 ## O Serviço
 ### Histórias Sem Filtro, Contadas Como Cinema.
