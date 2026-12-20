@@ -31,7 +31,7 @@ faq:
     a: "Oui. Nous travaillons régulièrement en studio, notamment pour nos projets liés aux Latin Grammys, et nous combinons souvent un lookbook en studio avec un shooting lifestyle en extérieur."
   - q: "Photographiez-vous en argentique ?"
     a: "Oui. Notre cofondatrice Helene est photographe argentique, et nous tournons en 16 mm, 8 mm et grand format."
-related_posts: [shooting-on-film-in-brazil, rio-locations-beyond-ipanema, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro]
+related_posts: [how-much-does-a-fashion-shoot-cost-in-rio, shooting-on-film-in-brazil, rio-locations-beyond-ipanema, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro]
 ---
 ## Le service
 ### Des images qui respirent la vie.

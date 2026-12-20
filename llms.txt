@@ -57,6 +57,35 @@ Academy. 30+ campaigns produced in Brazil.
 ### {{ item.q }}
 {{ item.a | strip_html | normalize_whitespace | strip }}
 {% endfor %}
+## Em português (pt-BR)
+
+> A Babilônia Productions é uma produtora com base no Rio de Janeiro.
+> Produzimos campanhas de moda, foto e vídeo de ponta a ponta (conceito,
+> casting, locações, equipe, filmagem e entrega) para marcas e agências, no
+> Rio e em todos os 26 estados do Brasil. Também fazemos fixer e production
+> service para equipes estrangeiras, com registro na ANCINE.
+
+- Site em português: {{ "/pt/" | absolute_url }}
+- Contato: contact@babiloniaproductions.com · +55 21 97743-3092 (WhatsApp)
+
+### Serviços
+{% assign sorted_services_pt = site.services_pt | sort: "order" -%}
+{%- for sv in sorted_services_pt %}
+- [{{ sv.title }}]({{ sv.url | absolute_url }}): {{ sv.description | strip_html | normalize_whitespace | strip }}
+{%- endfor %}
+
+### Blog
+{% assign recent_posts_pt = site.posts | where: "lang", "pt" -%}
+{%- for post in recent_posts_pt limit: 15 %}
+- [{{ post.title }}]({{ post.url | absolute_url }}){% if post.description %}: {{ post.description | strip_html | normalize_whitespace | strip }}{% endif %}
+{%- endfor %}
+
+### Perguntas frequentes
+{% assign home_pt = site.pages | where: "url", "/pt/" | first -%}
+{%- for item in home_pt.faq %}
+#### {{ item.q }}
+{{ item.a | strip_html | normalize_whitespace | strip }}
+{% endfor %}
 ## Optional
 
 - [All services]({{ "/services/" | absolute_url }})

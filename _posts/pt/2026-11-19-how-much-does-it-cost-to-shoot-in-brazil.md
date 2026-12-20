@@ -77,6 +77,8 @@ Faça foto e vídeo com uma única equipe em vez de contratar duas produções s
 
 Se você já tem um número em mente, coloque no briefing. É muito mais fácil montar a filmagem certa em torno de um orçamento real do que adivinhar um, e é a primeira coisa que vamos perguntar de qualquer jeito.
 
+Se o que você está orçando é um ensaio de moda, detalhamos [quanto custa produzir um ensaio de moda no Rio]({{ '/pt/blog/how-much-does-a-fashion-shoot-cost-in-rio/' | relative_url }}), do ensaio enxuto à campanha de várias diárias.
+
 Mais sobre autorizações, ANCINE e direito de imagem está no nosso [FAQ de produção Filmar no Brasil]({{ '/pt/filming-in-brazil/' | relative_url }}). Se quiser que a gente orce a sua filmagem, veja como funciona a [produção de campanhas]({{ '/pt/services/campaign-production/' | relative_url }}) com a gente.
 
 ---

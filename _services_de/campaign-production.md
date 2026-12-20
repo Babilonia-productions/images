@@ -32,7 +32,7 @@ faq:
     a: "Günstiger als in Europa oder den USA, ja, aber oft teurer, als viele erwarten. Lokale Vorschriften müssen eingehalten werden, gutes Equipment kostet überall Geld, und wir bezahlen Crew, Models und Talente fair und zu professionellen Sätzen."
   - q: "Was passiert, wenn am Drehtag schlechtes Wetter ist?"
     a: "Wenn das Wetter wirklich schlecht ist, verschieben wir den Termin ohne Aufpreis."
-related_posts: [how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro, brazil-is-having-a-moment]
+related_posts: [how-a-fashion-campaign-is-produced, how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro, brazil-is-having-a-moment]
 ---
 ## Die Leistung
 ### Ein Team, vom Briefing bis zur finalen Datei.

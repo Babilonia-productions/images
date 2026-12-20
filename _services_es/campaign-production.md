@@ -32,7 +32,7 @@ faq:
     a: "Más barato que en Europa o Estados Unidos, sí, pero a menudo más de lo que la gente espera. Hay que cumplir las normas locales, el buen equipo cuesta dinero en todas partes, y pagamos al equipo, a los modelos y al talento tarifas justas y profesionales."
   - q: "¿Y si hace mal tiempo el día del rodaje?"
     a: "Si el tiempo es realmente malo, cambiamos la fecha sin costo adicional."
-related_posts: [how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro, brazil-is-having-a-moment]
+related_posts: [how-a-fashion-campaign-is-produced, how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro, brazil-is-having-a-moment]
 ---
 ## El servicio
 ### Un solo equipo, del brief al archivo final.

@@ -4,7 +4,7 @@ lang: de
 permalink: /de/blog/rio-locations-beyond-ipanema/
 date: 2026-12-19 00:00:00 -0300
 author: helene
-description: "Zwölf Drehorte in Rio de Janeiro jenseits von Ipanema, von wilden Stränden der West Zone und dem Tijuca-Regenwald bis Centro, Lapa und den Favelas – und wofür sie sich eignen."
+description: "Zwölf Drehorte in Rio de Janeiro jenseits von Ipanema, von wilden Stränden der West Zone und dem Tijuca-Regenwald bis Centro, Lapa und den Favelas, wofür sie sich eignen und wo Sie exklusive Locations finden, von privaten Häusern und Villen bis zu Orten, die nur für Ihren Dreh abgesperrt werden."
 excerpt: "Alle fragen zuerst nach Ipanema, verständlich. Aber Rio hat wilde Strände, Regenwald, alte Straßen in der Innenstadt und Favelas mit Aussichten, die die meisten Produktionen nie sehen. Hier sind zwölf, die wir lieben."
 og_image: /assets/img/og/babilonia-productions-magali-pascal-alegria-praia-vermelha-rio.jpg
 og_image_alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Häkel-Look an der Praia Vermelha unterhalb des Pão de Açúcar"
@@ -72,6 +72,17 @@ Draußen in der West Zone, mit einer ganz anderen Atmosphäre als die Hang-Favel
 ### 12. Tijuquinha
 
 Eine kleinere Community, in der wir schon gedreht haben, und ein gutes Beispiel dafür, wie viel Rio jenseits der Namen zu bieten hat, die alle schon kennen.
+
+## Exklusive Locations: Häuser, Villen und Orte nur für Sie
+
+Alles oben ist öffentlich, das heißt, auch andere Produktionen kommen dorthin. Wenn das Briefing nach einem Ort verlangt, den sonst niemand hat, ändert sich die Suche.
+
+- **Private Häuser und Villen.** Wir haben gute Kontakte zu Villen, Wohnhäusern und Häusern in den Bergen, mit oder ohne Pool, älter oder neuer. Viele davon stehen in keinem Location-Katalog: Der Zugang läuft über den direkten Kontakt zu den Eigentümern. Sie brauchen etwas mehr Vorlauf als ein öffentlicher Ort.
+- **Hotels und Cafés.** Für Produkt- und Still-Life-Aufnahmen mögen wir echte Orte in Rio. Eine aktuelle Still-Life-Serie haben wir im Santa Teresa Hotel und im Chez Gregorio fotografiert.
+- **Öffentliche Orte, nur für Sie.** Manchmal ist die exklusive Location eine berühmte, die für Ihre Produktion abgesperrt wird. Für eine Azzaro-Show mit Anitta haben wir den Strand von Leme gesperrt. Für den Wheelie-Film von [ProStandard]({{ '/de/work/prostandard-dar-grau/' | relative_url }}) haben wir eine Straße gefunden, auf der sich die Fahrer frei bewegen konnten.
+- **Communities.** Die Dachterrassen und Treppen der Favela Babilônia, die DSQUARED2 genutzt hat, öffnen sich nur über echte Beziehungen zu den Menschen, die dort leben.
+
+Wir schicken Optionen als Fotos, Video, geteiltes Deck oder live per Videocall direkt vom Ort. Hier erfahren Sie, wie [Location Scouting]({{ '/de/services/location-scouting/' | relative_url }}) bei uns funktioniert.
 
 ## Wie Sie auswählen
 

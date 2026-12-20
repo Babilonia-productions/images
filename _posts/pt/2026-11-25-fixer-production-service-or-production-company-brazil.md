@@ -2,7 +2,7 @@
 title: "Fixer, Production Service ou Produtora: Quem Você Precisa para Filmar no Brasil?"
 date: 2026-11-25 08:00:00 -0300
 author: helene
-description: "Três formas de trabalhar com um parceiro local no Brasil, o que cada uma cobre e quando um fixer basta. Mais a regra da ANCINE que toda filmagem estrangeira precisa seguir."
+description: "Três formas de trabalhar com um parceiro local no Brasil, o que cada uma cobre, quando um fixer basta e como contratar um fixer no Brasil passo a passo. Mais a regra da ANCINE que toda filmagem estrangeira precisa seguir."
 excerpt: "Esta semana estamos ajudando um fotógrafo a fotografar no Jockey por um pequeno cachê de fixer. Em outras semanas, tocamos uma equipe completa de campanha. A mesma empresa, trabalhos muito diferentes. Veja como saber de qual você precisa."
 og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
 og_image_alt: "Campanha Soli&Sun pela Babilônia Productions, modelo em uma feira de rua do Rio"
@@ -50,6 +50,19 @@ Pode andar rápido. Nossa cápsula NFL × Flamengo para a [ProStandard]({{ '/pt/
 ## Então, de qual você precisa?
 
 Pense no que você está trazendo. Se é só você e uma câmera, um fixer resolve. Se você tem a equipe criativa e precisa de tudo em volta, isso é production service. E se você também precisa da ideia, quer uma produtora. Na dúvida, conte o que está planejando e a gente diz com honestidade qual se encaixa, mesmo quando é a menor opção.
+
+## Como contratar um fixer no Brasil, passo a passo
+
+Se um fixer é o que você precisa, é assim que a gente sugere contratar, conosco ou com qualquer outra pessoa:
+
+1. **Escreva o que você está trazendo.** Quem vai, quantas câmeras, quantos dias e quais lugares. Se a lista já inclui casting, equipe e várias autorizações, você está procurando uma produção, não um fixer.
+2. **Veja se a regra da ANCINE se aplica a você.** Se é uma produção estrangeira filmando filme ou vídeo, uma produtora brasileira registrada precisa ser responsável pela filmagem. Um fixer autônomo sozinho não resolve isso. Pergunte antes se ele trabalha com uma produtora registrada, ou se é uma.
+3. **Combine a diária e o que ela inclui.** Fixers no Rio cobram entre R$ 800 e R$ 2.000 por dia (cerca de US$ 140 a US$ 360), dependendo da complexidade. Pergunte se transporte, autorizações e cachês de modelo estão dentro ou são à parte.
+4. **Dê tempo para as autorizações.** Filmar em espaço público no Rio exige autorização da prefeitura, e ela leva de 7 a 15 dias úteis. Um bom fixer vai te dizer isso no primeiro contato.
+5. **Resolva o direito de imagem antes.** Toda pessoa reconhecível precisa assinar um termo de uso de imagem. Explicamos o que ele precisa dizer em [Direito de Imagem no Brasil]({{ '/pt/blog/image-rights-brazil-model-release/' | relative_url }}).
+6. **Converse antes de fechar.** Uma ligação curta mostra se a pessoa conhece de verdade os lugares que você quer, se fala a sua língua e se tem trabalhos recentes para mostrar.
+
+Para fixer no Rio, escreva para contact@babiloniaproductions.com ou mande WhatsApp para +55 21 97743-3092. Somos registrados na ANCINE, nossa equipe é multilíngue, e se o seu projeto já passou da fase do fixer, a gente diz.
 
 ## Os três erros que mais vemos
 

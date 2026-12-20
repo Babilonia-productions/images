@@ -4,7 +4,7 @@ date: 2026-11-25 08:00:00 -0300
 author: helene
 lang: es
 permalink: /es/blog/fixer-production-service-or-production-company-brazil/
-description: "Tres formas de trabajar con un socio local en Brasil, qué cubre cada una y cuándo basta con un fixer. Además, la regla de la ANCINE que todo rodaje extranjero debe cumplir."
+description: "Tres formas de trabajar con un socio local en Brasil, qué cubre cada una, cuándo basta con un fixer y cómo contratar un fixer en Brasil paso a paso. Además, la regla de la ANCINE que todo rodaje extranjero debe cumplir."
 excerpt: "Esta semana estamos ayudando a un fotógrafo a hacer fotos en las carreras de caballos por una pequeña tarifa de fixer. Otras semanas llevamos el equipo completo de una campaña. La misma empresa, trabajos muy distintos. Así sabrás cuál necesitas."
 og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
 og_image_alt: "Campaña de Soli&Sun producida por Babilônia Productions, modelo en un mercado callejero de Río"
@@ -50,6 +50,19 @@ Puede ir rápido. Nuestra cápsula NFL × Flamengo para [ProStandard]({{ '/es/wo
 ## Entonces, ¿cuál necesitas?
 
 Piensa en lo que traes. Si solo eres tú y una cámara, con un fixer basta. Si tienes el equipo creativo y necesitas todo lo que lo rodea, eso es production service. Y si también necesitas la idea, lo que buscas es una productora. Ante la duda, cuéntanos qué estás planeando y te diremos con honestidad cuál encaja, aunque sea la más pequeña.
+
+## Cómo contratar un fixer en Brasil, paso a paso
+
+Si lo que necesitas es un fixer, así te sugerimos contratarlo, seamos nosotros o cualquier otro:
+
+1. **Anota lo que traes.** Quién viene, cuántas cámaras, cuántos días y qué lugares. Si la lista ya incluye casting, equipo y varios permisos, lo que buscas es una producción, no un fixer.
+2. **Comprueba si la regla de la ANCINE te aplica.** Si eres una producción extranjera que rueda cine o video, una productora brasileña registrada tiene que ser responsable del rodaje. Un fixer freelance por su cuenta no puede cubrir eso. Pregunta desde el principio si trabaja con una empresa registrada, o si lo es.
+3. **Acuerda la tarifa diaria y lo que incluye.** Los fixers en Río cobran entre R$800 y R$2.000 al día (unos $140 a $360), según la complejidad del trabajo. Pregunta si el transporte, los permisos y las tarifas de los modelos están incluidos o van aparte.
+4. **Deja tiempo para los permisos.** Rodar en un espacio público en Río necesita un permiso municipal, y tarda de 7 a 15 días hábiles. Un buen fixer te lo dirá en la primera llamada.
+5. **Resuelve primero los derechos de imagen.** Toda persona reconocible tiene que firmar una autorización. Explicamos lo que tiene que decir en [Derechos de imagen en Brasil]({{ '/es/blog/image-rights-brazil-model-release/' | relative_url }}).
+6. **Habla antes de reservar.** Una llamada corta muestra si de verdad conoce los lugares que quieres, habla tu idioma y tiene trabajos recientes que enseñar.
+
+Para un fixer en Río, escribe a contact@babiloniaproductions.com o por WhatsApp al +55 21 97743-3092. Estamos registrados en la ANCINE, nuestro equipo es multilingüe y, si tu proyecto ya le quedó grande a un fixer, te lo diremos.
 
 ## Los tres errores que más vemos
 

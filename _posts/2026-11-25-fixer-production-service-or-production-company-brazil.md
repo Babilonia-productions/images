@@ -2,7 +2,7 @@
 title: "Fixer, Production Service or Production Company: Who Do You Need to Shoot in Brazil?"
 date: 2026-11-25 08:00:00 -0300
 author: helene
-description: "Three ways to work with a local partner in Brazil, what each one covers, and when a fixer is enough. Plus the ANCINE rule every foreign film shoot has to follow."
+description: "Three ways to work with a local partner in Brazil, what each one covers, when a fixer is enough, and how to hire a fixer in Brazil step by step. Plus the ANCINE rule every foreign film shoot has to follow."
 excerpt: "This week we're helping a photographer shoot at the horse races for a small fixer fee. Other weeks we run a full campaign crew. Same company, very different jobs. Here's how to tell which one you need."
 og_image: /assets/img/og/babilonia-productions-soli-sun-street-market-rio.jpg
 og_image_alt: "Soli&Sun campaign by Babilônia Productions, model at a Rio street market"
@@ -48,6 +48,19 @@ It can move fast. Our NFL × Flamengo capsule for [ProStandard]({{ '/work/prosta
 ## So which one do you need?
 
 Think about what you're bringing. If it's just you and a camera, a fixer will do. If you've got the creative team and need everything around it, that's production service. And if you need the idea too, you want a production company. When in doubt, tell us what you're planning and we'll tell you honestly which one fits, even when it's the smallest one.
+
+## How to hire a fixer in Brazil, step by step
+
+If a fixer is what you need, this is how we'd suggest hiring one, whether it's us or anyone else:
+
+1. **Write down what you're bringing.** Who's coming, how many cameras, how many days and which places. If the list already includes casting, crew and several permits, you're looking for a production, not a fixer.
+2. **Check whether the ANCINE rule applies to you.** If you're a foreign production shooting film or video, a registered Brazilian production company has to be responsible for the shoot. A freelance fixer on their own can't cover that. Ask up front whether they work with a registered company, or are one.
+3. **Agree the day rate and what it includes.** Fixers in Rio charge between R$800 and R$2,000 a day (about $140 to $360), depending on how complex the job is. Ask whether transport, permits and model fees are included or extra.
+4. **Leave time for permits.** Shooting in a public space in Rio needs a city permit, and it takes 7 to 15 business days. A good fixer will tell you that on the first call.
+5. **Sort image rights first.** Every recognizable person needs to sign a release. We explain what it has to say in [Image Rights in Brazil]({{ '/blog/image-rights-brazil-model-release/' | relative_url }}).
+6. **Talk before you book.** A short call shows whether they really know the places you want, speak your language and have recent work to show.
+
+For a fixer in Rio, write to contact@babiloniaproductions.com or WhatsApp +55 21 97743-3092. We're registered with ANCINE, our team is multilingual, and if your project has outgrown a fixer, we'll tell you.
 
 ## The three mistakes we see most
 

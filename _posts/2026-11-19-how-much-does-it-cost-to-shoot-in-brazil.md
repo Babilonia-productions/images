@@ -75,6 +75,8 @@ Shoot stills and motion with one crew instead of booking two separate production
 
 If you already have a number in mind, put it in the brief. It's much easier to build the right shoot around a real budget than to guess one, and it's the first thing we'll ask about anyway.
 
+If what you're budgeting is a fashion shoot, we broke down [how much a fashion shoot costs in Rio]({{ '/blog/how-much-does-a-fashion-shoot-cost-in-rio/' | relative_url }}), from a lean shoot to a multi-day campaign.
+
 More on permits, ANCINE and image rights is in our [Filming in Brazil FAQ]({{ '/filming-in-brazil/' | relative_url }}). If you want us to quote your shoot, here's how [campaign production]({{ '/services/campaign-production/' | relative_url }}) works with us.
 
 ---
