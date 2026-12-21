@@ -90,6 +90,10 @@ Academy. 30+ campaigns produced in Brazil.
 
 - [All services]({{ "/services/" | absolute_url }})
 - [Filming in Brazil: permits, ANCINE and production FAQ]({{ "/filming-in-brazil/" | absolute_url }})
+- [Filming in Lençóis Maranhenses: season, permits and logistics]({{ "/filming-in-brazil/lencois-maranhenses/" | absolute_url }})
+- [Filming in Maranhão: São Luís, Bumba Meu Boi and beyond]({{ "/filming-in-brazil/maranhao/" | absolute_url }})
+- [Filming in Salvador and Bahia]({{ "/filming-in-brazil/salvador-bahia/" | absolute_url }})
+- [Filming in the Amazon, from Manaus]({{ "/filming-in-brazil/amazon/" | absolute_url }})
 - [All work]({{ "/work/" | absolute_url }})
 - [News and production notes]({{ "/blog/" | absolute_url }})
 - [Sitemap]({{ "/sitemap.xml" | absolute_url }})

@@ -1,0 +1,56 @@
+---
+layout: default
+---
+{%- comment -%}
+  One page per region of Brazil, under /filming-in-brazil/<region>/.
+  Written in Markdown, so each page is just front matter and body copy.
+
+  Front matter:
+    tag, title, subtitle   hero
+    seo_title              the <title>, with the place name up front
+    gateway, season        the two hero facts that change per region
+    faq                    shown on the page and emitted as FAQPage JSON-LD
+    related_posts, services, related   the usual related blocks
+{%- endcomment -%}
+<section class="page-hero fade-up">
+  <a href="{{ '/filming-in-brazil/' | relative_url }}" class="page-back">← Filming in Brazil</a>
+  <div class="page-hero-tag">{{ page.tag }}</div>
+  <h1 class="page-hero-title">{{ page.title }}</h1>
+  {% if page.subtitle %}<p class="page-hero-subtitle">{{ page.subtitle }}</p>{% endif %}
+  <div class="page-hero-meta">
+    <div class="page-hero-meta-item"><span>Gateway</span>{{ page.gateway }}</div>
+    <div class="page-hero-meta-item"><span>Best season</span>{{ page.season }}</div>
+    <div class="page-hero-meta-item"><span>Produced from</span>Rio de Janeiro</div>
+  </div>
+</section>
+
+<div class="cs-body service-body region-body fade-up">
+  {{ content }}
+</div>
+
+{% if page.faq %}
+<section class="faq service-faq">
+  <div class="faq-inner">
+    <div class="section-label">
+      <span class="section-label-line"></span>
+      <span class="section-label-text">Questions</span>
+    </div>
+    <dl class="faq-list">
+      {%- for item in page.faq %}
+      <div class="faq-item fade-up">
+        <dt class="faq-q">{{ item.q }}</dt>
+        <dd class="faq-a">{{ item.a }}</dd>
+      </div>
+      {%- endfor %}
+    </dl>
+  </div>
+</section>
+{% endif %}
+
+{% include related-posts.html slugs=page.related_posts %}
+
+{% include related-services.html slugs=page.services %}
+
+{% if page.related %}{% include related-work.html slugs=page.related label="Our Work" %}{% endif %}
+
+{% include cta-strip.html %}

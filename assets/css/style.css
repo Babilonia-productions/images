@@ -1321,6 +1321,18 @@
   .post-body li { margin-bottom: 10px; }
   .post-body li strong { color: var(--black); }
 
+  /* Region guides (/filming-in-brazil/<region>/) are Markdown with lists,
+     on the service-body type scale. Same list treatment as posts. */
+  .region-body ul, .region-body ol {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.85;
+    color: var(--muted);
+    margin: 0 0 20px 22px;
+  }
+  .region-body li { margin-bottom: 10px; }
+  .region-body li strong { color: var(--black); }
+
   .post-body blockquote {
     border-left: 3px solid var(--crimson);
     padding-left: 24px;
