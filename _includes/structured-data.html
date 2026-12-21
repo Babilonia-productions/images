@@ -227,7 +227,10 @@
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": {{ home_label | jsonify }}, "item": {{ home_url | absolute_url | jsonify }} },
         { "@type": "ListItem", "position": 2, "name": {{ blog_label | jsonify }}, "item": {{ blog_url | absolute_url | jsonify }} },
-        { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }} }
+        {%- comment -%} The post's Resources topic, as in _layouts/post.html. {%- endcomment -%}
+        {%- assign sd_topic = page.topic | default: site.data.topics.posts[page.slug] | default: site.data.topics.default %}
+        { "@type": "ListItem", "position": 3, "name": {{ site.data.topics.topics[sd_topic].name[lang] | jsonify }}, "item": {{ blog_url | append: sd_topic | append: "/" | absolute_url | jsonify }} },
+        { "@type": "ListItem", "position": 4, "name": {{ page.title | jsonify }} }
       ]
     }
     {%- else -%},

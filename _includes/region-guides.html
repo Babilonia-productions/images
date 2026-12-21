@@ -1,0 +1,25 @@
+{%- comment -%}
+  The region guides (layout: region) in the page's language, for the
+  Filming in Brazil FAQ. A region with no translation yet links the
+  English page with the usual "(in English)" note.
+{%- endcomment -%}
+{%- include i18n.html -%}
+{%- assign rg_regions = site.pages | where: "layout", "region" | where: "lang", "en" | sort: "order" -%}
+<section class="related-links fade-up">
+  <div class="section-label">
+    <span class="section-label-line"></span>
+    <span class="section-label-text">{{ t.region_list_label }}</span>
+  </div>
+  <p class="work-intro">{{ t.region_list_intro }}</p>
+  <ul class="related-links-list">
+    {%- for r in rg_regions %}
+    {%- assign rg = r %}{% assign rg_note = "" %}
+    {%- if lang != "en" %}
+      {%- assign rg_url = lang_prefix | append: r.url %}
+      {%- assign rg_tr = site.pages | where: "url", rg_url | first %}
+      {%- if rg_tr %}{% assign rg = rg_tr %}{% else %}{% assign rg_note = t.in_english %}{% endif %}
+    {%- endif %}
+    <li><a href="{{ rg.url | relative_url }}">{{ rg.title }}</a>{{ rg_note }}</li>
+    {%- endfor %}
+  </ul>
+</section>
