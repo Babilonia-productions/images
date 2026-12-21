@@ -1321,6 +1321,18 @@
   .post-body li { margin-bottom: 10px; }
   .post-body li strong { color: var(--black); }
 
+  /* Region guides (/filming-in-brazil/<region>/) are Markdown with lists,
+     on the service-body type scale. Same list treatment as posts. */
+  .region-body ul, .region-body ol {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.85;
+    color: var(--muted);
+    margin: 0 0 20px 22px;
+  }
+  .region-body li { margin-bottom: 10px; }
+  .region-body li strong { color: var(--black); }
+
   .post-body blockquote {
     border-left: 3px solid var(--crimson);
     padding-left: 24px;
@@ -1496,6 +1508,20 @@
   }
   .service-chips a:hover,
   .service-chips a.service-chip-all { border-color: var(--crimson); color: var(--crimson); }
+
+  /* Resources hub (/blog/) and its topic pages: one block per topic. */
+  .res .work-header { margin-bottom: 40px; }
+  .res-chips { margin: 0 0 20px; }
+  .res-section { padding-top: 64px; }
+  .res-section + .res-section { margin-top: 56px; border-top: 1px solid rgba(15,15,15,0.1); }
+  .res-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap; }
+  .res-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(40px, 4vw, 56px); line-height: 0.95; }
+  .res-title a { color: var(--black); text-decoration: none; transition: color 0.2s; }
+  .res-title a:hover { color: var(--crimson); }
+  .res-intro { font-size: 16px; font-weight: 300; line-height: 1.75; color: var(--muted); max-width: 520px; margin-top: 12px; }
+  .res-more { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--crimson); text-decoration: none; white-space: nowrap; }
+  .res-more:hover { text-decoration: underline; }
+  .res-section .index-grid { margin-top: 40px; }
 
   .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
   .fade-up.visible { opacity: 1; transform: translateY(0); }
