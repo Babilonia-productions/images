@@ -45,7 +45,7 @@ Academy. 30+ campaigns produced in Brazil.
 - [{{ cs.title }}{% if cs.subtitle %} — {{ cs.subtitle }}{% endif %}]({{ cs.url | absolute_url }}): {{ cs.summary | strip_html | normalize_whitespace | strip }}
 {%- endfor %}
 
-## News
+## Resources: guides and stories
 {% assign recent_posts = site.posts | where: "lang", "en" -%}
 {%- for post in recent_posts limit: 15 %}
 - [{{ post.title }}]({{ post.url | absolute_url }}){% if post.description %}: {{ post.description | strip_html | normalize_whitespace | strip }}{% endif %}
@@ -95,5 +95,5 @@ Academy. 30+ campaigns produced in Brazil.
 - [Filming in Salvador and Bahia]({{ "/filming-in-brazil/salvador-bahia/" | absolute_url }})
 - [Filming in the Amazon, from Manaus]({{ "/filming-in-brazil/amazon/" | absolute_url }})
 - [All work]({{ "/work/" | absolute_url }})
-- [News and production notes]({{ "/blog/" | absolute_url }})
+- [Resources: location guides, how to produce, stories]({{ "/blog/" | absolute_url }})
 - [Sitemap]({{ "/sitemap.xml" | absolute_url }})

@@ -1,5 +1,6 @@
 ---
 layout: region
+order: 3
 title: "Filming in Salvador & Bahia"
 seo_title: "Filming in Salvador, Bahia: Production Guide for Brands & Crews | Babilônia"
 subtitle: "Pelourinho, Afro-Brazilian culture, Carnival, island beaches and Chapada Diamantina. How to plan a shoot in Bahia."

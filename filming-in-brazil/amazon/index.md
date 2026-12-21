@@ -1,5 +1,6 @@
 ---
 layout: region
+order: 4
 title: "Filming in the Amazon"
 seo_title: "Filming in the Amazon, Brazil: Manaus Production Guide & Permits | Babilônia"
 subtitle: "Rivers, flooded forest and the Meeting of the Waters. How to plan a responsible shoot in Amazonas, from Manaus."

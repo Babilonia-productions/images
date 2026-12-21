@@ -1,0 +1,121 @@
+# The Resources section (/blog/ and its translations) and its three topics.
+#
+# Post URLs stay /blog/<slug>/ whatever the topic, so moving a post between
+# topics never changes its address.
+#
+# A post's topic comes from `topic:` in its own front matter if set, else
+# from `posts:` below (keyed by slug, so one line covers every translation),
+# else `default`. Region pages (layout: region) are always location guides.
+
+default: how-to-produce
+
+order: [location-guides, how-to-produce, stories]
+
+hub:
+  name:
+    en: "Resources"
+    pt: "Conteúdos"
+    de: "Wissen"
+    es: "Recursos"
+    fr: "Ressources"
+  h1:
+    en: "Resources <em>for Shooting in Brazil.</em>"
+    pt: "Conteúdos <em>para Filmar no Brasil.</em>"
+    de: "Wissen <em>für Drehs in Brasilien.</em>"
+    es: "Recursos <em>para rodar en Brasil.</em>"
+    fr: "Ressources <em>pour tourner au Brésil.</em>"
+  intro:
+    en: "Guides and stories from a production company in Rio de Janeiro: where to shoot, how to produce, and what we've learned along the way."
+    pt: "Guias e histórias de uma produtora no Rio de Janeiro: onde filmar, como produzir e o que aprendemos pelo caminho."
+    de: "Ratgeber und Geschichten einer Produktionsfirma in Rio de Janeiro: wo man dreht, wie man produziert und was wir unterwegs gelernt haben."
+    es: "Guías e historias de una productora en Río de Janeiro: dónde rodar, cómo producir y lo que hemos aprendido por el camino."
+    fr: "Guides et histoires d'une société de production à Rio de Janeiro : où tourner, comment produire et ce que nous avons appris en chemin."
+  all:
+    en: "All"
+    pt: "Tudo"
+    de: "Alle"
+    es: "Todo"
+    fr: "Tout"
+  see_all:
+    en: "See all"
+    pt: "Ver tudo"
+    de: "Alle ansehen"
+    es: "Ver todo"
+    fr: "Tout voir"
+
+topics:
+  location-guides:
+    name:
+      en: "Location Guides"
+      pt: "Guias de Locação"
+      de: "Location-Guides"
+      es: "Guías de locaciones"
+      fr: "Guides de lieux"
+    intro:
+      en: "Where to shoot in Rio and across Brazil, when to go, and what each place needs."
+      pt: "Onde filmar no Rio e pelo Brasil, quando ir e o que cada lugar exige."
+      de: "Wo man in Rio und ganz Brasilien dreht, wann man hinfährt und was jeder Ort braucht."
+      es: "Dónde rodar en Río y en todo Brasil, cuándo ir y qué necesita cada lugar."
+      fr: "Où tourner à Rio et partout au Brésil, quand y aller et ce que chaque lieu demande."
+  how-to-produce:
+    name:
+      en: "How to Produce"
+      pt: "Como Produzir"
+      de: "So wird produziert"
+      es: "Cómo producir"
+      fr: "Comment produire"
+    intro:
+      en: "Budgets, permits, casting, gear and paperwork, explained by the people who do it."
+      pt: "Orçamentos, autorizações, casting, equipamento e burocracia, explicados por quem faz."
+      de: "Budgets, Genehmigungen, Casting, Equipment und Papierkram, erklärt von denen, die es machen."
+      es: "Presupuestos, permisos, casting, equipo y papeleo, explicados por quienes lo hacen."
+      fr: "Budgets, autorisations, casting, matériel et paperasse, expliqués par ceux qui le font."
+  stories:
+    name:
+      en: "Stories & Ideas"
+      pt: "Histórias e Ideias"
+      de: "Geschichten & Ideen"
+      es: "Historias e ideas"
+      fr: "Histoires & idées"
+    intro:
+      en: "Behind the scenes, news from the team, and ideas for your next campaign."
+      pt: "Bastidores, novidades da equipe e ideias para a sua próxima campanha."
+      de: "Hinter den Kulissen, Neuigkeiten aus dem Team und Ideen für Ihre nächste Kampagne."
+      es: "Detrás de cámaras, novedades del equipo e ideas para la próxima campaña."
+      fr: "Les coulisses, les nouvelles de l'équipe et des idées pour votre prochaine campagne."
+
+posts:
+  rio-locations-beyond-ipanema: location-guides
+  best-time-to-shoot-in-rio-de-janeiro: location-guides
+  where-to-shoot-in-brazil-beyond-rio: location-guides
+
+  how-much-does-it-cost-to-shoot-in-brazil: how-to-produce
+  fixer-production-service-or-production-company-brazil: how-to-produce
+  image-rights-brazil-model-release: how-to-produce
+  is-it-safe-to-shoot-in-rio: how-to-produce
+  do-you-need-a-permit-to-film-in-rio: how-to-produce
+  bringing-camera-gear-to-brazil: how-to-produce
+  flying-a-drone-in-brazil: how-to-produce
+  how-a-fashion-campaign-is-produced: how-to-produce
+  how-much-does-a-fashion-shoot-cost-in-rio: how-to-produce
+  how-to-cast-real-people-in-brazil: how-to-produce
+  story-casting-documentaries-brazil: how-to-produce
+  how-to-write-a-production-brief: how-to-produce
+  shooting-on-film-in-brazil: how-to-produce
+  casting-influencers-brazil: how-to-produce
+  remote-production-in-brazil: how-to-produce
+  how-much-does-a-music-video-cost-in-brazil: how-to-produce
+  casting-models-in-brazil: how-to-produce
+  making-a-music-video-vs-a-campaign: how-to-produce
+  music-video-formats-rio: how-to-produce
+  shooting-during-carnival-in-rio: how-to-produce
+  shooting-in-the-favela-producing-campaigns-brazil-communities: how-to-produce
+
+  the-power-of-authentic-storytelling: stories
+  o-poder-da-narrativa-autentica: stories
+  brazil-is-having-a-moment: stories
+  o-brasil-esta-em-alta: stories
+  fashion-brands-ss2027-campaigns-rio-production-company: stories
+  my-name-is-nativo-best-documentary: stories
+  why-craft-makes-great-brand-stories: stories
+  carnival-campaign-ideas-for-brands: stories

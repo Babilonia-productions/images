@@ -1,0 +1,116 @@
+---
+layout: default
+---
+{%- comment -%}
+  The Resources section: the hub at <lang>/blog/ and one page per topic at
+  <lang>/blog/<topic>/. A page with `topic:` in its front matter lists that
+  topic in full; without one it is the hub, showing every topic with its
+  latest few entries and a link to the rest.
+
+  Topics, their names and which post goes where live in _data/topics.yml.
+  Location guides also include the region pages (layout: region), and How
+  to Produce starts with the Filming in Brazil FAQ. Those pages exist in
+  English only for now, so other languages link them with the usual
+  "(in English)" note until a translation exists.
+{%- endcomment -%}
+{%- include i18n.html -%}
+{%- assign T = site.data.topics -%}
+{%- assign hub_url = lang_prefix | append: "/blog/" -%}
+{%- assign lang_posts = site.posts | where: "lang", lang -%}
+{%- assign regions = site.pages | where: "layout", "region" | sort: "order" -%}
+{%- assign faq_url = lang_prefix | append: "/filming-in-brazil/" -%}
+{%- assign faq_page = site.pages | where: "url", faq_url | first -%}
+{%- if page.topic -%}
+  {%- assign show_topics = page.topic | split: "," -%}
+  {%- assign card_limit = 1000 -%}
+{%- else -%}
+  {%- assign show_topics = T.order -%}
+  {%- assign card_limit = 6 -%}
+{%- endif -%}
+
+<section class="work res" style="padding-top:160px;">
+  <div class="work-header fade-up">
+    {%- if page.topic %}
+    {%- assign tp = T.topics[page.topic] %}
+    <h1 class="work-title">{{ tp.name[lang] }}<em>.</em></h1>
+    <p class="work-intro">{{ tp.intro[lang] }}</p>
+    {%- else %}
+    <h1 class="work-title">{{ T.hub.h1[lang] }}</h1>
+    <p class="work-intro">{{ T.hub.intro[lang] }}</p>
+    {%- endif %}
+  </div>
+
+  <ul class="service-chips res-chips fade-up">
+    <li><a href="{{ hub_url | relative_url }}"{% unless page.topic %} class="service-chip-all" aria-current="page"{% endunless %}>{{ T.hub.all[lang] }}</a></li>
+    {%- for tk in T.order %}
+    <li><a href="{{ hub_url | append: tk | append: '/' | relative_url }}"{% if page.topic == tk %} class="service-chip-all" aria-current="page"{% endif %}>{{ T.topics[tk].name[lang] }}</a></li>
+    {%- endfor %}
+  </ul>
+
+  {%- for tk in show_topics %}
+  {%- assign tp = T.topics[tk] %}
+  {%- assign shown = 0 %}
+  {%- assign total = 0 %}
+  {%- capture cards %}
+    {%- if tk == "location-guides" %}
+      {%- for r in regions %}
+        {%- assign r_tr_url = lang_prefix | append: r.url %}
+        {%- assign r_tr = site.pages | where: "url", r_tr_url | first %}
+        {%- assign rr = r %}{% assign r_note = "" %}
+        {%- if lang != "en" %}{% if r_tr %}{% assign rr = r_tr %}{% else %}{% assign r_note = t.in_english %}{% endif %}{% endif %}
+        {%- assign total = total | plus: 1 %}
+        {%- if shown < card_limit %}{% assign shown = shown | plus: 1 %}
+    <a class="index-card" href="{{ rr.url | relative_url }}">
+      <div class="index-card-tag">{{ rr.tag }}</div>
+      <h3 class="index-card-title">{{ rr.title }}</h3>
+      <p class="index-card-excerpt">{{ rr.subtitle }}{{ r_note }}</p>
+    </a>
+        {%- endif %}
+      {%- endfor %}
+    {%- endif %}
+    {%- if tk == "how-to-produce" %}
+      {%- assign f = faq_page %}{% assign f_note = "" %}
+      {%- unless f %}{% assign f = site.pages | where: "url", "/filming-in-brazil/" | first %}{% assign f_note = t.in_english %}{% endunless %}
+      {%- if f %}
+        {%- assign total = total | plus: 1 %}{% assign shown = shown | plus: 1 %}
+    <a class="index-card" href="{{ f.url | relative_url }}">
+      <div class="index-card-tag">FAQ</div>
+      <h3 class="index-card-title">{{ t.footer_filming_faq }}</h3>
+      <p class="index-card-excerpt">{{ f.description | strip_html | truncatewords: 30 }}{{ f_note }}</p>
+    </a>
+      {%- endif %}
+    {%- endif %}
+    {%- for post in lang_posts %}
+      {%- assign p_topic = post.topic | default: T.posts[post.slug] | default: T.default %}
+      {%- if p_topic == tk %}
+        {%- assign total = total | plus: 1 %}
+        {%- if shown < card_limit %}{% assign shown = shown | plus: 1 %}
+    <a class="index-card" href="{{ post.url | relative_url }}">
+      <div class="index-card-tag">{{ post.date | date: t.date_format }}</div>
+      <h3 class="index-card-title">{{ post.title }}</h3>
+      <p class="index-card-excerpt">{{ post.excerpt | default: post.content | strip_html | truncatewords: 30 }}</p>
+    </a>
+        {%- endif %}
+      {%- endif %}
+    {%- endfor %}
+  {%- endcapture %}
+
+  <div class="res-section fade-up" id="{{ tk }}">
+    {%- unless page.topic %}
+    <div class="res-head">
+      <div>
+        <h2 class="res-title"><a href="{{ hub_url | append: tk | append: '/' | relative_url }}">{{ tp.name[lang] }}</a></h2>
+        <p class="res-intro">{{ tp.intro[lang] }}</p>
+      </div>
+      {%- if total > shown %}
+      <a class="res-more" href="{{ hub_url | append: tk | append: '/' | relative_url }}">{{ T.hub.see_all[lang] }} ({{ total }}) →</a>
+      {%- endif %}
+    </div>
+    {%- endunless %}
+    <div class="index-grid">{{ cards }}
+    </div>
+  </div>
+  {%- endfor %}
+</section>
+
+{% include cta-strip.html %}
