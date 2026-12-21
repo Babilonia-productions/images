@@ -12,15 +12,16 @@ layout: default
     faq                    shown on the page and emitted as FAQPage JSON-LD
     related_posts, services, related   the usual related blocks
 {%- endcomment -%}
+{%- include i18n.html -%}
 <section class="page-hero fade-up">
-  <a href="{{ '/filming-in-brazil/' | relative_url }}" class="page-back">← Filming in Brazil</a>
+  <a href="{{ lang_prefix | append: '/filming-in-brazil/' | relative_url }}" class="page-back">{{ t.region_back }}</a>
   <div class="page-hero-tag">{{ page.tag }}</div>
   <h1 class="page-hero-title">{{ page.title }}</h1>
   {% if page.subtitle %}<p class="page-hero-subtitle">{{ page.subtitle }}</p>{% endif %}
   <div class="page-hero-meta">
-    <div class="page-hero-meta-item"><span>Gateway</span>{{ page.gateway }}</div>
-    <div class="page-hero-meta-item"><span>Best season</span>{{ page.season }}</div>
-    <div class="page-hero-meta-item"><span>Produced from</span>Rio de Janeiro</div>
+    <div class="page-hero-meta-item"><span>{{ t.region_gateway }}</span>{{ page.gateway }}</div>
+    <div class="page-hero-meta-item"><span>{{ t.region_season }}</span>{{ page.season }}</div>
+    <div class="page-hero-meta-item"><span>{{ t.region_from }}</span>Rio de Janeiro</div>
   </div>
 </section>
 
@@ -33,7 +34,7 @@ layout: default
   <div class="faq-inner">
     <div class="section-label">
       <span class="section-label-line"></span>
-      <span class="section-label-text">Questions</span>
+      <span class="section-label-text">{{ t.region_faq }}</span>
     </div>
     <dl class="faq-list">
       {%- for item in page.faq %}
@@ -51,6 +52,6 @@ layout: default
 
 {% include related-services.html slugs=page.services %}
 
-{% if page.related %}{% include related-work.html slugs=page.related label="Our Work" %}{% endif %}
+{% if page.related %}{% include related-work.html slugs=page.related label=t.sv_work %}{% endif %}
 
 {% include cta-strip.html %}

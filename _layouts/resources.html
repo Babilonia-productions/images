@@ -17,7 +17,7 @@ layout: default
 {%- assign T = site.data.topics -%}
 {%- assign hub_url = lang_prefix | append: "/blog/" -%}
 {%- assign lang_posts = site.posts | where: "lang", lang -%}
-{%- assign regions = site.pages | where: "layout", "region" | sort: "order" -%}
+{%- assign regions = site.pages | where: "layout", "region" | where: "lang", "en" | sort: "order" -%}
 {%- assign faq_url = lang_prefix | append: "/filming-in-brazil/" -%}
 {%- assign faq_page = site.pages | where: "url", faq_url | first -%}
 {%- if page.topic -%}
