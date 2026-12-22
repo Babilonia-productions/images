@@ -1,8 +1,8 @@
 ---
 title: "Casting au Brésil et à Rio de Janeiro"
 short_title: "Casting"
-seo_title: "Casting au Brésil : mannequins, influenceurs et vraies personnes | Babilônia"
-description: "Casting au Brésil, depuis Rio de Janeiro : mannequins d'agence, influenceurs, casting sauvage et vraies personnes, pour campagnes, documentaires, films et shootings."
+seo_title: "Casting au Brésil pour les marques : mannequins, influenceurs et vraies personnes | Babilônia"
+description: "Casting au Brésil pour les marques et les agences, depuis Rio de Janeiro : mannequins d'agence, influenceurs, casting sauvage et vraies personnes pour votre campagne, documentaire, film ou shooting."
 tag: "SERVICE · CASTING"
 subtitle: "De vrais visages, trouvés là où vit la culture."
 card_text: "Mannequins d'agence et casting sauvage, à Rio et dans tout le pays, y compris de vraies personnes issues des communautés de Rio."
@@ -10,12 +10,12 @@ order: 6
 related: [nike-nocta, prostandard-flamengo]
 handles:
   - "Casting sauvage et casting dans les communautés"
-  - "Mannequins et talents d'agence"
-  - "Appels ouverts et castings"
+  - "Mannequins d'agence, réservés via des agences de Rio et São Paulo"
+  - "Castings sauvages sur place, pour votre brief"
   - "Non-mannequins : influenceurs, habitants, familles, tous les âges"
   - "Story casting pour documentaires et docs hybrides"
   - "Influenceurs et créateurs avec une vraie audience"
-  - "Réservation et coordination des talents"
+  - "Réservations, contrats et droits à l'image, gérés pour vous"
   - "Casting à Rio et dans tout le pays"
 faq:
   - q: "Pouvez-vous faire du casting sauvage dans les favelas de Rio ?"
@@ -39,14 +39,14 @@ related_posts: [story-casting-documentaries-brazil, casting-influencers-brazil, 
 ## Le service
 ### Des visages qu'aucune agence ne peut vous proposer.
 
-Nous castons des talents pour des campagnes, des films et des shootings à Rio de Janeiro et dans tout le Brésil, des mannequins d'agence aux vraies personnes trouvées dans la rue, sur les terrains de sport et dans les communautés. L'essentiel passe par Fabio, qui vit à Rio depuis 40 ans et dont le réseau de talents, de mannequins et de créateurs est celui dans lequel nous puisons.
+Nous trouvons les visages de votre campagne, de votre film ou de votre shooting, à Rio de Janeiro et dans tout le Brésil, des mannequins d'agence aux vraies personnes trouvées dans la rue, sur les terrains de sport et dans les communautés. L'essentiel passe par Fabio, qui vit à Rio depuis 40 ans et sait qui appeler pour presque chaque brief, du booker de l'agence à la bonne personne sur le bon terrain.
 
 Pour [Nike × NOCTA]({{ '/fr/work/nike-nocta/' | relative_url }}), nous avons fait le casting directement dans la favela et trouvé les visages grâce à la communauté elle-même. Pour [la capsule NFL × Flamengo de ProStandard]({{ '/fr/work/prostandard-flamengo/' | relative_url }}), six visages du vrai Rio ont été castés et filmés sept jours après la première conversation.
 
 ## Notre façon de caster
 ### Appel ouvert, visages connus ou grandes agences.
 
-Tout dépend de vos besoins. Nous avons organisé des castings sauvages ouverts à tous, sur deux jours. Quand vous cherchez un profil précis, nous savons souvent déjà qui est cette personne. Et pour les mannequins au sommet de leur carrière, nous passons par les agences.
+Tout dépend de vos besoins. Quand le brief demande de vrais visages, nous organisons un casting sauvage sur place, propre à ce projet, sur un ou deux jours. Quand vous cherchez un profil précis, nous savons souvent déjà qui est cette personne. Et pour les mannequins au sommet de leur carrière, nous passons par les agences.
 
 Nous castons tout le temps des non-mannequins, surtout pour un rendu brut et documentaire : influenceurs, habitants, toutes les personnes dont l'histoire a besoin. Parmi les demandes récentes : une famille de dix personnes pour un clip musical, une femme de 65 ans, ainsi que des femmes enceintes et des mères avec leurs tout-petits pour le projet social de Narah Baptista.
 
@@ -57,9 +57,11 @@ Pour les documentaires et les docs hybrides, nous castons l'histoire autant que 
 
 Les influenceurs et les créateurs fonctionnent de la même façon. Ils apportent de la portée, mais aussi un savoir-faire ou une histoire, et ils sont à leur meilleur quand nous les laissons faire réagir leur audience à leur manière, plutôt que de les faire poser comme des mannequins.
 
-Toutes les personnes que nous castons reçoivent une rémunération juste, un vrai contrat et des réponses franches sur l'endroit où le film sera vu. Beaucoup d'entre elles sont des gens que nous connaissons déjà.
+Pour vous, cela veut dire zéro zone grise : toutes les personnes à l'image reçoivent une rémunération juste, signent un vrai contrat et une cession de droits à l'image, et savent où le film sera vu. Beaucoup d'entre elles sont des gens que nous connaissons déjà.
 
 ## Pourquoi le Brésil
 ### La diversité, c'est tout l'enjeu.
 
 Le Brésil a révélé certains des mannequins les plus marquants au monde, et la variété des looks, des styles et des énergies rend le casting ici à la fois simple et passionnant. Caster dans les communautés demande du tact autant que de l'accès. Découvrez notre point de vue sur [le tournage dans la favela]({{ '/fr/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
+
+*Vous êtes mannequin ou comédien ? Nous n'avons pas de fichier de talents et ne pouvons pas examiner les profils ou books envoyés par e-mail ou WhatsApp. Nous castons projet par projet, via des agences ou des castings sauvages que nous annonçons sur [Instagram](https://www.instagram.com/babiloniaproductions/) quand un brief le demande.*

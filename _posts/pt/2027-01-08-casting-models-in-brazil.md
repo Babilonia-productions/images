@@ -1,11 +1,11 @@
 ---
-title: "Casting de Modelos no Brasil: Agências, Diárias e Prazos"
+title: "Como Contratar Modelos para sua Campanha no Brasil: Agências, Diárias e Prazos"
 lang: pt
 permalink: /pt/blog/casting-models-in-brazil/
 date: 2027-01-08 08:00:00 -0300
 author: helene
-description: "Quanto custa e quanto tempo leva escalar modelos no Brasil: diárias de R$ 1.500 a R$ 10.000 ou mais, agências e parceiros, prazos e castings abertos."
-excerpt: "Cinquenta pessoas apareceram para jogar bola na quadra da Babilônia, e esse foi o nosso casting para Nike × NOCTA. Veja como funciona o casting de modelos no Brasil quando você precisa mesmo de uma agência, e quanto custa."
+description: "Para marcas e agências: quanto custa e quanto tempo leva contratar modelos para uma campanha no Brasil, com diárias de R$ 1.500 a R$ 10.000 ou mais, agências parceiras, prazos e castings de rua."
+excerpt: "Cinquenta pessoas apareceram para jogar bola na quadra da Babilônia, e esse foi o nosso casting para Nike × NOCTA. Veja como funciona contratar modelos para a sua campanha no Brasil quando você precisa mesmo de uma agência, e quanto custa."
 og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
 og_image_alt: "Campanha Nike × NOCTA pela Babilônia Productions, modelo de moletom branco NOCTA com tatuagem no pescoço entre amigos no Morro da Babilônia, em preto e branco"
 services: [casting, fashion-production, campaign-production]
@@ -14,14 +14,14 @@ Meu dia de casting favorito até hoje não envolveu nenhuma agência.
 
 Para [Nike × NOCTA]({{ '/pt/work/nike-nocta/' | relative_url }}), organizamos um casting aberto na quadra de futebol da Babilônia, a favela da Zona Sul do Rio de onde o Fabio é. Espalhamos a notícia, e umas cinquenta pessoas vieram jogar bola. Era um casting, mas parecia mais uma tarde no bairro: crianças jogando, gente assistindo da beira da quadra, todo mundo se divertindo. Foi muito bom apoiar a criançada, e muitos dos rostos da campanha saíram direto daquela quadra.
 
-Mas nem toda filmagem funciona assim. Muitos briefings pedem modelos profissionais, e aí o caminho é uma agência. Veja como funciona no Brasil.
+Mas nem toda filmagem funciona assim. Muitos briefings pedem modelos profissionais, e aí o caminho é uma agência. Este texto é para marcas e agências que vão contratar: como funciona no Brasil e quanto custa.
 
 ## Agência ou rua
 
 Depende do briefing.
 
 - **Modelos de agência** quando você precisa de alguém com experiência, portfólio e capacidade de acertar a marcação o dia inteiro. Para modelos no auge da carreira, a agência é o único caminho.
-- **Castings abertos** quando você quer muitos rostos reais e quer encontrar pessoas que nunca veria no book de uma agência. Contamos como fazemos isso em [Como Fazer Casting de Pessoas Reais no Brasil]({{ '/pt/blog/how-to-cast-real-people-in-brazil/' | relative_url }}).
+- **Castings abertos** quando você quer muitos rostos reais e quer encontrar pessoas que nunca veria no book de uma agência. Contamos como fazemos isso em [Como Escalar Pessoas Reais para sua Campanha no Brasil]({{ '/pt/blog/how-to-cast-real-people-in-brazil/' | relative_url }}).
 - **Creators** quando você quer alcance e alguém com uma história ou uma habilidade. Mais sobre isso em [Casting de Influenciadores no Brasil]({{ '/pt/blog/casting-influencers-brazil/' | relative_url }}).
 
 Na maior parte do tempo, o Fabio e eu cuidamos do casting nós mesmos, entre a rede dele e os nossos contatos nas agências. As agências e parceiros de produção com quem fazemos casting no Rio e em São Paulo incluem Flow Productions, Mawe Production, Arua Projects, 1500 Brasil e Eden.br.
@@ -52,3 +52,5 @@ O pedido que mais recebemos de marcas de fora é por rostos bem locais: pessoas 
 ## Nossa visão
 
 O Brasil tem alguns dos modelos mais marcantes do mundo, e a variedade de tipos torna o casting aqui fácil e empolgante. Contrate talentos de agência quando precisar de acabamento, vá para a rua quando precisar de verdade, e misture os dois quando quiser ambos. Mande o briefing e a gente diz qual é o caso. Ou dê uma olhada no nosso [serviço de casting]({{ '/pt/services/casting/' | relative_url }}).
+
+*É modelo, ator ou atriz? Não temos cadastro de talentos e não conseguimos avaliar perfis, books ou portfólios enviados por e-mail ou WhatsApp. Fazemos casting projeto a projeto, por agências ou por castings de rua que divulgamos no [Instagram](https://www.instagram.com/babiloniaproductions/) quando um briefing pede.*

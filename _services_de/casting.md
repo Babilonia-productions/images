@@ -1,8 +1,8 @@
 ---
 title: "Casting in Brasilien & Rio de Janeiro"
 short_title: "Casting"
-seo_title: "Casting Brasilien: Models, Influencer & echte Menschen | Babilônia"
-description: "Casting in Brasilien, mit Sitz in Rio de Janeiro: Agentur-Models, Influencer, Street-Casting und echte Menschen für Kampagnen, Dokumentationen, Filme und Shootings."
+seo_title: "Casting in Brasilien für Marken: Models, Influencer & echte Menschen | Babilônia"
+description: "Casting in Brasilien für Marken und Agenturen, mit Sitz in Rio de Janeiro: Agentur-Models, Influencer, Street-Casting und echte Menschen für Ihre Kampagne, Doku, Ihren Film oder Ihr Shooting."
 tag: "LEISTUNG · CASTING"
 subtitle: "Echte Gesichter, gefunden dort, wo die Kultur lebt."
 card_text: "Agentur-Models und Street-Casting, in Rio und landesweit, inklusive echter Menschen aus Rios Communitys."
@@ -10,12 +10,12 @@ order: 6
 related: [nike-nocta, prostandard-flamengo]
 handles:
   - "Street- und Community-Casting"
-  - "Agentur-Models und Talente"
-  - "Open Calls und Castings"
+  - "Agentur-Models, gebucht über Agenturen in Rio und São Paulo"
+  - "Street-Castings vor Ort, für Ihr Briefing"
   - "Nicht-Models: Influencer, Locals, Familien, jedes Alter"
   - "Story Casting für Dokus und Hybrid-Dokus"
   - "Influencer und Creators mit echter Reichweite"
-  - "Buchung und Koordination der Talente"
+  - "Buchungen, Verträge und Bildrechte, für Sie erledigt"
   - "Casting in Rio und landesweit"
 faq:
   - q: "Können Sie in Rios Favelas Street-Castings machen?"
@@ -39,14 +39,14 @@ related_posts: [story-casting-documentaries-brazil, casting-influencers-brazil, 
 ## Die Leistung
 ### Gesichter, die man über keine Agentur buchen kann.
 
-Wir casten Talente für Kampagnen, Filme und Shootings in Rio de Janeiro und ganz Brasilien, von Agentur-Models bis zu echten Menschen, gefunden auf der Straße, auf den Sportplätzen und in der Community. Das meiste läuft über Fabio, der seit 40 Jahren in Rio lebt und dessen Netzwerk aus Talenten, Models und Creators der Pool ist, aus dem wir casten.
+Wir finden die Gesichter für Ihre Kampagne, Ihren Film oder Ihr Shooting, in Rio de Janeiro und ganz Brasilien, von Agentur-Models bis zu echten Menschen, gefunden auf der Straße, auf den Sportplätzen und in der Community. Das meiste läuft über Fabio, der seit 40 Jahren in Rio lebt und für fast jedes Briefing weiß, wen er anrufen muss, vom Agentur-Booker bis zur richtigen Person auf dem richtigen Platz.
 
 Für [Nike × NOCTA]({{ '/de/work/nike-nocta/' | relative_url }}) haben wir direkt in der Favela gecastet und die Gesichter über die Community selbst gefunden. Für [ProStandards NFL × Flamengo Capsule]({{ '/de/work/prostandard-flamengo/' | relative_url }}) wurden sechs Gesichter aus dem echten Rio gecastet und standen sieben Tage nach dem ersten Gespräch vor der Kamera.
 
 ## So casten wir
 ### Open Call, bekannte Gesichter oder Top-Agenturen.
 
-Das hängt davon ab, was Sie brauchen. Wir haben offene Street-Castings veranstaltet, bei denen über zwei Tage alle eingeladen waren. Wenn Sie ein bestimmtes Profil brauchen, wissen wir oft schon, wer diese Person ist. Und bei Models auf dem Höhepunkt ihrer Karriere arbeiten wir über Agenturen.
+Das hängt davon ab, was Sie brauchen. Wenn das Briefing echte Gesichter verlangt, veranstalten wir ein Street-Casting vor Ort, speziell für dieses Projekt, an ein oder zwei Tagen. Wenn Sie ein bestimmtes Profil brauchen, wissen wir oft schon, wer diese Person ist. Und bei Models auf dem Höhepunkt ihrer Karriere arbeiten wir über Agenturen.
 
 Wir casten ständig Nicht-Models, vor allem für einen rohen, dokumentarischen Look: Influencer, Locals, wen auch immer die Geschichte braucht. Zu den jüngsten Anfragen gehörten eine zehnköpfige Familie für ein Musikvideo, eine 65-jährige Frau sowie Schwangere und Mütter mit Kleinkindern für das soziale Projekt von Narah Baptista.
 
@@ -57,9 +57,11 @@ Bei Dokumentationen und Hybrid-Dokus casten wir die Geschichte genauso wie das G
 
 Mit Influencern und Creators funktioniert es genauso. Sie bringen Reichweite mit, aber auch eine Fähigkeit oder eine Geschichte, und sie sind am besten, wenn wir sie ihr Publikum auf ihre eigene Art erreichen lassen, statt sie wie Models posieren zu lassen.
 
-Alle, die wir casten, bekommen ein faires Honorar, einen ordentlichen Vertrag und ehrliche Antworten darauf, wo der Film zu sehen sein wird. Viele von ihnen kennen wir schon.
+Für Sie heißt das: keine offenen Enden. Alle vor der Kamera bekommen ein faires Honorar, unterschreiben einen ordentlichen Vertrag und eine Bildrechte-Freigabe und wissen, wo der Film zu sehen sein wird. Viele von ihnen kennen wir schon.
 
 ## Warum Brasilien
 ### Vielfalt ist der Punkt.
 
 Brasilien hat einige der eindrucksvollsten Models der Welt hervorgebracht, und die Vielfalt an Looks, Stilen und Energie macht Casting hier einfach und spannend zugleich. Casting in Communitys braucht Sorgfalt ebenso wie Zugang. Lesen Sie unsere Sicht auf [Drehs in der Favela]({{ '/de/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
+
+*Sie sind Model oder Darsteller? Wir führen keine Talentkartei und können Profile oder Portfolios, die per E-Mail oder WhatsApp kommen, nicht prüfen. Wir casten projektbezogen, über Agenturen oder über Street-Castings, die wir auf [Instagram](https://www.instagram.com/babiloniaproductions/) ankündigen, wenn ein Briefing eines braucht.*

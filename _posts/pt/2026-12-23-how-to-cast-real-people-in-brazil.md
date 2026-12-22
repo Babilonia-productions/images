@@ -1,10 +1,10 @@
 ---
-title: "Como Fazer Casting de Pessoas Reais no Brasil"
+title: "Como Escalar Pessoas Reais para sua Campanha no Brasil"
 lang: pt
 permalink: /pt/blog/how-to-cast-real-people-in-brazil/
 date: 2026-12-23 08:00:00 -0300
 author: helene
-description: "Como fazemos casting de não modelos no Brasil: castings de rua abertos, perfis específicos em pouco tempo, uma família de dez num videoclipe, cachês e termos de imagem."
+description: "Para marcas, agências e artistas: como encontramos não modelos para campanhas e videoclipes no Brasil, de castings de rua a perfis específicos em pouco tempo, com cachês e termos de imagem resolvidos."
 excerpt: "Um ator que mora na França queria se reconectar com o Brasil no seu videoclipe, e precisava de uma família brasileira de verdade. Encontramos uma rapidinho. Veja como funciona o casting de pessoas reais aqui."
 og_image: /assets/img/og/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg
 og_image_alt: "Campanha Nike × NOCTA pela Babilônia Productions, modelo de moletom branco NOCTA com tatuagem no pescoço entre amigos no Morro da Babilônia, em preto e branco"
@@ -52,3 +52,5 @@ Pessoas reais precisam de termos de uso de imagem, assim como modelos, com prazo
 ## Nossa visão
 
 Se você quer que a sua campanha pareça real, faça casting de pessoas reais. Conte quem você está imaginando, mesmo que seja só "uma avó que mora na mesma rua há cinquenta anos", e a gente vai atrás dela.
+
+*É modelo, ator ou atriz? Não temos cadastro de talentos e não conseguimos avaliar perfis, books ou portfólios enviados por e-mail ou WhatsApp. Fazemos casting projeto a projeto, por agências ou por castings de rua que divulgamos no [Instagram](https://www.instagram.com/babiloniaproductions/) quando um briefing pede.*
