@@ -36,7 +36,7 @@ Aqui está uma coisa que é mais simples. Um videoclipe normalmente não precisa
 
 Recentemente produzimos um videoclipe de três dias para a cantora brasileira Winnie da Sul. Filmamos num teatro, na praia, numa favela e na casa dela, com direção de arte completa, para que cada locação parecesse parte do mundo dela.
 
-Também já trabalhamos com rappers, incluindo o GGA Official, da Tunísia, e fizemos dois clipes menores, em estilo vlog, para artistas da Suíça. E para um ator que mora na França e queria se reconectar com o Brasil, encontramos uma família brasileira de verdade, de dez pessoas, para o clipe dele. Contamos essa história em [Como Fazer Casting de Pessoas Reais no Brasil]({{ '/pt/blog/how-to-cast-real-people-in-brazil/' | relative_url }}).
+Também já trabalhamos com rappers, incluindo o GGA Official, da Tunísia, e fizemos dois clipes menores, em estilo vlog, para artistas da Suíça. E para um ator que mora na França e queria se reconectar com o Brasil, encontramos uma família brasileira de verdade, de dez pessoas, para o clipe dele. Contamos essa história em [Como Escalar Pessoas Reais para sua Campanha no Brasil]({{ '/pt/blog/how-to-cast-real-people-in-brazil/' | relative_url }}).
 
 ## Nossa visão
 

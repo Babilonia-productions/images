@@ -1,8 +1,8 @@
 ---
 title: "Casting en Brasil y Río de Janeiro"
 short_title: "Casting"
-seo_title: "Casting en Brasil: modelos, influencers y gente real | Babilônia"
-description: "Casting en Brasil, desde Río de Janeiro: modelos de agencia, influencers, street casting y gente real, para campañas, documentales, películas y sesiones de fotos."
+seo_title: "Casting en Brasil para marcas: modelos, influencers y gente real | Babilônia"
+description: "Casting en Brasil para marcas y agencias, desde Río de Janeiro: modelos de agencia, influencers, street casting y gente real para tu campaña, documental, película o sesión de fotos."
 tag: "SERVICIO · CASTING"
 subtitle: "Rostros reales, encontrados donde vive la cultura."
 card_text: "Modelos de agencia y street casting, en Río y en todo el país, incluida gente real de las comunidades de Río."
@@ -10,12 +10,12 @@ order: 6
 related: [nike-nocta, prostandard-flamengo]
 handles:
   - "Street casting y casting en comunidades"
-  - "Modelos y talento de agencia"
-  - "Convocatorias abiertas y castings"
+  - "Modelos de agencia, contratados a través de agencias de Río y São Paulo"
+  - "Street castings en la locación, para tu brief"
   - "No modelos: influencers, gente local, familias, todas las edades"
   - "Story casting para documentales y docs híbridos"
   - "Influencers y creadores con alcance real"
-  - "Contratación y coordinación de talento"
+  - "Contratos, tarifas y derechos de imagen, resueltos por nosotros"
   - "Casting en Río y en todo el país"
 faq:
   - q: "¿Pueden hacer street casting en las favelas de Río?"
@@ -39,14 +39,14 @@ related_posts: [story-casting-documentaries-brazil, casting-influencers-brazil, 
 ## El servicio
 ### Rostros que no encuentras en una agencia.
 
-Hacemos casting de talento para campañas, películas y sesiones en Río de Janeiro y en todo Brasil, desde modelos de agencia hasta gente real encontrada en la calle, en las canchas y en la comunidad. La mayor parte pasa por Fabio, que vive en Río desde hace 40 años y cuya red de talento, modelos y creadores es de donde sacamos nuestros castings.
+Encontramos los rostros de tu campaña, película o sesión, en Río de Janeiro y en todo Brasil, desde modelos de agencia hasta gente real encontrada en la calle, en las canchas y en la comunidad. La mayor parte pasa por Fabio, que vive en Río desde hace 40 años y sabe a quién llamar para casi cualquier brief, desde el booker de la agencia hasta la persona indicada en la cancha indicada.
 
 Para [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}), hicimos el casting directamente en la favela y encontramos los rostros a través de la propia comunidad. Para [la cápsula NFL × Flamengo de ProStandard]({{ '/es/work/prostandard-flamengo/' | relative_url }}), seis rostros del Río real fueron seleccionados y estaban frente a la cámara siete días después de la primera conversación.
 
 ## Cómo hacemos casting
 ### Convocatoria abierta, caras conocidas o agencias top.
 
-Depende de lo que necesites. Hemos organizado street castings abiertos, invitando a todo el mundo durante dos días. Cuando necesitas un perfil concreto, muchas veces ya sabemos quién es esa persona. Y para modelos en la cima de su carrera, trabajamos con agencias.
+Depende de lo que necesites. Cuando el brief pide rostros reales, organizamos un street casting en la locación, solo para ese proyecto, en uno o dos días. Cuando necesitas un perfil concreto, muchas veces ya sabemos quién es esa persona. Y para modelos en la cima de su carrera, trabajamos con agencias.
 
 Hacemos casting de no modelos todo el tiempo, sobre todo cuando se busca un estilo crudo y documental: influencers, gente local, quien la historia necesite. Entre los pedidos recientes hay una familia de diez personas para un videoclip, una mujer de 65 años, y mujeres embarazadas y madres con niños pequeños para el proyecto social de Narah Baptista.
 
@@ -57,9 +57,11 @@ Para documentales y docs híbridos, hacemos el casting de la historia tanto como
 
 Con los influencers y creadores funciona igual. Traen alcance, pero también una habilidad o una historia, y dan lo mejor de sí cuando los dejamos conectar con su público a su manera, en lugar de ponerlos a posar como modelos.
 
-Todas las personas que elegimos reciben una tarifa justa, un contrato en regla y respuestas claras sobre dónde se va a ver la película. Muchas de ellas son gente que ya conocemos.
+Para ti, eso significa ningún cabo suelto: todas las personas frente a la cámara reciben una tarifa justa, firman contrato y cesión de derechos de imagen, y saben dónde se va a ver la película. Muchas de ellas son gente que ya conocemos.
 
 ## Por qué Brasil
 ### La diversidad es la clave.
 
 Brasil ha dado algunas de las modelos más impactantes del mundo, y la variedad de looks, estilos y energía hace que hacer casting aquí sea fácil y emocionante a la vez. Hacer casting en comunidades exige cuidado, además de acceso. Lee nuestra visión sobre [rodar en la favela]({{ '/es/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).
+
+*¿Eres modelo o actor? No tenemos una base de talentos y no podemos revisar perfiles ni books enviados por email o WhatsApp. Hacemos casting proyecto a proyecto, a través de agencias o de street castings que anunciamos en [Instagram](https://www.instagram.com/babiloniaproductions/) cuando un brief lo pide.*
