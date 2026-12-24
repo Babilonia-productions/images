@@ -60,3 +60,14 @@ const observer = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
 }, { threshold: 0, rootMargin: '0px 0px -10% 0px' });
 fadeEls.forEach(el => observer.observe(el));
+
+
+// Videos marked data-autoplay download and play only near the viewport,
+// and pause again once out of view.
+const videoObserver = new IntersectionObserver((entries) => {
+  entries.forEach(({ target, isIntersecting }) => {
+    if (isIntersecting) target.play().catch(() => {});
+    else target.pause();
+  });
+}, { rootMargin: '200px 0px' });
+document.querySelectorAll('video[data-autoplay]').forEach(v => videoObserver.observe(v));

@@ -266,6 +266,14 @@
     flex-wrap: wrap;
   }
 
+  /* Desktop: enlarge the photo from its left edge so the model's face sits
+     right of centre, and keep the text column left of it. */
+  @media (min-width: 901px) {
+    .hero-video { width: 125%; max-width: none; object-position: 0 40%; }
+    .hero-content { width: 44%; padding-right: 0; }
+    .hero-title { font-size: clamp(52px, 6.4vw, 100px); }
+  }
+
   /* On shorter viewports (common laptops like 1366x768, 1280x720) the
      bottom-aligned hero content is tall enough to push its top line up
      behind the transparent nav bar. Scale it down so it always clears. */
@@ -371,7 +379,7 @@
   .stats-bar {
     background: var(--cream-dark);
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(4, 1fr);
   }
 
   .stat-cell {
@@ -1581,15 +1589,22 @@
     /* width:100% keeps this flex item pinned to the viewport width; without it,
        the padding-right reserved below makes the browser's flex shrink-to-fit
        sizing overshoot and overflow the screen horizontally. */
-    .hero-content { width: 100%; padding: 0 24px 60px; }
+    /* The photo fills the top of the screen and fades to black, so the text
+       sits below the model's face; the top padding keeps that space clear. */
+    .hero { min-height: 100svh; }
+    .hero-video { height: 60vh; height: 60svh; object-position: 43% 50%; }
+    .hero-media-overlay { height: 60vh; height: 60svh; bottom: auto; background: linear-gradient(180deg, rgba(15,15,15,0.4) 0%, rgba(15,15,15,0) 30%, rgba(15,15,15,0.35) 55%, var(--black) 100%); }
+    .hero-content { width: 100%; padding: calc(32svh + 12px) 24px 32px; }
+    .hero-title { font-size: clamp(40px, 12.5vw, 80px); margin-bottom: 16px; }
+    .hero-sub { font-size: 15px; line-height: 1.6; margin-bottom: 24px; }
     /* Fixed to a safe zone near the top (not tied to text length) so it
        never collides with the headline regardless of how many lines it wraps to. */
     .hero-badge { top: 90px; bottom: auto; right: 16px; flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px 14px; }
     .hero-badge-num { font-size: 30px; }
     .hero-badge-label { padding: 7px 0 0; border-left: 0; border-top: 1px solid rgba(255,255,255,0.35); font-size: 9px; }
-    .hero-eyebrow, .hero-title { padding-right: 96px; }
     .hero-eyebrow { display: none; }
-    .hero-cta-group .btn-primary { display: none; }
+    .hero-cta-group { gap: 10px; }
+    .hero-cta-group a { flex: 1 1 auto; text-align: center; font-size: 11px; letter-spacing: 0.08em; padding: 14px 12px; white-space: nowrap; }
 
     .stats-bar { grid-template-columns: repeat(2, 1fr); }
     .stat-cell:nth-child(2n) { border-right: none; }
@@ -1605,6 +1620,10 @@
     .who-grid { grid-template-columns: repeat(2, 1fr); }
     .who .who-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
     .faq-list { grid-template-columns: 1fr; }
+    /* Long words (German especially) must not push the page wider than the screen. */
+    .faq-title { font-size: clamp(32px, 11vw, 48px); overflow-wrap: break-word; }
+    .stat-cell { padding-left: 12px; padding-right: 12px; min-width: 0; }
+    .stat-num { font-size: clamp(20px, 6.9vw, 34px); }
 
     .case-study, .case-study.reverse { grid-template-columns: 1fr; }
     .case-study.reverse .case-study-media, .case-study.reverse .case-study-text { order: unset; }
