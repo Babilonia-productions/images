@@ -28,7 +28,7 @@ permalink: /de/
 <section class="hero">
   <div class="hero-media">
     <!-- Swap this img for a <video class="hero-video" autoplay muted loop playsinline poster="/assets/img/babilonia-productions-boxing-gloves-beach-portrait-rio.jpg"><source src="/assets/video/reel.mp4" type="video/mp4"></video> once a show-reel file is available. -->
-    <img class="hero-video" src="{{ '/assets/img/babilonia-productions-ernest-leoty-grumari-beach-red-flag-rio.jpg' | relative_url }}" alt="Ernest Leoty SS26 Kampagne von Babilônia Productions: Model im weißen Trägerkleid mit einer roten Alto-Risco-Flagge auf den Felsen am Strand von Grumari, Rio de Janeiro">
+    <img class="hero-video" fetchpriority="high" src="{{ '/assets/img/babilonia-productions-ernest-leoty-grumari-beach-red-flag-rio.jpg' | relative_url }}" alt="Ernest Leoty SS26 Kampagne von Babilônia Productions: Model im weißen Trägerkleid mit einer roten Alto-Risco-Flagge auf den Felsen am Strand von Grumari, Rio de Janeiro">
     <div class="hero-media-overlay"></div>
   </div>
   <div class="hero-badge">
@@ -74,10 +74,6 @@ permalink: /de/
 <!-- STATS -->
 <div class="stats-bar fade-up">
   <div class="stat-cell">
-    <div class="stat-num">30+</div>
-    <div class="stat-label">Produzierte Kampagnen</div>
-  </div>
-  <div class="stat-cell">
     <div class="stat-num">2024</div>
     <div class="stat-label">Gegründet</div>
   </div>
@@ -104,7 +100,7 @@ permalink: /de/
     </div>
     <h2 class="capabilities-title">Ihr kreativer Produktionspartner für Fashion-, Beauty- und Lifestyle-Marken <em>in Brasilien.</em></h2>
     <p class="capabilities-body">Für das, was eine großartige Kampagne hinterlässt, gibt es ein Wort: <em>saudade</em>. Es ist die Sehnsucht nach einem Ort, einer Jahreszeit, einem Moment, den man vermisst, und genau dieses Gefühl schaffen wir mit jeder Kampagne.</p>
-    <p class="capabilities-body">Sie bringen das Produkt mit. Wir helfen, die kreative Richtung zu schärfen, und produzieren Ihren Content komplett, von Social bis Film, in jedem der 26 Bundesstaaten Brasiliens, oder stellen Fixer, die Ihre eigene Regie und Crew unterstützen. Sie gehen mit Fotos, Bewegtbild und Creator-Content für jeden Kanal nach Hause, und mit einem Publikum, das am liebsten selbst dort wäre.</p>
+    <p class="capabilities-body">Sie bringen das Produkt mit. Wir helfen, die kreative Richtung zu schärfen, und produzieren Ihren Content komplett, von Social bis Film, überall in Brasilien, oder stellen Fixer, die Ihre eigene Regie und Crew unterstützen. Sie gehen mit Fotos, Bewegtbild und Creator-Content für jeden Kanal nach Hause, und mit einem Publikum, das am liebsten selbst dort wäre.</p>
   </div>
   <div class="capabilities-grid fade-up">
     <div class="capabilities-col">
@@ -171,30 +167,30 @@ permalink: /de/
     <span class="section-label-text">Mehr aus dem Reel</span>
   </div>
   <div class="work-grid fade-up">
-    <a class="work-card" href="{{ '/de/work/prostandard-flamengo/' | relative_url }}"><img src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg' | relative_url }}" alt="ProStandard NFL &times; Flamengo Kampagne von Babilônia Productions: zwei Models im schwarzen CRF-Baseballtrikot und im roten NFL-Hoodie an der Strandpromenade von Rio"><div class="work-card-label">ProStandard, Komplettproduktion</div></a>
-    <a class="work-card" href="{{ '/de/work/casa-rosa/' | relative_url }}"><img src="{{ '/assets/img/babilonia-productions-casa-rosa-graffiti-wall-rio.jpg' | relative_url }}" alt="Casa Rosa Kampagne von Babilônia Productions: Model im orangefarbenen Polka-Dot-Set vor einer roten Graffitiwand in Rio de Janeiro"><div class="work-card-label">Casa Rosa, Produktion in Brasilien</div></a>
+    <a class="work-card" href="{{ '/de/work/prostandard-flamengo/' | relative_url }}"><img loading="lazy" src="{{ '/assets/img/babilonia-productions-prostandard-nfl-flamengo-rio-beachfront.jpg' | relative_url }}" alt="ProStandard NFL &times; Flamengo Kampagne von Babilônia Productions: zwei Models im schwarzen CRF-Baseballtrikot und im roten NFL-Hoodie an der Strandpromenade von Rio"><div class="work-card-label">ProStandard, Komplettproduktion</div></a>
+    <a class="work-card" href="{{ '/de/work/casa-rosa/' | relative_url }}"><img loading="lazy" src="{{ '/assets/img/babilonia-productions-casa-rosa-graffiti-wall-rio.jpg' | relative_url }}" alt="Casa Rosa Kampagne von Babilônia Productions: Model im orangefarbenen Polka-Dot-Set vor einer roten Graffitiwand in Rio de Janeiro"><div class="work-card-label">Casa Rosa, Produktion in Brasilien</div></a>
     <a class="work-card" href="{{ '/de/work/ernest-leoty/' | relative_url }}">
-      <video src="{{ '/assets/video/ernest-leoty.mp4' | relative_url }}" poster="{{ '/assets/img/babilonia-productions-ernest-leoty-film-grumari-dusk-rio.jpg' | relative_url }}" aria-label="Kampagnenfilm für Ernest Leoty von Babilônia Productions, der mit Wald und Wasser in der Abenddämmerung in Grumari, Rio de Janeiro, beginnt" autoplay muted loop playsinline></video>
+      <video src="{{ '/assets/video/ernest-leoty.mp4' | relative_url }}" poster="{{ '/assets/img/babilonia-productions-ernest-leoty-film-grumari-dusk-rio.jpg' | relative_url }}" aria-label="Kampagnenfilm für Ernest Leoty von Babilônia Productions, der mit Wald und Wasser in der Abenddämmerung in Grumari, Rio de Janeiro, beginnt" preload="none" data-autoplay muted loop playsinline></video>
       <div class="work-card-label">Ernest Leoty, Komplettproduktion</div>
     </a>
     <a class="work-card" href="{{ '/de/work/floyd/' | relative_url }}">
-      <video src="{{ '/assets/video/floyd.mp4' | relative_url }}" poster="{{ '/assets/img/babilonia-productions-floyd-film-chess-ipanema-beach-rio.jpg' | relative_url }}" aria-label="Floyd SS26 Kampagnenfilm von Babilônia Productions, auf 16mm gedreht rund um eine Schachpartie am Strand von Ipanema" autoplay muted loop playsinline></video>
+      <video src="{{ '/assets/video/floyd.mp4' | relative_url }}" poster="{{ '/assets/img/babilonia-productions-floyd-film-chess-ipanema-beach-rio.jpg' | relative_url }}" aria-label="Floyd SS26 Kampagnenfilm von Babilônia Productions, auf 16mm gedreht rund um eine Schachpartie am Strand von Ipanema" preload="none" data-autoplay muted loop playsinline></video>
       <div class="work-card-label">Floyd, Produktion in Brasilien</div>
     </a>
-    <a class="work-card" href="{{ '/de/work/prostandard-dar-grau/' | relative_url }}"><img src="{{ '/assets/img/babilonia-productions-prostandard-dar-grau-motoboy-rio.jpg' | relative_url }}" alt="ProStandard Dar Grau Modefilm von Babilônia Productions: ein Motoboy aus Rio in grüner Eagles-Satinjacke auf seinem Motorrad, von hinten"><div class="work-card-label">ProStandard Dar Grau, Komplettproduktion</div></a>
-    <a class="work-card" href="{{ '/de/work/lokoa-the-label/' | relative_url }}"><img src="{{ '/assets/img/babilonia-productions-lokoa-the-label-copacabana-kiosk-rio.jpg' | relative_url }}" alt="Lokoa The Label Kampagne von Babilônia Productions: Model in rot gemustertem Hemd und Shorts an einem gefliesten Kiosk an der Copacabana, Rio de Janeiro"><div class="work-card-label">Lokoa The Label, Komplettproduktion</div></a>
+    <a class="work-card" href="{{ '/de/work/prostandard-dar-grau/' | relative_url }}"><img loading="lazy" src="{{ '/assets/img/babilonia-productions-prostandard-dar-grau-motoboy-rio.jpg' | relative_url }}" alt="ProStandard Dar Grau Modefilm von Babilônia Productions: ein Motoboy aus Rio in grüner Eagles-Satinjacke auf seinem Motorrad, von hinten"><div class="work-card-label">ProStandard Dar Grau, Komplettproduktion</div></a>
+    <a class="work-card" href="{{ '/de/work/lokoa-the-label/' | relative_url }}"><img loading="lazy" src="{{ '/assets/img/babilonia-productions-lokoa-the-label-copacabana-kiosk-rio.jpg' | relative_url }}" alt="Lokoa The Label Kampagne von Babilônia Productions: Model in rot gemustertem Hemd und Shorts an einem gefliesten Kiosk an der Copacabana, Rio de Janeiro"><div class="work-card-label">Lokoa The Label, Komplettproduktion</div></a>
     <a class="work-card" href="{{ '/de/work/new-yorker/' | relative_url }}">
-      <video src="{{ '/assets/video/new-yorker.mp4' | relative_url }}" poster="{{ '/assets/img/babilonia-productions-new-yorker-favela-rooftop-rio.jpg' | relative_url }}" aria-label="New Yorker Kampagnenfilm von Babilônia Productions: Model im rosa Basketballtrikot jongliert einen Ball auf einem Favela-Dach über dem Meer in Rio" autoplay muted loop playsinline></video>
+      <video src="{{ '/assets/video/new-yorker.mp4' | relative_url }}" poster="{{ '/assets/img/babilonia-productions-new-yorker-favela-rooftop-rio.jpg' | relative_url }}" aria-label="New Yorker Kampagnenfilm von Babilônia Productions: Model im rosa Basketballtrikot jongliert einen Ball auf einem Favela-Dach über dem Meer in Rio" preload="none" data-autoplay muted loop playsinline></video>
       <div class="work-card-label">New Yorker, Location-Produktion</div>
     </a>
     <a class="work-card" href="{{ '/de/work/dsquared2/' | relative_url }}">
-      <video src="{{ '/assets/video/dsquared2.mp4' | relative_url }}" poster="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-night-rio.jpg' | relative_url }}" aria-label="DSQUARED2 SS26 Kampagnenfilm von Babilônia Productions, nachts in der Favela Babilônia in Rio gedreht: Porträt eines Models mit goldener Gliederkette" autoplay muted loop playsinline></video>
+      <video src="{{ '/assets/video/dsquared2.mp4' | relative_url }}" poster="{{ '/assets/img/babilonia-productions-dsquared2-babilonia-favela-night-rio.jpg' | relative_url }}" aria-label="DSQUARED2 SS26 Kampagnenfilm von Babilônia Productions, nachts in der Favela Babilônia in Rio gedreht: Porträt eines Models mit goldener Gliederkette" preload="none" data-autoplay muted loop playsinline></video>
       <div class="work-card-label">Dsquared2, Location-Produktion</div>
     </a>
-    <a class="work-card" href="{{ '/de/work/nike-nocta/' | relative_url }}"><img src="{{ '/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.png' | relative_url }}" alt="Nike &times; NOCTA Cardinal Summer Kampagne von Babilônia Productions: Key Art eines Models im Sprung über eine an die Wand gemalte Brasilienflagge in der Favela Babilônia in Rio"><div class="work-card-label">Nike &times; NOCTA, Location-Produktion</div></a>
-    <a class="work-card" href="{{ '/de/work/mith/' | relative_url }}"><img src="{{ '/assets/img/babilonia-productions-mith-street-fighter-arcade-rio.jpg' | relative_url }}" alt="MITH Streetwear-Kampagne von Babilônia Productions: das AESTHETICS-Shirt auf einem Street Fighter II Turbo Arcade-Automaten in Rio de Janeiro"><div class="work-card-label">MITH, Location-Produktion</div></a>
-    <a class="work-card" href="{{ '/de/work/corona/' | relative_url }}"><img src="{{ '/assets/img/babilonia-productions-corona-copacabana-rio.jpg' | relative_url }}" alt="Corona Kampagne von Babilônia Productions: eine Flasche über dem Strand der Copacabana am Tag von Shakiras Konzert erhoben, dahinter der Zuckerhut im Sonnenuntergang"><div class="work-card-label">Corona, Location-Produktion</div></a>
-    <a class="work-card" href="{{ '/de/work/soli-sun/' | relative_url }}"><img src="{{ '/assets/img/babilonia-productions-soli-sun-street-market-rio.jpg' | relative_url }}" alt="Soli&amp;Sun Kampagne von Babilônia Productions: Model im grün-orangen Häkelkleid mit der Tasche an einem Obststand auf einem Straßenmarkt in Rio"><div class="work-card-label">Soli&amp;Sun, Komplettproduktion</div></a>
+    <a class="work-card" href="{{ '/de/work/nike-nocta/' | relative_url }}"><img loading="lazy" src="{{ '/assets/img/babilonia-productions-nike-nocta-babilonia-favela-rio.jpg' | relative_url }}" alt="Nike &times; NOCTA Cardinal Summer Kampagne von Babilônia Productions: Key Art eines Models im Sprung über eine an die Wand gemalte Brasilienflagge in der Favela Babilônia in Rio"><div class="work-card-label">Nike &times; NOCTA, Location-Produktion</div></a>
+    <a class="work-card" href="{{ '/de/work/mith/' | relative_url }}"><img loading="lazy" src="{{ '/assets/img/babilonia-productions-mith-street-fighter-arcade-rio.jpg' | relative_url }}" alt="MITH Streetwear-Kampagne von Babilônia Productions: das AESTHETICS-Shirt auf einem Street Fighter II Turbo Arcade-Automaten in Rio de Janeiro"><div class="work-card-label">MITH, Location-Produktion</div></a>
+    <a class="work-card" href="{{ '/de/work/corona/' | relative_url }}"><img loading="lazy" src="{{ '/assets/img/babilonia-productions-corona-copacabana-rio.jpg' | relative_url }}" alt="Corona Kampagne von Babilônia Productions: eine Flasche über dem Strand der Copacabana am Tag von Shakiras Konzert erhoben, dahinter der Zuckerhut im Sonnenuntergang"><div class="work-card-label">Corona, Location-Produktion</div></a>
+    <a class="work-card" href="{{ '/de/work/soli-sun/' | relative_url }}"><img loading="lazy" src="{{ '/assets/img/babilonia-productions-soli-sun-street-market-rio.jpg' | relative_url }}" alt="Soli&amp;Sun Kampagne von Babilônia Productions: Model im grün-orangen Häkelkleid mit der Tasche an einem Obststand auf einem Straßenmarkt in Rio"><div class="work-card-label">Soli&amp;Sun, Komplettproduktion</div></a>
   </div>
 
   <a href="{{ '/de/work/' | relative_url }}" class="btn-large work-teaser-cta fade-up">Zum kompletten Portfolio →</a>
@@ -223,14 +219,14 @@ permalink: /de/
       <div class="why-item-icon">02</div>
       <div>
         <div class="why-item-title">Starkes lokales Netzwerk, globales Denken</div>
-        <p class="why-item-text">Wir arbeiten mit Top-Talents, Locations und Partnern in allen 26 Bundesstaaten Brasiliens. Wir sind ein mehrsprachiges Team mit Erfahrung in Marketing, PR und Produktion auf der ganzen Welt.</p>
+        <p class="why-item-text">Wir arbeiten mit Top-Talents, Locations und Partnern in ganz Brasilien. So konnten wir den Strand von Leme für eine Azzaro-Show mit Anitta sperren. Wir sind ein mehrsprachiges Team mit Erfahrung in Marketing, PR und Produktion auf der ganzen Welt.</p>
       </div>
     </div>
     <div class="why-item">
       <div class="why-item-icon">03</div>
       <div>
         <div class="why-item-title">Agil, zuverlässig und lösungsorientiert</div>
-        <p class="why-item-text">Wir machen Produktionen reibungslos, effizient und so angenehm, dass man immer wieder mit uns arbeiten möchte.</p>
+        <p class="why-item-text">Wir machen Produktionen reibungslos, effizient und so angenehm, dass man immer wieder mit uns arbeiten möchte. Unsere NFL &times; Flamengo Capsule für ProStandard ging in sieben Tagen vom ersten Gespräch bis zur laufenden Kamera.</p>
       </div>
     </div>
     <div class="why-item">
@@ -288,7 +284,7 @@ permalink: /de/
   </div>
   <div class="team-grid fade-up">
     <div class="team-card">
-      <img class="team-photo" src="{{ '/assets/img/babilonia-productions-team-helene-doetsch.jpg' | relative_url }}" alt="Helene Doetsch, Mitgründerin &amp; Head of Production bei Babilônia Productions">
+      <img loading="lazy" class="team-photo" src="{{ '/assets/img/babilonia-productions-team-helene-doetsch.jpg' | relative_url }}" alt="Helene Doetsch, Mitgründerin &amp; Head of Production bei Babilônia Productions">
       <div>
         <div class="team-role">Mitgründerin &amp; Head of Production</div>
         <div class="team-name">Helene Doetsch</div>
@@ -296,7 +292,7 @@ permalink: /de/
       </div>
     </div>
     <div class="team-card">
-      <img class="team-photo" src="{{ '/assets/img/babilonia-productions-team-fabio-ventura.png' | relative_url }}" alt="Fabio Ventura, Mitgründer &amp; Community Lead bei Babilônia Productions">
+      <img loading="lazy" class="team-photo" src="{{ '/assets/img/babilonia-productions-team-fabio-ventura.png' | relative_url }}" alt="Fabio Ventura, Mitgründer &amp; Community Lead bei Babilônia Productions">
       <div>
         <div class="team-role">Mitgründer &amp; Community Lead</div>
         <div class="team-name">Fabio Ventura</div>
@@ -304,7 +300,7 @@ permalink: /de/
       </div>
     </div>
     <div class="team-card">
-      <img class="team-photo" src="{{ '/assets/img/babilonia-productions-team-lucia-pilar-gonzalez.jpg' | relative_url }}" alt="Lucia Pilar Gonzalez, Line Producer bei Babilônia Productions">
+      <img loading="lazy" class="team-photo" src="{{ '/assets/img/babilonia-productions-team-lucia-pilar-gonzalez.jpg' | relative_url }}" alt="Lucia Pilar Gonzalez, Line Producer bei Babilônia Productions">
       <div>
         <div class="team-role">Line Producer</div>
         <div class="team-name">Lucia Pilar Gonzalez</div>
@@ -316,7 +312,7 @@ permalink: /de/
 
 <!-- CLIENTS -->
 <section class="clients" id="clients">
-  <img class="clients-bg" src="{{ '/assets/img/babilonia-productions-ernest-leoty-grumari-beach-swimsuit-rio.jpg' | relative_url }}" alt="Ernest Leoty Kampagne von Babilônia Productions: Model im schwarzen Badeanzug hockt im Sand neben den Felsen am Strand von Grumari, Rio de Janeiro">
+  <img loading="lazy" class="clients-bg" src="{{ '/assets/img/babilonia-productions-ernest-leoty-grumari-beach-swimsuit-rio.jpg' | relative_url }}" alt="Ernest Leoty Kampagne von Babilônia Productions: Model im schwarzen Badeanzug hockt im Sand neben den Felsen am Strand von Grumari, Rio de Janeiro">
   <div class="clients-inner">
     <div class="section-label clients-label">
       <span class="section-label-line"></span>
@@ -371,7 +367,7 @@ permalink: /de/
 
 <!-- CTA STRIP -->
 <section class="cta-strip" id="contact">
-  <img class="cta-bg" src="{{ '/assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg' | relative_url }}" alt="Floyd SS26 Kampagne von Babilônia Productions: Model mit Sonnenbrille und weinroter Trainingsjacke hält eine Schachfigur hoch, Strand von Ipanema, Rio de Janeiro">
+  <img loading="lazy" class="cta-bg" src="{{ '/assets/img/babilonia-productions-floyd-chess-player-ipanema-beach-rio.jpg' | relative_url }}" alt="Floyd SS26 Kampagne von Babilônia Productions: Model mit Sonnenbrille und weinroter Trainingsjacke hält eine Schachfigur hoch, Strand von Ipanema, Rio de Janeiro">
   <div class="cta-inner">
     <h2 class="cta-title">Starten Sie Ihre nächste Kampagne <em>jetzt.</em></h2>
     <p class="cta-sub">Schicken Sie uns ein Briefing, ein Moodboard oder einfach ein Datum. Casting, Locations und Crew organisieren wir vor Ort, überall in Brasilien.</p>
@@ -379,6 +375,6 @@ permalink: /de/
       <a href="mailto:contact@babiloniaproductions.com?body=Hallo%2C%20ich%20w%C3%BCrde%20gern%20mehr%20%C3%BCber%20Ihre%20Produktionen%20erfahren" class="btn-large">Projekt starten →</a>
       <a href="{{ '/de/work/' | relative_url }}" class="btn-ghost">Unsere Arbeiten ansehen</a>
     </div>
-    <p class="cta-trust"><span class="cta-stars" aria-hidden="true">★★★★★</span> Nike, DSQUARED2 &amp; Coolway vertrauen uns <span class="cta-trust-sep">|</span> 30+ in Brasilien produzierte Kampagnen</p>
+    <p class="cta-trust"><span class="cta-stars" aria-hidden="true">★★★★★</span> Nike, DSQUARED2 &amp; Coolway vertrauen uns</p>
   </div>
 </section>
