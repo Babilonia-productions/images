@@ -53,3 +53,5 @@ Jedes Mal mit demselben Team zu arbeiten heißt: weniger Briefing, ein konsisten
 Reels, TikToks und Stories. Produkt- und E-Commerce-Fotografie. Kollektionslaunches. Behind-the-Scenes- und Lifestyle-Content, gedreht an Rios echten Locations. Und wenn es passt, [Influencer- und Creator-Content]({{ '/de/services/influencer-creator-partnerships/' | relative_url }}), der ihn weiterträgt.
 
 Für manches müssen Sie nicht einmal am Set sein. Marken wie LOX, Hidratei und Cantao haben uns ihre Produkte zum Shooting nach Rio geschickt, und mit [Remote-Produktion]({{ '/de/services/remote-production/' | relative_url }}) können Sie von überall aus briefen und freigeben.
+
+Sie führen ein Hotel, Restaurant oder einen Beach Club? Unser [monatliches Content-Paket]({{ '/de/services/monthly-content-package/' | relative_url }}) ist ein festes Format mit einem halbtägigen Shooting im Monat.
