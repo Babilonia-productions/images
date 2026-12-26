@@ -814,6 +814,19 @@
 
   .team-photo { width: 160px; height: 200px; object-fit: cover; }
 
+  /* Stands in for a portrait until there is a photo. */
+  .team-photo-initials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #F0EBE0;
+    color: var(--crimson);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px;
+  }
+
+  .team-bio a { color: var(--crimson); }
+
   .team-role {
     font-size: 11px;
     letter-spacing: 0.16em;
@@ -1436,17 +1449,18 @@
   .service-team .who-card-num { font-size: 40px; }
 
   .service-body a { color: var(--crimson); }
+  .service-body a.btn-large { color: var(--white); }
   .service-body .filming-sources { font-size: 13px; }
   .services-faq-link { margin-top: 40px; font-size: 15px; font-weight: 300; color: var(--muted); }
   .services-faq-link a { color: var(--crimson); font-weight: 500; }
-  .service-body ol {
+  .service-body ol, .service-body ul:not(.service-handles) {
     font-size: 16px;
     font-weight: 300;
     line-height: 1.85;
     color: var(--muted);
     margin: 0 0 20px 22px;
   }
-  .service-body ol li { margin-bottom: 10px; }
+  .service-body ol li, .service-body ul:not(.service-handles) li { margin-bottom: 10px; }
   .service-body strong { color: var(--black); font-weight: 500; }
 
   .service-handles {
