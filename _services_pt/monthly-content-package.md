@@ -1,57 +1,94 @@
 ---
-title: "Conteúdo Mensal para Hotéis e Restaurantes"
+title: "Pacotes Mensais de Fotos e Vídeos"
 short_title: "Pacote Mensal de Conteúdo"
-seo_title: "Conteúdo Mensal para Hotéis e Restaurantes | Babilônia"
-description: "Pacote mensal de conteúdo para hotéis, restaurantes e beach clubs: meia diária de produção, fotos e vídeos verticais editados, plano de postagem e uma conversa por mês."
+seo_title: "Pacotes Mensais de Fotos e Vídeos no Rio | Babilônia"
+description: "Pacotes mensais de fotos e vídeos para restaurantes, hotéis e marcas de moda, beleza e lifestyle no Rio: tudo planejado, gravado, editado e pronto para postar."
 tag: "SERVIÇO · PACOTE MENSAL"
-subtitle: "Uma produção por mês. Um plano para cada post."
-card_text: "Para hotéis, restaurantes e beach clubs: meia diária de produção por mês, fotos e vídeos verticais editados e um plano simples do que postar e quando."
+subtitle: "Redes ativas, todo mês."
+card_text: "Fotos e vídeos verticais prontos para postar, todo mês, para hospitalidade, moda, beleza e lifestyle. A gente planeja, grava e edita."
 order: 3.7
-related: [casa-rosa, soli-sun, floyd]
+related: [casa-rosa, magali-pascal, soli-sun, floyd]
+gallery:
+  - src: /assets/img/babilonia-productions-maz-mezze-hummus-tea.jpg
+    alt: "Fotografia de comida para o MAZ pela Babilônia Productions, homus, pão e chá vistos de cima"
+    wide: true
+  - src: /assets/img/babilonia-productions-maz-tomato-pastry.jpg
+    alt: "Fotografia de comida para o MAZ pela Babilônia Productions, folhado com tomate, manjericão e queijo ralado"
 handles:
-  - "Meia diária de produção por mês"
-  - "Fotos editadas, prontas para postar"
-  - "Vídeos verticais curtos para Reels, TikTok e Stories"
-  - "Calendário de postagem de uma página"
-  - "Ideias de legenda para o mês"
-  - "Conversa mensal de 30 minutos para avaliar e planejar"
+  - "Planejamento mensal de conteúdo"
+  - "Roteiro aprovado por você antes da gravação"
+  - "Fotos editadas"
+  - "Vídeos verticais editados"
+  - "O formato certo para cada rede"
+  - "Relatório mensal"
 faq:
-  - q: "Para quem é o pacote?"
-    a: "Para hotéis, pousadas, restaurantes, grupos de restaurantes e beach clubs. Também funciona para marcas de moda e moda praia que precisam de conteúdo novo todo mês."
+  - q: "Para quem são os pacotes?"
+    a: "Para restaurantes, bares e hotéis, e para marcas de moda, beleza e lifestyle que precisam de conteúdo novo todo mês."
+  - q: "Qual é a diferença entre o Inicial e o Avançado?"
+    a: "O Inicial tem uma gravação de meio período por mês, com 4 vídeos verticais e 15 fotos editadas. O Avançado tem o dobro: duas gravações de meio período, 8 vídeos e 30 fotos, além de planejamento com foco em tendências e uma conversa mensal de planejamento."
   - q: "Vocês postam por nós?"
-    a: "Não. A sua equipe faz as postagens, e os comentários e mensagens ficam com vocês. Nós entregamos o conteúdo editado, um calendário e ideias de legenda, para que postar tome o mínimo do seu tempo."
-  - q: "Existe um período mínimo?"
-    a: "Três meses. Recomendamos seis, porque dá tempo de ver o que funciona com o seu público e de passar pela alta e pela baixa temporada."
+    a: "Não. A gente planeja, grava e edita, e você recebe tudo pronto para postar. As postagens, os comentários e as mensagens ficam com a sua equipe."
+  - q: "Existe contrato mínimo?"
+    a: "Sim, de três meses."
   - q: "Quanto custa?"
-    a: "Orçamento sob consulta. Depende da localização, da equipe e de quanto conteúdo você precisa. Conte sobre o seu espaço e voltamos com um orçamento."
-  - q: "Vocês gravam com a casa aberta?"
-    a: "Sim. Planejamos a meia diária nos seus horários mais tranquilos e recolhemos a autorização de direito de imagem de todos que aparecem na câmera."
-  - q: "Temos várias unidades. Um pacote cobre todas?"
-    a: "Sim. Podemos alternar entre os seus hotéis ou restaurantes a cada mês, ou planejar mais tempo de produção se cada um precisar do próprio conteúdo."
+    a: "Cada pacote tem um valor único por mês. Chame a gente no WhatsApp, +55 21 97743-3092, e enviamos os valores atuais."
+  - q: "O que não está incluído?"
+    a: "Modelos, maquiagem, cenografia e equipe extra são orçados à parte, então você só paga por eles quando a gravação precisa."
+  - q: "Podemos pedir ajustes?"
+    a: "Sim. Cada pacote inclui uma rodada de ajustes por mês."
   - q: "Qual a diferença para os planos de conteúdo contínuo?"
-    a: "Este é um formato mensal fixo: meia diária, uma entrega, um plano. Se você precisa de mais diárias, casting ou conteúdo de produto e lançamento, os planos de conteúdo contínuo são montados de acordo com o seu volume."
-related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro, flying-a-drone-in-brazil]
+    a: "Os pacotes têm formato fixo, com um número definido de gravações, fotos e vídeos. Os planos de conteúdo contínuo são montados de acordo com o seu volume, com diárias completas, casting e lançamentos."
+related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro]
 ---
 ## O Serviço
-### Conteúdo Novo Todo Mês, Sem o Trabalho do Dia a Dia.
+### Fotos e Vídeos Novos Todo Mês.
 
-As pessoas olham o seu Instagram antes de reservar um quarto ou uma mesa. Manter o perfil atualizado pede boas fotos, bons vídeos e alguém que saiba o que postar em seguida. Vamos até você uma vez por mês, produzimos durante meia diária e deixamos um mês de conteúdo editado, com um plano para usar tudo.
+Um pacote mensal de fotos e vídeos prontos para postar. Sua marca mantém presença e qualidade nas redes, sem você precisar organizar cada gravação.
 
-Os quartos, a cozinha, o cardápio novo, o bar no pôr do sol, as pessoas que trabalham aí: a cada mês escolhemos o que mais importa naquele momento e gravamos isso.
+Funciona para restaurantes, bares e hotéis, e para marcas de moda, beleza e lifestyle.
 
 ## Como Funciona
-### Uma Produção, Uma Entrega, Uma Conversa.
+### Do Planejamento à Entrega.
 
-1. **A produção.** Meia diária por mês no seu espaço, com fotos e vídeos verticais curtos planejados juntos.
-2. **A entrega.** Tudo chega editado e nos formatos certos, pronto para a sua equipe postar.
-3. **O plano.** Um calendário de uma página mostra o que postar e quando, com ideias de legenda para cada semana.
-4. **A conversa.** Uma vez por mês falamos por 30 minutos sobre o que funcionou e planejamos a próxima produção a partir disso.
+1. **Planejamento.** Temas do mês pensados para o seu público, com o que está em alta.
+2. **Gravação.** Fotos e vídeos no seu espaço, com roteiro aprovado por você.
+3. **Entrega.** Tudo editado e no formato certo para cada rede.
 
-O pacote tem duração mínima de três meses. Seis é melhor: conhecemos bem o seu espaço, e o seu conteúdo continua quando a temporada desacelera.
+## Os Pacotes
+### Inicial
 
-## Na Hotelaria
-### Sabemos Mostrar um Lugar Onde as Pessoas Querem Estar.
+- 1 gravação de meio período por mês
+- 4 vídeos verticais editados
+- 15 fotos editadas
+- Planejamento mensal de conteúdo
+- Relatório mensal curto
+- 1 rodada de ajustes
 
-Para o Portalzinho, uma pousada em Paraty, produzimos fotos, vídeo e conteúdo para redes sociais. Também já fotografamos moda e moda praia em locações por todo o Rio, e levamos o mesmo olhar para um terraço, uma piscina ou um prato.
+### Avançado
 
-Precisa de uma produção completa da sua propriedade ou de um filme de destino? Veja [turismo e hotelaria]({{ '/pt/services/travel-hospitality/' | relative_url }}). Precisa de mais diárias ou de conteúdo de produto? Veja [conteúdo contínuo]({{ '/pt/services/ongoing-content/' | relative_url }}).
+- 2 gravações de meio período por mês
+- 8 vídeos verticais editados
+- 30 fotos editadas
+- Planejamento mensal com foco em tendências
+- Relatório mensal e conversa de planejamento
+- 1 rodada de ajustes
+
+Os dois pacotes têm contrato mínimo de três meses. Modelos, maquiagem, cenografia e equipe extra são orçados à parte.
+
+<p><a class="btn-large" href="https://wa.me/5521977433092?text=Oi%21%20Gostaria%20de%20saber%20os%20valores%20dos%20pacotes%20mensais%20de%20conte%C3%BAdo." target="_blank" rel="noopener">Pedir valores pelo WhatsApp</a></p>
+
+## O Que a Gente Filma
+### Estilo iPhone, Imagem de Câmera ou uma Mistura dos Dois.
+
+O estilo iPhone é mais espontâneo, e a imagem de câmera, mais produzida. Você escolhe, e a gente indica o que combina com o seu público.
+
+- **Tendências:** os formatos em alta no mês, adaptados à sua marca.
+- **Bastidores:** a equipe, a preparação e o dia a dia de quem faz.
+- **Processo:** o trabalho feito à mão, os materiais e os detalhes.
+
+## Por Que a Babilônia
+### Produção e Marketing na Mesma Equipe.
+
+Helene Doetsch, diretora da produtora, tem seis anos de experiência como gerente de marketing, então o conteúdo é planejado para o seu público e para as suas metas. Quem grava é uma equipe local, que conhece o Rio e tem experiência em campanhas internacionais.
+
+Já fotografamos pratos para o MAZ, bolsas para a Soli & Sun e malas para a Floyd. Precisa de uma produção completa do seu hotel? Veja [turismo e hotelaria]({{ '/pt/services/travel-hospitality/' | relative_url }}). Precisa de mais volume ou de conteúdo de lançamento? Veja [conteúdo contínuo]({{ '/pt/services/ongoing-content/' | relative_url }}).
