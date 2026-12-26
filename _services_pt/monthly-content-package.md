@@ -31,7 +31,7 @@ faq:
   - q: "Existe contrato mínimo?"
     a: "Sim, de três meses."
   - q: "Quanto custa?"
-    a: "Cada pacote tem um valor único por mês. Fale com a gente por e-mail ou WhatsApp e enviamos os valores atuais."
+    a: "Cada pacote tem um valor único por mês. Chame a gente no WhatsApp, +55 21 97743-3092, e enviamos os valores atuais."
   - q: "O que não está incluído?"
     a: "Modelos, maquiagem, cenografia e equipe extra são orçados à parte, então você só paga por eles quando a gravação precisa."
   - q: "Podemos pedir ajustes?"
@@ -74,6 +74,8 @@ Funciona para restaurantes, bares e hotéis, e para marcas de moda, beleza e lif
 - 1 rodada de ajustes
 
 Os dois pacotes têm contrato mínimo de três meses. Modelos, maquiagem, cenografia e equipe extra são orçados à parte.
+
+<p><a class="btn-large" href="https://wa.me/5521977433092?text=Oi%21%20Gostaria%20de%20saber%20os%20valores%20dos%20pacotes%20mensais%20de%20conte%C3%BAdo." target="_blank" rel="noopener">Pedir valores pelo WhatsApp</a></p>
 
 ## O Que a Gente Filma
 ### Estilo iPhone, Imagem de Câmera ou uma Mistura dos Dois.

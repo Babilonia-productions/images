@@ -31,7 +31,7 @@ faq:
   - q: "Y a-t-il un engagement minimum ?"
     a: "Oui, trois mois."
   - q: "Combien cela coûte-t-il ?"
-    a: "Chaque forfait a un prix mensuel fixe. Écrivez-nous par e-mail ou WhatsApp et nous vous enverrons les tarifs actuels."
+    a: "Chaque forfait a un prix mensuel fixe. Écrivez-nous sur WhatsApp au +55 21 97743-3092 et nous vous enverrons les tarifs actuels."
   - q: "Qu'est-ce qui n'est pas inclus ?"
     a: "Les mannequins, le maquillage, la scénographie et l'équipe supplémentaire font l'objet d'un devis à part : vous ne les payez que lorsqu'un tournage en a besoin."
   - q: "Pouvons-nous demander des modifications ?"
@@ -74,6 +74,8 @@ Il convient aux restaurants, bars et hôtels, ainsi qu'aux marques de mode, de b
 - 1 série de retouches
 
 Les deux forfaits durent au minimum trois mois. Les mannequins, le maquillage, la scénographie et l'équipe supplémentaire font l'objet d'un devis à part.
+
+<p><a class="btn-large" href="https://wa.me/5521977433092?text=Bonjour%20%21%20J%27aimerais%20conna%C3%AEtre%20les%20tarifs%20de%20vos%20forfaits%20contenus%20mensuels." target="_blank" rel="noopener">Demander les tarifs sur WhatsApp</a></p>
 
 ## Ce que nous filmons
 ### Style iPhone, image caméra ou un mélange des deux.

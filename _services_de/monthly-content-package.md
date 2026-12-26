@@ -31,7 +31,7 @@ faq:
   - q: "Gibt es eine Mindestlaufzeit?"
     a: "Ja, drei Monate."
   - q: "Was kostet ein Paket?"
-    a: "Jedes Paket hat einen festen Monatspreis. Schreiben Sie uns per E-Mail oder WhatsApp, und wir schicken Ihnen die aktuellen Preise."
+    a: "Jedes Paket hat einen festen Monatspreis. Schreiben Sie uns per WhatsApp an +55 21 97743-3092, und wir schicken Ihnen die aktuellen Preise."
   - q: "Was ist nicht enthalten?"
     a: "Models, Make-up, Set-Design und zusätzliche Crew kalkulieren wir separat, so zahlen Sie nur dafür, wenn ein Dreh sie braucht."
   - q: "Können wir Änderungen anfordern?"
@@ -74,6 +74,8 @@ Es eignet sich für Restaurants, Bars und Hotels sowie für Mode-, Beauty- und L
 - 1 Korrekturrunde
 
 Beide Pakete laufen mindestens drei Monate. Models, Make-up, Set-Design und zusätzliche Crew werden separat kalkuliert.
+
+<p><a class="btn-large" href="https://wa.me/5521977433092?text=Hallo%21%20Ich%20interessiere%20mich%20f%C3%BCr%20die%20Preise%20Ihrer%20monatlichen%20Content-Pakete." target="_blank" rel="noopener">Preise per WhatsApp anfragen</a></p>
 
 ## Was wir filmen
 ### iPhone-Stil, Kamera oder eine Mischung aus beidem.

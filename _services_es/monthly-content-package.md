@@ -31,7 +31,7 @@ faq:
   - q: "¿Hay un contrato mínimo?"
     a: "Sí, de tres meses."
   - q: "¿Cuánto cuesta?"
-    a: "Cada paquete tiene un precio fijo mensual. Escríbenos por correo o WhatsApp y te enviamos los precios actuales."
+    a: "Cada paquete tiene un precio fijo mensual. Escríbenos por WhatsApp al +55 21 97743-3092 y te enviamos los precios actuales."
   - q: "¿Qué no está incluido?"
     a: "Los modelos, el maquillaje, la escenografía y el equipo extra se presupuestan aparte, así que solo los pagas cuando un rodaje los necesita."
   - q: "¿Podemos pedir cambios?"
@@ -74,6 +74,8 @@ Funciona para restaurantes, bares y hoteles, y para marcas de moda, belleza y li
 - 1 ronda de ajustes
 
 Ambos paquetes tienen un contrato mínimo de tres meses. Los modelos, el maquillaje, la escenografía y el equipo extra se presupuestan aparte.
+
+<p><a class="btn-large" href="https://wa.me/5521977433092?text=%C2%A1Hola%21%20Me%20gustar%C3%ADa%20saber%20los%20precios%20de%20los%20paquetes%20mensuales%20de%20contenido." target="_blank" rel="noopener">Pedir precios por WhatsApp</a></p>
 
 ## Lo que filmamos
 ### Estilo iPhone, imagen de cámara o una mezcla de los dos.

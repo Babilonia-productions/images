@@ -31,7 +31,7 @@ faq:
   - q: "Is there a minimum contract?"
     a: "Yes, three months."
   - q: "How much does it cost?"
-    a: "Each package has one fixed monthly price. Write to us by email or WhatsApp and we'll send you the current prices."
+    a: "Each package has one fixed monthly price. Message us on WhatsApp at +55 21 97743-3092 and we'll send you the current prices."
   - q: "What isn't included?"
     a: "Models, makeup, set design and extra crew are quoted separately, so you only pay for them when a shoot needs them."
   - q: "Can we ask for changes?"
@@ -74,6 +74,8 @@ It works for restaurants, bars and hotels, and for fashion, beauty and lifestyle
 - 1 round of changes
 
 Both packages run for a minimum of three months. Models, makeup, set design and extra crew are quoted separately.
+
+<p><a class="btn-large" href="https://wa.me/5521977433092?text=Hi%21%20I%27d%20like%20the%20prices%20for%20your%20monthly%20content%20packages." target="_blank" rel="noopener">Ask for prices on WhatsApp</a></p>
 
 ## What We Film
 ### iPhone Style, Camera, or a Mix of Both.
