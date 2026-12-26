@@ -1,57 +1,95 @@
 ---
-title: "Monthly Content for Hotels & Restaurants in Brazil"
+title: "Monthly Photo & Video Content Packages"
 short_title: "Monthly Content Package"
-seo_title: "Monthly Content for Hotels & Restaurants | Babilônia"
-description: "A monthly content package for hotels, restaurant groups and beach clubs in Brazil: a half-day shoot, edited photos and vertical videos, a posting plan and a call."
+seo_title: "Monthly Photo & Video Content in Rio | Babilônia"
+description: "Monthly photo and video packages for restaurants, hotels, fashion, beauty and lifestyle brands in Rio: planned, shot, edited and ready to post."
 tag: "SERVICE · MONTHLY PACKAGE"
-subtitle: "One shoot a month. A plan for every post."
-card_text: "For hotels, restaurants and beach clubs: a half-day shoot every month, edited photos and vertical videos, and a simple plan for what to post when."
+subtitle: "Active feeds, every month."
+card_text: "Ready-to-post photos and vertical videos every month for hospitality, fashion, beauty and lifestyle brands, planned, shot and edited by us."
 order: 3.7
-related: [casa-rosa, soli-sun, floyd]
+related: [casa-rosa, magali-pascal, soli-sun, floyd]
+films:
+  - youtube_id: t8-5KD4XANE
+    wide: true
+gallery:
+  - src: /assets/img/babilonia-productions-maz-mezze-hummus-tea.jpg
+    alt: "Food photography for MAZ by Babilônia Productions, hummus, flatbread and tea seen from above"
+    wide: true
+  - src: /assets/img/babilonia-productions-maz-tomato-pastry.jpg
+    alt: "Food photography for MAZ by Babilônia Productions, puff pastry with tomato, basil and grated cheese"
 handles:
-  - "One half-day shoot every month"
-  - "Edited photos, ready to post"
-  - "Short vertical videos for Reels, TikTok and Stories"
-  - "One-page posting schedule"
-  - "Caption ideas for the month"
-  - "30-minute monthly call to review and plan"
+  - "Monthly content planning"
+  - "Scripts you approve before the shoot"
+  - "Edited photos"
+  - "Edited vertical videos"
+  - "The right format for each channel"
+  - "Monthly report"
 faq:
-  - q: "Who is the package for?"
-    a: "Hotels, pousadas, restaurants, restaurant groups and beach clubs. It also suits fashion and swimwear brands that need new content every month."
+  - q: "Who are the packages for?"
+    a: "Restaurants, bars and hotels, and fashion, beauty and lifestyle brands that need new content every month."
+  - q: "What's the difference between Starter and Advanced?"
+    a: "Starter has one half-day shoot a month, with 4 edited vertical videos and 15 edited photos. Advanced doubles that: two half-day shoots, 8 videos and 30 photos, plus planning focused on trends and a monthly planning call."
   - q: "Do you post for us?"
-    a: "No. Your team does the posting, and comments and messages stay with you. We give you the edited content, a schedule and caption ideas, so posting takes as little of your time as possible."
-  - q: "Is there a minimum commitment?"
-    a: "Three months. We recommend six, because it gives us time to see what works for your audience and to cover both high and low season."
+    a: "No. We plan, shoot and edit, and you receive everything ready to post. Posting, comments and messages stay with your team."
+  - q: "Is there a minimum contract?"
+    a: "Yes, three months."
   - q: "How much does it cost?"
-    a: "Budget on request. It depends on your location, the crew and how much content you need. Tell us about your place and we'll come back with a budget."
-  - q: "Can you shoot while we're open?"
-    a: "Yes. We plan the half day around your quieter hours and collect image releases from anyone who appears on camera."
-  - q: "We have several locations. Can one package cover them?"
-    a: "Yes. We can rotate between your properties or restaurants from month to month, or plan more shoot time if each one needs its own content."
+    a: "Each package has one fixed monthly price. Write to us by email or WhatsApp and we'll send you the current prices."
+  - q: "What isn't included?"
+    a: "Models, makeup, set design and extra crew are quoted separately, so you only pay for them when a shoot needs them."
+  - q: "Can we ask for changes?"
+    a: "Yes. Each package includes one round of changes a month."
   - q: "How is this different from your ongoing content plans?"
-    a: "This is a fixed monthly format: one half-day shoot, one delivery, one plan. If you need more shoot days, casting, or product and launch content, our ongoing content plans are built around your volume."
-related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro, flying-a-drone-in-brazil]
+    a: "The packages are a fixed format with a set number of shoots, photos and videos. Our ongoing content plans are built around your volume, with full shoot days, casting and launches."
+related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro]
 ---
 ## The Service
-### New Content Every Month, Without the Daily Work.
+### New Photos and Videos Every Month.
 
-Guests look at your Instagram before they book a room or a table. Keeping it fresh takes good photos, good video and someone who knows what to post next. We come to you once a month, shoot for half a day, and leave you with a month of edited content and a plan for using it.
+A monthly package of photos and videos, ready to post. Your brand stays present on social media and keeps its quality, without you having to organise every shoot.
 
-The rooms, the kitchen, the new menu, the bar at sunset, the people who work there: each month we pick what matters most right now and shoot that.
+It works for restaurants, bars and hotels, and for fashion, beauty and lifestyle brands.
 
 ## How It Works
-### One Shoot, One Delivery, One Call.
+### From Planning to Delivery.
 
-1. **The shoot.** One half day a month at your place, with photos and short vertical videos planned together.
-2. **The delivery.** Everything arrives edited and in the right formats, ready for your team to post.
-3. **The plan.** A one-page schedule shows what to post and when, with caption ideas for each week.
-4. **The call.** Once a month we talk for 30 minutes about what worked, then plan the next shoot around it.
+1. **Planning.** We choose the month's themes with your audience in mind, and with what's trending.
+2. **Shoot.** We shoot photos and videos at your place, from a script you've approved.
+3. **Delivery.** Everything arrives edited and in the right format for each channel.
 
-The package runs for a minimum of three months. Six is better: we get to know your place, and your content keeps going when the season slows down.
+## The Packages
+### Starter
 
-## In Hospitality
-### We Know How to Shoot a Place People Want to Be In.
+- 1 half-day shoot a month
+- 4 edited vertical videos
+- 15 edited photos
+- Monthly content planning
+- Short monthly report
+- 1 round of changes
 
-For Portalzinho, a pousada in Paraty, we produced photos, video and social content. We have also shot fashion and swimwear on location all over Rio, and we bring the same eye to a terrace, a pool or a plate.
+### Advanced
 
-Need a full shoot of your property or a destination film? See [travel and hospitality]({{ '/services/travel-hospitality/' | relative_url }}). Need more shoot days or product content? See [ongoing content]({{ '/services/ongoing-content/' | relative_url }}).
+- 2 half-day shoots a month
+- 8 edited vertical videos
+- 30 edited photos
+- Monthly planning focused on trends
+- Monthly report and planning call
+- 1 round of changes
+
+Both packages run for a minimum of three months. Models, makeup, set design and extra crew are quoted separately.
+
+## What We Film
+### iPhone Style, Camera, or a Mix of Both.
+
+iPhone style feels more spontaneous, camera footage more produced. You choose, and we tell you what suits your audience.
+
+- **Trends:** the formats people are watching this month, adapted to your brand.
+- **Behind the scenes:** the team, the preparation and the daily life of the people who make it.
+- **Process:** the work done by hand, the materials and the details.
+
+## Why Babilônia
+### Production and Marketing in One Team.
+
+Helene Doetsch, who runs our productions, has six years of experience as a marketing manager, so your content is planned around your audience and your goals. The team that shoots it is local to Rio and has worked on international campaigns.
+
+We've photographed food for MAZ, bags for Soli & Sun and suitcases for Floyd. Need a full shoot of your hotel? See [travel and hospitality]({{ '/services/travel-hospitality/' | relative_url }}). Need more volume or launch content? See [ongoing content]({{ '/services/ongoing-content/' | relative_url }}).

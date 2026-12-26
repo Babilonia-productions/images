@@ -54,4 +54,4 @@ Reels, TikToks e Stories. Fotos de produto e e-commerce. Lançamentos de coleç�
 
 Parte disso nem precisa de você no set. Marcas como LOX, Hidratei e Cantao já nos enviaram seus produtos para fotografar no Rio, e a [produção remota]({{ '/pt/services/remote-production/' | relative_url }}) permite que você faça o briefing e aprove de onde estiver.
 
-Tem um hotel, restaurante ou beach club? O nosso [pacote mensal de conteúdo]({{ '/pt/services/monthly-content-package/' | relative_url }}) é um formato fixo, com meia diária de produção por mês.
+Prefere um formato fixo? Os nossos [pacotes mensais de conteúdo]({{ '/pt/services/monthly-content-package/' | relative_url }}) têm uma ou duas gravações de meio período por mês, com um número definido de fotos e vídeos.

@@ -1,57 +1,95 @@
 ---
-title: "Contenus mensuels pour hôtels et restaurants au Brésil"
+title: "Forfaits mensuels de photos et vidéos"
 short_title: "Forfait contenus mensuel"
-seo_title: "Contenus mensuels pour hôtels et restaurants | Babilônia"
-description: "Forfait mensuel de contenus pour hôtels, restaurants et beach clubs au Brésil : une demi-journée de shooting, photos et vidéos verticales montées, planning et appel."
+seo_title: "Forfaits mensuels photo et vidéo à Rio | Babilônia"
+description: "Forfaits mensuels de photos et vidéos pour restaurants, hôtels et marques de mode, beauté et lifestyle à Rio : planifiés, tournés, montés et prêts à publier."
 tag: "SERVICE · FORFAIT MENSUEL"
-subtitle: "Un shooting par mois. Un plan pour chaque post."
-card_text: "Pour hôtels, restaurants et beach clubs : une demi-journée de shooting par mois, des photos et vidéos verticales prêtes à publier et un planning simple."
+subtitle: "Des réseaux actifs, tous les mois."
+card_text: "Des photos et vidéos verticales prêtes à publier chaque mois, pour l'hôtellerie, la restauration, la mode, la beauté et le lifestyle."
 order: 3.7
-related: [casa-rosa, soli-sun, floyd]
+related: [casa-rosa, magali-pascal, soli-sun, floyd]
+films:
+  - youtube_id: t8-5KD4XANE
+    wide: true
+gallery:
+  - src: /assets/img/babilonia-productions-maz-mezze-hummus-tea.jpg
+    alt: "Photographie culinaire pour MAZ par Babilônia Productions, houmous, pain plat et thé vus du dessus"
+    wide: true
+  - src: /assets/img/babilonia-productions-maz-tomato-pastry.jpg
+    alt: "Photographie culinaire pour MAZ par Babilônia Productions, feuilleté à la tomate, au basilic et au fromage râpé"
 handles:
-  - "Une demi-journée de shooting chaque mois"
-  - "Photos retouchées, prêtes à publier"
-  - "Vidéos verticales courtes pour Reels, TikTok et Stories"
-  - "Planning de publication sur une page"
-  - "Idées de légendes pour le mois"
-  - "Appel mensuel de 30 minutes pour faire le point et planifier"
+  - "Planification mensuelle des contenus"
+  - "Scripts validés par vous avant le tournage"
+  - "Photos retouchées"
+  - "Vidéos verticales montées"
+  - "Le bon format pour chaque réseau"
+  - "Rapport mensuel"
 faq:
-  - q: "À qui s'adresse le forfait ?"
-    a: "Aux hôtels, pousadas, restaurants, groupes de restaurants et beach clubs. Il convient aussi aux marques de mode et de maillots de bain qui ont besoin de nouveaux contenus chaque mois."
+  - q: "À qui s'adressent les forfaits ?"
+    a: "Aux restaurants, bars et hôtels, et aux marques de mode, de beauté et de lifestyle qui ont besoin de nouveaux contenus chaque mois."
+  - q: "Quelle est la différence entre Initial et Avancé ?"
+    a: "Initial comprend un tournage d'une demi-journée par mois, avec 4 vidéos verticales montées et 15 photos retouchées. Avancé offre le double : deux tournages d'une demi-journée, 8 vidéos et 30 photos, ainsi qu'une planification axée sur les tendances et un échange mensuel de planification."
   - q: "Publiez-vous à notre place ?"
-    a: "Non. Votre équipe publie, et les commentaires et messages restent de votre côté. Nous vous donnons les contenus finalisés, un planning et des idées de légendes, pour que la publication vous prenne le moins de temps possible."
+    a: "Non. Nous planifions, tournons et montons, et vous recevez tout prêt à publier. Les publications, les commentaires et les messages restent du ressort de votre équipe."
   - q: "Y a-t-il un engagement minimum ?"
-    a: "Trois mois. Nous en recommandons six : cela laisse le temps de voir ce qui fonctionne auprès de votre public et de couvrir la haute et la basse saison."
-  - q: "Combien coûte le forfait ?"
-    a: "Budget sur demande. Il dépend de votre emplacement, de l'équipe et du volume de contenus dont vous avez besoin. Parlez-nous de votre établissement et nous revenons vers vous avec un budget."
-  - q: "Pouvez-vous tourner pendant que nous sommes ouverts ?"
-    a: "Oui. Nous plaçons la demi-journée sur vos heures les plus calmes et recueillons les autorisations de droit à l'image de toute personne qui apparaît à l'écran."
-  - q: "Nous avons plusieurs établissements. Un seul forfait peut-il les couvrir ?"
-    a: "Oui. Nous pouvons alterner entre vos hôtels ou restaurants d'un mois à l'autre, ou prévoir plus de temps de tournage si chacun a besoin de ses propres contenus."
+    a: "Oui, trois mois."
+  - q: "Combien cela coûte-t-il ?"
+    a: "Chaque forfait a un prix mensuel fixe. Écrivez-nous par e-mail ou WhatsApp et nous vous enverrons les tarifs actuels."
+  - q: "Qu'est-ce qui n'est pas inclus ?"
+    a: "Les mannequins, le maquillage, la scénographie et l'équipe supplémentaire font l'objet d'un devis à part : vous ne les payez que lorsqu'un tournage en a besoin."
+  - q: "Pouvons-nous demander des modifications ?"
+    a: "Oui. Chaque forfait comprend une série de retouches par mois."
   - q: "Quelle est la différence avec vos forfaits de contenus réguliers ?"
-    a: "Il s'agit ici d'un format mensuel fixe : une demi-journée de shooting, une livraison, un planning. S'il vous faut plus de journées de tournage, du casting ou des contenus produit et de lancement, nos forfaits de contenus réguliers s'adaptent à votre volume."
-related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro, flying-a-drone-in-brazil]
+    a: "Les forfaits mensuels ont un format fixe, avec un nombre défini de tournages, de photos et de vidéos. Les contenus réguliers s'adaptent à votre volume, avec des journées complètes de tournage, du casting et des lancements."
+related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro]
 ---
 ## Le service
-### De nouveaux contenus chaque mois, sans le travail quotidien.
+### De nouvelles photos et vidéos chaque mois.
 
-Vos clients regardent votre Instagram avant de réserver une chambre ou une table. Pour le garder à jour, il faut de bonnes photos, de bonnes vidéos et quelqu'un qui sait quoi publier ensuite. Nous venons chez vous une fois par mois, tournons pendant une demi-journée et vous laissons un mois de contenus finalisés, avec un plan pour les utiliser.
+Un forfait mensuel de photos et de vidéos prêtes à publier. Votre marque reste présente sur les réseaux et garde sa qualité, sans que vous ayez à organiser chaque tournage.
 
-Les chambres, la cuisine, la nouvelle carte, le bar au coucher du soleil, les personnes qui y travaillent : chaque mois, nous choisissons ce qui compte le plus à ce moment-là et nous le filmons.
+Il convient aux restaurants, bars et hôtels, ainsi qu'aux marques de mode, de beauté et de lifestyle.
 
 ## Comment ça marche
-### Un shooting, une livraison, un appel.
+### De la planification à la livraison.
 
-1. **Le shooting.** Une demi-journée par mois chez vous, avec des photos et de courtes vidéos verticales pensées ensemble.
-2. **La livraison.** Tout arrive finalisé et dans les bons formats, prêt à être publié par votre équipe.
-3. **Le planning.** Une page indique quoi publier et quand, avec des idées de légendes pour chaque semaine.
-4. **L'appel.** Une fois par mois, nous parlons 30 minutes de ce qui a fonctionné et préparons le shooting suivant à partir de là.
+1. **La planification.** Nous choisissons les thèmes du mois en fonction de votre public et des tendances du moment.
+2. **Le tournage.** Nous réalisons photos et vidéos chez vous, à partir d'un script que vous avez validé.
+3. **La livraison.** Tout arrive finalisé et au bon format pour chaque réseau.
 
-Le forfait dure au minimum trois mois. Six, c'est mieux : nous apprenons à connaître votre établissement, et vos contenus continuent quand la saison ralentit.
+## Les forfaits
+### Initial
 
-## Dans l'hôtellerie
-### Nous savons montrer un lieu où l'on a envie d'être.
+- 1 tournage d'une demi-journée par mois
+- 4 vidéos verticales montées
+- 15 photos retouchées
+- Planification mensuelle des contenus
+- Rapport mensuel court
+- 1 série de retouches
 
-Pour Portalzinho, une pousada à Paraty, nous avons produit des photos, de la vidéo et des contenus pour les réseaux sociaux. Nous avons aussi photographié de la mode et des maillots de bain partout à Rio, et nous portons le même regard sur une terrasse, une piscine ou une assiette.
+### Avancé
 
-Besoin d'un shooting complet de votre établissement ou d'un film de destination ? Voir [voyage et hôtellerie]({{ '/fr/services/travel-hospitality/' | relative_url }}). Besoin de plus de journées de tournage ou de contenus produit ? Voir [contenus réguliers]({{ '/fr/services/ongoing-content/' | relative_url }}).
+- 2 tournages d'une demi-journée par mois
+- 8 vidéos verticales montées
+- 30 photos retouchées
+- Planification mensuelle axée sur les tendances
+- Rapport mensuel et échange de planification
+- 1 série de retouches
+
+Les deux forfaits durent au minimum trois mois. Les mannequins, le maquillage, la scénographie et l'équipe supplémentaire font l'objet d'un devis à part.
+
+## Ce que nous filmons
+### Style iPhone, image caméra ou un mélange des deux.
+
+Le style iPhone est plus spontané, l'image caméra plus produite. Vous choisissez, et nous vous disons ce qui convient à votre public.
+
+- **Tendances :** les formats du moment, adaptés à votre marque.
+- **Coulisses :** l'équipe, la préparation et le quotidien de celles et ceux qui font.
+- **Processus :** le travail fait main, les matières et les détails.
+
+## Pourquoi Babilônia
+### Production et marketing dans une même équipe.
+
+Helene Doetsch, qui dirige nos productions, a six ans d'expérience en tant que responsable marketing : vos contenus sont pensés pour votre public et vos objectifs. Ils sont tournés par une équipe locale, qui connaît Rio et a l'expérience de campagnes internationales.
+
+Nous avons photographié des plats pour MAZ, des sacs pour Soli & Sun et des valises pour Floyd. Besoin d'un shooting complet de votre hôtel ? Voir [voyage et hôtellerie]({{ '/fr/services/travel-hospitality/' | relative_url }}). Besoin de plus de volume ou de contenus de lancement ? Voir [contenus réguliers]({{ '/fr/services/ongoing-content/' | relative_url }}).

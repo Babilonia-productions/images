@@ -54,4 +54,4 @@ Reels, TikToks und Stories. Produkt- und E-Commerce-Fotografie. Kollektionslaunc
 
 Für manches müssen Sie nicht einmal am Set sein. Marken wie LOX, Hidratei und Cantao haben uns ihre Produkte zum Shooting nach Rio geschickt, und mit [Remote-Produktion]({{ '/de/services/remote-production/' | relative_url }}) können Sie von überall aus briefen und freigeben.
 
-Sie führen ein Hotel, Restaurant oder einen Beach Club? Unser [monatliches Content-Paket]({{ '/de/services/monthly-content-package/' | relative_url }}) ist ein festes Format mit einem halbtägigen Shooting im Monat.
+Sie bevorzugen ein festes Format? Unsere [monatlichen Content-Pakete]({{ '/de/services/monthly-content-package/' | relative_url }}) umfassen ein oder zwei halbtägige Drehs im Monat, mit einer festen Anzahl an Fotos und Videos.

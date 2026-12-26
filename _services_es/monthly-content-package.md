@@ -1,57 +1,95 @@
 ---
-title: "Contenido mensual para hoteles y restaurantes en Brasil"
+title: "Paquetes mensuales de fotos y videos"
 short_title: "Paquete mensual de contenido"
-seo_title: "Contenido mensual para hoteles y restaurantes | Babilônia"
-description: "Paquete mensual de contenido para hoteles, restaurantes y beach clubs en Brasil: medio día de rodaje, fotos y videos verticales editados, plan de publicación y llamada."
+seo_title: "Paquetes mensuales de fotos y videos en Río | Babilônia"
+description: "Paquetes mensuales de fotos y videos para restaurantes, hoteles y marcas de moda, belleza y lifestyle en Río: planificados, rodados, editados y listos para publicar."
 tag: "SERVICIO · PAQUETE MENSUAL"
-subtitle: "Un rodaje al mes. Un plan para cada publicación."
-card_text: "Para hoteles, restaurantes y beach clubs: medio día de rodaje al mes, fotos y videos verticales editados y un plan sencillo de qué publicar y cuándo."
+subtitle: "Redes activas, todos los meses."
+card_text: "Fotos y videos verticales listos para publicar cada mes, para hotelería, gastronomía, moda, belleza y lifestyle. Planificamos, rodamos y editamos."
 order: 3.7
-related: [casa-rosa, soli-sun, floyd]
+related: [casa-rosa, magali-pascal, soli-sun, floyd]
+films:
+  - youtube_id: t8-5KD4XANE
+    wide: true
+gallery:
+  - src: /assets/img/babilonia-productions-maz-mezze-hummus-tea.jpg
+    alt: "Fotografía de comida para MAZ por Babilônia Productions, hummus, pan plano y té vistos desde arriba"
+    wide: true
+  - src: /assets/img/babilonia-productions-maz-tomato-pastry.jpg
+    alt: "Fotografía de comida para MAZ por Babilônia Productions, hojaldre con tomate, albahaca y queso rallado"
 handles:
-  - "Medio día de rodaje cada mes"
-  - "Fotos editadas, listas para publicar"
-  - "Videos verticales cortos para Reels, TikTok y Stories"
-  - "Calendario de publicación de una página"
-  - "Ideas de textos para el mes"
-  - "Llamada mensual de 30 minutos para revisar y planificar"
+  - "Planificación mensual de contenido"
+  - "Guiones que apruebas antes del rodaje"
+  - "Fotos editadas"
+  - "Videos verticales editados"
+  - "El formato correcto para cada red"
+  - "Informe mensual"
 faq:
-  - q: "¿Para quién es el paquete?"
-    a: "Para hoteles, pousadas, restaurantes, grupos de restaurantes y beach clubs. También funciona para marcas de moda y trajes de baño que necesitan contenido nuevo cada mes."
+  - q: "¿Para quién son los paquetes?"
+    a: "Para restaurantes, bares y hoteles, y para marcas de moda, belleza y lifestyle que necesitan contenido nuevo cada mes."
+  - q: "¿Qué diferencia hay entre el Inicial y el Avanzado?"
+    a: "El Inicial incluye un rodaje de medio día al mes, con 4 videos verticales y 15 fotos editadas. El Avanzado ofrece el doble: dos rodajes de medio día, 8 videos y 30 fotos, además de una planificación enfocada en tendencias y una charla mensual de planificación."
   - q: "¿Publican por nosotros?"
-    a: "No. Tu equipo se encarga de publicar, y los comentarios y mensajes quedan en sus manos. Nosotros te damos el contenido editado, un calendario e ideas de textos, para que publicar te quite el menor tiempo posible."
-  - q: "¿Hay un compromiso mínimo?"
-    a: "Tres meses. Recomendamos seis, porque da tiempo de ver qué funciona con tu público y de cubrir la temporada alta y la baja."
+    a: "No. Planificamos, rodamos y editamos, y tú recibes todo listo para publicar. Las publicaciones, los comentarios y los mensajes quedan en manos de tu equipo."
+  - q: "¿Hay un contrato mínimo?"
+    a: "Sí, de tres meses."
   - q: "¿Cuánto cuesta?"
-    a: "Presupuesto a pedido. Depende de la ubicación, del equipo y de cuánto contenido necesitas. Cuéntanos sobre tu espacio y te respondemos con un presupuesto."
-  - q: "¿Pueden rodar mientras estamos abiertos?"
-    a: "Sí. Planificamos el medio día en tus horas más tranquilas y recogemos las autorizaciones de derechos de imagen de cualquier persona que aparezca en cámara."
-  - q: "Tenemos varios locales. ¿Un paquete puede cubrirlos?"
-    a: "Sí. Podemos alternar entre tus hoteles o restaurantes de un mes a otro, o planificar más tiempo de rodaje si cada uno necesita su propio contenido."
-  - q: "¿En qué se diferencia de los planes de contenido continuo?"
-    a: "Este es un formato mensual fijo: medio día de rodaje, una entrega, un plan. Si necesitas más días de rodaje, casting o contenido de producto y lanzamiento, nuestros planes de contenido continuo se arman según tu volumen."
-related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro, flying-a-drone-in-brazil]
+    a: "Cada paquete tiene un precio fijo mensual. Escríbenos por correo o WhatsApp y te enviamos los precios actuales."
+  - q: "¿Qué no está incluido?"
+    a: "Los modelos, el maquillaje, la escenografía y el equipo extra se presupuestan aparte, así que solo los pagas cuando un rodaje los necesita."
+  - q: "¿Podemos pedir cambios?"
+    a: "Sí. Cada paquete incluye una ronda de ajustes al mes."
+  - q: "¿En qué se diferencian de los planes de contenido continuo?"
+    a: "Los paquetes tienen un formato fijo, con un número definido de rodajes, fotos y videos. Los planes de contenido continuo se arman según tu volumen, con días completos de rodaje, casting y lanzamientos."
+related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro]
 ---
 ## El servicio
-### Contenido nuevo cada mes, sin el trabajo diario.
+### Fotos y videos nuevos cada mes.
 
-La gente mira tu Instagram antes de reservar una habitación o una mesa. Mantenerlo al día requiere buenas fotos, buenos videos y alguien que sepa qué publicar después. Vamos a tu espacio una vez al mes, rodamos medio día y te dejamos un mes de contenido editado, con un plan para usarlo.
+Un paquete mensual de fotos y videos listos para publicar. Tu marca mantiene presencia y calidad en redes, sin que tengas que organizar cada rodaje.
 
-Las habitaciones, la cocina, el nuevo menú, el bar al atardecer, la gente que trabaja ahí: cada mes elegimos lo que más importa en ese momento y rodamos eso.
+Funciona para restaurantes, bares y hoteles, y para marcas de moda, belleza y lifestyle.
 
 ## Cómo funciona
-### Un rodaje, una entrega, una llamada.
+### De la planificación a la entrega.
 
-1. **El rodaje.** Medio día al mes en tu espacio, con fotos y videos verticales cortos planificados en conjunto.
-2. **La entrega.** Todo llega editado y en los formatos correctos, listo para que tu equipo lo publique.
-3. **El plan.** Un calendario de una página muestra qué publicar y cuándo, con ideas de textos para cada semana.
-4. **La llamada.** Una vez al mes hablamos 30 minutos sobre lo que funcionó y planificamos el siguiente rodaje a partir de ahí.
+1. **Planificación.** Elegimos los temas del mes pensando en tu público y en lo que está en tendencia.
+2. **Rodaje.** Hacemos fotos y videos en tu espacio, con un guion aprobado por ti.
+3. **Entrega.** Todo llega editado y en el formato correcto para cada red.
 
-El paquete dura un mínimo de tres meses. Seis es mejor: conocemos bien tu espacio, y tu contenido sigue cuando baja la temporada.
+## Los paquetes
+### Inicial
 
-## En hotelería
-### Sabemos mostrar un lugar donde la gente quiere estar.
+- 1 rodaje de medio día al mes
+- 4 videos verticales editados
+- 15 fotos editadas
+- Planificación mensual de contenido
+- Informe mensual breve
+- 1 ronda de ajustes
 
-Para Portalzinho, una pousada en Paraty, produjimos fotos, video y contenido para redes. También hemos fotografiado moda y trajes de baño en locaciones por todo Río, y llevamos la misma mirada a una terraza, una piscina o un plato.
+### Avanzado
 
-¿Necesitas una sesión completa de tu propiedad o una película de destino? Mira [viajes y hotelería]({{ '/es/services/travel-hospitality/' | relative_url }}). ¿Necesitas más días de rodaje o contenido de producto? Mira [contenido continuo]({{ '/es/services/ongoing-content/' | relative_url }}).
+- 2 rodajes de medio día al mes
+- 8 videos verticales editados
+- 30 fotos editadas
+- Planificación mensual enfocada en tendencias
+- Informe mensual y charla de planificación
+- 1 ronda de ajustes
+
+Ambos paquetes tienen un contrato mínimo de tres meses. Los modelos, el maquillaje, la escenografía y el equipo extra se presupuestan aparte.
+
+## Lo que filmamos
+### Estilo iPhone, imagen de cámara o una mezcla de los dos.
+
+El estilo iPhone es más espontáneo y la imagen de cámara, más producida. Tú eliges, y nosotros te decimos qué va mejor con tu público.
+
+- **Tendencias:** los formatos que funcionan este mes, adaptados a tu marca.
+- **Detrás de cámaras:** el equipo, la preparación y el día a día de quienes lo hacen.
+- **Proceso:** el trabajo hecho a mano, los materiales y los detalles.
+
+## Por qué Babilônia
+### Producción y marketing en un mismo equipo.
+
+Helene Doetsch, directora de la productora, tiene seis años de experiencia como gerente de marketing, así que tu contenido se planifica para tu público y tus metas. Lo rueda un equipo local, que conoce Río y tiene experiencia en campañas internacionales.
+
+Hemos fotografiado platos para MAZ, bolsos para Soli & Sun y maletas para Floyd. ¿Necesitas una sesión completa de tu hotel? Mira [viajes y hotelería]({{ '/es/services/travel-hospitality/' | relative_url }}). ¿Necesitas más volumen o contenido de lanzamiento? Mira [contenido continuo]({{ '/es/services/ongoing-content/' | relative_url }}).

@@ -44,6 +44,30 @@ layout: default
   {% endif %}
 </div>
 
+{% if page.films %}
+<div class="cs-films fade-up">
+  <div class="cs-films-grid">
+    {% for film in page.films %}
+    <div class="cs-film{% if film.wide %} wide{% endif %}">
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ film.youtube_id }}?rel=0&amp;playsinline=1"
+              title="{{ film.title | default: page.title | escape }}"
+              loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
+
+{% if page.gallery %}
+<div class="cs-gallery fade-up">
+  {% for item in page.gallery %}
+  <div class="cs-gallery-item{% if item.wide %} wide{% endif %}"><img loading="lazy" src="{{ item.src | relative_url }}" alt="{{ item.alt | default: page.title | escape }}"></div>
+  {% endfor %}
+</div>
+{% endif %}
+
 {% include related-work.html slugs=page.related label=sv_work_label %}
 
 {% include related-posts.html slugs=page.related_posts %}
