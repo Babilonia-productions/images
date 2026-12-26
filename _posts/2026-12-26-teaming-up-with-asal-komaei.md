@@ -15,6 +15,12 @@ We have news for brands and agencies in Germany: we're teaming up with [Asal Kom
   <figcaption>Praia Vermelha, from Magali Pascal's ALEGRIA campaign.</figcaption>
 </figure>
 
+## Who Asal is
+
+Asal is a creative strategist based in Berlin and works across creative direction, brand strategy, campaigns, events and social media. That includes brand pitches and campaign concepts with The 10% Agency, and helping to build AREA24 and AREA24 TUNES.
+
+So when you talk to Asal about a shoot in Rio, you're talking to someone who knows how a campaign comes together before the camera is out.
+
 ## Why we're doing this
 
 Planning a shoot in Rio from Germany raises a lot of questions before anyone books a flight. Where can we shoot? Who do we cast? What needs a permit? Is the budget realistic? Those conversations go better with someone who is there for you from the start.

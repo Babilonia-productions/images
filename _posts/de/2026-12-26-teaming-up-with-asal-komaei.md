@@ -17,6 +17,12 @@ Wir haben Neuigkeiten für Marken und Agenturen in Deutschland: Wir arbeiten ab 
   <figcaption>Praia Vermelha, aus der ALEGRIA Kampagne von Magali Pascal.</figcaption>
 </figure>
 
+## Wer Asal ist
+
+Asal arbeitet von Berlin aus als Creative Strategist, in den Bereichen Creative Direction, Markenstrategie, Kampagnen, Events und Social Media. Dazu gehören Marken-Pitches und Kampagnenkonzepte mit The 10% Agency sowie die Mitarbeit am Aufbau von AREA24 und AREA24 TUNES.
+
+Wenn Sie mit Asal über einen Dreh in Rio sprechen, sprechen Sie also mit jemandem, der weiß, wie eine Kampagne entsteht, bevor die Kamera läuft.
+
 ## Warum wir das machen
 
 Wer von Deutschland aus einen Dreh in Rio plant, hat viele Fragen, bevor überhaupt ein Flug gebucht ist. Wo können wir drehen? Wen casten wir? Was braucht eine Genehmigung? Ist das Budget realistisch? Solche Gespräche laufen besser, wenn von Anfang an jemand für Sie da ist.
