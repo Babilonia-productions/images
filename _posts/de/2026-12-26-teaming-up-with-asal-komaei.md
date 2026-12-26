@@ -1,38 +1,42 @@
 ---
-title: "Neu im Team: Asal Komaei für unsere Kunden aus Deutschland"
+title: "Chega de Cinza: Asal Komaei ist Partner & Head of Germany"
 date: 2026-12-26 08:00:00 -0300
 author: helene
 lang: de
 permalink: /de/blog/teaming-up-with-asal-komaei/
-description: "Babilônia Productions arbeitet jetzt mit Asal Komaei zusammen, um Kunden aus Deutschland besser zu betreuen und ihren Zugang zu Rio de Janeiro zu koordinieren."
-excerpt: "Asal Komaei verstärkt unser Team, betreut Kunden aus Deutschland und koordiniert ihren Zugang zu Rio."
+description: "Asal Komaei ist jetzt Partner & Head of Germany bei Babilônia Productions und bringt deutsche Marken nach Rio de Janeiro, für Kampagnen, die anders aussehen."
+excerpt: "Werbung in Europa sieht immer öfter gleich aus. Mit Asal Komaei als Partner & Head of Germany ändern wir das, von Rio aus."
 og_image: /assets/img/og/babilonia-productions-default-magali-pascal-praia-vermelha-rio.jpg
 og_image_alt: "Magali Pascal ALEGRIA Kampagne von Babilônia Productions, Häkellook an der Praia Vermelha unter dem Pão de Açúcar"
 services: [production-services-brazil, remote-production, campaign-production]
 ---
-Wir haben Neuigkeiten für Marken und Agenturen in Deutschland: Wir arbeiten ab jetzt mit [Asal Komaei](https://www.instagram.com/asal.komaei/) zusammen. Asal gehört jetzt partnerschaftlich zu unserem Team, damit wir unsere deutschen Kunden besser betreuen und ihren Zugang zu Rio koordinieren können.
+Seien wir ehrlich: Werbung in Europa sieht immer öfter gleich aus. Dieselben grauen Straßen, dieselben Studios, dieselben Gesichter, dieselben Kampagnen.
+
+Also ging es für [Asal Komaei](https://www.instagram.com/asal.komaei/) nach Rio. Und jetzt ist es offiziell: Asal ist bei uns Partner & Head of Germany, und wir freuen uns riesig darüber.
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/og/babilonia-productions-default-magali-pascal-praia-vermelha-rio.jpg' | relative_url }}" alt="Magali Pascal ALEGRIA Kampagne von Babilônia Productions, Häkellook an der Praia Vermelha unter dem Pão de Açúcar" loading="lazy">
   <figcaption>Praia Vermelha, aus der ALEGRIA Kampagne von Magali Pascal.</figcaption>
 </figure>
 
-## Wer Asal ist
+## Asal bringt die Marken, wir bringen Rio
 
-Asal arbeitet von Berlin aus als Creative Strategist, in den Bereichen Creative Direction, Markenstrategie, Kampagnen, Events und Social Media. Dazu gehören Marken-Pitches und Kampagnenkonzepte mit The 10% Agency sowie die Mitarbeit am Aufbau von AREA24 und AREA24 TUNES.
+In Asals Worten: „Ich bringe die Marken. Sie bringen das Licht, die Crew und eine Stadt, die keinen Filter braucht.“
 
-Wenn Sie mit Asal über einen Dreh in Rio sprechen, sprechen Sie also mit jemandem, der weiß, wie eine Kampagne entsteht, bevor die Kamera läuft.
+Asal arbeitet von Berlin aus als Creative Strategist, in den Bereichen Creative Direction, Markenstrategie, Kampagnen, Events und Social Media. Dazu gehören Marken-Pitches und Kampagnenkonzepte mit The 10% Agency sowie die Mitarbeit am Aufbau von AREA24 und AREA24 TUNES. Asal kennt den deutschen Markt und weiß, womit eine Kampagne dort auffällt.
 
-## Warum wir das machen
+Wir leben in Rio und wissen, wie man hier produziert. Zusammen heißt das: internationale Produktionen für Marken, die nicht mehr in der Masse untergehen wollen.
 
-Wer von Deutschland aus einen Dreh in Rio plant, hat viele Fragen, bevor überhaupt ein Flug gebucht ist. Wo können wir drehen? Wen casten wir? Was braucht eine Genehmigung? Ist das Budget realistisch? Solche Gespräche laufen besser, wenn von Anfang an jemand für Sie da ist.
+## Wie wir zusammenarbeiten
 
-## Was das für Sie bedeutet
+Asal ist in Deutschland für Sie da, von der ersten Idee bis zur fertigen Kampagne. Unser Team in Rio kümmert sich um Casting, Locations, Genehmigungen, Crew und den Dreh selbst.
 
-Asal begleitet Sie durch das Projekt und koordiniert Ihren Zugang zu Rio. Vor Ort macht unser Team, was es immer macht: Casting, Locations, Genehmigungen, Crew und den Dreh selbst.
+Sie können mit Ihrem eigenen Team nach Rio kommen oder den Dreh per [Remote-Produktion]({{ '/de/services/remote-production/' | relative_url }}) von Deutschland aus begleiten.
 
-Sie können mit Ihrem eigenen Team nach Rio kommen oder zu Hause bleiben und den Dreh per [Remote-Produktion]({{ '/de/services/remote-production/' | relative_url }}) begleiten.
+## Chega de cinza
 
-## Sie planen einen Dreh in Rio?
+Das ist Portugiesisch und heißt: Schluss mit Grau. Wenn Ihre nächste Kampagne aussehen soll wie keine andere, drehen wir sie in Rio.
 
-Schreiben Sie an contact@babiloniaproductions.com und erzählen Sie uns, was Sie vorhaben. Wenn Sie sich vorher einlesen möchten, beginnen Sie damit, [was ein Dreh in Brasilien kostet]({{ '/de/blog/how-much-does-it-cost-to-shoot-in-brazil/' | relative_url }}).
+Schreiben Sie [Asal auf Instagram](https://www.instagram.com/asal.komaei/) oder an contact@babiloniaproductions.com und erzählen Sie uns, was Sie vorhaben.
+
+Bora, 2027. 🇧🇷🇩🇪
