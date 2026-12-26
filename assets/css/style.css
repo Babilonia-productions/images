@@ -814,16 +814,15 @@
 
   .team-photo { width: 160px; height: 200px; object-fit: cover; }
 
-  /* Stands in for a portrait until there is a photo. */
-  .team-photo-initials {
+  /* Partners show their logo instead of a portrait. */
+  .team-photo-logo {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #F0EBE0;
-    color: var(--crimson);
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 48px;
+    background: var(--white);
   }
+  .team-photo-logo.dark { background: var(--black); }
+  .team-photo-logo img { display: block; max-width: 76%; height: auto; }
 
   .team-bio a { color: var(--crimson); }
 
