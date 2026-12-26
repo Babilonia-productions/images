@@ -8,9 +8,6 @@ subtitle: "Redes ativas, todo mês."
 card_text: "Fotos e vídeos verticais prontos para postar, todo mês, para hospitalidade, moda, beleza e lifestyle. A gente planeja, grava e edita."
 order: 3.7
 related: [casa-rosa, magali-pascal, soli-sun, floyd]
-films:
-  - youtube_id: t8-5KD4XANE
-    wide: true
 gallery:
   - src: /assets/img/babilonia-productions-maz-mezze-hummus-tea.jpg
     alt: "Fotografia de comida para o MAZ pela Babilônia Productions, homus, pão e chá vistos de cima"

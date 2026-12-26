@@ -10,7 +10,7 @@ og_image: /assets/img/og/babilonia-productions-default-magali-pascal-praia-verme
 og_image_alt: "Magali Pascal ALEGRIA Kampagne von Babilônia Productions, Häkellook an der Praia Vermelha unter dem Pão de Açúcar"
 services: [production-services-brazil, remote-production, campaign-production]
 ---
-Wir haben Neuigkeiten für Marken und Agenturen in Deutschland: Wir arbeiten ab jetzt mit [Asal Komaei](https://www.instagram.com/asal.komaei/) zusammen. Asal gehört als Partner-Kontakt zum Team, damit wir unsere deutschen Kunden besser betreuen und ihren Zugang zu Rio koordinieren können.
+Wir haben Neuigkeiten für Marken und Agenturen in Deutschland: Wir arbeiten ab jetzt mit [Asal Komaei](https://www.instagram.com/asal.komaei/) zusammen. Asal gehört jetzt partnerschaftlich zu unserem Team, damit wir unsere deutschen Kunden besser betreuen und ihren Zugang zu Rio koordinieren können.
 
 <figure class="post-figure">
   <img src="{{ '/assets/img/og/babilonia-productions-default-magali-pascal-praia-vermelha-rio.jpg' | relative_url }}" alt="Magali Pascal ALEGRIA Kampagne von Babilônia Productions, Häkellook an der Praia Vermelha unter dem Pão de Açúcar" loading="lazy">

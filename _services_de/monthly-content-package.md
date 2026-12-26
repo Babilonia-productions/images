@@ -8,9 +8,6 @@ subtitle: "Aktive Kanäle, jeden Monat."
 card_text: "Jeden Monat postbereite Fotos und vertikale Videos für Hospitality, Mode, Beauty und Lifestyle, von uns geplant, gedreht und geschnitten."
 order: 3.7
 related: [casa-rosa, magali-pascal, soli-sun, floyd]
-films:
-  - youtube_id: t8-5KD4XANE
-    wide: true
 gallery:
   - src: /assets/img/babilonia-productions-maz-mezze-hummus-tea.jpg
     alt: "Food-Fotografie für MAZ von Babilônia Productions, Hummus, Fladenbrot und Tee von oben"

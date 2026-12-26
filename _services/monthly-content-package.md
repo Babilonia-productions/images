@@ -8,9 +8,6 @@ subtitle: "Active feeds, every month."
 card_text: "Ready-to-post photos and vertical videos every month for hospitality, fashion, beauty and lifestyle brands, planned, shot and edited by us."
 order: 3.7
 related: [casa-rosa, magali-pascal, soli-sun, floyd]
-films:
-  - youtube_id: t8-5KD4XANE
-    wide: true
 gallery:
   - src: /assets/img/babilonia-productions-maz-mezze-hummus-tea.jpg
     alt: "Food photography for MAZ by Babilônia Productions, hummus, flatbread and tea seen from above"
