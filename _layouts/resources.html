@@ -109,8 +109,27 @@ layout: default
     {%- endunless %}
     <div class="index-grid">{{ cards }}
     </div>
+    {%- unless page.topic %}
+    <a class="btn-large res-section-more" href="{{ hub_url | append: tk | append: '/' | relative_url }}">{{ tp.more[lang] | escape }} →</a>
+    {%- endunless %}
   </div>
   {%- endfor %}
+
+  {%- if page.topic %}
+  <div class="res-section fade-up">
+    <div class="res-head"><h2 class="res-title">{{ T.hub.other_topics[lang] }}</h2></div>
+    <div class="index-grid">
+      {%- for tk in T.order %}
+      {%- unless tk == page.topic %}
+      <a class="index-card" href="{{ hub_url | append: tk | append: '/' | relative_url }}">
+        <h3 class="index-card-title">{{ T.topics[tk].name[lang] | escape }}</h3>
+        <p class="index-card-excerpt">{{ T.topics[tk].intro[lang] }}</p>
+      </a>
+      {%- endunless %}
+      {%- endfor %}
+    </div>
+  </div>
+  {%- endif %}
 </section>
 
 {% include cta-strip.html %}
