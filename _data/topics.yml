@@ -43,8 +43,21 @@ hub:
     es: "Ver todo"
     fr: "Tout voir"
 
+  other_topics:
+    en: "More topics"
+    pt: "Mais temas"
+    de: "Weitere Themen"
+    es: "Más temas"
+    fr: "Autres thèmes"
+
 topics:
   location-guides:
+    more:
+      en: "More location guides"
+      pt: "Mais guias de locação"
+      de: "Mehr Location-Guides"
+      es: "Más guías de locaciones"
+      fr: "Plus de guides de lieux"
     name:
       en: "Location Guides"
       pt: "Guias de Locação"
@@ -58,6 +71,12 @@ topics:
       es: "Dónde rodar en Río y en todo Brasil, cuándo ir y qué necesita cada lugar."
       fr: "Où tourner à Rio et partout au Brésil, quand y aller et ce que chaque lieu demande."
   how-to-produce:
+    more:
+      en: "More about production"
+      pt: "Mais sobre produção"
+      de: "Mehr über Produktion"
+      es: "Más sobre producción"
+      fr: "En savoir plus sur la production"
     name:
       en: "How to Produce"
       pt: "Como Produzir"
@@ -71,6 +90,12 @@ topics:
       es: "Presupuestos, permisos, casting, equipo y papeleo, explicados por quienes lo hacen."
       fr: "Budgets, autorisations, casting, matériel et paperasse, expliqués par ceux qui le font."
   stories:
+    more:
+      en: "More stories & ideas"
+      pt: "Mais histórias e ideias"
+      de: "Mehr Geschichten & Ideen"
+      es: "Más historias e ideas"
+      fr: "Plus d'histoires et d'idées"
     name:
       en: "Stories & Ideas"
       pt: "Histórias e Ideias"

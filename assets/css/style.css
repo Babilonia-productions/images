@@ -1540,6 +1540,7 @@
   .res-title a { color: var(--black); text-decoration: none; transition: color 0.2s; }
   .res-title a:hover { color: var(--crimson); }
   .res-intro { font-size: 16px; font-weight: 300; line-height: 1.75; color: var(--muted); max-width: 520px; margin-top: 12px; }
+  .res-section-more { margin-top: 32px; }
   .res-more { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--crimson); text-decoration: none; white-space: nowrap; }
   .res-more:hover { text-decoration: underline; }
   .res-section .index-grid { margin-top: 40px; }
