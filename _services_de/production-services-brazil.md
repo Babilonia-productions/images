@@ -16,7 +16,7 @@ handles:
   - "Hotelbuchungen gegen eine kleine Gebühr"
   - "Catering"
   - "Dolmetscher bei Bedarf, auch wenn unser Team mehrsprachig ist"
-  - "Produktionskoordination auf Englisch und Portugiesisch"
+  - "Produktionskoordination auf Englisch, Portugiesisch, Deutsch und Spanisch"
   - "Problemlösung am Set"
 faq:
   - q: "Können Sie als unser Production Service oder Fixer für einen Dreh in Brasilien arbeiten?"
@@ -26,7 +26,7 @@ faq:
   - q: "Übernehmen Sie auch kleine Jobs, etwa einen Tag Fixing für einen Fotografen?"
     a: "Ja, wenn das Timing passt. Unser Fokus liegt auf Produktionen ab 2.000 US$, aber wir helfen auch einzelnen Fotografen und kleinen Teams mit einem Tag Fixing und Produktionsunterstützung in Rio."
   - q: "Arbeitet Ihr Team auf Englisch?"
-    a: "Ja. Das Team arbeitet auf Englisch und Portugiesisch, und die meisten unserer Kunden sind Marken und Agenturen außerhalb Brasiliens."
+    a: "Ja. Das Team arbeitet auf Englisch, Portugiesisch, Deutsch und Spanisch, und die meisten unserer Kunden sind Marken und Agenturen außerhalb Brasiliens."
   - q: "Welches Budget brauchen wir?"
     a: "Es gibt kein formales Minimum. Ein voller Drehtag mit ein paar Models sowie Foto und Video braucht mindestens 2.000 bis 3.000 US$. Eine typische kleinere Produktion liegt bei 10.000 bis 20.000 US$, größere Produktionen über mehrere Tage darüber."
   - q: "Brauchen wir eine brasilianische Produktionsfirma, um in Brasilien zu drehen?"
@@ -42,7 +42,7 @@ related_posts: [fixer-production-service-or-production-company-brazil, do-you-ne
 ## Was macht ein Fixer in Brasilien?
 ### Ihr lokaler Produktionspartner in Brasilien.
 
-Wenn Sie mit eigener Regie oder eigenem Kreativteam anreisen, kümmern wir uns um alles vor Ort: Crew, Casting, Locations und Zugang, Logistik und die Probleme, mit denen niemand gerechnet hat. Wir arbeiten auf Englisch und Portugiesisch, und der Großteil unserer Arbeit ist für Marken und Agenturen außerhalb Brasiliens.
+Wenn Sie mit eigener Regie oder eigenem Kreativteam anreisen, kümmern wir uns um alles vor Ort: Crew, Casting, Locations und Zugang, Logistik und die Probleme, mit denen niemand gerechnet hat. Wir arbeiten auf Englisch, Portugiesisch, Deutsch und Spanisch, und der Großteil unserer Arbeit ist für Marken und Agenturen außerhalb Brasiliens.
 
 Regelmäßig übernehmen wir den Brasilien-Teil größerer Produktionen. Bei [DSQUARED2s SS26-Kampagne]({{ '/de/work/dsquared2/' | relative_url }}) haben wir mit Mawe Productions bei einem Nachtdreh in Rios Favela Babilônia zusammengearbeitet. Bei [Nike × NOCTA]({{ '/de/work/nike-nocta/' | relative_url }}) haben wir Talent Scouting und Location-Produktion übernommen, mit Executive Production durch Eden.br. Für [Soli&Sun]({{ '/de/work/soli-sun/' | relative_url }}), mit Seasky Productions als Executive Producer, haben wir Casting, Locations, Styling und Crew inhouse umgesetzt.
 

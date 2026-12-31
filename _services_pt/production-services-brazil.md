@@ -16,7 +16,7 @@ handles:
   - "Reservas de hotel, por uma pequena taxa"
   - "Catering"
   - "Tradutores quando necessário, embora nossa equipe seja multilíngue"
-  - "Coordenação de produção em inglês e português"
+  - "Coordenação de produção em inglês, português, alemão e espanhol"
   - "Resolução de problemas no set"
 faq:
   - q: "Vocês podem atuar como production service ou fixer para uma filmagem no Brasil?"
@@ -26,7 +26,7 @@ faq:
   - q: "Vocês aceitam trabalhos pequenos, como um dia de fixer para um fotógrafo?"
     a: "Sim, quando a agenda permite. Nosso foco são produções a partir de R$ 11.000, mas também ajudamos fotógrafos independentes e equipes pequenas com um dia de fixer e apoio de produção pelo Rio."
   - q: "A equipe trabalha em inglês?"
-    a: "Sim. A equipe trabalha em inglês e português, e a maioria dos nossos clientes são marcas e agências de fora do Brasil."
+    a: "Sim. A equipe trabalha em inglês, português, alemão e espanhol, e a maioria dos nossos clientes são marcas e agências de fora do Brasil."
   - q: "Qual orçamento precisamos?"
     a: "Não há mínimo formal. Um dia inteiro de filmagem com alguns modelos e foto e vídeo precisa de pelo menos R$ 11.000 a R$ 16.500. Uma produção menor costuma ficar entre R$ 55.000 e R$ 110.000, e produções maiores, de vários dias, ficam acima disso."
   - q: "Precisamos de uma produtora brasileira para filmar no Brasil?"
@@ -42,7 +42,7 @@ related_posts: [fixer-production-service-or-production-company-brazil, do-you-ne
 ## O Que Faz um Fixer no Brasil?
 ### Sua Parceira de Produção Local no Brasil.
 
-Se você chega com seu próprio diretor ou equipe criativa, cuidamos de tudo em campo: equipe, casting, locações e acessos, logística e os problemas que ninguém previu. Trabalhamos em inglês e português, e a maior parte do nosso trabalho é para marcas e agências de fora do Brasil.
+Se você chega com seu próprio diretor ou equipe criativa, cuidamos de tudo em campo: equipe, casting, locações e acessos, logística e os problemas que ninguém previu. Trabalhamos em inglês, português, alemão e espanhol, e a maior parte do nosso trabalho é para marcas e agências de fora do Brasil.
 
 Assumimos com frequência a parte brasileira de produções maiores. Na [campanha SS26 da DSQUARED2]({{ '/pt/work/dsquared2/' | relative_url }}) fizemos parceria com a Mawe Productions numa filmagem noturna na favela da Babilônia. Em [Nike × NOCTA]({{ '/pt/work/nike-nocta/' | relative_url }}) cuidamos do scouting de talentos e da produção de locações, com produção executiva da Eden.br. Para a [Soli&Sun]({{ '/pt/work/soli-sun/' | relative_url }}), com a Seasky Productions na produção executiva, tocamos casting, locações, styling e equipe internamente.
 
