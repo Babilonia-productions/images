@@ -8,7 +8,7 @@ permalink: /de/privacy/
 ---
 ## Wer wir sind
 
-Babilônia Productions, Rio de Janeiro, Brasilien. CNPJ 60.863.163/0001-20. Bei Fragen zu Ihren Daten schreiben Sie an [contact@babiloniaproductions.com](mailto:contact@babiloniaproductions.com).
+Babilônia Productions, Rio de Janeiro, Brasilien. Babilonia Productions Serviços Audiovisuais LTDA, CNPJ 60.863.163/0001-20. Bei Fragen zu Ihren Daten schreiben Sie an [contact@babiloniaproductions.com](mailto:contact@babiloniaproductions.com).
 
 ## Wenn Sie uns kontaktieren
 
