@@ -1,6 +1,7 @@
 ---
 title: "My Name Is Nativo remporte le prix du meilleur documentaire au Festival du film de São Paulo"
 date: 2026-12-07 00:30:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 description: "Notre documentaire My Name Is Nativo, l'histoire de Fábio Ventura, a remporté le prix du meilleur documentaire au Festival du film de São Paulo. Comment le film est né, du creator fund de Beautiful Destinations à quatre jours de tournage à Rio."
 excerpt: "Hier soir, notre film My Name Is Nativo a remporté le prix du meilleur documentaire au Festival du film de São Paulo. Voici l'histoire derrière le film, et l'équipe qui l'a fait."
@@ -10,7 +11,7 @@ lang: fr
 permalink: /fr/blog/my-name-is-nativo-best-documentary/
 services: [video-production, travel-hospitality, community-projects]
 ---
-Hier soir, notre film *My Name Is Nativo* a remporté le prix du meilleur documentaire au Festival du film de São Paulo !!! Je ne pourrais pas être plus fière de toute l'équipe ❤️
+Hier soir, notre film *My Name Is Nativo* a remporté le prix du meilleur documentaire au [Festival du film de São Paulo](https://www.saopaulofilmfestival.com.br/meu-nome-e-nativo-vence-melhor-documentario-no-sao-paulo-film-festival-2026/) !!! Je ne pourrais pas être plus fière de toute l'équipe ❤️
 
 *My Name Is Nativo* est un film très personnel. Il raconte l'histoire de quelqu'un qui a toujours soutenu mes visions et mon travail créatif.
 
