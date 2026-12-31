@@ -2,15 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/fr/services/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/services/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/services/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/services/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
-  </url>
-  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/"/>
@@ -18,24 +9,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/fr/work/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/work/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/work/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/work/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/fr/blog/stories/</loc>
@@ -56,6 +29,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/location-guides/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/fr/blog/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/"/>
@@ -63,6 +45,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/fr/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/services/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/fr/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/work/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/work/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/work/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/fr/</loc>
@@ -74,15 +74,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/"/>
   </url>
   <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/services/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/services/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/services/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/services/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
-  </url>
-  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/"/>
@@ -92,15 +83,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
   </url>
   <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/es/services/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/services/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/services/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/services/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
-  </url>
-  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/"/>
@@ -108,24 +90,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/es/work/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/work/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/work/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/work/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/es/blog/stories/</loc>
@@ -146,6 +110,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/location-guides/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/es/blog/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/"/>
@@ -153,6 +126,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/es/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/services/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/es/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/work/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/work/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/work/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/es/</loc>
@@ -164,87 +155,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/"/>
   </url>
   <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/services/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/services/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/services/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/services/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/work/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/work/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/work/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/work/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/blog/stories/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/stories/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/stories/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/stories/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/stories/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/stories/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/stories/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/blog/location-guides/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/location-guides/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/location-guides/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/location-guides/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/location-guides/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/location-guides/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/location-guides/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/pt/services/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/services/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/services/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/services/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
-  </url>
-  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/"/>
@@ -252,24 +162,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/pt/work/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/work/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/work/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/work/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/pt/blog/stories/</loc>
@@ -290,6 +182,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/location-guides/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/pt/blog/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/"/>
@@ -299,16 +200,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
   </url>
   <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/pt/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/"/>
+    <loc>https://babiloniaproductions.com/preview/pr-79/pt/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/services/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
   </url>
   <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/work/</loc>
+    <loc>https://babiloniaproductions.com/preview/pr-79/pt/work/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/work/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/work/"/>
@@ -317,13 +218,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
   </url>
   <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
+    <loc>https://babiloniaproductions.com/preview/pr-79/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/blog/stories/</loc>
@@ -344,6 +245,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/location-guides/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/blog/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/"/>
@@ -351,6 +261,96 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/blog/stories/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/stories/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/stories/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/stories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/stories/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/stories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/stories/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/blog/location-guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/location-guides/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/location-guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/location-guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/location-guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/location-guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/location-guides/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/how-to-produce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/how-to-produce/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/blog/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/services/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/work/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/work/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/work/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/services/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/services/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/work/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/work/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/work/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/work/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/</loc>
@@ -362,6 +362,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/lencois-maranhenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/maranhao/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/maranhao/"/>
@@ -369,15 +378,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/maranhao/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/maranhao/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/amazon/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/salvador-bahia/</loc>
@@ -389,13 +389,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
   </url>
   <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/lencois-maranhenses/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
+    <loc>https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/amazon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/fr/privacy/</loc>
@@ -407,6 +407,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/privacy/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/maranhao/"/>
@@ -414,15 +423,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/maranhao/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/maranhao/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/</loc>
@@ -434,49 +434,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
   </url>
   <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/privacy/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/maranhao/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/amazon/</loc>
+    <loc>https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/amazon/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/amazon/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/amazon/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/amazon/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/salvador-bahia/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/lencois-maranhenses/</loc>
@@ -488,6 +452,33 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/maranhao/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/salvador-bahia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/amazon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/es/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/privacy/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/privacy/"/>
@@ -497,76 +488,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/privacy/"/>
   </url>
   <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/maranhao/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/amazon/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/salvador-bahia/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/lencois-maranhenses/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/lencois-maranhenses/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/de/privacy/</loc>
+    <loc>https://babiloniaproductions.com/preview/pr-79/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/privacy/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/privacy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/privacy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/privacy/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/maranhao/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/maranhao/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/amazon/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/amazon/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
-  </url>
-  <url>
-    <loc>https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/salvador-bahia/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/salvador-bahia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
   </url>
   <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/lencois-maranhenses/</loc>
@@ -578,7 +506,79 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
   </url>
   <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/maranhao/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/salvador-bahia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/amazon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
+  </url>
+  <url>
     <loc>https://babiloniaproductions.com/preview/pr-79/pt/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/privacy/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/lencois-maranhenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/lencois-maranhenses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/lencois-maranhenses/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/maranhao/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/maranhao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/maranhao/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/salvador-bahia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/salvador-bahia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/salvador-bahia/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/amazon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://babiloniaproductions.com/preview/pr-79/es/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://babiloniaproductions.com/preview/pr-79/fr/filming-in-brazil/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://babiloniaproductions.com/preview/pr-79/filming-in-brazil/amazon/"/>
+  </url>
+  <url>
+    <loc>https://babiloniaproductions.com/preview/pr-79/de/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://babiloniaproductions.com/preview/pr-79/privacy/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://babiloniaproductions.com/preview/pr-79/pt/privacy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://babiloniaproductions.com/preview/pr-79/de/privacy/"/>
