@@ -1,6 +1,7 @@
 ---
 title: "My Name Is Nativo gewinnt den Preis für den besten Dokumentarfilm beim São Paulo Film Festival"
 date: 2026-12-07 00:30:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 lang: de
 permalink: /de/blog/my-name-is-nativo-best-documentary/
@@ -10,7 +11,7 @@ og_image: /assets/img/og/babilonia-productions-default-magali-pascal-praia-verme
 og_image_alt: "Magali-Pascal-Kampagne ALEGRIA von Babilônia Productions, Häkel-Look an der Praia Vermelha unterhalb des Pão de Açúcar"
 services: [video-production, travel-hospitality, community-projects]
 ---
-Gestern Abend hat unser Film *My Name Is Nativo* beim São Paulo Film Festival den Preis für den besten Dokumentarfilm gewonnen!!! Ich könnte auf das gesamte Team nicht stolzer sein ❤️
+Gestern Abend hat unser Film *My Name Is Nativo* beim [São Paulo Film Festival](https://www.saopaulofilmfestival.com.br/meu-nome-e-nativo-vence-melhor-documentario-no-sao-paulo-film-festival-2026/) den Preis für den besten Dokumentarfilm gewonnen!!! Ich könnte auf das gesamte Team nicht stolzer sein ❤️
 
 *My Name Is Nativo* ist ein sehr persönlicher Film. Er erzählt die Geschichte eines Menschen, der meine Visionen und meine kreative Arbeit immer unterstützt hat.
 
