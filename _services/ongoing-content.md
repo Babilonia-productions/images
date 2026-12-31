@@ -31,12 +31,12 @@ faq:
     a: "Yes. We can follow your existing guidelines and calendar, or help shape them."
 related_posts: [remote-production-in-brazil, best-time-to-shoot-in-rio-de-janeiro, rio-locations-beyond-ipanema]
 ---
-## The Service
+## Ongoing Content Production in Brazil
 ### Big Campaigns, and Everything in Between.
 
 A campaign launches a collection. What keeps a brand in people's feeds is everything that comes after: the Reels, the product shots, the launch posts and the behind the scenes. We produce that content by project, or on a monthly or quarterly plan, so your brand keeps showing up between the big moments.
 
-## How It Works
+## How Does Ongoing Content Work?
 ### A Team That Already Knows Your Brand.
 
 1. **Planning.** We sit down with your team and build a content calendar around launches, seasons and what's working on your channels.

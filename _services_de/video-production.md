@@ -32,7 +32,7 @@ faq:
     a: "Ja, über Partner. Luftaufnahmen kommen von einem Drohnenpiloten, dem wir vertrauen, Kamera, Licht und Grip von Verleihern in Rio."
 related_posts: [the-power-of-authentic-storytelling, shooting-on-film-in-brazil, flying-a-drone-in-brazil, how-much-does-a-music-video-cost-in-brazil]
 ---
-## Die Leistung
+## Film- und Videoproduktion in Rio
 ### Filme mit dokumentarischem Gespür.
 
 Wir produzieren Kampagnenfilme, Musikvideos, Fashion-Filme, Branded Documentaries und Social Content in Rio de Janeiro und ganz Brasilien. Unser Ansatz verbindet dokumentarisches Gespür mit lokalem Zugang: Menschen und Orte aus Rio sowie Geschichten, die über das Offensichtliche hinausgehen. Unsere Mitgründerin Helene kommt aus Journalismus und Dokumentarfilm und weiß, welche Geschichten für eine Marke wirklich funktionieren.

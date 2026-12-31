@@ -36,21 +36,21 @@ faq:
     a: "Yes, especially for models at the top of their careers. For other briefs we run open street castings or go straight to people we already know."
 related_posts: [story-casting-documentaries-brazil, casting-influencers-brazil, casting-models-in-brazil, how-to-cast-real-people-in-brazil, image-rights-brazil-model-release, shooting-in-the-favela-producing-campaigns-brazil-communities]
 ---
-## The Service
+## Casting in Rio and Across Brazil
 ### Faces You Can't Book Through an Agency.
 
 We find the faces for your campaign, film or shoot, in Rio de Janeiro and across Brazil, from agency models to real people found in the street, on the courts and in the community. Most of it runs through Fabio, who has lived in Rio for 40 years and knows who to call for almost any brief, from agency bookers to the right person on the right court.
 
 For [Nike × NOCTA]({{ '/work/nike-nocta/' | relative_url }}), we cast straight from the favela and found the faces through the community itself. For [ProStandard's NFL × Flamengo capsule]({{ '/work/prostandard-flamengo/' | relative_url }}), six faces from the real Rio were cast and on camera seven days after the first conversation.
 
-## How We Cast
+## How Does Casting in Brazil Work?
 ### Open Call, Known Faces or Top Agencies.
 
 It depends on what you need. When the brief calls for real faces, we run a street casting on location for that project, over a day or two. When you need a specific profile, we often already know who that person is. And for models at the top of their careers, we work through agencies.
 
 We cast non-models all the time, especially for a raw, documentary feel: influencers, locals, whoever the story needs. Recent requests include a family of ten for a music video, a 65-year-old woman, and pregnant women and mothers with toddlers for Narah Baptista's social project.
 
-## Story Casting
+## Story Casting for Documentaries
 ### When Their Life Is the Film.
 
 For documentaries and hybrid docs, we cast the story as much as the face. We look for presence, someone who talks well and is up for it, and a life that connects with what the brand stands for. Then we script what's true, so people move through their own routines instead of acting out someone else's, and we never tell them exactly what to say. It's how we made [*My Name Is Nativo*]({{ '/blog/my-name-is-nativo-best-documentary/' | relative_url }}), which won Best Documentary at the São Paulo Film Festival.
@@ -59,7 +59,7 @@ Influencers and creators work the same way. They bring reach, but also a skill o
 
 For you, that means no loose ends: everyone on camera is paid a fair fee, signs a proper contract and image release, and knows where the film will be seen. Many of them are people we already know.
 
-## Why Brazil
+## Why Cast in Brazil?
 ### Range Is the Point.
 
 Brazil has produced some of the most striking models in the world, and the variety of looks, styles and energy makes casting here both easy and exciting. Casting in communities takes care as well as access. Read our view on [shooting in the favela]({{ '/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).

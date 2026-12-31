@@ -34,14 +34,14 @@ faq:
     a: "Si le temps est vraiment mauvais, nous décalons la date sans frais supplémentaires."
 related_posts: [how-a-fashion-campaign-is-produced, how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro, brazil-is-having-a-moment]
 ---
-## Le service
+## Que comprend la production de campagne ?
 ### Une seule équipe, du brief au fichier final.
 
 Babilônia Productions est une société de production basée à Rio de Janeiro. Nous produisons des campagnes de marque de A à Z, du concept, du casting et des lieux jusqu'à l'équipe, au tournage et à la livraison, pour des marques et des agences à Rio et dans les 26 États du Brésil.
 
 La création et la production font partie de la même équipe : rien ne se perd entre le brief et le fichier final. Notre cofondatrice Helene Doetsch est une ancienne journaliste et documentariste, avec une expérience en marketing et en relations presse : l'histoire est donc construite autour de ce que votre marque a besoin de dire. Nous aimons les idées neuves et nous ne copions pas ce qui a déjà été fait. La plupart de nos campagnes livrent vidéo et photo ensemble, avec une seule équipe, plutôt que sous la forme de deux productions séparées.
 
-## Comment ça marche
+## Comment se déroule la production d'une campagne ?
 ### Du premier e-mail à la livraison finale.
 
 1. **Un appel rapide.** Dès réception de votre e-mail, nous vous répondons et organisons une courte réunion pour comprendre ce que vous voulez, ce dont vous avez besoin et quel est votre budget.
@@ -49,7 +49,7 @@ La création et la production font partie de la même équipe : rien ne se perd 
 3. **Le tournage.** Une campagne type compte deux à trois jours de tournage avec 20 à 25 personnes dans l'équipe.
 4. **La livraison.** Généralement un film principal, des formats courts et des reels pour les réseaux sociaux, et de la photographie issue de la même production.
 
-## Délais
+## En combien de temps produire une campagne ?
 ### Rapides quand il le faut. Minutieux quand c'est nécessaire.
 
 Nous adaptons chaque production au projet. Notre capsule NFL × Flamengo pour [ProStandard]({{ '/fr/work/prostandard-flamengo/' | relative_url }}) est passée de la première conversation au premier clap en sept jours. D'autres campagnes bénéficient de plusieurs mois de préparation quand elles demandent autant de soin du détail.

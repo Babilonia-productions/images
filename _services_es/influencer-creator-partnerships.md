@@ -32,7 +32,7 @@ faq:
     a: "Sí, en formatos pequeños: una visita a un lugar con un enfoque social, una presentación o charla, o una actuación de música o baile, para hasta unos 100 invitados."
 related_posts: [image-rights-brazil-model-release, how-to-cast-real-people-in-brazil, brazil-is-having-a-moment]
 ---
-## El servicio
+## Colaboraciones con influencers y creadores en Brasil
 ### Creadores en quienes su audiencia confía.
 
 La gente confía en las personas que sigue. Ayudamos a las marcas a encontrar creadores e influencers brasileños cuyas audiencias realmente encajan, y gestionamos la colaboración desde el primer mensaje hasta los resultados: búsqueda, contacto, honorarios y contratos, briefing, gifting y envío de producto, programas de afiliados como ShopMy y LTK, el contenido en sí y los informes. Hemos hecho trabajos con creadores para marcas como [ProStandard]({{ '/es/work/prostandard-flamengo/' | relative_url }}) y LOX.

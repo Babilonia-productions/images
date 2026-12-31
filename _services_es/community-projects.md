@@ -26,7 +26,7 @@ faq:
     a: "Sí. Una visita con un enfoque social, una pequeña presentación o charla, música o baile. Nosotros encontramos el lugar, la gente y el acceso."
 related_posts: [shooting-in-the-favela-producing-campaigns-brazil-communities, shooting-during-carnival-in-rio, is-it-safe-to-shoot-in-rio]
 ---
-## El servicio
+## Proyectos comunitarios y pequeños eventos en Río
 ### Pequeño, local y arraigado en la comunidad.
 
 No producimos grandes eventos. Lo que hacemos es ayudar a artistas, marcas y creadores a hacer que algo real suceda en las comunidades de Río: un proyecto social, un pequeño show, tu propio encuentro. Son proyectos donde la confianza y el acceso importan más que la escala.

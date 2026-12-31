@@ -1,6 +1,7 @@
 ---
 title: "Do You Need a Permit to Film in Rio de Janeiro?"
 date: 2026-12-09 08:00:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 description: "How filming permits work in Rio de Janeiro: city permits for public locations, beaches and parks, favela residents' associations, timelines of 7 to 15 working days and typical costs."
 excerpt: "Yes. In Rio, filming in any public location needs a permit. The good news is that it's rarely hard. It's almost always just a matter of time and cost."
@@ -33,7 +34,7 @@ It's the same story outside Rio. In São Paulo, for example, Ibirapuera Park is 
 
 ## What it costs and how long it takes
 
-A permit usually costs around R$1,000 (about $180), sometimes more and sometimes less depending on where. City permits take 7 to 15 working days, so for any shoot with public locations, give us at least two weeks, ideally more.
+The city charges no permit fee for filming on the streets. Green spaces such as beaches, parks and environmental reserves are the exception: they carry a charge that depends on the location. Your shoot may also need to pay for security, traffic agents or parking, and private property sets its own location fee. City permits take 7 to 15 working days, so for any shoot with public locations, give us at least two weeks, ideally more.
 
 Drones are a separate process with federal clearances on top, and if you're a foreign production, there's also the ANCINE filing for the shoot itself. We explained how that works in [Fixer, Production Service or Production Company]({{ '/blog/fixer-production-service-or-production-company-brazil/' | relative_url }}).
 
@@ -46,3 +47,5 @@ Don't try to skip permits to save time. Plan for them. Tell us your locations ea
 Sources:
 
 * [Rio Film Commission: Do I have to get a permit for filming in Rio's public locations?](https://riofilmcommission.com/en/?p=22549)
+* [Rio Film Commission: How much does a film permit cost?](https://www.riofilmcommission.com/en/production-guide/how-much-does-a-film-permit-cost/)
+* [Rio Film Commission: First steps, producing in Rio](https://www.riofilmcommission.com/en/first-steps-producing-in-rio/)

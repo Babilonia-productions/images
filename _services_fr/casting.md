@@ -36,21 +36,21 @@ faq:
     a: "Oui, surtout pour les mannequins au sommet de leur carrière. Pour d'autres briefs, nous organisons des castings sauvages ouverts ou nous allons directement vers des personnes que nous connaissons déjà."
 related_posts: [story-casting-documentaries-brazil, casting-influencers-brazil, casting-models-in-brazil, how-to-cast-real-people-in-brazil, image-rights-brazil-model-release, shooting-in-the-favela-producing-campaigns-brazil-communities]
 ---
-## Le service
+## Casting à Rio et dans tout le Brésil
 ### Des visages qu'aucune agence ne peut vous proposer.
 
 Nous trouvons les visages de votre campagne, de votre film ou de votre shooting, à Rio de Janeiro et dans tout le Brésil, des mannequins d'agence aux vraies personnes trouvées dans la rue, sur les terrains de sport et dans les communautés. L'essentiel passe par Fabio, qui vit à Rio depuis 40 ans et sait qui appeler pour presque chaque brief, du booker de l'agence à la bonne personne sur le bon terrain.
 
 Pour [Nike × NOCTA]({{ '/fr/work/nike-nocta/' | relative_url }}), nous avons fait le casting directement dans la favela et trouvé les visages grâce à la communauté elle-même. Pour [la capsule NFL × Flamengo de ProStandard]({{ '/fr/work/prostandard-flamengo/' | relative_url }}), six visages du vrai Rio ont été castés et filmés sept jours après la première conversation.
 
-## Notre façon de caster
+## Comment se passe un casting au Brésil ?
 ### Appel ouvert, visages connus ou grandes agences.
 
 Tout dépend de vos besoins. Quand le brief demande de vrais visages, nous organisons un casting sauvage sur place, propre à ce projet, sur un ou deux jours. Quand vous cherchez un profil précis, nous savons souvent déjà qui est cette personne. Et pour les mannequins au sommet de leur carrière, nous passons par les agences.
 
 Nous castons tout le temps des non-mannequins, surtout pour un rendu brut et documentaire : influenceurs, habitants, toutes les personnes dont l'histoire a besoin. Parmi les demandes récentes : une famille de dix personnes pour un clip musical, une femme de 65 ans, ainsi que des femmes enceintes et des mères avec leurs tout-petits pour le projet social de Narah Baptista.
 
-## Story casting
+## Story casting pour documentaires
 ### Quand leur vie, c'est le film.
 
 Pour les documentaires et les docs hybrides, nous castons l'histoire autant que le visage. Nous cherchons de la présence, quelqu'un qui parle bien et qui est partant, et une vie qui rejoint ce que la marque défend. Ensuite, nous scénarisons ce qui est vrai : les gens évoluent dans leur propre quotidien au lieu de jouer celui de quelqu'un d'autre, et nous ne leur disons jamais exactement quoi dire. C'est comme ça que nous avons fait [*My Name Is Nativo*]({{ '/fr/blog/my-name-is-nativo-best-documentary/' | relative_url }}), qui a remporté le prix du meilleur documentaire au Festival du film de São Paulo.
@@ -59,7 +59,7 @@ Les influenceurs et les créateurs fonctionnent de la même façon. Ils apporten
 
 Pour vous, cela veut dire zéro zone grise : toutes les personnes à l'image reçoivent une rémunération juste, signent un vrai contrat et une cession de droits à l'image, et savent où le film sera vu. Beaucoup d'entre elles sont des gens que nous connaissons déjà.
 
-## Pourquoi le Brésil
+## Pourquoi caster au Brésil ?
 ### La diversité, c'est tout l'enjeu.
 
 Le Brésil a révélé certains des mannequins les plus marquants au monde, et la variété des looks, des styles et des énergies rend le casting ici à la fois simple et passionnant. Caster dans les communautés demande du tact autant que de l'accès. Découvrez notre point de vue sur [le tournage dans la favela]({{ '/fr/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).

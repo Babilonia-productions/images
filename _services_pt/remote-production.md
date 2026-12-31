@@ -30,19 +30,19 @@ faq:
     a: "Sim. Várias marcas, incluindo a LOX, a Hidratei e a Cantao, já nos enviaram seus produtos para fotografar no Rio, sem ninguém da marca no set."
 related_posts: [remote-production-in-brazil, how-to-write-a-production-brief, bringing-camera-gear-to-brazil]
 ---
-## O Serviço
+## O Que É Produção Remota?
 ### A Filmagem Completa, Dirigida de Casa.
 
 A produção remota permite que uma marca filme no Brasil sem trazer uma equipe do outro lado do Atlântico. Você dirige de onde estiver, e nossa equipe cuida de cada peça em campo: casting, locações, styling, equipe e a filmagem em si.
 
-## Acompanhamento
+## Dá Para Acompanhar a Filmagem a Distância?
 ### Tão Envolvido Quanto Você Quiser.
 
 A maioria dos clientes não precisa assistir ao vivo, mas fica em contato com a gente o tempo todo. O WhatsApp é o nosso canal de sempre, mandamos atualizações a cada etapa e, se você quiser uma transmissão ao vivo do set, sem problema. Você decide o quanto quer se envolver.
 
 Alguns trabalhos remotos são tão simples quanto nos enviar o produto. A LOX, a Hidratei e a Cantao, além de várias marcas menores, já nos mandaram seus produtos para fotografar no Rio, sem ninguém da marca no set.
 
-## Prova
+## Exemplo de Produção Remota
 ### Uma Bolsa no Rio, Dirigida da Europa.
 
 A [Soli&Sun]({{ '/pt/work/soli-sun/' | relative_url }}), gerenciando tudo da Europa, precisava da campanha filmada no Rio sem ninguém pegar um avião. Com a Seasky Productions na produção executiva, assumimos a parte brasileira: casting, locações, styling e equipe, tudo internamente. Foto e vídeo saíram de uma única produção, executada conforme o briefing a milhares de quilômetros de distância.

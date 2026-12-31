@@ -1,6 +1,7 @@
 ---
 title: "How Much Does It Cost to Shoot in Brazil? A Rio Producer's Answer"
 date: 2026-11-19 07:00:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 description: "Real numbers for shooting a campaign in Brazil: what a shoot day costs, what a typical production runs, and why Rio is cheaper than Europe but pricier than you think."
 excerpt: "Brazil is cheaper than Europe or the US. It's also, almost always, more expensive than people expect. Here's where the money goes, and how to make it go further."
@@ -41,7 +42,7 @@ To give you a feel for rates (in reais, with dollars at roughly R$5.6 to the dol
 - **Photographers** who are good, solid professionals start around R$4,000 (about $710). The better known the photographer, or the more specific their niche, like analog and film, the higher it goes, easily into thousands of dollars.
 - **Fixers** run between R$800 and R$2,000 a day (about $140 to $360), depending on how complex the job is.
 - **Makeup artists** rarely go below R$1,500 (about $270).
-- **Permits** usually cost around R$1,000 (about $180) each, sometimes more, sometimes less, depending on where.
+- **Permits**: in Rio, the city charges no fee for filming on the streets. Beaches, parks and environmental reserves carry a charge that depends on the location.
 
 The three things clients forget to budget for most often are catering, transport and location fees. Put them in from the start and the quote you get back won't be a surprise.
 

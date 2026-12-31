@@ -26,7 +26,7 @@ faq:
     a: "Yes. We shoot in favelas with locals who know the residents' association, and we've produced music videos across theaters, beaches, favelas and artists' own homes."
 related_posts: [how-much-does-a-music-video-cost-in-brazil, making-a-music-video-vs-a-campaign, music-video-formats-rio, how-to-cast-real-people-in-brazil]
 ---
-## The Service
+## Music Video Production in Rio
 ### A Video That Sounds Like the Artist.
 
 A music video is more personal than a campaign. A campaign is about the brand and its audience. A music video is about the artist: who they are, their personality, and the message they want to put out, whether that's political, creative or a life lesson. Some subjects need to be handled with extra sensitivity, and we factor that in from the first call.

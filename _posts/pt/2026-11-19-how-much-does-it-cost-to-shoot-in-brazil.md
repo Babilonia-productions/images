@@ -1,6 +1,7 @@
 ---
 title: "Quanto Custa Filmar no Brasil? A Resposta de uma Produtora do Rio"
 date: 2026-11-19 07:00:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 description: "Números reais para filmar uma campanha no Brasil: quanto custa uma diária, quanto sai uma produção típica e por que o Rio é mais barato que a Europa, mas mais caro do que você imagina."
 excerpt: "O Brasil é mais barato que a Europa ou os EUA. E também, quase sempre, mais caro do que as pessoas esperam. Veja para onde vai o dinheiro e como fazê-lo render mais."
@@ -43,7 +44,7 @@ Para você ter uma ideia dos valores (em reais, com o dólar a cerca de R$ 5,60 
 - **Fotógrafos** bons e profissionais sólidos começam em torno de R$ 4.000 (cerca de US$ 710). Quanto mais conhecido o fotógrafo, ou mais específico o nicho, como analógico e filme, mais alto fica, facilmente na casa dos milhares de dólares.
 - **Fixers** cobram entre R$ 800 e R$ 2.000 por dia (cerca de US$ 140 a US$ 360), dependendo da complexidade do trabalho.
 - **Maquiadores** raramente cobram menos de R$ 1.500 (cerca de US$ 270).
-- **Autorizações** costumam custar em torno de R$ 1.000 (cerca de US$ 180) cada, às vezes mais, às vezes menos, dependendo do lugar.
+- **Autorizações**: no Rio, a prefeitura não cobra taxa para filmar nas ruas. Praias, parques e reservas ambientais têm um custo conforme o local.
 
 As três coisas que os clientes mais esquecem de orçar são catering, transporte e taxas de locação. Coloque-as desde o início e o orçamento que você receber de volta não vai ser uma surpresa.
 

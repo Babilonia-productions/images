@@ -26,7 +26,7 @@ faq:
     a: "Sí. Rodamos en favelas con gente local que conoce a la asociación de vecinos, y hemos producido videoclips en teatros, playas, favelas y en las propias casas de los artistas."
 related_posts: [how-much-does-a-music-video-cost-in-brazil, making-a-music-video-vs-a-campaign, music-video-formats-rio, how-to-cast-real-people-in-brazil]
 ---
-## El servicio
+## Producción de videoclips en Río
 ### Un video que suena como el artista.
 
 Un videoclip es más personal que una campaña. Una campaña trata sobre la marca y su público. Un videoclip trata sobre el artista: quién es, su personalidad y el mensaje que quiere transmitir, ya sea político, creativo o una lección de vida. Algunos temas deben tratarse con especial sensibilidad, y lo tenemos en cuenta desde la primera llamada.

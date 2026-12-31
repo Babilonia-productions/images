@@ -1,6 +1,7 @@
 ---
 title: "Quanto Custa Produzir um Ensaio de Moda no Rio de Janeiro?"
 date: 2026-12-20 00:00:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 description: "Quanto custa um ensaio de moda no Rio: cachês de modelo, fotógrafo e maquiagem, quanto sai uma diária completa com foto e vídeo, e o que faz o orçamento subir ou descer."
 excerpt: "Um ensaio de moda no Rio pode ser um fotógrafo, um modelo e uma manhã na praia, ou três diárias com 25 pessoas no set. Aqui vão os números reais de cada um, e para onde vai o dinheiro."
@@ -54,7 +55,7 @@ Todo orçamento começa com a taxa de produção, mais impostos de 11% a 15%, de
 - **Modelos.** A partir de R$ 1.500 para quem está começando, ainda sem agência. Um dos principais modelos do Brasil pode chegar a R$ 40.000.
 - **Fotógrafo.** Profissionais bons e sólidos começam em torno de R$ 4.000. Quanto mais conhecido o nome, ou mais específico o nicho, como fotografia analógica, mais alto fica.
 - **Beleza e styling.** Maquiadores raramente cobram menos de R$ 1.500. Styling e cabelo entram como itens próprios, e o valor depende de quantos looks e quantos modelos.
-- **Locação.** Autorizações para espaços públicos custam em torno de R$ 1.000 cada. Casas e mansões particulares têm a sua própria diária, e favelas incluem uma taxa para a comunidade.
+- **Locação.** A prefeitura não cobra taxa de autorização para as ruas, enquanto praias, parques e reservas ambientais têm um custo conforme o local. Casas e mansões particulares têm a sua própria diária, e favelas incluem uma taxa para a comunidade.
 - **Equipe de set.** Produtor, assistentes e, quando a equipe se divide entre locações, segurança.
 - **Transporte e catering.** Os dois itens que mais esquecem de orçar.
 - **Equipamento.** Alugamos câmera e luz em locadoras do Rio para cada trabalho.

@@ -39,19 +39,19 @@ faq:
     a: "Sim. Cuidamos do transporte da produção e dos traslados do aeroporto, do catering e de reservas de hotel por uma pequena taxa. Tradutores estão disponíveis se necessário, mas nossa equipe é multilíngue, então raramente é preciso."
 related_posts: [fixer-production-service-or-production-company-brazil, do-you-need-a-permit-to-film-in-rio, bringing-camera-gear-to-brazil, is-it-safe-to-shoot-in-rio, how-much-does-it-cost-to-shoot-in-brazil]
 ---
-## O Serviço
+## O Que Faz um Fixer no Brasil?
 ### Sua Parceira de Produção Local no Brasil.
 
 Se você chega com seu próprio diretor ou equipe criativa, cuidamos de tudo em campo: equipe, casting, locações e acessos, logística e os problemas que ninguém previu. Trabalhamos em inglês e português, e a maior parte do nosso trabalho é para marcas e agências de fora do Brasil.
 
 Assumimos com frequência a parte brasileira de produções maiores. Na [campanha SS26 da DSQUARED2]({{ '/pt/work/dsquared2/' | relative_url }}) fizemos parceria com a Mawe Productions numa filmagem noturna na favela da Babilônia. Em [Nike × NOCTA]({{ '/pt/work/nike-nocta/' | relative_url }}) cuidamos do scouting de talentos e da produção de locações, com produção executiva da Eden.br. Para a [Soli&Sun]({{ '/pt/work/soli-sun/' | relative_url }}), com a Seasky Productions na produção executiva, tocamos casting, locações, styling e equipe internamente.
 
-## Para Quem É
+## Quem Precisa de Production Service no Brasil?
 ### Feito Para Marcas Que Filmam de Fora.
 
 A maioria dos nossos clientes de production service vem da Europa, e muitos dos Estados Unidos. Para uma marca estrangeira, o Brasil é difícil de acessar sozinho: é preciso cumprir as regras locais, ter acesso, falar a língua e conhecer a rede, e a Ancine exige uma produtora brasileira registrada no projeto. Somos registrados, e é esse o papel que assumimos.
 
-## Antes de Chegar
+## O Que Saber Antes de Filmar no Brasil
 ### Não Dá Para Chegar e Filmar.
 
 O erro mais comum de equipes estrangeiras é achar que podem filmar em qualquer lugar. Locações precisam de consentimento e das liberações legais certas, e o Brasil é rigoroso com direito de imagem, então as pessoas que aparecem na câmera precisam autorizar. Resolvemos tudo isso antes da filmagem, não no dia.

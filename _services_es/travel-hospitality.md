@@ -32,7 +32,7 @@ faq:
     a: "Sí. De la misma producción entregamos fotos listas para tus anuncios, películas en horizontal y versiones cortas en vertical, en los formatos que necesita cada canal."
 related_posts: [my-name-is-nativo-best-documentary, flying-a-drone-in-brazil, rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro]
 ---
-## El servicio
+## Contenido de viajes y hotelería en Brasil
 ### Contenido de viajes que te hace sentir allí.
 
 Las marcas de viajes venden una sensación antes de vender una habitación. Producimos foto y video para hoteles, pousadas y resorts, plataformas de alquiler de corta estadía y de reservas, medios de viajes y marcas de turismo: la propiedad en sí, las personas que la hacen posible y el lugar que la rodea.
@@ -46,7 +46,7 @@ Para Portalzinho, una pousada en Paraty, produjimos fotos, video y contenido par
 
 También nos encargamos de la producción de línea de [My Name Is Nativo]({{ '/es/blog/my-name-is-nativo-best-documentary/' | relative_url }}) para Beautiful Destinations, hecha con su fondo para creadores: la historia de Fábio Ventura, rodada en cuatro días en Río con un equipo de 20 personas, desde escenas subacuáticas hasta boxeo en las azoteas de Babilônia. La película ganó el premio al Mejor Documental en el São Paulo Film Festival 2026.
 
-## Por qué Brasil
+## ¿Por qué filmar contenido de viajes en Brasil?
 ### Playa, selva y ciudad en un solo viaje.
 
 Brasil le da variedad a un rodaje de viajes: las playas y los miradores de Río, la Mata Atlántica a poca distancia por carretera, pueblos coloniales, las islas y la costa del Nordeste. Buscamos propiedades y locaciones [más allá de la postal]({{ '/es/blog/rio-locations-beyond-ipanema/' | relative_url }}), encontramos la luz en la época adecuada del año y hacemos casting de gente real, huéspedes, anfitriones y gente local, para que el contenido se vea vivido.

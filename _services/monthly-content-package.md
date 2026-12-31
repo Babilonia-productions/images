@@ -40,14 +40,14 @@ faq:
     a: "The packages are a fixed format with a set number of shoots, photos and videos. Our ongoing content plans are built around your volume, with full shoot days, casting and launches."
 related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro]
 ---
-## The Service
+## Monthly Photo and Video Content
 ### New Photos and Videos Every Month.
 
 A monthly package of photos and videos, ready to post. Your brand stays present on social media and keeps its quality, without you having to organise every shoot.
 
 It works for restaurants, bars and hotels, and for fashion, beauty and lifestyle brands.
 
-## How It Works
+## How Does a Monthly Package Work?
 ### From Planning to Delivery.
 
 1. **Planning.** We choose the month's themes with your audience in mind, and with what's trending.

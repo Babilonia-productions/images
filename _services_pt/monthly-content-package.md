@@ -40,14 +40,14 @@ faq:
     a: "Os pacotes têm formato fixo, com um número definido de gravações, fotos e vídeos. Os planos de conteúdo contínuo são montados de acordo com o seu volume, com diárias completas, casting e lançamentos."
 related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro]
 ---
-## O Serviço
+## Conteúdo Mensal de Foto e Vídeo
 ### Fotos e Vídeos Novos Todo Mês.
 
 Um pacote mensal de fotos e vídeos prontos para postar. Sua marca mantém presença e qualidade nas redes, sem você precisar organizar cada gravação.
 
 Funciona para restaurantes, bares e hotéis, e para marcas de moda, beleza e lifestyle.
 
-## Como Funciona
+## Como Funciona o Pacote Mensal?
 ### Do Planejamento à Entrega.
 
 1. **Planejamento.** Temas do mês pensados para o seu público, com o que está em alta.

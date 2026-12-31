@@ -39,19 +39,19 @@ faq:
     a: "Ja. Wir organisieren Produktionstransport und Flughafentransfers, Catering und gegen eine kleine Gebühr Hotelbuchungen. Dolmetscher sind bei Bedarf verfügbar, aber da unser Team mehrsprachig ist, braucht man sie selten."
 related_posts: [fixer-production-service-or-production-company-brazil, do-you-need-a-permit-to-film-in-rio, bringing-camera-gear-to-brazil, is-it-safe-to-shoot-in-rio, how-much-does-it-cost-to-shoot-in-brazil]
 ---
-## Die Leistung
+## Was macht ein Fixer in Brasilien?
 ### Ihr lokaler Produktionspartner in Brasilien.
 
 Wenn Sie mit eigener Regie oder eigenem Kreativteam anreisen, kümmern wir uns um alles vor Ort: Crew, Casting, Locations und Zugang, Logistik und die Probleme, mit denen niemand gerechnet hat. Wir arbeiten auf Englisch und Portugiesisch, und der Großteil unserer Arbeit ist für Marken und Agenturen außerhalb Brasiliens.
 
 Regelmäßig übernehmen wir den Brasilien-Teil größerer Produktionen. Bei [DSQUARED2s SS26-Kampagne]({{ '/de/work/dsquared2/' | relative_url }}) haben wir mit Mawe Productions bei einem Nachtdreh in Rios Favela Babilônia zusammengearbeitet. Bei [Nike × NOCTA]({{ '/de/work/nike-nocta/' | relative_url }}) haben wir Talent Scouting und Location-Produktion übernommen, mit Executive Production durch Eden.br. Für [Soli&Sun]({{ '/de/work/soli-sun/' | relative_url }}), mit Seasky Productions als Executive Producer, haben wir Casting, Locations, Styling und Crew inhouse umgesetzt.
 
-## Für wen
+## Wer braucht einen Production Service in Brasilien?
 ### Gemacht für Marken, die aus dem Ausland drehen.
 
 Die meisten unserer Production-Service-Kunden kommen aus Europa, viele auch aus den USA. Für eine ausländische Marke ist Brasilien allein schwer zugänglich: Sie müssen lokale Vorschriften einhalten, Zugang bekommen, die Sprache sprechen und das Netzwerk kennen, und ANCINE verlangt eine dort registrierte brasilianische Produktionsfirma im Projekt. Wir sind registriert, und genau diese Rolle übernehmen wir.
 
-## Bevor Sie landen
+## Was Sie vor einem Dreh in Brasilien wissen sollten
 ### Einfach anreisen und drehen geht nicht.
 
 Der häufigste Fehler ausländischer Crews ist die Annahme, sie könnten überall drehen. Locations brauchen Einwilligungen und die richtigen rechtlichen Freigaben, und Brasilien ist streng bei den Bildrechten: Die Menschen, die vor der Kamera zu sehen sind, müssen zustimmen. Wir klären all das vor dem Dreh, nicht erst am Tag selbst.

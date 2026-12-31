@@ -32,7 +32,7 @@ faq:
     a: "Oui, pour des formats plus petits : une visite dans un lieu avec une dimension sociale, une présentation ou une conférence, ou une performance musicale ou dansée, jusqu'à environ 100 invités."
 related_posts: [image-rights-brazil-model-release, how-to-cast-real-people-in-brazil, brazil-is-having-a-moment]
 ---
-## Le service
+## Partenariats influenceurs et créateurs au Brésil
 ### Des créateurs en qui leur audience a confiance.
 
 On fait confiance aux personnes que l'on suit. Nous aidons les marques à trouver des créateurs et influenceurs brésiliens dont l'audience leur correspond vraiment, et nous pilotons le partenariat du premier message jusqu'aux résultats : sourcing, prise de contact, cachets et contrats, brief, gifting et seeding, programmes d'affiliation comme ShopMy et LTK, le contenu lui-même et le reporting. Nous avons mené des projets avec des créateurs pour des marques comme [ProStandard]({{ '/fr/work/prostandard-flamengo/' | relative_url }}) et LOX.

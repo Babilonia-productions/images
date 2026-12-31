@@ -1,6 +1,7 @@
 ---
 title: "Combien coûte un shooting de mode à Rio de Janeiro ?"
 date: 2026-12-20 00:00:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 description: "Ce que coûte un shooting de mode à Rio : tarifs des mannequins, photographes et maquilleurs, budget d'une journée complète avec photo et vidéo, et ce qui fait monter ou baisser la facture."
 excerpt: "Un shooting de mode à Rio, ça peut être un photographe, un mannequin et une matinée sur la plage, ou trois jours de tournage avec 25 personnes sur le plateau. Voici les vrais chiffres pour chaque cas, et où va l'argent."
@@ -54,7 +55,7 @@ Chaque budget commence par les honoraires de production, plus des taxes de 11 % 
 - **Mannequins.** À partir de 1 500 R$ (environ 270 $) pour quelqu'un qui débute, encore sans agence. L'un des meilleurs mannequins du Brésil peut coûter jusqu'à 40 000 R$ (environ 7 100 $).
 - **Photographe.** Les bons professionnels solides démarrent autour de 4 000 R$ (environ 710 $). Plus le nom est connu, ou plus la niche est spécifique, comme l'argentique, plus le tarif grimpe.
 - **Beauté et stylisme.** Les maquilleurs sont rarement en dessous de 1 500 R$ (environ 270 $). Le stylisme et la coiffure sont des postes à part, et le montant dépend du nombre de looks et de mannequins.
-- **Lieu.** Les autorisations pour les lieux publics tournent autour de 1 000 R$ (environ 180 $) chacune. Les maisons et villas privées ont leur propre tarif à la journée, et les favelas incluent une contribution pour la communauté.
+- **Lieu.** La ville ne facture pas d'autorisation pour la rue, tandis que les plages, parcs et réserves naturelles ont un coût qui dépend du lieu. Les maisons et villas privées ont leur propre tarif à la journée, et les favelas incluent une contribution pour la communauté.
 - **Équipe de plateau.** Un producteur, des assistants et, quand l'équipe se répartit entre plusieurs lieux, la sécurité.
 - **Transport et catering.** Les deux postes que les gens oublient le plus souvent de budgéter.
 - **Matériel.** Pour chaque projet, nous louons caméra et lumière auprès de loueurs à Rio.

@@ -39,19 +39,19 @@ faq:
     a: "Sí. Nos ocupamos del transporte de producción y los traslados al aeropuerto, el catering y las reservas de hotel por una pequeña tarifa. Hay traductores disponibles si hacen falta, aunque nuestro equipo es multilingüe, así que rara vez es necesario."
 related_posts: [fixer-production-service-or-production-company-brazil, do-you-need-a-permit-to-film-in-rio, bringing-camera-gear-to-brazil, is-it-safe-to-shoot-in-rio, how-much-does-it-cost-to-shoot-in-brazil]
 ---
-## El servicio
+## ¿Qué hace un fixer en Brasil?
 ### Tu socio de producción local en Brasil.
 
 Si llegas con tu propio director o equipo creativo, nosotros nos ocupamos de todo sobre el terreno: equipo, casting, locaciones y acceso, logística y los problemas que nadie había previsto. Trabajamos en inglés y portugués, y la mayor parte de nuestro trabajo es para marcas y agencias de fuera de Brasil.
 
 Con frecuencia nos encargamos de la parte brasileña de producciones más grandes. En [la campaña SS26 de DSQUARED2]({{ '/es/work/dsquared2/' | relative_url }}) colaboramos con Mawe Productions en un rodaje nocturno en la favela de Babilônia, en Río. En [Nike × NOCTA]({{ '/es/work/nike-nocta/' | relative_url }}) nos ocupamos del scouting de talento y de la producción en locaciones, con producción ejecutiva de Eden.br. Para [Soli&Sun]({{ '/es/work/soli-sun/' | relative_url }}), con Seasky Productions como productora ejecutiva, llevamos el casting, las locaciones, el estilismo y el equipo con recursos propios.
 
-## Para quién es
+## ¿Quién necesita un production service en Brasil?
 ### Pensado para marcas que ruedan desde el extranjero.
 
 La mayoría de nuestros clientes de production service vienen de Europa, y muchos de Estados Unidos. Para una marca extranjera, Brasil es difícil de abordar por cuenta propia: hay que cumplir las normas locales, conseguir acceso, hablar el idioma y conocer la red, y ANCINE exige que en el proyecto haya una productora brasileña registrada en ella. Nosotros estamos registrados, y ese es el papel que asumimos.
 
-## Antes de aterrizar
+## Qué saber antes de filmar en Brasil
 ### No basta con llegar y rodar.
 
 El error más común de los equipos extranjeros es dar por hecho que pueden rodar en cualquier lugar. Las locaciones necesitan consentimiento y las autorizaciones legales correspondientes, y Brasil es estricto con los derechos de imagen, así que las personas que aparecen en cámara tienen que dar su acuerdo. Lo resolvemos todo antes del rodaje, no el mismo día.

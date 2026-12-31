@@ -32,7 +32,7 @@ faq:
     a: "Sí, a través de socios. Las tomas aéreas vienen de un operador de dron de confianza, y la cámara, la iluminación y el grip, de casas de alquiler de Río."
 related_posts: [the-power-of-authentic-storytelling, shooting-on-film-in-brazil, flying-a-drone-in-brazil, how-much-does-a-music-video-cost-in-brazil]
 ---
-## El servicio
+## Producción de cine y video en Río
 ### Películas con instinto documental.
 
 Producimos películas de campaña, videoclips, fashion films, documentales de marca y contenido para redes en Río de Janeiro y en todo Brasil. Nuestro enfoque combina instinto documental con acceso local a personas y lugares de Río, e historias que van más allá de lo obvio. Nuestra cofundadora Helene viene del periodismo y del cine documental, y sabe qué historias funcionan de verdad para una marca.

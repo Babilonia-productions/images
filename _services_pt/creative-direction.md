@@ -27,14 +27,14 @@ faq:
     a: "No tempo que o projeto pede. Na cápsula NFL × Flamengo da ProStandard, conceito, casting, locações e cronograma ficaram prontos em sete dias desde a primeira conversa."
 related_posts: [how-to-write-a-production-brief, the-power-of-authentic-storytelling, carnival-campaign-ideas-for-brands, rio-locations-beyond-ipanema]
 ---
-## O Serviço
+## O Que Inclui a Direção Criativa?
 ### A Ideia Vem Primeiro.
 
 Toda boa campanha começa com uma decisão sobre o que vale a pena produzir. Ajudamos marcas e agências a tomar essa decisão: qual é a história, quem vai contá-la, onde ela acontece e como ela se parece, em filme, foto e redes sociais.
 
 A direção criativa é liderada por Helene Dotsch, nossa cofundadora e diretora de produção, diretora, ex-jornalista e documentarista, com experiência em marketing e relações públicas. Ela sabe o que faz uma boa história e quais histórias realmente funcionam para uma marca dentro do seu plano de marketing. Gostamos de ideias novas e não copiamos o trabalho dos outros, então somos a escolha certa se você quer contar uma história que ainda não foi contada.
 
-## Como Funciona
+## Como Funciona a Direção Criativa?
 ### Do Briefing ao Roteiro.
 
 1. **Escuta.** Uma conversa rápida para entender a marca, o produto, o público e o orçamento.
@@ -42,7 +42,7 @@ A direção criativa é liderada por Helene Dotsch, nossa cofundadora e diretora
 3. **Direção de arte.** Cenário, objetos, styling e cor, para que cada frame carregue a mesma ideia.
 4. **Produção.** A mesma equipe leva tudo para o set, para que o conceito sobreviva ao dia de gravação.
 
-## Por Que o Brasil
+## Por Que Desenvolver o Conceito no Brasil?
 ### Ideias Feitas com o Que Existe de Verdade.
 
 Como produzimos em campo, nossos conceitos nascem de lugares e pessoas que conhecemos: lajes com vista para o morro, quadras de favela, praias protegidas, arquitetura modernista e um casting com diversidade real. A ideia nunca é algo que um estúdio conseguiria imitar.

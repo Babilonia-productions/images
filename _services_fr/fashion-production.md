@@ -32,7 +32,7 @@ faq:
     a: "Oui. Nous travaillons régulièrement en studio, notamment pour nos projets liés aux Latin Grammys. C'est pertinent quand vous avez besoin d'un lookbook et d'une campagne lifestyle en même temps."
 related_posts: [how-a-fashion-campaign-is-produced, how-much-does-a-fashion-shoot-cost-in-rio, fashion-brands-ss2027-campaigns-rio-production-company, rio-locations-beyond-ipanema, carnival-campaign-ideas-for-brands, how-to-cast-real-people-in-brazil]
 ---
-## Le service
+## Production de mode à Rio
 ### Des campagnes mode qui ont du pouls.
 
 La mode représente l'essentiel de ce que nous produisons. Nous avons tourné les campagnes SS26 de [DSQUARED2]({{ '/fr/work/dsquared2/' | relative_url }}), d'[Ernest Leoty]({{ '/fr/work/ernest-leoty/' | relative_url }}) et de [Floyd]({{ '/fr/work/floyd/' | relative_url }}), lancé la collection ALEGRIA de [Magali Pascal]({{ '/fr/work/magali-pascal/' | relative_url }}), et travaillé avec des marques comme Farm, Arezzo et Lokoa The Label.
@@ -48,7 +48,7 @@ Nous avons des stylistes, des coiffeurs et maquilleurs, des photographes et des 
 
 Parmi nos habitués : le styliste Gabriel Menezes, le coiffeur Igor Oliveira, et les photographes Victor Pollock et [Rafael Moura](https://www.instagram.com/rafael_moura/){:target="_blank" rel="noopener noreferrer"}. En vidéo, c'est souvent notre propre Helene Doetsch qui est derrière la caméra.
 
-## Pourquoi Rio
+## Pourquoi shooter la mode à Rio ?
 ### La ville fait le stylisme.
 
 La plupart des clients mode demandent d'abord les plages, Ipanema en tête, et si vous voulez une plage plus calme et plus sauvage, nous pouvons la trouver aussi. Beaucoup veulent aussi les scènes typiques du Brésil : des bars et restaurants qui ont leur propre caractère, des monuments, des points de vue et des favelas.

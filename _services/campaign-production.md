@@ -34,14 +34,14 @@ faq:
     a: "If the weather is really bad, we move the date at no extra charge."
 related_posts: [how-a-fashion-campaign-is-produced, how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro, brazil-is-having-a-moment]
 ---
-## The Service
+## What Does Campaign Production Include?
 ### One Team, Brief to Final File.
 
 Babilônia Productions is a production company based in Rio de Janeiro. We produce brand campaigns end to end, from concept, casting and locations to crew, shoot and delivery, for brands and agencies in Rio and across all 26 Brazilian states.
 
 Creative and production sit in the same team, so nothing gets lost between the brief and the final file. Our co-founder Helene Doetsch is a former journalist and documentary filmmaker with a marketing and PR background, so the story is built around what your brand needs to say. We like new ideas and we don't copy what's already been done. Most of our campaigns deliver motion and stills together, from one crew, rather than as two separate bookings.
 
-## How It Works
+## How Does a Campaign Shoot Work?
 ### From First Email to Final Delivery.
 
 1. **A quick call.** When your email comes in, we follow up right away and set up a short meeting to understand what you want, what you need and what the budget looks like.
@@ -49,7 +49,7 @@ Creative and production sit in the same team, so nothing gets lost between the b
 3. **The shoot.** A typical campaign runs two to three shoot days with 20 to 25 people on the crew.
 4. **Delivery.** Usually a hero film, shorts and reels for social media, and photography from the same production.
 
-## Timing
+## How Fast Can You Produce a Campaign?
 ### Fast When It Has to Be. Careful When It Should Be.
 
 We shape every production around the project. Our NFL × Flamengo capsule for [ProStandard]({{ '/work/prostandard-flamengo/' | relative_url }}) went from the first conversation to the camera rolling in seven days. Other campaigns get months of prep when they need that much detail.

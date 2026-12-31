@@ -28,7 +28,7 @@ faq:
     a: "In allen, die Ihre Kanäle brauchen: Hero-Filme, Cutdowns, Reels und Shorts in vertikal, quadratisch und horizontal sowie retuschierte Fotos in den Größen für Web, E-Commerce und Social."
 related_posts: [my-name-is-nativo-best-documentary, shooting-on-film-in-brazil, making-a-music-video-vs-a-campaign]
 ---
-## Die Leistung
+## Was umfasst die Postproduktion?
 ### Eine Produktion, jedes Format.
 
 Eine Kampagne ist nicht fertig, wenn die Kamera stoppt. Wir bringen Footage und Fotos durch Schnitt, Color Grading, Retusche und Motion und liefern jedes Asset, das Ihre Kanäle brauchen, vom Hero-Film bis zum 9:16-Cutdown.
@@ -40,12 +40,12 @@ Wenn die Post beim Team bleibt, das den Dreh produziert hat, muss niemand das Br
 
 Die Post läuft über unser Netzwerk freier Editoren, darunter Richard Camilo, Jorge Araulli, Samuel Chuengue und Gabriel Camacho, und unser Team begleitet jede Phase. Wir wählen den Editor passend zum Projekt, und Color, Retusche und Motion laufen parallel zum Schnitt, damit Filme und Fotos denselben Look tragen.
 
-## Referenzen
+## Referenzen Postproduktion
 ### Von Kampagnen bis zum preisgekrönten Dokumentarfilm.
 
 Richard Camilo hat unsere NFL × Flamengo Kampagne für [ProStandard]({{ '/de/work/prostandard-flamengo/' | relative_url }}) geschnitten. Den Markenfilm für die Haarpflegemarke LOX haben wir vom Dreh bis zum finalen Schnitt begleitet. Und unser Dokumentarfilm *My Name Is Nativo* [wurde beim São Paulo Film Festival als bester Dokumentarfilm ausgezeichnet]({{ '/de/blog/my-name-is-nativo-best-documentary/' | relative_url }}).
 
-## Lieferung
+## Welche Dateien erhalten Sie?
 ### Gebaut für den Rollout.
 
 Eine einzige Produktion sollte jeden Kanal bespielen: ein Hero-Film, Cutdowns, Reels und Shorts für Social sowie retuschierte Fotos vom selben Dreh. Wir liefern organisierte, benannte und versionierte Dateien, bereit für Ihr Team, Ihre Agentur oder Ihre Plattformen zur Veröffentlichung.

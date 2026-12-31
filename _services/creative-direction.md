@@ -27,14 +27,14 @@ faq:
     a: "As fast as the project needs. For ProStandard's NFL × Flamengo capsule, the concept, casting, locations and schedule all came together within seven days of the first conversation."
 related_posts: [how-to-write-a-production-brief, the-power-of-authentic-storytelling, carnival-campaign-ideas-for-brands, rio-locations-beyond-ipanema]
 ---
-## The Service
+## What Does Creative Direction Include?
 ### The Idea Comes First.
 
 Every good campaign starts with a decision about what's worth making. We help brands and agencies make that decision: what the story is, who should carry it, where it lives and how it looks, across film, stills and social.
 
 Creative direction is led by Helene Doetsch, our co-founder and head of production, a director and former journalist and documentary filmmaker with a background in marketing and PR. She knows what makes a good story, and which stories actually work for a brand inside its wider marketing plan. We like new ideas and we don't copy other people's work, so we're the right fit if you want to tell a story that hasn't been told yet.
 
-## How It Works
+## How Does Creative Direction Work?
 ### From Brief to Treatment.
 
 1. **Listening.** A short call to understand the brand, the product, the audience and the budget.
@@ -42,7 +42,7 @@ Creative direction is led by Helene Doetsch, our co-founder and head of producti
 3. **Art direction.** Sets, props, styling and color, so every frame carries the same idea.
 4. **Production.** The same team takes it onto set, so the concept survives the shoot day.
 
-## Why Brazil
+## Why Develop Your Concept in Brazil?
 ### Ideas Built From What's Really Here.
 
 Because we produce on the ground, our concepts are built from places and people we know: rooftops above the hillside, favela courts, protected beaches, modernist architecture and a casting pool with real range. The idea is never something a studio could fake.

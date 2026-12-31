@@ -1,6 +1,7 @@
 ---
 title: "Was kostet ein Dreh in Brasilien? Die Antwort einer Produktionsfirma aus Rio"
 date: 2026-11-19 07:00:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 lang: de
 permalink: /de/blog/how-much-does-it-cost-to-shoot-in-brazil/
@@ -43,7 +44,7 @@ Damit Sie ein Gefühl für die Sätze bekommen (in Reais, bei einem Kurs von run
 - **Fotografen**, die gute, solide Profis sind, beginnen bei etwa R$4.000 (ca. 710 US-Dollar). Je bekannter der Fotograf oder je spezieller seine Nische, etwa analog und Film, desto höher geht es – schnell in den Bereich von Tausenden Dollar.
 - **Fixer** kosten zwischen R$800 und R$2.000 pro Tag (ca. 140 bis 360 US-Dollar), je nachdem, wie komplex der Job ist.
 - **Make-up-Artists** gibt es selten unter R$1.500 (ca. 270 US-Dollar).
-- **Genehmigungen** kosten meist etwa R$1.000 (ca. 180 US-Dollar) pro Stück, mal mehr, mal weniger, je nach Ort.
+- **Genehmigungen**: In Rio erhebt die Stadt für Dreharbeiten auf der Straße keine Gebühr. Für Strände, Parks und Naturschutzgebiete fallen je nach Ort Kosten an.
 
 Die drei Posten, die Kunden am häufigsten vergessen einzuplanen, sind Catering, Transport und Location-Gebühren. Nehmen Sie sie von Anfang an auf, dann ist das Angebot, das Sie zurückbekommen, keine Überraschung.
 

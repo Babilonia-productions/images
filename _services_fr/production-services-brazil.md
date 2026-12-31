@@ -39,19 +39,19 @@ faq:
     a: "Oui. Nous gérons le transport de production et les transferts aéroport, le catering, et les réservations d'hôtel moyennant de petits frais. Des traducteurs sont disponibles si besoin, mais notre équipe étant multilingue, c'est rarement nécessaire."
 related_posts: [fixer-production-service-or-production-company-brazil, do-you-need-a-permit-to-film-in-rio, bringing-camera-gear-to-brazil, is-it-safe-to-shoot-in-rio, how-much-does-it-cost-to-shoot-in-brazil]
 ---
-## Le service
+## Que fait un fixer au Brésil ?
 ### Votre partenaire de production local au Brésil.
 
 Si vous arrivez avec votre propre réalisateur ou votre équipe créative, nous gérons tout sur le terrain : l'équipe, le casting, les lieux et l'accès, la logistique, et les problèmes que personne n'avait prévus. Nous travaillons en anglais et en portugais, et l'essentiel de notre activité est destiné à des marques et des agences basées hors du Brésil.
 
 Nous prenons régulièrement en charge le volet brésilien de productions plus importantes. Pour la [campagne SS26 de DSQUARED2]({{ '/fr/work/dsquared2/' | relative_url }}), nous avons travaillé avec Mawe Productions sur un tournage de nuit dans la favela de Babilônia, à Rio. Pour [Nike × NOCTA]({{ '/fr/work/nike-nocta/' | relative_url }}), nous avons assuré le repérage des talents et la production sur les lieux, avec Eden.br à la production exécutive. Pour [Soli&Sun]({{ '/fr/work/soli-sun/' | relative_url }}), avec Seasky Productions comme producteur exécutif, nous avons géré en interne le casting, les lieux, le stylisme et l'équipe.
 
-## Pour qui
+## Qui a besoin d'un production service au Brésil ?
 ### Conçu pour les marques qui tournent depuis l'étranger.
 
 La plupart de nos clients en production service viennent d'Europe, et beaucoup des États-Unis. Pour une marque étrangère, le Brésil est difficile d'accès seul : il faut respecter les règles locales, obtenir les accès, parler la langue et connaître le réseau, et l'ANCINE exige qu'une société de production brésilienne enregistrée auprès d'elle soit impliquée sur le projet. Nous sommes enregistrés, et c'est précisément le rôle que nous assumons.
 
-## Avant d'atterrir
+## Que savoir avant de tourner au Brésil
 ### On ne débarque pas pour tourner comme ça.
 
 L'erreur la plus fréquente des équipes étrangères est de croire qu'elles peuvent tourner n'importe où. Les lieux nécessitent un consentement et les bonnes autorisations légales, et le Brésil est strict en matière de droit à l'image : les personnes qui apparaissent à l'écran doivent donner leur accord. Nous réglons tout cela avant le tournage, pas le jour J.

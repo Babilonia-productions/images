@@ -40,14 +40,14 @@ faq:
     a: "Die Pakete haben ein festes Format mit einer festen Anzahl an Drehs, Fotos und Videos. Unsere Pläne für laufenden Content richten sich nach Ihrem Volumen, mit ganzen Drehtagen, Casting und Launches."
 related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro]
 ---
-## Die Leistung
+## Monatlicher Foto- und Video-Content
 ### Jeden Monat neue Fotos und Videos.
 
 Ein monatliches Paket aus Fotos und Videos, bereit zum Posten. Ihre Marke bleibt in den sozialen Medien präsent und hält ihre Qualität, ohne dass Sie jeden Dreh organisieren müssen.
 
 Es eignet sich für Restaurants, Bars und Hotels sowie für Mode-, Beauty- und Lifestyle-Marken.
 
-## So läuft es ab
+## Wie funktioniert das Monatspaket?
 ### Von der Planung bis zur Lieferung.
 
 1. **Planung.** Wir wählen die Themen des Monats passend zu Ihrem Publikum und zu dem, was gerade im Trend liegt.

@@ -26,7 +26,7 @@ faq:
     a: "Ja. Wir drehen in Favelas mit Locals, die die Bewohnervereinigung kennen, und haben Musikvideos in Theatern, an Stränden, in Favelas und in den Wohnungen der Artists produziert."
 related_posts: [how-much-does-a-music-video-cost-in-brazil, making-a-music-video-vs-a-campaign, music-video-formats-rio, how-to-cast-real-people-in-brazil]
 ---
-## Die Leistung
+## Musikvideo-Produktion in Rio
 ### Ein Video, das nach dem Artist klingt.
 
 Ein Musikvideo ist persönlicher als eine Kampagne. In einer Kampagne geht es um die Marke und ihre Zielgruppe. In einem Musikvideo geht es um den Artist: wer er oder sie ist, die Persönlichkeit und die Botschaft, die er oder sie in die Welt tragen will, ob politisch, kreativ oder eine Lebenslektion. Manche Themen müssen mit besonderer Sensibilität behandelt werden, und das berücksichtigen wir ab dem ersten Gespräch.

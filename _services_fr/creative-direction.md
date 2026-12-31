@@ -27,14 +27,14 @@ faq:
     a: "Aussi vite que le projet l'exige. Pour la capsule NFL × Flamengo de ProStandard, le concept, le casting, les lieux et le planning ont été bouclés dans les sept jours suivant la première conversation."
 related_posts: [how-to-write-a-production-brief, the-power-of-authentic-storytelling, carnival-campaign-ideas-for-brands, rio-locations-beyond-ipanema]
 ---
-## Le service
+## Que comprend la direction créative ?
 ### L'idée d'abord.
 
 Toute bonne campagne commence par une décision : ce qui mérite d'être fait. Nous aidons les marques et les agences à prendre cette décision : quelle est l'histoire, qui doit la porter, où elle se déroule et à quoi elle ressemble, en film, en photo et sur les réseaux sociaux.
 
 La direction de création est menée par Helene Doetsch, notre cofondatrice et directrice de production, réalisatrice, ancienne journaliste et documentariste, avec une expérience en marketing et en relations presse. Elle sait ce qui fait une bonne histoire, et quelles histoires fonctionnent vraiment pour une marque au sein de son plan marketing global. Nous aimons les idées neuves et nous ne copions pas le travail des autres : nous sommes donc le bon partenaire si vous voulez raconter une histoire encore jamais racontée.
 
-## Comment ça marche
+## Comment se déroule la direction créative ?
 ### Du brief à la note d'intention.
 
 1. **L'écoute.** Un court appel pour comprendre la marque, le produit, le public et le budget.
@@ -42,7 +42,7 @@ La direction de création est menée par Helene Doetsch, notre cofondatrice et d
 3. **La direction artistique.** Décors, accessoires, stylisme et couleurs, pour que chaque image porte la même idée.
 4. **La production.** La même équipe l'emmène sur le plateau, pour que le concept tienne jusqu'au jour du tournage.
 
-## Pourquoi le Brésil
+## Pourquoi développer votre concept au Brésil ?
 ### Des idées construites à partir de ce qui existe vraiment ici.
 
 Parce que nous produisons sur le terrain, nos concepts naissent de lieux et de personnes que nous connaissons : des toits surplombant la colline, des terrains de sport dans les favelas, des plages préservées, une architecture moderniste et un vivier de casting d'une vraie diversité. L'idée n'est jamais quelque chose qu'un studio pourrait imiter.

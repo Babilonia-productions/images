@@ -1,6 +1,7 @@
 ---
 title: "How Much Does a Fashion Shoot Cost in Rio de Janeiro?"
 date: 2026-12-20 00:00:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 description: "What a fashion shoot costs in Rio: model, photographer and makeup fees, what a full day with stills and video runs, and what pushes the budget up or down."
 excerpt: "A fashion shoot in Rio can be one photographer, one model and a morning on the beach, or three shoot days with 25 people on set. Here are the real numbers for each, and where the money goes."
@@ -52,7 +53,7 @@ Every budget starts with the production fee, plus taxes of 11% to 15% depending 
 - **Models.** From R$1,500 (about $270) for someone starting out, not yet with an agency. One of Brazil's top models can reach R$40,000 (about $7,100).
 - **Photographer.** Good, solid professionals start at around R$4,000 (about $710). The better known the name, or the more specific the niche, like analog film, the higher it goes.
 - **Beauty and styling.** Makeup artists rarely charge less than R$1,500 (about $270). Styling and hair are lines of their own, and the figure depends on how many looks and how many models.
-- **Location.** Permits for public spaces run around R$1,000 (about $180) each. Private houses and villas have their own day rate, and favelas include a fee for the community.
+- **Location.** The city charges no permit fee for streets, while beaches, parks and environmental reserves carry a charge that depends on the location. Private houses and villas have their own day rate, and favelas include a fee for the community.
 - **Set crew.** A producer, assistants and, when the crew splits across locations, security.
 - **Transport and catering.** The two lines people most often forget to budget.
 - **Equipment.** We rent camera and lighting from Rio rental houses for each job.

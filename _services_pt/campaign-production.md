@@ -34,14 +34,14 @@ faq:
     a: "Se o tempo estiver muito ruim, mudamos a data sem custo extra."
 related_posts: [how-a-fashion-campaign-is-produced, how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro, brazil-is-having-a-moment]
 ---
-## O Serviço
+## O Que Inclui a Produção de Campanha?
 ### Uma Equipe, do Briefing ao Arquivo Final.
 
 A Babilônia Productions é uma produtora com base no Rio de Janeiro. Produzimos campanhas de marca de ponta a ponta, do conceito, casting e locações à equipe, filmagem e entrega, para marcas e agências no Rio e em todos os 26 estados do Brasil.
 
 Criação e produção ficam na mesma equipe, então nada se perde entre o briefing e o arquivo final. Nossa cofundadora Helene Dotsch é ex-jornalista e documentarista, com experiência em marketing e assessoria de imprensa, então a história é construída em torno do que a sua marca precisa dizer. Gostamos de ideias novas e não copiamos o que já foi feito. A maioria das nossas campanhas entrega vídeo e foto juntos, com uma só equipe, em vez de duas contratações separadas.
 
-## Como Funciona
+## Como Funciona a Produção de uma Campanha?
 ### Do Primeiro E-mail à Entrega Final.
 
 1. **Uma conversa rápida.** Quando seu e-mail chega, respondemos na hora e marcamos uma reunião curta para entender o que você quer, do que precisa e qual é o orçamento.
@@ -49,7 +49,7 @@ Criação e produção ficam na mesma equipe, então nada se perde entre o brief
 3. **A filmagem.** Uma campanha típica tem dois a três dias de filmagem, com 20 a 25 pessoas na equipe.
 4. **A entrega.** Normalmente um filme principal, shorts e reels para redes sociais, e fotografia da mesma produção.
 
-## Prazos
+## Em Quanto Tempo Dá Para Produzir uma Campanha?
 ### Rápido Quando Precisa. Cuidadoso Quando Deve.
 
 Moldamos cada produção em torno do projeto. A cápsula NFL × Flamengo da [ProStandard]({{ '/pt/work/prostandard-flamengo/' | relative_url }}) foi da primeira conversa à câmera rodando em sete dias. Outras campanhas ganham meses de preparação quando precisam de tanto cuidado.
