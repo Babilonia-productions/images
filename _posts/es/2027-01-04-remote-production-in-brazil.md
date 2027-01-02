@@ -2,7 +2,7 @@
 title: "Producción remota en Brasil: cómo llevar un rodaje sin viajar"
 lang: es
 permalink: /es/blog/remote-production-in-brazil/
-date: 2027-01-04 08:00:00 -0300
+date: 2027-01-04 00:00:00 -0300
 author: helene
 description: "Cómo funciona la producción remota en Brasil: reuniones, presentaciones para aprobar, cronogramas y shot lists, actualizaciones en vivo desde el set y lecciones de aduana que salvan tus productos."
 excerpt: "Puedes producir una campaña en Río sin que nadie de la marca se suba a un avión. Funciona, siempre que resuelvas bien las aprobaciones y la aduana."

@@ -2,7 +2,7 @@
 title: "Filmar durante el Carnaval de Río: guía de producción para 2027"
 lang: es
 permalink: /es/blog/shooting-during-carnival-in-rio/
-date: 2027-01-18 08:00:00 -0300
+date: 2027-01-18 00:00:00 -0300
 author: helene
 description: "Cómo producir un rodaje durante el Carnaval de Río 2027: fechas clave, escuelas de samba y blocos, seguridad, permisos, transporte, precios de hoteles y cómo planificar en torno a las multitudes."
 excerpt: "El Carnaval es la mejor época del año en Río, y la más agitada. Así puedes filmarlo sin quedar atrapado en una multitud, un atasco o una cuenta de hotel que no tenías prevista."
