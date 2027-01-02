@@ -2,7 +2,7 @@
 title: "Fazer um Videoclipe no Rio: No Que Ele Difere de uma Campanha"
 lang: pt
 permalink: /pt/blog/making-a-music-video-vs-a-campaign/
-date: 2027-01-11 08:00:00 -0300
+date: 2027-01-11 00:00:00 -0300
 author: helene
 description: "Como produzir um videoclipe difere de uma campanha de marca: é construído em volta do artista e da mensagem dele, pede styling e direção de arte e dispensa o técnico de som."
 excerpt: "Uma campanha é sobre a marca. Um videoclipe é sobre o artista: quem ele é e o que quer dizer. Isso muda a forma de produzir."

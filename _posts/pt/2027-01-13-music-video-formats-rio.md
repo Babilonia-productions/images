@@ -2,7 +2,7 @@
 title: "Ideias de Videoclipe no Rio: Cinco Formatos, de Uma Locação a uma Road Trip"
 lang: pt
 permalink: /pt/blog/music-video-formats-rio/
-date: 2027-01-13 08:00:00 -0300
+date: 2027-01-13 00:00:00 -0300
 author: helene
 description: "Cinco formatos de videoclipe para filmar no Rio de Janeiro, de um clipe numa só locação com objetos de cena a dançarinos, várias locações, estilo vlog e viagens pelo Brasil."
 excerpt: "Um videoclipe no Rio pode ser um cômodo e alguns objetos de cena, ou três dias entre um teatro, uma praia e uma favela. Aqui estão cinco formatos e o que cada um pede."

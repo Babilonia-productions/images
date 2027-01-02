@@ -2,7 +2,7 @@
 title: "Quanto Custa um Videoclipe no Brasil?"
 lang: pt
 permalink: /pt/blog/how-much-does-a-music-video-cost-in-brazil/
-date: 2027-01-06 08:00:00 -0300
+date: 2027-01-06 00:00:00 -0300
 author: helene
 description: "Orçamentos reais de videoclipe no Brasil: o mínimo de R$ 8.000, de R$ 10.000 a R$ 12.000 por uma boa diária, e por que vários dias com pessoas e câmera de cinema começam em US$ 10.000."
 excerpt: "Dá para fazer um videoclipe no Brasil com R$ 8.000. Mas vale a pena? Veja o que cada faixa de orçamento compra de verdade, contado por uma produtora que já fez clipes por todo o Rio."
