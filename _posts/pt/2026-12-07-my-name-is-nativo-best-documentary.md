@@ -1,6 +1,7 @@
 ---
 title: "My Name Is Nativo Vence Melhor Documentário no São Paulo Film Festival"
 date: 2026-12-07 00:30:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 description: "Nosso documentário My Name Is Nativo, a história de Fábio Ventura, venceu Melhor Documentário no São Paulo Film Festival. Como o filme nasceu, do creator fund da Beautiful Destinations aos quatro dias de filmagem no Rio."
 excerpt: "Ontem à noite, nosso filme My Name Is Nativo venceu Melhor Documentário no São Paulo Film Festival. Aqui está a história por trás dele, e a equipe que o fez."
@@ -10,7 +11,7 @@ lang: pt
 permalink: /pt/blog/my-name-is-nativo-best-documentary/
 services: [video-production, travel-hospitality, community-projects]
 ---
-Ontem à noite, nosso filme *My Name Is Nativo* venceu Melhor Documentário no São Paulo Film Festival!!! Eu não poderia estar mais orgulhosa da equipe inteira ❤️
+Ontem à noite, nosso filme *My Name Is Nativo* venceu Melhor Documentário no [São Paulo Film Festival](https://www.saopaulofilmfestival.com.br/meu-nome-e-nativo-vence-melhor-documentario-no-sao-paulo-film-festival-2026/)!!! Eu não poderia estar mais orgulhosa da equipe inteira ❤️
 
 *My Name Is Nativo* é um filme muito pessoal. Ele conta a história de alguém que sempre apoiou as minhas visões e o meu trabalho criativo.
 

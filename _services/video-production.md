@@ -32,7 +32,7 @@ faq:
     a: "Yes, through partners. Aerials come from a drone operator we trust, and camera, lighting and grip from rental houses in Rio."
 related_posts: [the-power-of-authentic-storytelling, shooting-on-film-in-brazil, flying-a-drone-in-brazil, how-much-does-a-music-video-cost-in-brazil]
 ---
-## The Service
+## Film and Video Production in Rio
 ### Films With Documentary Instincts.
 
 We produce campaign films, music videos, fashion films, branded documentaries and social content in Rio de Janeiro and across Brazil. Our approach pairs documentary instincts with local access: people and places from Rio, and stories that go beyond the obvious. Our co-founder Helene comes from journalism and documentary filmmaking, and knows which stories actually work for a brand.

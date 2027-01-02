@@ -16,7 +16,7 @@ handles:
   - "Hotel bookings, for a small fee"
   - "Catering"
   - "Translators when needed, though our team is multilingual"
-  - "Production coordination in English and Portuguese"
+  - "Production coordination in English, Portuguese, German and Spanish"
   - "On-set problem solving"
 faq:
   - q: "Can you act as our production service or fixer for a shoot in Brazil?"
@@ -26,7 +26,7 @@ faq:
   - q: "Do you take on small jobs, like a day of fixing for a photographer?"
     a: "Yes, when the timing works. Our focus is productions from $2,000 up, but we also help individual photographers and small teams with a day of fixing and production help around Rio."
   - q: "Does your team work in English?"
-    a: "Yes. The team works in English and Portuguese, and most of our clients are brands and agencies outside Brazil."
+    a: "Yes. The team works in English, Portuguese, German and Spanish, and most of our clients are brands and agencies outside Brazil."
   - q: "What budget do we need?"
     a: "There is no formal minimum. A full shoot day with a few models and both photo and video needs at least $2,000 to $3,000. A typical smaller production runs $10,000 to $20,000, and bigger, multi-day productions run higher."
   - q: "Do we need a Brazilian production company to shoot in Brazil?"
@@ -39,19 +39,19 @@ faq:
     a: "Yes. We handle production transport and airport transfers, catering, and hotel bookings for a small fee. Translators are available if needed, though our team is multilingual, so it's rarely necessary."
 related_posts: [fixer-production-service-or-production-company-brazil, do-you-need-a-permit-to-film-in-rio, bringing-camera-gear-to-brazil, is-it-safe-to-shoot-in-rio, how-much-does-it-cost-to-shoot-in-brazil]
 ---
-## The Service
+## What Does a Fixer in Brazil Do?
 ### Your Local Production Partner in Brazil.
 
-If you arrive with your own director or creative team, we handle everything on the ground: crew, casting, locations and access, logistics, and the problems nobody planned for. We work in English and Portuguese, and most of our work is for brands and agencies from outside Brazil.
+If you arrive with your own director or creative team, we handle everything on the ground: crew, casting, locations and access, logistics, and the problems nobody planned for. We work in English, Portuguese, German and Spanish, and most of our work is for brands and agencies from outside Brazil.
 
 We regularly take on the Brazil side of bigger productions. On [DSQUARED2's SS26 campaign]({{ '/work/dsquared2/' | relative_url }}) we partnered with Mawe Productions on a night shoot in Rio's Babilônia favela. On [Nike × NOCTA]({{ '/work/nike-nocta/' | relative_url }}) we handled talent scouting and location production, with executive production by Eden.br. For [Soli&Sun]({{ '/work/soli-sun/' | relative_url }}), with Seasky Productions as executive producer, we ran casting, locations, styling and crew in-house.
 
-## Who It's For
+## Who Needs a Production Service in Brazil?
 ### Built for Brands Shooting From Abroad.
 
 Most of our production-service clients come from Europe, and many from the United States. For a foreign brand, Brazil is hard to access alone: you have to comply with local rules, get access, speak the language and know the network, and ANCINE requires a Brazilian production company registered with it on the job. We are registered, and that is the role we take on.
 
-## Before You Land
+## What to Know Before Filming in Brazil
 ### You Can't Just Turn Up and Shoot.
 
 The most common mistake foreign crews make is assuming they can shoot anywhere. Locations need consent and the right legal clearances, and Brazil is strict about image rights, so the people who appear on camera need to agree to it. We sort all of that out before the shoot, not on the day.

@@ -3,6 +3,7 @@ title: "¿Necesitas un permiso para filmar en Río de Janeiro?"
 lang: es
 permalink: /es/blog/do-you-need-a-permit-to-film-in-rio/
 date: 2026-12-09 08:00:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 description: "Cómo funcionan los permisos de filmación en Río de Janeiro: permisos municipales para espacios públicos, playas y parques, asociaciones de vecinos en las favelas, plazos de 7 a 15 días hábiles y costos habituales."
 excerpt: "Sí. En Río, filmar en cualquier espacio público requiere un permiso. La buena noticia es que rara vez es complicado. Casi siempre es solo cuestión de tiempo y de costo."
@@ -35,7 +36,7 @@ Fuera de Río pasa lo mismo. En São Paulo, por ejemplo, el Parque Ibirapuera es
 
 ## Cuánto cuesta y cuánto tarda
 
-Un permiso suele costar alrededor de R$1.000 (unos $180), a veces más y a veces menos según el lugar. Los permisos municipales tardan de 7 a 15 días hábiles, así que para cualquier rodaje con espacios públicos, danos al menos dos semanas, idealmente más.
+La ciudad no cobra tasa de permiso por filmar en la calle. La excepción son las áreas verdes, como playas, parques y reservas ambientales, que tienen un costo según el lugar. El rodaje también puede tener que pagar seguridad, agentes de tránsito o estacionamiento, y las propiedades privadas fijan su propia tarifa de locación. Los permisos municipales tardan de 7 a 15 días hábiles, así que para cualquier rodaje con espacios públicos, danos al menos dos semanas, idealmente más.
 
 Los drones son un proceso aparte, con autorizaciones federales adicionales, y si eres una producción extranjera, también está el registro ante ANCINE del propio rodaje. Explicamos cómo funciona en [Fixer, production service o productora]({{ '/es/blog/fixer-production-service-or-production-company-brazil/' | relative_url }}).
 
@@ -48,3 +49,5 @@ No intentes saltarte los permisos para ganar tiempo. Planifícalos. Cuéntanos t
 Fuentes:
 
 * [Rio Film Commission: ¿Necesito un permiso para filmar en los espacios públicos de Río?](https://riofilmcommission.com/en/?p=22549)
+* [Rio Film Commission: How much does a film permit cost?](https://www.riofilmcommission.com/en/production-guide/how-much-does-a-film-permit-cost/)
+* [Rio Film Commission: First steps, producing in Rio](https://www.riofilmcommission.com/en/first-steps-producing-in-rio/)

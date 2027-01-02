@@ -32,7 +32,7 @@ faq:
     a: "Yes, for smaller formats: a visit somewhere social, a presentation or talk, or a music or dance performance, for up to about 100 guests."
 related_posts: [image-rights-brazil-model-release, how-to-cast-real-people-in-brazil, brazil-is-having-a-moment]
 ---
-## The Service
+## Influencer and Creator Partnerships in Brazil
 ### Creators Their Audiences Trust.
 
 People trust the people they follow. We help brands find Brazilian creators and influencers whose audiences actually fit, and we run the partnership from first message to results: sourcing, outreach, fees and contracts, briefing, gifting and seeding, affiliate programs like ShopMy and LTK, the content itself and reporting. We've run creator work for brands including [ProStandard]({{ '/work/prostandard-flamengo/' | relative_url }}) and LOX.

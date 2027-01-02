@@ -30,19 +30,19 @@ faq:
     a: "Sí. Varias marcas, como las firmas de cuidado del cabello LOX, Hidratei y Cantao, nos han enviado sus productos para fotografiarlos en Río sin nadie de la marca en el set."
 related_posts: [remote-production-in-brazil, how-to-write-a-production-brief, bringing-camera-gear-to-brazil]
 ---
-## El servicio
+## ¿Qué es la producción remota?
 ### El rodaje completo, dirigido desde casa.
 
 La producción remota permite a una marca rodar en Brasil sin hacer cruzar el Atlántico a un equipo. Tú diriges desde donde estés, y nuestro equipo se ocupa de cada pieza sobre el terreno: casting, locaciones, estilismo, equipo y el rodaje en sí.
 
-## Siempre al tanto
+## ¿Puedes seguir el rodaje a distancia?
 ### Tan involucrado como quieras.
 
 La mayoría de los clientes no necesitan verlo en directo, pero están en contacto con nosotros todo el tiempo. Normalmente trabajamos por WhatsApp, enviamos actualizaciones en cada paso y, si quieres una transmisión de video en directo desde el set, no hay problema. Tú decides cuánto quieres involucrarte.
 
 Algunos trabajos remotos son tan sencillos como enviarnos el producto. LOX, Hidratei y Cantao, junto con varias marcas más pequeñas, nos han enviado sus productos para fotografiarlos en Río, sin nadie de la marca en el set.
 
-## Pruebas
+## Ejemplo de producción remota
 ### Un bolso, filmado en Río desde Europa.
 
 [Soli&Sun]({{ '/es/work/soli-sun/' | relative_url }}), que gestionaba todo desde Europa, necesitaba rodar su campaña en Río sin que nadie se subiera a un avión. Con Seasky Productions como productora ejecutiva, nos encargamos de la parte brasileña: casting, locaciones, estilismo y equipo, todo con recursos propios. La fotografía y el video salieron de una sola producción, ejecutada según el brief a miles de kilómetros de distancia.

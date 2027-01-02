@@ -26,7 +26,7 @@ faq:
     a: "Sim. Filmamos em favelas com moradores que conhecem a associação de moradores, e já produzimos videoclipes em teatros, praias, favelas e na casa dos próprios artistas."
 related_posts: [how-much-does-a-music-video-cost-in-brazil, making-a-music-video-vs-a-campaign, music-video-formats-rio, how-to-cast-real-people-in-brazil]
 ---
-## O Serviço
+## Produção de Videoclipe no Rio
 ### Um Clipe Com a Cara do Artista.
 
 Um videoclipe é mais pessoal do que uma campanha. A campanha é sobre a marca e o público dela. O videoclipe é sobre o artista: quem ele é, a personalidade dele e a mensagem que quer passar, seja política, criativa ou uma lição de vida. Alguns temas pedem cuidado extra, e consideramos isso desde a primeira conversa.

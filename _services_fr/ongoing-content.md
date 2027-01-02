@@ -31,12 +31,12 @@ faq:
     a: "Oui. Nous pouvons suivre vos lignes directrices et votre calendrier existants, ou vous aider à les définir."
 related_posts: [remote-production-in-brazil, best-time-to-shoot-in-rio-de-janeiro, rio-locations-beyond-ipanema]
 ---
-## Le service
+## Production de contenu en continu au Brésil
 ### Les grandes campagnes, et tout ce qu'il y a entre deux.
 
 Une campagne lance une collection. Ce qui maintient une marque dans les feeds, c'est tout ce qui vient après : les Reels, les photos produit, les posts de lancement et les coulisses. Nous produisons ces contenus au projet, ou dans le cadre d'un forfait mensuel ou trimestriel, pour que votre marque reste présente entre les temps forts.
 
-## Comment ça marche
+## Comment fonctionne le contenu en continu ?
 ### Une équipe qui connaît déjà votre marque.
 
 1. **La planification.** Nous nous asseyons avec votre équipe et construisons un calendrier éditorial autour des lancements, des saisons et de ce qui fonctionne sur vos canaux.

@@ -40,14 +40,14 @@ faq:
     a: "Los paquetes tienen un formato fijo, con un número definido de rodajes, fotos y videos. Los planes de contenido continuo se arman según tu volumen, con días completos de rodaje, casting y lanzamientos."
 related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro]
 ---
-## El servicio
+## Contenido mensual de foto y video
 ### Fotos y videos nuevos cada mes.
 
 Un paquete mensual de fotos y videos listos para publicar. Tu marca mantiene presencia y calidad en redes, sin que tengas que organizar cada rodaje.
 
 Funciona para restaurantes, bares y hoteles, y para marcas de moda, belleza y lifestyle.
 
-## Cómo funciona
+## ¿Cómo funciona el paquete mensual?
 ### De la planificación a la entrega.
 
 1. **Planificación.** Elegimos los temas del mes pensando en tu público y en lo que está en tendencia.

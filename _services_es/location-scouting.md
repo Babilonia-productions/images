@@ -35,7 +35,7 @@ faq:
     a: "Los permisos municipales para locaciones públicas en Río tardan de 7 a 15 días hábiles, y las playas y los parques naturales pasan por la Secretaría de Medio Ambiente de la ciudad. Los trabajos con dron necesitan además autorizaciones federales. Avísanos con tiempo."
 related_posts: [rio-locations-beyond-ipanema, do-you-need-a-permit-to-film-in-rio, flying-a-drone-in-brazil, shooting-in-the-favela-producing-campaigns-brazil-communities, best-time-to-shoot-in-rio-de-janeiro]
 ---
-## El servicio
+## Búsqueda de locaciones en Río y Brasil
 ### La locación es el concepto.
 
 Buscamos y gestionamos locaciones en Río de Janeiro y en los 26 estados de Brasil, y nos ocupamos del acceso y los permisos que conllevan. Conocemos el terreno: las calles, la gente, a quién pedir acceso y cuánto tarda de verdad el traslado entre dos puntos. Eso incluye los lugares de difícil acceso y las comunidades lejos de la postal, porque nuestro Fabio vive en Río desde hace 40 años y sabe a quién llamar.
@@ -47,14 +47,14 @@ Para el rodaje nocturno de [la campaña SS26 de DSQUARED2]({{ '/es/work/dsquared
 
 Las playas van primero, y Río tiene muchas, de Ipanema a calas tranquilas y naturales. Después, las escenas típicas de Brasil: bares y restaurantes con verdadero carácter, monumentos, miradores y favelas. Con los lugares escondidos es con los que más nos divertimos, como la favela de la Zona Norte de Río donde una sesión reciente de ProStandard se convirtió en un recorrido en moto con acrobacias.
 
-## ¿Qué tan difícil es?
+## ¿Qué tan difícil es filmar en Río?
 ### La mayor parte de Río es más fácil de lo que crees.
 
 El Pão de Açúcar y las playas son sencillos. Al Cristo Redentor es fácil llegar, pero tiene su propio proceso, con una licencia de filmación que hay que solicitar. Las casas privadas requieren un poco más de tiempo, según lo que necesites exactamente, y tenemos buenos contactos con villas, residencias y casas en la montaña, con o sin piscina, más antiguas o más nuevas.
 
 Entregamos los scouts como más te convenga: fotos, video, una presentación compartida o una videollamada en directo desde la locación.
 
-## Más allá de Río
+## Locaciones más allá de Río
 ### Un país de escenarios.
 
 Más allá del centro y la Zona Sur de Río, hemos hecho scouting y rodado en Niterói, en Grumari y las playas que siguen por la costa, y en favelas como Cidade de Deus y Tijuquinha. Fuera del estado, hemos trabajado en São Paulo, Minas Gerais y Maranhão. Brasil tiene una escala continental: las playas del Nordeste, la selva amazónica, las ciudades del Sur. Descubre [cómo elegir tu locación en Brasil]({{ '/es/blog/brazil-is-having-a-moment/' | relative_url }}) y nuestra visión sobre [rodar en la favela]({{ '/es/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).

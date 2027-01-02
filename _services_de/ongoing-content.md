@@ -31,12 +31,12 @@ faq:
     a: "Ja. Wir können Ihren bestehenden Guidelines und Ihrem Kalender folgen oder helfen, sie zu gestalten."
 related_posts: [remote-production-in-brazil, best-time-to-shoot-in-rio-de-janeiro, rio-locations-beyond-ipanema]
 ---
-## Die Leistung
+## Laufende Content-Produktion in Brasilien
 ### Große Kampagnen und alles dazwischen.
 
 Eine Kampagne launcht eine Kollektion. Was eine Marke in den Feeds hält, ist alles, was danach kommt: die Reels, die Produktfotos, die Launch-Posts und das Behind the Scenes. Wir produzieren diesen Content pro Projekt oder im Monats- oder Quartalsplan, damit Ihre Marke auch zwischen den großen Momenten präsent bleibt.
 
-## So läuft es ab
+## Wie funktioniert laufender Content?
 ### Ein Team, das Ihre Marke schon kennt.
 
 1. **Planung.** Wir setzen uns mit Ihrem Team zusammen und bauen einen Content-Kalender rund um Launches, Saisons und das, was auf Ihren Kanälen funktioniert.

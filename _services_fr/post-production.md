@@ -28,7 +28,7 @@ faq:
     a: "Tout ce dont vos canaux ont besoin : films principaux, déclinaisons, reels et formats courts en vertical, carré et horizontal, et photos retouchées dimensionnées pour le web, l'e-commerce et les réseaux sociaux."
 related_posts: [my-name-is-nativo-best-documentary, shooting-on-film-in-brazil, making-a-music-video-vs-a-campaign]
 ---
-## Le service
+## Que comprend la post-production ?
 ### Une production, tous les formats.
 
 Une campagne n'est pas terminée quand la caméra s'arrête. Nous emmenons les images et les photos à travers le montage, l'étalonnage, la retouche et le motion design, et nous livrons chaque élément dont vos canaux ont besoin, du film principal à la déclinaison en 9:16.
@@ -40,12 +40,12 @@ Garder la post-production au sein de l'équipe qui a produit le tournage, c'est 
 
 La post-production passe par notre réseau de monteurs freelance, dont Richard Camilo, Jorge Araulli, Samuel Chuengue et Gabriel Camacho, avec notre équipe qui supervise chaque étape. Nous choisissons le monteur en fonction du projet, et l'étalonnage, la retouche et le motion design sont menés en parallèle du montage, pour que les films et les photos partagent le même look.
 
-## La preuve
+## Nos réalisations en post-production
 ### Des campagnes à un documentaire primé.
 
 Richard Camilo a monté notre campagne NFL × Flamengo pour [ProStandard]({{ '/fr/work/prostandard-flamengo/' | relative_url }}). Nous avons mené le film de marque de la marque de soins capillaires LOX du tournage jusqu'au montage final. Et notre documentaire *My Name Is Nativo* [a remporté le prix du meilleur documentaire au São Paulo Film Festival]({{ '/fr/blog/my-name-is-nativo-best-documentary/' | relative_url }}).
 
-## Livraison
+## Quels fichiers recevez-vous ?
 ### Pensée pour le déploiement.
 
 Une seule production doit alimenter tous les canaux : un film principal, des déclinaisons, des reels et des formats courts pour les réseaux sociaux, et des photos retouchées issues du même tournage. Nous livrons des fichiers organisés, nommés et versionnés, prêts à être publiés par votre équipe, votre agence ou sur vos plateformes.

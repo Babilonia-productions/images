@@ -34,14 +34,14 @@ faq:
     a: "Wenn das Wetter wirklich schlecht ist, verschieben wir den Termin ohne Aufpreis."
 related_posts: [how-a-fashion-campaign-is-produced, how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro, brazil-is-having-a-moment]
 ---
-## Die Leistung
+## Was umfasst eine Kampagnenproduktion?
 ### Ein Team, vom Briefing bis zur finalen Datei.
 
 Babilônia Productions ist eine Produktionsfirma mit Sitz in Rio de Janeiro. Wir produzieren Markenkampagnen von A bis Z, von Konzept, Casting und Locations bis zu Crew, Dreh und Lieferung, für Marken und Agenturen in Rio und in allen 26 brasilianischen Bundesstaaten.
 
 Kreation und Produktion sitzen im selben Team, deshalb geht zwischen Briefing und finaler Datei nichts verloren. Unsere Mitgründerin Helene Doetsch ist ehemalige Journalistin und Dokumentarfilmerin mit Hintergrund in Marketing und PR. Die Geschichte wird also um das herum gebaut, was Ihre Marke sagen will. Wir mögen neue Ideen und kopieren nicht, was es schon gibt. Die meisten unserer Kampagnen liefern Bewegtbild und Fotos zusammen, aus einer Crew, statt als zwei getrennte Buchungen.
 
-## So läuft es ab
+## Wie läuft eine Kampagnenproduktion ab?
 ### Von der ersten E-Mail bis zur finalen Lieferung.
 
 1. **Ein kurzes Gespräch.** Sobald Ihre E-Mail eingeht, melden wir uns sofort und vereinbaren ein kurzes Meeting, um zu verstehen, was Sie wollen, was Sie brauchen und wie das Budget aussieht.
@@ -49,7 +49,7 @@ Kreation und Produktion sitzen im selben Team, deshalb geht zwischen Briefing un
 3. **Der Dreh.** Eine typische Kampagne umfasst zwei bis drei Drehtage mit 20 bis 25 Personen in der Crew.
 4. **Lieferung.** Meist ein Hero-Film, Shorts und Reels für Social Media sowie Fotografie aus derselben Produktion.
 
-## Timing
+## Wie schnell lässt sich eine Kampagne produzieren?
 ### Schnell, wenn es sein muss. Sorgfältig, wenn es sein sollte.
 
 Wir richten jede Produktion nach dem Projekt aus. Unsere NFL × Flamengo Capsule für [ProStandard]({{ '/de/work/prostandard-flamengo/' | relative_url }}) ging vom ersten Gespräch bis zur laufenden Kamera in sieben Tagen. Andere Kampagnen bekommen Monate an Vorbereitung, wenn sie so viel Liebe zum Detail brauchen.

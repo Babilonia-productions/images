@@ -28,7 +28,7 @@ faq:
     a: "Los que necesiten tus canales: películas principales, versiones cortas, reels y shorts en vertical, cuadrado y horizontal, y fotos retocadas con tamaños para web, e-commerce y redes."
 related_posts: [my-name-is-nativo-best-documentary, shooting-on-film-in-brazil, making-a-music-video-vs-a-campaign]
 ---
-## El servicio
+## ¿Qué incluye la postproducción?
 ### Una producción, todos los formatos.
 
 Una campaña no termina cuando se apaga la cámara. Llevamos el material y las fotos por la edición, el etalonaje, el retoque y el motion, y entregamos cada pieza que necesitan tus canales, desde la película principal hasta la versión corta en 9:16.
@@ -40,12 +40,12 @@ Mantener la postproducción con el equipo que produjo el rodaje significa que na
 
 La postproducción pasa por nuestra red de editores freelance, entre ellos Richard Camilo, Jorge Araulli, Samuel Chuengue y Gabriel Camacho, con nuestro equipo supervisando cada etapa. Elegimos al editor según el proyecto, y el color, el retoque y el motion se trabajan junto con la edición, para que los videos y las fotos tengan la misma estética.
 
-## Pruebas
+## Trabajos de postproducción
 ### De campañas a un documental premiado.
 
 Richard Camilo editó nuestra campaña NFL × Flamengo para [ProStandard]({{ '/es/work/prostandard-flamengo/' | relative_url }}). Llevamos la película de marca de LOX, marca de cuidado del cabello, desde el rodaje hasta el montaje final. Y nuestro documental *My Name Is Nativo* [ganó el premio al Mejor Documental en el São Paulo Film Festival]({{ '/es/blog/my-name-is-nativo-best-documentary/' | relative_url }}).
 
-## Entrega
+## ¿Qué archivos recibes?
 ### Pensado para el despliegue.
 
 Una sola producción debería alimentar todos los canales: una película principal, versiones cortas, reels y shorts para redes, y fotos retocadas del mismo rodaje. Entregamos archivos organizados, nombrados y versionados, listos para que tu equipo, tu agencia o tus plataformas los publiquen.

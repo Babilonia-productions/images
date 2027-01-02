@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta una sesión de moda en Río de Janeiro?"
 date: 2026-12-20 00:00:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 lang: es
 permalink: /es/blog/how-much-does-a-fashion-shoot-cost-in-rio/
@@ -54,7 +55,7 @@ Todo presupuesto empieza con la tarifa de producción, más impuestos de entre e
 - **Modelos.** Desde R$1.500 (unos $270) para alguien que está empezando, todavía sin agencia. Uno de los mejores modelos de Brasil puede llegar a R$40.000 (unos $7.100).
 - **Fotógrafo.** Los profesionales buenos y sólidos empiezan en unos R$4.000 (unos $710). Cuanto más conocido es el nombre, o más específico el nicho, como el analógico, más sube.
 - **Belleza y estilismo.** Los maquilladores rara vez bajan de R$1.500 (unos $270). El estilismo y la peluquería son partidas aparte, y la cifra depende de cuántos looks y cuántos modelos haya.
-- **Locación.** Los permisos para espacios públicos cuestan unos R$1.000 (unos $180) cada uno. Las casas y villas privadas tienen su propia tarifa diaria, y en las favelas se incluye una tarifa para la comunidad.
+- **Locación.** La ciudad no cobra tasa de permiso por la calle, mientras que playas, parques y reservas ambientales tienen un costo según el lugar. Las casas y villas privadas tienen su propia tarifa diaria, y en las favelas se incluye una tarifa para la comunidad.
 - **Equipo de set.** Un productor, asistentes y, cuando el equipo se divide entre locaciones, seguridad.
 - **Transporte y catering.** Las dos partidas que la gente olvida presupuestar con más frecuencia.
 - **Equipo técnico.** Para cada trabajo alquilamos cámara e iluminación en empresas de alquiler de Río.

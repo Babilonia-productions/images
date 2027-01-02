@@ -27,14 +27,14 @@ faq:
     a: "So schnell, wie das Projekt es braucht. Bei ProStandards NFL × Flamengo Capsule standen Konzept, Casting, Locations und Drehplan innerhalb von sieben Tagen nach dem ersten Gespräch."
 related_posts: [how-to-write-a-production-brief, the-power-of-authentic-storytelling, carnival-campaign-ideas-for-brands, rio-locations-beyond-ipanema]
 ---
-## Die Leistung
+## Was umfasst Creative Direction?
 ### Zuerst kommt die Idee.
 
 Jede gute Kampagne beginnt mit der Entscheidung, was es wert ist, gemacht zu werden. Wir helfen Marken und Agenturen bei dieser Entscheidung: Was ist die Geschichte, wer soll sie tragen, wo spielt sie und wie sieht sie aus, über Film, Foto und Social hinweg.
 
 Die Creative Direction liegt bei Helene Doetsch, unserer Mitgründerin und Head of Production, Regisseurin und ehemaligen Journalistin und Dokumentarfilmerin mit Hintergrund in Marketing und PR. Sie weiß, was eine gute Geschichte ausmacht und welche Geschichten für eine Marke innerhalb ihres gesamten Marketingplans wirklich funktionieren. Wir mögen neue Ideen und kopieren nicht die Arbeit anderer. Wenn Sie eine Geschichte erzählen wollen, die noch nicht erzählt wurde, sind Sie bei uns richtig.
 
-## So läuft es ab
+## Wie läuft Creative Direction ab?
 ### Vom Briefing zum Treatment.
 
 1. **Zuhören.** Ein kurzes Gespräch, um Marke, Produkt, Zielgruppe und Budget zu verstehen.
@@ -42,7 +42,7 @@ Die Creative Direction liegt bei Helene Doetsch, unserer Mitgründerin und Head 
 3. **Art Direction.** Sets, Props, Styling und Farbe, damit jedes Bild dieselbe Idee trägt.
 4. **Produktion.** Dasselbe Team bringt das Konzept ans Set, damit es den Drehtag übersteht.
 
-## Warum Brasilien
+## Warum das Konzept in Brasilien entwickeln?
 ### Ideen aus dem, was wirklich da ist.
 
 Weil wir vor Ort produzieren, bauen wir unsere Konzepte aus Orten und Menschen, die wir kennen: Dächer über dem Hügel, Sportplätze in der Favela, geschützte Strände, modernistische Architektur und ein Casting-Pool mit echter Bandbreite. Die Idee ist nie etwas, das ein Studio nachbauen könnte.

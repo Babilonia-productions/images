@@ -40,7 +40,7 @@
       "@type": ["Organization", "ProfessionalService"],
       "@id": {{ org_id | jsonify }},
       "name": {{ site.title | jsonify }},
-      "legalName": "Babilônia Productions LTDA",
+      "legalName": "Babilonia Productions Serviços Audiovisuais LTDA",
       "alternateName": ["Babilonia Productions", "Babilônia"],
       "url": {{ "/" | absolute_url | jsonify }},
       "description": {{ site.description | jsonify }},
@@ -84,11 +84,11 @@
           "contactType": "sales",
           "email": "contact@babiloniaproductions.com",
           "telephone": "+55-21-97743-3092",
-          "availableLanguage": ["en", "pt-BR"],
+          "availableLanguage": ["en", "pt-BR", "de", "es"],
           "areaServed": "Worldwide"
         }
       ],
-      "knowsLanguage": ["en", "pt-BR"],
+      "knowsLanguage": ["en", "pt-BR", "de", "es"],
       "areaServed": [
         { "@type": "City", "name": "Rio de Janeiro" },
         { "@type": "State", "name": "Rio de Janeiro" },
@@ -117,7 +117,10 @@
       },
       "sameAs": [
         "https://www.instagram.com/babiloniaproductions/",
-        "https://www.youtube.com/@Babiloniaproductions"
+        "https://www.youtube.com/@Babiloniaproductions",
+        "https://www.linkedin.com/company/babilonia-productions/",
+        "https://themanifest.com/company/babilonia-productions",
+        "https://www.riofilmcommission.com/en/services/babilonia-productions/"
       ]
     },
     {
@@ -181,7 +184,7 @@
         { "@type": "City", "name": "Rio de Janeiro" },
         { "@type": "Country", "name": "Brazil" }
       ],
-      "availableLanguage": ["en", "pt-BR"],
+      "availableLanguage": ["en", "pt-BR", "de", "es"],
       "isPartOf": { "@id": {{ site_id | jsonify }} }
     },
     {

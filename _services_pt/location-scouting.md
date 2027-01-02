@@ -35,7 +35,7 @@ faq:
     a: "As autorizações da prefeitura para espaços públicos no Rio levam de 7 a 15 dias úteis, e praias e parques naturais passam pela Secretaria de Meio Ambiente. Filmagens com drone também precisam de liberações federais. Avise cedo."
 related_posts: [rio-locations-beyond-ipanema, do-you-need-a-permit-to-film-in-rio, flying-a-drone-in-brazil, shooting-in-the-favela-producing-campaigns-brazil-communities, best-time-to-shoot-in-rio-de-janeiro]
 ---
-## O Serviço
+## Pesquisa de Locações no Rio e no Brasil
 ### A Locação É o Conceito.
 
 Buscamos e garantimos locações no Rio de Janeiro e em todos os 26 estados do Brasil, e cuidamos dos acessos e autorizações que vêm com elas. Conhecemos o terreno: as ruas, as pessoas, a quem pedir acesso e quanto tempo leva de verdade o deslocamento entre dois pontos. Isso inclui os lugares de acesso difícil e as comunidades longe do cartão-postal, porque o nosso Fabio vive no Rio há 40 anos e sabe para quem ligar.
@@ -47,14 +47,14 @@ Para a filmagem noturna da [DSQUARED2 SS26]({{ '/pt/work/dsquared2/' | relative_
 
 As praias vêm primeiro, e o Rio tem muitas, de Ipanema a enseadas tranquilas cercadas de natureza. Depois as cenas típicas do Brasil: bares e restaurantes com personalidade, monumentos, mirantes e favelas. Os lugares escondidos são onde mais nos divertimos, como a favela na Zona Norte do Rio onde uma produção recente da ProStandard virou uma jornada de moto com manobras.
 
-## É Difícil?
+## É Difícil Filmar no Rio?
 ### A Maior Parte do Rio É Mais Fácil do Que Parece.
 
 O Pão de Açúcar e as praias são simples. O Cristo Redentor é fácil de acessar, mas tem um processo próprio, com licença de filmagem. Casas particulares levam um pouco mais de tempo, dependendo do que você precisa, e temos boas conexões com mansões, residências e casas na serra, com ou sem piscina, mais antigas ou mais novas.
 
 Entregamos os scouts do jeito que for melhor para você: fotos, vídeo, uma apresentação compartilhada ou uma videochamada ao vivo da locação.
 
-## Além do Rio
+## Locações Além do Rio
 ### Um País de Cenários.
 
 Além do Centro e da Zona Sul, já fizemos scouting e filmamos em Niterói, em Grumari e nas praias mais adiante no litoral, e em favelas como a Cidade de Deus e a Tijuquinha. Fora do estado, já trabalhamos em São Paulo, Minas Gerais e no Maranhão. O Brasil tem escala continental: as praias do Nordeste, a Floresta Amazônica, as cidades do Sul. Veja [como escolher sua locação no Brasil]({{ '/pt/blog/brazil-is-having-a-moment/' | relative_url }}) e nossa visão sobre [filmar na favela]({{ '/pt/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).

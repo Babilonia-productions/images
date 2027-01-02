@@ -32,7 +32,7 @@ faq:
     a: "Sim, em formatos menores: uma visita a um lugar social, uma apresentação ou palestra, ou uma apresentação de música ou dança, para até cerca de 100 convidados."
 related_posts: [image-rights-brazil-model-release, how-to-cast-real-people-in-brazil, brazil-is-having-a-moment]
 ---
-## O Serviço
+## Parcerias com Influenciadores e Creators no Brasil
 ### Creators em Quem o Público Confia.
 
 As pessoas confiam em quem elas seguem. Ajudamos marcas a encontrar creators e influenciadores brasileiros cujo público realmente combina com elas, e cuidamos da parceria da primeira mensagem aos resultados: curadoria, contato, cachês e contratos, briefing, envio de produtos e seeding, programas de afiliados como ShopMy e LTK, o conteúdo em si e os relatórios. Já fizemos trabalhos com creators para marcas como a [ProStandard]({{ '/pt/work/prostandard-flamengo/' | relative_url }}) e a LOX.

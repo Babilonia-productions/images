@@ -40,14 +40,14 @@ faq:
     a: "Les forfaits mensuels ont un format fixe, avec un nombre défini de tournages, de photos et de vidéos. Les contenus réguliers s'adaptent à votre volume, avec des journées complètes de tournage, du casting et des lancements."
 related_posts: [rio-locations-beyond-ipanema, best-time-to-shoot-in-rio-de-janeiro]
 ---
-## Le service
+## Contenu photo et vidéo mensuel
 ### De nouvelles photos et vidéos chaque mois.
 
 Un forfait mensuel de photos et de vidéos prêtes à publier. Votre marque reste présente sur les réseaux et garde sa qualité, sans que vous ayez à organiser chaque tournage.
 
 Il convient aux restaurants, bars et hôtels, ainsi qu'aux marques de mode, de beauté et de lifestyle.
 
-## Comment ça marche
+## Comment fonctionne le forfait mensuel ?
 ### De la planification à la livraison.
 
 1. **La planification.** Nous choisissons les thèmes du mois en fonction de votre public et des tendances du moment.

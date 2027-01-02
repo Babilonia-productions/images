@@ -28,7 +28,7 @@ faq:
     a: "Nos que os seus canais precisam: filme principal, cortes, reels e shorts em vertical, quadrado e horizontal, e fotos tratadas nos tamanhos para site, e-commerce e redes sociais."
 related_posts: [my-name-is-nativo-best-documentary, shooting-on-film-in-brazil, making-a-music-video-vs-a-campaign]
 ---
-## O Serviço
+## O Que Inclui a Pós-Produção?
 ### Uma Produção, Todos os Formatos.
 
 Uma campanha não termina quando a câmera para. Levamos o material e as fotos por edição, color grading, tratamento e motion, e entregamos cada peça que os seus canais precisam, do filme principal ao corte em 9:16.
@@ -40,12 +40,12 @@ Manter a pós com a equipe que produziu a gravação significa que ninguém prec
 
 A pós passa pela nossa rede de editores freelancers, entre eles Richard Camilo, Jorge Araulli, Samuel Chuengue e Gabriel Camacho, com a nossa equipe acompanhando cada etapa. Escolhemos o editor de acordo com o projeto, e color, tratamento e motion andam junto com a edição, para que filmes e fotos tenham a mesma linguagem.
 
-## Trabalhos
+## Trabalhos de Pós-Produção
 ### De Campanhas a um Documentário Premiado.
 
 Richard Camilo editou a nossa campanha NFL × Flamengo para a [ProStandard]({{ '/pt/work/prostandard-flamengo/' | relative_url }}). Levamos o filme de marca da LOX, de cuidados com o cabelo, da gravação ao corte final. E o nosso documentário *My Name Is Nativo* [ganhou Melhor Documentário no São Paulo Film Festival]({{ '/pt/blog/my-name-is-nativo-best-documentary/' | relative_url }}).
 
-## Entrega
+## Quais Arquivos Você Recebe?
 ### Pensada para o Lançamento.
 
 Uma única produção deve abastecer todos os canais: filme principal, cortes, reels e shorts para redes sociais e fotos tratadas da mesma gravação. Entregamos arquivos organizados, nomeados e versionados, prontos para a sua equipe, a sua agência ou as suas plataformas publicarem.

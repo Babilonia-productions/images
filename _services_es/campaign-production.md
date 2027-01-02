@@ -34,14 +34,14 @@ faq:
     a: "Si el tiempo es realmente malo, cambiamos la fecha sin costo adicional."
 related_posts: [how-a-fashion-campaign-is-produced, how-much-does-it-cost-to-shoot-in-brazil, how-to-write-a-production-brief, best-time-to-shoot-in-rio-de-janeiro, brazil-is-having-a-moment]
 ---
-## El servicio
+## ¿Qué incluye la producción de campañas?
 ### Un solo equipo, del brief al archivo final.
 
 Babilônia Productions es una productora con sede en Río de Janeiro. Producimos campañas de marca de principio a fin, desde el concepto, el casting y las locaciones hasta el equipo, el rodaje y la entrega, para marcas y agencias en Río y en los 26 estados de Brasil.
 
 La creatividad y la producción están en el mismo equipo, así que nada se pierde entre el brief y el archivo final. Nuestra cofundadora Helene Doetsch es experiodista y documentalista, con experiencia en marketing y relaciones públicas, así que la historia se construye en torno a lo que tu marca necesita decir. Nos gustan las ideas nuevas y no copiamos lo que ya se ha hecho. La mayoría de nuestras campañas entregan video y foto juntos, con un solo equipo, en lugar de dos contrataciones separadas.
 
-## Cómo funciona
+## ¿Cómo funciona la producción de una campaña?
 ### Del primer correo a la entrega final.
 
 1. **Una llamada rápida.** Cuando llega tu correo, te respondemos enseguida y organizamos una reunión corta para entender qué quieres, qué necesitas y cómo es el presupuesto.
@@ -49,7 +49,7 @@ La creatividad y la producción están en el mismo equipo, así que nada se pier
 3. **El rodaje.** Una campaña típica dura dos o tres días de rodaje, con 20 a 25 personas en el equipo.
 4. **La entrega.** Normalmente, una película principal, shorts y reels para redes sociales, y fotografía de la misma producción.
 
-## Tiempos
+## ¿En cuánto tiempo se produce una campaña?
 ### Rápidos cuando hace falta. Cuidadosos cuando conviene.
 
 Damos forma a cada producción en torno al proyecto. Nuestra cápsula NFL × Flamengo para [ProStandard]({{ '/es/work/prostandard-flamengo/' | relative_url }}) pasó de la primera conversación a la cámara rodando en siete días. Otras campañas tienen meses de preparación cuando necesitan ese nivel de detalle.

@@ -26,7 +26,7 @@ faq:
     a: "Oui. Nous tournons dans les favelas avec des habitants qui connaissent l'association de résidents, et nous avons produit des clips dans des théâtres, sur des plages, dans des favelas et chez les artistes eux-mêmes."
 related_posts: [how-much-does-a-music-video-cost-in-brazil, making-a-music-video-vs-a-campaign, music-video-formats-rio, how-to-cast-real-people-in-brazil]
 ---
-## Le service
+## Production de clips à Rio
 ### Un clip qui sonne comme l'artiste.
 
 Un clip musical est plus personnel qu'une campagne. Une campagne parle de la marque et de son public. Un clip parle de l'artiste : qui il est, sa personnalité, et le message qu'il veut faire passer, qu'il soit politique, créatif ou une leçon de vie. Certains sujets demandent une sensibilité particulière, et nous en tenons compte dès le premier appel.

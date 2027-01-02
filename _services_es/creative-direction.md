@@ -27,14 +27,14 @@ faq:
     a: "Tan rápido como el proyecto lo necesite. Para la cápsula NFL × Flamengo de ProStandard, el concepto, el casting, las locaciones y el calendario se cerraron en los siete días siguientes a la primera conversación."
 related_posts: [how-to-write-a-production-brief, the-power-of-authentic-storytelling, carnival-campaign-ideas-for-brands, rio-locations-beyond-ipanema]
 ---
-## El servicio
+## ¿Qué incluye la dirección creativa?
 ### Primero, la idea.
 
 Toda buena campaña empieza con una decisión sobre qué vale la pena hacer. Ayudamos a marcas y agencias a tomar esa decisión: cuál es la historia, quién debe contarla, dónde vive y cómo se ve, en video, foto y redes.
 
 La dirección creativa está a cargo de Helene Doetsch, nuestra cofundadora y directora de producción, directora, experiodista y documentalista, con experiencia en marketing y relaciones públicas. Sabe qué hace que una historia sea buena y qué historias funcionan de verdad para una marca dentro de su plan de marketing general. Nos gustan las ideas nuevas y no copiamos el trabajo de otros, así que somos la opción adecuada si quieres contar una historia que aún no se ha contado.
 
-## Cómo funciona
+## ¿Cómo funciona la dirección creativa?
 ### Del brief al tratamiento.
 
 1. **Escuchar.** Una llamada corta para entender la marca, el producto, el público y el presupuesto.
@@ -42,7 +42,7 @@ La dirección creativa está a cargo de Helene Doetsch, nuestra cofundadora y di
 3. **Dirección de arte.** Escenografía, utilería, estilismo y color, para que cada plano lleve la misma idea.
 4. **Producción.** El mismo equipo lo lleva al set, para que el concepto sobreviva al día de rodaje.
 
-## Por qué Brasil
+## ¿Por qué desarrollar tu concepto en Brasil?
 ### Ideas construidas con lo que realmente hay aquí.
 
 Como producimos sobre el terreno, nuestros conceptos se construyen a partir de lugares y personas que conocemos: azoteas sobre el morro, canchas de la favela, playas protegidas, arquitectura modernista y un casting con verdadera diversidad. La idea nunca es algo que un estudio pueda imitar.

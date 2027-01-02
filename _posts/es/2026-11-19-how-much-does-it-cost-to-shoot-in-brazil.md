@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto cuesta rodar en Brasil? La respuesta de una productora de Río"
 date: 2026-11-19 07:00:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 lang: es
 permalink: /es/blog/how-much-does-it-cost-to-shoot-in-brazil/
@@ -43,7 +44,7 @@ Para que te hagas una idea de las tarifas (en reales, con el dólar a aproximada
 - **Fotógrafos**: los profesionales buenos y sólidos empiezan en unos R$4.000 (unos $710). Cuanto más conocido es el fotógrafo, o más específico su nicho, como el analógico y el fílmico, más sube, fácilmente a miles de dólares.
 - **Fixers**: entre R$800 y R$2.000 al día (unos $140 a $360), según la complejidad del trabajo.
 - **Maquilladores**: rara vez bajan de R$1.500 (unos $270).
-- **Permisos**: suelen costar unos R$1.000 (unos $180) cada uno, a veces más, a veces menos, según el lugar.
+- **Permisos**: en Río, la ciudad no cobra tasa por filmar en la calle. Las playas, los parques y las reservas ambientales tienen un costo según el lugar.
 
 Las tres cosas que los clientes olvidan presupuestar con más frecuencia son el catering, el transporte y las tarifas de locación. Inclúyelas desde el principio y la cotización que recibas no será una sorpresa.
 

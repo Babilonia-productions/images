@@ -35,7 +35,7 @@ faq:
     a: "City permits for public locations in Rio take 7 to 15 working days, and beaches and natural parks go through the city's Environment Secretariat. Drone work needs federal clearances on top. Tell us early."
 related_posts: [rio-locations-beyond-ipanema, do-you-need-a-permit-to-film-in-rio, flying-a-drone-in-brazil, shooting-in-the-favela-producing-campaigns-brazil-communities, best-time-to-shoot-in-rio-de-janeiro]
 ---
-## The Service
+## Location Scouting in Rio and Brazil
 ### The Location Is the Concept.
 
 We scout and secure locations across Rio de Janeiro and all 26 Brazilian states, and handle the access and permits that come with them. We know the ground: the streets, the people, who to ask for access, and how long the move between two points really takes. That includes the hard-access spots and the communities far from the postcard, because our Fabio has lived in Rio for 40 years and knows who to call.
@@ -47,14 +47,14 @@ For [DSQUARED2's SS26]({{ '/work/dsquared2/' | relative_url }}) night shoot we s
 
 The beaches come first, and Rio has plenty, from Ipanema to quiet, nature-led coves. Then the typical Brazil scenes: bars and restaurants with real character, monuments, viewpoints and favelas. The hidden ones are where we have the most fun, like the favela in Rio's North Zone where a recent ProStandard shoot became a motorcycle journey with stunts.
 
-## How Hard Is It?
+## How Hard Is It to Film in Rio?
 ### Most of Rio Is Easier Than You Think.
 
 Sugarloaf and the beaches are straightforward. Christ the Redeemer is easy to reach but has its own process, with a filming license to apply for. Private homes take a little more time, depending on exactly what you need, and we have good connections to villas, residences and houses in the mountains, with or without pools, older or newer.
 
 We deliver scouts however suits you: photos, video, a shared deck, or a live video call from the location.
 
-## Beyond Rio
+## Filming Locations Beyond Rio
 ### A Country of Settings.
 
 Beyond Rio's center and South Zone, we have scouted and shot in Niterói, at Grumari and the beaches further along the coast, and in favelas such as Cidade de Deus and Tijuquinha. Outside the state, we have worked in São Paulo, Minas Gerais and Maranhão. Brazil's scale is continental: the beaches of the Northeast, the Amazon rainforest, the cities of the South. See [how to choose your location in Brazil]({{ '/blog/brazil-is-having-a-moment/' | relative_url }}), and our view on [shooting in the favela]({{ '/blog/shooting-in-the-favela-producing-campaigns-brazil-communities/' | relative_url }}).

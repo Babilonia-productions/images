@@ -1,6 +1,7 @@
 ---
 title: "Combien coûte un tournage au Brésil ? La réponse d'un producteur de Rio"
 date: 2026-11-19 07:00:00 -0300
+last_modified_at: 2026-12-31 12:00:00 -0300
 author: helene
 description: "Des chiffres réels pour tourner une campagne au Brésil : coût d'une journée, budget d'une production type, et pourquoi Rio coûte moins cher que l'Europe mais plus que prévu."
 excerpt: "Le Brésil coûte moins cher que l'Europe ou les États-Unis. Mais il est aussi, presque toujours, plus cher qu'on ne l'imagine. Voici où va l'argent, et comment le faire fructifier."
@@ -43,7 +44,7 @@ Pour vous donner une idée des tarifs (en reais, avec un dollar à environ 5,6 R
 - **Photographes** : les bons professionnels solides démarrent autour de 4 000 R$ (environ 710 $). Plus le photographe est connu, ou plus sa niche est spécifique, comme l'argentique et la pellicule, plus le tarif grimpe, facilement jusqu'à plusieurs milliers de dollars.
 - **Fixeurs** : entre 800 et 2 000 R$ par jour (environ 140 à 360 $), selon la complexité de la mission.
 - **Maquilleurs** : rarement en dessous de 1 500 R$ (environ 270 $).
-- **Autorisations** : généralement autour de 1 000 R$ (environ 180 $) chacune, parfois plus, parfois moins, selon le lieu.
+- **Autorisations** : à Rio, la ville ne facture pas les tournages dans la rue. Les plages, parcs et réserves naturelles ont un coût qui dépend du lieu.
 
 Les trois postes que les clients oublient le plus souvent de budgéter sont le catering, le transport et les frais de lieux. Intégrez-les dès le départ et le devis que vous recevrez ne sera pas une surprise.
 
