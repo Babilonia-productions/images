@@ -1,6 +1,6 @@
 ---
 title: "Combien coûte un clip musical au Brésil ?"
-date: 2027-01-06 08:00:00 -0300
+date: 2027-01-06 00:00:00 -0300
 author: helene
 description: "De vraies fourchettes de budget pour un clip tourné au Brésil : R$8 000 minimum, R$10 000 à R$12 000 pour une vraie journée, et 10 000 $ minimum pour un clip de plusieurs jours avec figurants et matériel cinéma."
 excerpt: "On peut faire un clip au Brésil pour R$8 000. Faut-il le faire ? Voici ce que chaque niveau de budget vous offre réellement, par une productrice qui en a tourné partout à Rio."

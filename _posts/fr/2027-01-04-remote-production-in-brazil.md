@@ -1,6 +1,6 @@
 ---
 title: "Production à distance au Brésil : mener un tournage sans prendre l'avion"
-date: 2027-01-04 08:00:00 -0300
+date: 2027-01-04 00:00:00 -0300
 author: helene
 description: "Comment fonctionne la production à distance au Brésil : réunions, présentations de validation, plannings et listes de plans, suivi en direct du plateau, et leçons de douane."
 excerpt: "Vous pouvez produire une campagne à Rio sans que personne de la marque ne prenne l'avion. Ça marche, à condition de bien gérer les validations et la douane."

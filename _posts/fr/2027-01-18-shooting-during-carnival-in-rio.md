@@ -1,6 +1,6 @@
 ---
 title: "Tourner pendant le Carnaval de Rio : le guide du producteur pour 2027"
-date: 2027-01-18 08:00:00 -0300
+date: 2027-01-18 00:00:00 -0300
 author: helene
 description: "Comment produire un tournage pendant le Carnaval de Rio 2027 : dates clés, écoles de samba et blocos, sécurité, autorisations, transports, prix des hôtels et gestion des foules."
 excerpt: "Le Carnaval, c'est le meilleur moment de l'année à Rio, et le plus chargé. Voici comment le filmer sans rester coincé dans une foule, un embouteillage ou une note d'hôtel que vous n'aviez pas prévue."
