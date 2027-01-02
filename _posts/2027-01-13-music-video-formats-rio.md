@@ -1,6 +1,6 @@
 ---
 title: "Music Video Ideas for Rio: Five Formats, From One Location to a Road Trip"
-date: 2027-01-13 08:00:00 -0300
+date: 2027-01-13 00:00:00 -0300
 author: helene
 description: "Five music video formats you can shoot in Rio de Janeiro, from a one-location video with props to dancers, multi-location days, vlog style and traveling across Brazil."
 excerpt: "A music video in Rio can be one room and a few props, or three days across a theater, a beach and a favela. Here are five formats and what each one needs."

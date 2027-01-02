@@ -1,6 +1,6 @@
 ---
 title: "Making a Music Video in Rio: How It Differs From a Campaign"
-date: 2027-01-11 08:00:00 -0300
+date: 2027-01-11 00:00:00 -0300
 author: helene
 description: "How producing a music video differs from a brand campaign: it's built around the artist and their message, needs styling and art direction, and skips the sound recordist."
 excerpt: "A campaign is about the brand. A music video is about the artist: who they are and what they want to say. That changes how you produce it."

@@ -1,6 +1,6 @@
 ---
 title: "Shooting During Carnival in Rio: A Producer's Guide for 2027"
-date: 2027-01-18 08:00:00 -0300
+date: 2027-01-18 00:00:00 -0300
 author: helene
 description: "How to produce a shoot during Rio Carnival 2027: key dates, samba schools and blocos, security, permits, transport, hotel prices, and how to plan around the crowds."
 excerpt: "Carnival is the best time of the year in Rio, and the busiest. Here's how to shoot it without getting stuck in a crowd, a traffic jam or a hotel bill you didn't plan for."
