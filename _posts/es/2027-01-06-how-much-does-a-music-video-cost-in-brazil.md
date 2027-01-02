@@ -2,7 +2,7 @@
 title: "¿Cuánto cuesta un videoclip en Brasil?"
 lang: es
 permalink: /es/blog/how-much-does-a-music-video-cost-in-brazil/
-date: 2027-01-06 08:00:00 -0300
+date: 2027-01-06 00:00:00 -0300
 author: helene
 description: "Rangos de presupuesto reales para un videoclip filmado en Brasil: el mínimo de R$8.000, de R$10.000 a R$12.000 para un buen día, y por qué uno de varios días con gente y equipo de cine parte de $10.000."
 excerpt: "Puedes hacer un videoclip en Brasil por R$8.000. ¿Deberías? Esto es lo que realmente compras con cada nivel de presupuesto, contado por una productora que los ha hecho por todo Río."

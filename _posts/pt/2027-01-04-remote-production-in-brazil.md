@@ -2,7 +2,7 @@
 title: "Produção Remota no Brasil: Como Tocar uma Filmagem Sem Pegar um Avião"
 lang: pt
 permalink: /pt/blog/remote-production-in-brazil/
-date: 2027-01-04 08:00:00 -0300
+date: 2027-01-04 00:00:00 -0300
 author: helene
 description: "Como funciona a produção remota no Brasil: reuniões, apresentações para aprovação, cronogramas e shot lists, atualizações ao vivo do set e as lições de alfândega."
 excerpt: "Dá para produzir uma campanha no Rio sem ninguém da marca pegar um avião. Funciona, desde que as aprovações e a alfândega estejam bem resolvidas."

@@ -2,7 +2,7 @@
 title: "Ein Musikvideo in Rio drehen: Was es von einer Kampagne unterscheidet"
 lang: de
 permalink: /de/blog/making-a-music-video-vs-a-campaign/
-date: 2027-01-11 08:00:00 -0300
+date: 2027-01-11 00:00:00 -0300
 author: helene
 description: "Wie sich ein Musikvideo von einer Markenkampagne unterscheidet: Es dreht sich um die Künstler und ihre Botschaft, braucht Styling und Art Direction und kommt ohne Tonmeister aus."
 excerpt: "Bei einer Kampagne geht es um die Marke. Bei einem Musikvideo geht es um die Künstler: wer sie sind und was sie sagen wollen. Das verändert, wie man es produziert."

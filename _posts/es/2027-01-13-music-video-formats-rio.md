@@ -2,7 +2,7 @@
 title: "Ideas de videoclips en Río: cinco formatos, de una sola locación a un road trip"
 lang: es
 permalink: /es/blog/music-video-formats-rio/
-date: 2027-01-13 08:00:00 -0300
+date: 2027-01-13 00:00:00 -0300
 author: helene
 description: "Cinco formatos de videoclip que puedes filmar en Río de Janeiro, desde un video en una sola locación con utilería hasta bailarines, días con varias locaciones, estilo vlog y viajes por Brasil."
 excerpt: "Un videoclip en Río puede ser una habitación y un poco de utilería, o tres días entre un teatro, una playa y una favela. Aquí van cinco formatos y lo que necesita cada uno."

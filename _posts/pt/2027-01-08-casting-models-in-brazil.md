@@ -2,7 +2,7 @@
 title: "Como Contratar Modelos para sua Campanha no Brasil: Agências, Diárias e Prazos"
 lang: pt
 permalink: /pt/blog/casting-models-in-brazil/
-date: 2027-01-08 08:00:00 -0300
+date: 2027-01-08 00:00:00 -0300
 author: helene
 description: "Para marcas e agências: quanto custa e quanto tempo leva contratar modelos para uma campanha no Brasil, com diárias de R$ 1.500 a R$ 10.000 ou mais, agências parceiras, prazos e castings de rua."
 excerpt: "Cinquenta pessoas apareceram para jogar bola na quadra da Babilônia, e esse foi o nosso casting para Nike × NOCTA. Veja como funciona contratar modelos para a sua campanha no Brasil quando você precisa mesmo de uma agência, e quanto custa."

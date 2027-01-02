@@ -1,6 +1,6 @@
 ---
 title: "Carnival Campaign Ideas: How Brands Can Do More Than Show Up"
-date: 2027-01-20 08:00:00 -0300
+date: 2027-01-20 00:00:00 -0300
 author: helene
 description: "Ideas for brand campaigns around Rio Carnival: working organically, telling the story of samba and Brazil's history, collaborating with Brazilian designers and stylists, and shooting before the bloco."
 excerpt: "Lots of brands show up for Carnival. Very few go into where it comes from. That's the opportunity, and here's how we'd use it."

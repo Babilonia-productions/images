@@ -2,7 +2,7 @@
 title: "Remote Production in Brasilien: So läuft ein Dreh, ohne dass Sie anreisen"
 lang: de
 permalink: /de/blog/remote-production-in-brazil/
-date: 2027-01-04 08:00:00 -0300
+date: 2027-01-04 00:00:00 -0300
 author: helene
 description: "So funktioniert Remote Production in Brasilien: Meetings, Freigabe-Decks, Zeitpläne und Shotlists, Live-Updates vom Set und Zoll-Lektionen, die verschickte Produkte retten."
 excerpt: "Sie können eine Kampagne in Rio produzieren, ohne dass jemand von der Marke in ein Flugzeug steigt. Das funktioniert, solange Freigaben und Zoll stimmen."

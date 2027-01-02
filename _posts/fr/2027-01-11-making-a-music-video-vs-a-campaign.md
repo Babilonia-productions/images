@@ -1,6 +1,6 @@
 ---
 title: "Tourner un clip à Rio : en quoi c'est différent d'une campagne"
-date: 2027-01-11 08:00:00 -0300
+date: 2027-01-11 00:00:00 -0300
 author: helene
 description: "En quoi produire un clip diffère d'une campagne de marque : tout tourne autour de l'artiste et de son message, il faut stylisme et direction artistique, et pas d'ingénieur du son."
 excerpt: "Une campagne parle de la marque. Un clip parle de l'artiste : qui il est et ce qu'il veut dire. Ça change la façon de le produire."

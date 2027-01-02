@@ -1,6 +1,6 @@
 ---
 title: "Idées de campagnes pour le Carnaval : comment les marques peuvent faire plus que juste être là"
-date: 2027-01-20 08:00:00 -0300
+date: 2027-01-20 00:00:00 -0300
 author: helene
 description: "Idées de campagnes de marque autour du Carnaval de Rio : agir de façon organique, raconter la samba et l'histoire du Brésil, collaborer avec des créateurs et stylistes brésiliens, tourner avant le bloco."
 excerpt: "Beaucoup de marques viennent au Carnaval. Très peu explorent ses origines. C'est là que se trouve l'opportunité, et voici comment nous la saisirions."

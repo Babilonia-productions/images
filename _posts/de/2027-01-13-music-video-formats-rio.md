@@ -2,7 +2,7 @@
 title: "Musikvideo-Ideen für Rio: Fünf Formate, von einer Location bis zum Roadtrip"
 lang: de
 permalink: /de/blog/music-video-formats-rio/
-date: 2027-01-13 08:00:00 -0300
+date: 2027-01-13 00:00:00 -0300
 author: helene
 description: "Fünf Musikvideo-Formate für Rio de Janeiro: eine Location mit Props, Tänzer, mehrere Locations an mehreren Tagen, Vlog-Stil und eine Reise quer durch Brasilien."
 excerpt: "Ein Musikvideo in Rio kann ein Raum mit ein paar Props sein oder drei Tage zwischen Theater, Strand und Favela. Hier sind fünf Formate und was jedes davon braucht."

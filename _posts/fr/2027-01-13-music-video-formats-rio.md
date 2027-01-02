@@ -1,6 +1,6 @@
 ---
 title: "Idées de clips à Rio : cinq formats, d'un seul lieu au road trip"
-date: 2027-01-13 08:00:00 -0300
+date: 2027-01-13 00:00:00 -0300
 author: helene
 description: "Cinq formats de clips à tourner à Rio de Janeiro : un seul lieu avec quelques accessoires, des danseurs, plusieurs lieux sur plusieurs jours, style vlog ou voyage à travers le Brésil."
 excerpt: "Un clip à Rio, ça peut être une pièce et quelques accessoires, ou trois jours entre un théâtre, une plage et une favela. Voici cinq formats et ce que chacun demande."

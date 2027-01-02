@@ -2,7 +2,7 @@
 title: "Hacer un videoclip en Río: en qué se diferencia de una campaña"
 lang: es
 permalink: /es/blog/making-a-music-video-vs-a-campaign/
-date: 2027-01-11 08:00:00 -0300
+date: 2027-01-11 00:00:00 -0300
 author: helene
 description: "En qué se diferencia producir un videoclip de una campaña de marca: gira en torno al artista y su mensaje, necesita estilismo y dirección de arte, y prescinde del sonidista."
 excerpt: "Una campaña trata sobre la marca. Un videoclip trata sobre el artista: quién es y qué quiere decir. Eso cambia la forma de producirlo."

@@ -2,7 +2,7 @@
 title: "Ideias de Campanha para o Carnaval: Como as Marcas Podem Ir Além de Só Aparecer"
 lang: pt
 permalink: /pt/blog/carnival-campaign-ideas-for-brands/
-date: 2027-01-20 08:00:00 -0300
+date: 2027-01-20 00:00:00 -0300
 author: helene
 description: "Ideias de campanha para marcas no Carnaval do Rio: atuar de forma orgânica, contar a história do samba e do Brasil, colaborar com designers e stylists brasileiros e filmar antes do bloco."
 excerpt: "Muitas marcas aparecem no Carnaval. Pouquíssimas vão até as origens dele. Essa é a oportunidade, e aqui está como a gente a usaria."

@@ -1,6 +1,6 @@
 ---
 title: "Remote Production in Brazil: How to Run a Shoot Without Flying In"
-date: 2027-01-04 08:00:00 -0300
+date: 2027-01-04 00:00:00 -0300
 author: helene
 description: "How remote production in Brazil works: meetings, approval decks, schedules and shot lists, live updates from set, and the customs lessons that save shipped products."
 excerpt: "You can produce a campaign in Rio without anyone from the brand getting on a plane. It works, as long as you get the approvals and the customs right."

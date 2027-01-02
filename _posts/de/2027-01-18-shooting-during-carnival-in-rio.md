@@ -2,7 +2,7 @@
 title: "Drehen während des Karnevals in Rio: Ein Leitfaden für Produzenten 2027"
 lang: de
 permalink: /de/blog/shooting-during-carnival-in-rio/
-date: 2027-01-18 08:00:00 -0300
+date: 2027-01-18 00:00:00 -0300
 author: helene
 description: "So produzieren Sie einen Dreh beim Karneval in Rio 2027: wichtige Termine, Sambaschulen und Blocos, Sicherheit, Genehmigungen, Transport, Hotelpreise und Planung rund um die Massen."
 excerpt: "Der Karneval ist die schönste Zeit des Jahres in Rio, und die vollste. So drehen Sie ihn, ohne in einer Menschenmenge, einem Stau oder einer ungeplanten Hotelrechnung festzustecken."

@@ -1,6 +1,6 @@
 ---
 title: "How Much Does a Music Video Cost in Brazil?"
-date: 2027-01-06 08:00:00 -0300
+date: 2027-01-06 00:00:00 -0300
 author: helene
 description: "Real budget ranges for a music video shot in Brazil: the R$8,000 minimum, R$10,000 to R$12,000 for a solid day, and why a multi-day video with people and cinema gear starts at $10,000."
 excerpt: "You can make a music video in Brazil for R$8,000. Should you? Here's what each budget level actually buys you, from a producer who's made them across Rio."
