@@ -2,7 +2,7 @@
 title: "Was kostet ein Musikvideo in Brasilien?"
 lang: de
 permalink: /de/blog/how-much-does-a-music-video-cost-in-brazil/
-date: 2027-01-06 08:00:00 -0300
+date: 2027-01-06 00:00:00 -0300
 author: helene
 description: "Echte Budgetspannen für ein Musikvideo in Brasilien: R$8.000 als Minimum, R$10.000 bis R$12.000 für einen soliden Tag, und warum ein mehrtägiges Video ab 10.000 $ beginnt."
 excerpt: "Sie können in Brasilien ein Musikvideo für R$8.000 drehen. Sollten Sie das? Hier ist, was Sie auf jeder Budgetstufe tatsächlich bekommen, von einer Produzentin, die solche Videos überall in Rio gemacht hat."

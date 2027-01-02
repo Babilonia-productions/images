@@ -2,7 +2,7 @@
 title: "Ideen für Karnevalskampagnen: Wie Marken mehr tun können, als nur dabei zu sein"
 lang: de
 permalink: /de/blog/carnival-campaign-ideas-for-brands/
-date: 2027-01-20 08:00:00 -0300
+date: 2027-01-20 00:00:00 -0300
 author: helene
 description: "Ideen für Markenkampagnen rund um den Karneval in Rio: organisch arbeiten, die Geschichte des Samba und Brasiliens erzählen, mit brasilianischen Designern kooperieren und vor dem Bloco drehen."
 excerpt: "Viele Marken sind beim Karneval dabei. Nur sehr wenige gehen zu seinen Wurzeln. Genau das ist die Chance, und so würden wir sie nutzen."
